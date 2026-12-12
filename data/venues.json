@@ -1796,6 +1796,12 @@
   "lat": 52.35434,
   "lon": 4.855343
  },
+ "oedipus brewery|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.383546,
+  "lon": 4.921234
+ },
  "oldehoofsterkerkhof|leeuwarden": {
   "city": null,
   "how": "nominatim",
@@ -2442,6 +2448,10 @@
  "tba iykyk|amsterdam": {
   "miss": true,
   "t": 1796226600.1897883
+ },
+ "tba lab03|amsterdam": {
+  "miss": true,
+  "t": 1797105657.3808646
  },
  "tba oudegracht|utrecht": {
   "miss": true,
