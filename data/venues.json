@@ -503,6 +503,12 @@
   "lat": 52.366245,
   "lon": 4.891344
  },
+ "club op de sluizen|noordersluisweg": {
+  "city": "Noordersluisweg",
+  "how": "source",
+  "lat": 52.469667,
+  "lon": 4.596584
+ },
  "club paard|den haag": {
   "city": "Den Haag",
   "how": "source",
@@ -3169,6 +3175,13 @@
   "lat": 53.3482129,
   "lon": 6.6439511,
   "q": "Middelstum, Nederland"
+ },
+ "|noordersluisweg": {
+  "city": null,
+  "how": "town",
+  "lat": 52.4715527,
+  "lon": 4.6047407,
+  "q": "Noordersluisweg, Nederland"
  },
  "|oostzaan": {
   "city": null,
