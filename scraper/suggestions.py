@@ -51,8 +51,18 @@ def log(msg):
 
 class Box:
     def __init__(self):
-        self.url = os.environ.get("SUGGEST_URL", "").strip()
+        self.url = os.environ.get("SUGGEST_URL", "").strip() or self._from_site()
         self.key = os.environ.get("SUGGEST_KEY", "").strip()
+
+    @staticmethod
+    def _from_site():
+        """The mailbox address is public anyway: it sits in site/settings.js for the form."""
+        try:
+            with open(os.path.join(ROOT, "site", "settings.js"), encoding="utf-8") as f:
+                m = re.search(r'suggestUrl:\s*"([^"]*)"', f.read())
+            return m.group(1).strip() if m else ""
+        except OSError:
+            return ""
 
     def ok(self):
         return bool(self.url and self.key)
