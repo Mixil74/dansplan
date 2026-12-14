@@ -1,0 +1,16 @@
+name: Test brievenbus
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/test-mailbox.yml", "scraper/test_mailbox.py"]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m scraper.test_mailbox
+        env:
+          SUGGEST_KEY: ${{ secrets.SUGGEST_KEY }}
