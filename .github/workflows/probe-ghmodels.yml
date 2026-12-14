@@ -1,0 +1,17 @@
+name: Probe GitHub Models
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/probe-ghmodels.yml", "scraper/probe_ghmodels.py"]
+permissions:
+  contents: read
+  models: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests
+      - run: python scraper/probe_ghmodels.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
