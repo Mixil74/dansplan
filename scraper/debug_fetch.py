@@ -64,8 +64,28 @@ def ra_probe():
     print("introspectie:", str(intro)[:1500])
 
 
+def ra_promoters():
+    """Which promoter fields does RA expose, and who promotes in NL?"""
+    http = Http(delay=1)
+    h = {"Content-Type": "application/json", "Referer": "https://ra.co/events/nl/amsterdam", "Origin": "https://ra.co"}
+    for t in ["Promoter", "Event"]:
+        intro = http.post_json("https://ra.co/graphql", {"query": '{ __type(name: "%s") { fields { name type { name kind ofType { name } } } } }' % t}, h)
+        print(t, "velden:", [f["name"] for f in ((intro.get("data") or {}).get("__type") or {}).get("fields") or []] or str(intro)[:400])
+    from datetime import datetime, timedelta
+    d = datetime.now()
+    q = """query Q($f: FilterInputDtoInput){ eventListings(filters:$f, pageSize:5, page:1){ data { event { title promoters { id name contentUrl } } } } }"""
+    res = http.post_json("https://ra.co/graphql", {"query": q, "variables": {"f": {"areas": {"eq": 29},
+        "listingDate": {"gte": d.strftime("%Y-%m-%dT00:00:00.000Z"), "lte": (d + timedelta(days=5)).strftime("%Y-%m-%dT23:59:59.999Z")}}}}, h)
+    print("promoters:", str(res)[:1500])
+    for f in ["website", "blurb", "socialMediaLinks { link platform }", "links { url type }", "area { name }", "followerCount"]:
+        r = http.post_json("https://ra.co/graphql", {"query": '{ promoter(id: "8484") { id name %s } }' % f}, h)
+        print(f"  promoter.{f}: {str(r)[:300]}")
+
+
 if __name__ == "__main__":
-    if sys.argv[1:] == ["ra-venue"]:
+    if sys.argv[1:] == ["ra-promoters"]:
+        ra_promoters()
+    elif sys.argv[1:] == ["ra-venue"]:
         ra_probe()
     else:
         main(sys.argv[1:])
