@@ -206,6 +206,34 @@ jsonld_sources:
     listing_urls:
       - https://www.paard.nl
 
+  - name: "Lofi"
+    site: https://lofi.amsterdam
+    kind: club
+    venue_url: https://lofi.amsterdam
+    city: "Amsterdam"
+    listing_urls:
+      - https://lofi.amsterdam
+
+  - name: "OCCII"
+    site: https://occii.org
+    kind: club
+    city: "Amsterdam"
+    listing_urls:
+      - https://occii.org
+    follow: 'occii\.org/events/[^/?#]+/?$'
+    always_follow: true
+    max_details: 100
+
+  - name: "WestWeelde"
+    site: https://westweelde.nl
+    kind: club
+    city: "Amsterdam"
+    listing_urls:
+      - https://westweelde.nl
+    follow: 'westweelde\.nl/events/[^/?#]+/?$'
+    always_follow: true
+    max_details: 100
+
 # Instagram: posts van deze accounts worden met een taalmodel omgezet in feesten.
 # Nodig: secrets IG_TOKEN (Meta) en GEMINI_API_KEY (Google AI Studio).
 # Per account: handle, name, en voor een vaste zaal venue + city.
