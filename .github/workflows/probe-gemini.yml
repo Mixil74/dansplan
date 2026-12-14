@@ -1,0 +1,13 @@
+name: Probe Gemini
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/workflows/probe-gemini.yml", "scraper/probe_gemini.py"]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install requests && python scraper/probe_gemini.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
