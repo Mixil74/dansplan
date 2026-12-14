@@ -131,8 +131,9 @@
     const empty = { type: "FeatureCollection", features: [] };
     map.addSource("dp-cloud-shadows", { type: "geojson", data: empty });
     map.addSource("dp-clouds", { type: "geojson", data: empty });
+    map.addSource("dp-rain", { type: "geojson", data: empty });
     map.addLayer({ id: "dp-cloud-shadows", type: "fill", source: "dp-cloud-shadows",
-      paint: { "fill-color": "#05061a", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.08, 14, 0.05, 15, 0] } }, "dp-building-ink");
+      paint: { "fill-color": "#05061a", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.38, 14, 0.25, 15, 0] } }, "dp-building-ink");
     map.addLayer({ id: "dp-clouds", type: "fill-extrusion", source: "dp-clouds",
       paint: {
         "fill-extrusion-color": ["interpolate", ["linear"], ["get", "tone"], 0, "#aab0d6", 0.5, "#e4e7fb", 1, "#ffffff"],
@@ -141,6 +142,10 @@
         // Fade out when you zoom in to street level, so the clouds never block the view.
         "fill-extrusion-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.15, 13.5, 0.13, 14.8, 0],
       } });
+    map.addLayer({ id: "dp-rain", type: "fill-extrusion", source: "dp-rain",
+      paint: { "fill-extrusion-color": "#b9c8ff", "fill-extrusion-base": ["get", "b"], "fill-extrusion-height": ["get", "t"],
+        "fill-extrusion-vertical-gradient": false,
+        "fill-extrusion-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.45, 14, 0.3, 15, 0] } }, "dp-clouds");
     map.setLight({ anchor: "map", position: [1.4, 315, 40], color: "#ffffff", intensity: 0.45 });
     map.addSource("dp-radius", { type: "geojson", data: empty });
     map.addLayer({ id: "dp-radius-fill", type: "fill", source: "dp-radius", paint: { "fill-color": "#ff4fb4", "fill-opacity": 0.05 } });
@@ -319,8 +324,14 @@
           b: base + rnd(0, 25) + (1 - centre) * size * 25,
           t: base + size * (60 + 220 * centre * rnd(0.6, 1.1)), ground: d < 0.35 });
       }
-      clouds.push({ x: rnd(-1.1, 1.1) * km, y: rnd(-1.1, 1.1) * km, puffs, speed: rnd(0.8, 1.4),
-        tone: rain >= 0.3 ? rnd(0, 0.15) : rnd(0.55, 1) });
+      const wet = rain >= 0.3;
+      const drops = [];
+      if (wet) for (let j = 0; j < 70; j++) {
+        const ang = Math.random() * 2 * Math.PI, d = Math.sqrt(Math.random()) * 0.4;
+        drops.push({ x: Math.cos(ang) * d * size * 1.5, y: Math.sin(ang) * d * size * 0.75, phase: Math.random(), v: rnd(0.8, 1.2) });
+      }
+      clouds.push({ x: rnd(-1.1, 1.1) * km, y: rnd(-1.1, 1.1) * km, puffs, speed: rnd(0.8, 1.4), base, size, drops,
+        tone: wet ? rnd(0, 0.15) : rnd(0.55, 1) });
     }
     renderClouds();
     clearInterval(cloudTimer);
@@ -333,7 +344,7 @@
         if (Math.abs(c.y) > lim) c.y = -Math.sign(c.y) * lim * 0.95;
       });
       renderClouds();
-    }, 120);
+    }, clouds.some((c) => c.drops.length) ? 60 : 120);
   }
 
   function puffPoly(lon, lat, rKm, n = 28) {
@@ -343,6 +354,11 @@
       pts.push([lon + (rKm / (111.32 * cl)) * Math.cos(a), lat + (rKm / 110.57) * Math.sin(a)]);
     }
     return [pts];
+  }
+
+  function square(lon, lat, mKm, cl) {
+    const dx = mKm / (111.32 * cl), dy = mKm / 110.57;
+    return [[[lon - dx, lat - dy], [lon + dx, lat - dy], [lon + dx, lat + dy], [lon - dx, lat + dy], [lon - dx, lat - dy]]];
   }
 
   function renderClouds() {
@@ -359,6 +375,16 @@
         shadows.push({ type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates: puffPoly(slon, slat, p.r * 1.05) } });
       }
     }));
+    // Rain: thin streaks falling from the cloud base to the street, each on its own clock.
+    const rainF = [], now = performance.now() / 1000;
+    clouds.forEach((c) => c.drops.forEach((d) => {
+      const t = (d.phase + now * 0.35 * d.v) % 1;
+      const top = c.base * (1 - t), len = c.base * 0.45;
+      const [lon, lat] = toLL(c.x + d.x + t * c.size * 0.08, c.y + d.y);
+      rainF.push({ type: "Feature", properties: { b: Math.max(0, top - len), t: top },
+        geometry: { type: "Polygon", coordinates: square(lon, lat, Math.max(0.008, state.radius * 0.0014), cl) } });
+    }));
+    map.getSource("dp-rain").setData({ type: "FeatureCollection", features: rainF });
     map.getSource("dp-clouds").setData({ type: "FeatureCollection", features: puffs });
     map.getSource("dp-cloud-shadows").setData({ type: "FeatureCollection", features: shadows });
   }
