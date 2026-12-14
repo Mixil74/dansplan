@@ -21,26 +21,6 @@
   "is_venue": true
  },
  {
-  "name": "Club John Doe",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/john-doe-amsterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 25,
-  "venues": [
-   "John Doe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-14",
-  "is_venue": true
- },
- {
   "name": "Lofi Amsterdam",
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
@@ -80,6 +60,26 @@
    "Amsterdam"
   ],
   "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
+  "name": "Club John Doe",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/john-doe-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 24,
+  "venues": [
+   "John Doe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-15",
   "is_venue": true
  },
  {
@@ -228,27 +228,6 @@
   "is_venue": true
  },
  {
-  "name": "Melkweg",
-  "ra": "https://ra.co/clubs/2693",
-  "instagram": "melkwegamsterdam",
-  "website": "https://www.technoairlines.com/club/melkweg-amsterdam",
-  "followers": 88,
-  "area": null,
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 13,
-  "venues": [
-   "Melkweg"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-14",
-  "is_venue": true
- },
- {
   "name": "Amsterdam Nights",
   "ra": "https://ra.co/promoters/92735",
   "instagram": null,
@@ -329,6 +308,27 @@
    "Amsterdam"
   ],
   "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
+  "name": "Melkweg",
+  "ra": "https://ra.co/clubs/2693",
+  "instagram": "melkwegamsterdam",
+  "website": "https://www.technoairlines.com/club/melkweg-amsterdam",
+  "followers": 88,
+  "area": null,
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 12,
+  "venues": [
+   "Melkweg"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-15",
   "is_venue": true
  },
  {
@@ -1932,7 +1932,7 @@
   "ra": "https://ra.co/promoters/76682",
   "instagram": "teletechuk",
   "website": "https://www.facebook.com/teletechuk/",
-  "followers": 2375,
+  "followers": 2376,
   "area": "Manchester",
   "sources": [
    "Resident Advisor"
