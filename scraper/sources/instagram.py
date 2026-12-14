@@ -2,8 +2,8 @@
 
 Posts come from the Instagram Graph API (Business Discovery), which reads
 public business/creator accounts through our own linked account. The
-captions are turned into events by a language model (GitHub Models, free
-within its limits, using the workflow's GITHUB_TOKEN).
+captions are turned into events by a language model (Gemini's free tier,
+key in the GEMINI_API_KEY secret).
 
 Each post is parsed once; results are cached in data/ig_cache.json.
 Without IG_TOKEN this source does nothing.
@@ -17,7 +17,6 @@ from datetime import datetime, timedelta
 from ..common import make_event, parse_dt
 
 GRAPH = "https://graph.facebook.com/v21.0"
-MODELS_URL = "https://models.github.ai/inference/chat/completions"
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 CACHE_PATH = os.path.join(ROOT, "data", "ig_cache.json")
 DAYS = ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"]
@@ -65,26 +64,52 @@ def _save_cache(cache):
         json.dump(cache, f, ensure_ascii=False, separators=(",", ":"))
 
 
-def ask_model(prompt, http, log, model="openai/gpt-4o-mini"):
-    """Send one prompt to GitHub Models; return parsed JSON or None."""
-    token = os.environ.get("GITHUB_TOKEN")
-    if not token:
-        log("instagram: geen GITHUB_TOKEN voor het taalmodel")
+GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
+_gemini_model = None
+
+
+def _pick_gemini_model(http, key, log):
+    """Google renames Flash models often: take the newest text 'flash' model the key can use."""
+    global _gemini_model
+    if _gemini_model:
+        return _gemini_model
+    forced = os.environ.get("GEMINI_MODEL")
+    if forced:
+        _gemini_model = forced
+        return forced
+    r = http.s.get(f"{GEMINI_BASE}/models", headers={"Authorization": f"Bearer {key}"}, timeout=30)
+    ids = [m.get("id", "").split("/")[-1] for m in r.json().get("data", [])]
+    bad = ("image", "tts", "live", "audio", "embedding", "preview", "exp", "thinking", "native")
+    flash = [i for i in ids if "flash" in i and not any(b in i for b in bad)]
+    def version(i):
+        m = re.search(r"(\d+(?:\.\d+)?)", i)
+        return (float(m.group(1)) if m else 0, "lite" not in i)
+    flash.sort(key=version, reverse=True)
+    _gemini_model = flash[0] if flash else "gemini-flash-latest"
+    log(f"instagram: taalmodel {_gemini_model} (uit {len(ids)} modellen)")
+    return _gemini_model
+
+
+def ask_model(prompt, http, log):
+    """Send one prompt to Gemini (free tier, OpenAI-compatible endpoint); return parsed JSON or None."""
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        log("instagram: geen GEMINI_API_KEY voor het taalmodel")
         return None
-    for attempt in range(3):
+    model = _pick_gemini_model(http, key, log)
+    for attempt in range(4):
         try:
-            r = http.s.post(MODELS_URL, timeout=60, headers={"Authorization": f"Bearer {token}",
-                                                             "Content-Type": "application/json"},
+            r = http.s.post(f"{GEMINI_BASE}/chat/completions", timeout=90,
+                            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
                             json={"model": model, "temperature": 0,
                                   "response_format": {"type": "json_object"},
                                   "messages": [{"role": "user", "content": prompt}]})
             if r.status_code == 429:
-                wait = int(r.headers.get("retry-after", "20"))
-                log(f"instagram: taalmodel-limiet, {wait}s wachten")
-                time.sleep(min(wait, 90))
+                log("instagram: taalmodel-limiet, 30s wachten")
+                time.sleep(30)
                 continue
             if r.status_code >= 400 or "json" not in r.headers.get("content-type", ""):
-                log(f"instagram: taalmodel gaf {r.status_code} {r.headers.get('content-type')} na {r.url}: {r.text[:300]!r}")
+                log(f"instagram: taalmodel gaf {r.status_code}: {r.text[:300]!r}")
                 time.sleep(3)
                 continue
             text = r.json()["choices"][0]["message"]["content"]

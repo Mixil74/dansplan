@@ -17,10 +17,10 @@ import yaml
 from .common import Http, event_id
 from .dedupe import merge
 from .geo import Geocoder
-from .sources import jsonld, ra
+from .sources import instagram, jsonld, ra
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SOURCES = {"ra": ra.scrape, "jsonld": jsonld.scrape}
+SOURCES = {"ra": ra.scrape, "jsonld": jsonld.scrape, "instagram": instagram.scrape}
 
 
 def ig_handle(v):

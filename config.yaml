@@ -205,3 +205,11 @@ jsonld_sources:
     detail_ttl_days: 2
     listing_urls:
       - https://www.paard.nl
+
+# Instagram: posts van deze accounts worden met een taalmodel omgezet in feesten.
+# Nodig: secrets IG_TOKEN (Meta) en GEMINI_API_KEY (Google AI Studio).
+# Per account: handle, name, en voor een vaste zaal venue + city.
+# open_days: dagen dat de zaak open is (0 = maandag); een feest op een andere dag krijgt "datum onzeker".
+instagram:
+  max_new_posts: 60      # per run naar het taalmodel
+  accounts: []
