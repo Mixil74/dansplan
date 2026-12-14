@@ -16,6 +16,7 @@ LISTING_FIELDS_RICH = """
   artists { id name }
   genres { name }
   venue { id name contentUrl website address area { name } location { latitude longitude } }
+  promoters { id name contentUrl instagram followerCount area { name } }
 """
 LISTING_FIELDS_MIN = """
   id date startTime endTime title contentUrl flyerFront attending
@@ -176,6 +177,9 @@ def scrape(http, cfg, log):
                 genres=[g.get("name") for g in ev.get("genres") or [] if g.get("name")],
                 image=ev.get("flyerFront"),
                 venue_url=venue.get("website"),
+                promoters=[{"id": p.get("id"), "name": p.get("name"), "url": "https://ra.co" + p["contentUrl"] if p.get("contentUrl") else None,
+                            "instagram": p.get("instagram"), "followers": p.get("followerCount"),
+                            "area": (p.get("area") or {}).get("name")} for p in ev.get("promoters") or [] if p.get("name")],
                 attending=ev.get("attending"),
                 source="Resident Advisor",
                 url="https://ra.co" + ev["contentUrl"] if ev.get("contentUrl") else "https://ra.co",

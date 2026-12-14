@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "partyplanner-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add site/events.json site/status.json data/venues.json data/detail_cache.json
+          git add site/events.json site/status.json site/promoters.json data/venues.json data/detail_cache.json
           git diff --cached --quiet || git commit -m "Agenda bijgewerkt $(date -u +%Y-%m-%dT%H:%M)"
           git push || echo "push mislukt (waarschijnlijk tegelijk met een andere commit); volgende run probeert opnieuw"
 

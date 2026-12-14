@@ -23,6 +23,40 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SOURCES = {"ra": ra.scrape, "jsonld": jsonld.scrape}
 
 
+def ig_handle(v):
+    """RA stores Instagram as a handle or a full URL; return the bare handle."""
+    if not v:
+        return None
+    v = str(v).strip().rstrip("/")
+    v = v.split("instagram.com/")[-1].split("?")[0].lstrip("@").strip("/")
+    return v or None
+
+
+def write_promoters(events, out_dir):
+    """Promoters/collectives behind the coming events, most active first (site/promoters.json)."""
+    agg = {}
+    for e in events:
+        for p in e.get("promoters", []):
+            a = agg.setdefault(p["name"], {"name": p["name"], "ra": p.get("url"), "instagram": ig_handle(p.get("instagram")),
+                                           "followers": p.get("followers"), "area": p.get("area"),
+                                           "events": 0, "venues": Counter(), "cities": Counter(), "next": None})
+            a["events"] += 1
+            if e.get("venue"):
+                a["venues"][e["venue"]] += 1
+            if e.get("city"):
+                a["cities"][e["city"]] += 1
+            if not a["next"] or e["date"] < a["next"]:
+                a["next"] = e["date"]
+    rows = []
+    for a in agg.values():
+        a["venues"] = [v for v, _ in a["venues"].most_common(3)]
+        a["cities"] = [c for c, _ in a["cities"].most_common(2)]
+        rows.append(a)
+    rows.sort(key=lambda a: (-a["events"], -(a["followers"] or 0)))
+    with open(os.path.join(out_dir, "promoters.json"), "w", encoding="utf-8") as f:
+        json.dump(rows, f, ensure_ascii=False, indent=1)
+
+
 def sources_overview(cfg, raw, listed):
     """All configured sources, alphabetical, with today's counts (for site/bronnen.html)."""
     out = [{"name": "Resident Advisor", "site": cfg["ra"].get("site", "https://ra.co"), "enabled": True,
@@ -94,6 +128,8 @@ def main():
     now = datetime.now().isoformat(timespec="minutes")
     with open(os.path.join(args.out, "events.json"), "w", encoding="utf-8") as f:
         json.dump({"generated": now, "events": events}, f, ensure_ascii=False, separators=(",", ":"))
+
+    write_promoters(events, args.out)
 
     merged_per_source = Counter(s["name"] for e in events for s in e["sources"])
     status = {

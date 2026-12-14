@@ -107,6 +107,7 @@ def make_event(**kw):
         "genres": kw.get("genres") or [],
         "image": kw.get("image"),
         "venue_url": clean_url(kw.get("venue_url")),
+        "promoters": kw.get("promoters") or [],
         "attending": kw.get("attending"),
         "sources": [{"name": kw["source"], "url": kw["url"]}],
     }

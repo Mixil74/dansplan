@@ -84,6 +84,8 @@ def merge(events):
             target["lat"], target["lon"] = ev["lat"], ev["lon"]
             target.pop("approx", None)
         target["genres"] = sorted(set(target["genres"]) | set(ev["genres"]))
+        have_p = {p["name"] for p in target.get("promoters", [])}
+        target["promoters"] = target.get("promoters", []) + [p for p in ev.get("promoters", []) if p["name"] not in have_p]
         if ev["kind"] == "festival":
             target["kind"] = "festival"
         if ev["end_date"] > target["end_date"]:
