@@ -21,6 +21,23 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "config.yaml")
 
 
+def insert_into_jsonld(path, block):
+    """Put the new source at the end of the jsonld_sources list, before any later top-level section."""
+    with open(path, encoding="utf-8") as f:
+        lines = f.read().split("\n")
+    start = next(i for i, l in enumerate(lines) if l.startswith("jsonld_sources:"))
+    end = len(lines)
+    for i in range(start + 1, len(lines)):
+        if re.match(r"[A-Za-z_]+:", lines[i]):
+            end = i
+            break
+    while end > start + 1 and (not lines[end - 1].strip() or lines[end - 1].startswith("#")):
+        end -= 1  # keep the comment block that belongs to the next section with it
+    lines[end:end] = block
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
+
+
 def find_detail_pattern(http, soup, url, log):
     """Look for a link pattern whose pages carry Event JSON-LD. Returns (regex, sample_events)."""
     host = urlparse(url).netloc
@@ -105,8 +122,7 @@ def main():
                 if a.dry_run:
                     print("BLOK:\n" + "\n".join(block))
                 else:
-                    with open(CONFIG, "a", encoding="utf-8") as f:
-                        f.write("\n".join(block) + "\n")
+                    insert_into_jsonld(CONFIG, block)
                 ex = usable[0]
                 log("")
                 log(f"Toegevoegd. Voorbeeld: **{ex['title']}** op {ex['date']}"
