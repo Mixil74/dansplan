@@ -316,7 +316,7 @@
   "ra": "https://ra.co/promoters/141769",
   "instagram": "clubraum",
   "website": "https://clubraum.nl/",
-  "followers": 91,
+  "followers": 92,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -5083,6 +5083,26 @@
   ],
   "cities": [
    "Amsterdam"
+  ],
+  "next": "2027-01-29",
+  "is_venue": false
+ },
+ {
+  "name": "FAN Events",
+  "ra": "https://ra.co/promoters/199498",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Utrecht",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Club Poema"
+  ],
+  "cities": [
+   "Drieharingstraat"
   ],
   "next": "2027-01-29",
   "is_venue": false
