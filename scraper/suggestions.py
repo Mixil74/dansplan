@@ -175,14 +175,65 @@ def add_ig(handle, verdict, cfg):
     return True
 
 
+LOOKUP = """Iemand stuurde deze tip in voor Dansplan, een kaart met dansfeesten in Nederland en België:
+"{input}"
+Toelichting: {note}
+
+Zoek op internet welke club, bar, collectief of festival hiermee bedoeld wordt (meestal in Amsterdam of elders in NL/BE)
+en vind de officiële website en het officiële Instagram-account. Verzin niets: wat je niet zeker vindt, wordt null.
+Antwoord alleen met JSON, zonder uitleg eromheen:
+{{"name": "...", "city": "...", "website": "https://... of null", "instagram": "handle zonder @ of null"}}"""
+
+
+def lookup_name(http, text, note):
+    """A bare name ("bar pamela moet er ook in"): let Gemini search the web for its site and Instagram."""
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        return None
+    for model in ig._gemini_candidates(http, key, log):
+        try:
+            r = http.s.post(f"{ig.GEMINI_BASE}/models/{model}:generateContent", timeout=60,
+                            headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+                            json={"contents": [{"role": "user", "parts": [{"text": LOOKUP.format(input=text, note=note or "(geen)")}]}],
+                                  "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0}})
+        except Exception as e:  # noqa: BLE001
+            log(f"  zoeken met {model}: {type(e).__name__}")
+            continue
+        if r.status_code != 200:
+            log(f"  zoeken met {model} gaf {r.status_code}: {r.text[:200]!r}")
+            continue
+        try:
+            txt = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+            m = re.search(r"\{.*\}", txt, re.S)
+            found = json.loads(m.group(0)) if m else None
+        except Exception:  # noqa: BLE001
+            found = None
+        log(f"  gevonden: {found}")
+        return found if isinstance(found, dict) else None
+    return None
+
+
 def handle_one(http, box, item):
     row, inp, note = item["row"], str(item["input"]), str(item.get("note") or "")
     log(f"Rij {row}: {inp!r}")
     with open(CONFIG, encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
     kind, value = classify(inp)
+    extra = []
     if not kind:
-        return box.mark(row, "afgewezen", "Geen website of Instagram-account herkend.")
+        # Gewoon een naam of een zin: eerst opzoeken wat er bedoeld wordt.
+        found = lookup_name(http, inp, note)
+        if not found or not (found.get("website") or found.get("instagram")):
+            return box.mark(row, "afgewezen", "Kon geen website of Instagram vinden bij deze naam. Stuur de link of het @-account.")
+        h = str(found.get("instagram") or "").strip().lstrip("@").lower() or None
+        if found.get("website"):
+            kind, value = classify(str(found["website"]))
+            extra = [h] if h else []
+        if not kind and h:
+            kind, value = "instagram", h
+        if not kind:
+            return box.mark(row, "afgewezen", "Kon geen website of Instagram vinden bij deze naam.")
+        note = f"{note} (gevonden: {found.get('name')}, {found.get('city')})".strip()
     if known(cfg, kind, value):
         return box.mark(row, "al bekend", "Deze bron staat er al in.")
 
@@ -214,7 +265,7 @@ def handle_one(http, box, item):
         return box.mark(row, "toegevoegd", f"Website: {v.get('reason', '')}")
     with open(CONFIG, encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
-    for h in handles[:1]:
+    for h in (extra + handles)[:1]:
         if add_ig(h, v, cfg):
             return box.mark(row, "toegevoegd", f"Agenda niet uit te lezen, wel Instagram @{h} toegevoegd.")
         return box.mark(row, "al bekend", f"Het Instagram-account @{h} staat er al in.")
