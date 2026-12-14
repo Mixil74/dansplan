@@ -72,6 +72,23 @@ def ra_promoter_ids(ids):
         print("PROMO", str(r)[:400])
 
 
+def ra_venue_socials():
+    http = Http(delay=1)
+    h = {"Content-Type": "application/json", "Referer": "https://ra.co/", "Origin": "https://ra.co"}
+    intro = http.post_json("https://ra.co/graphql", {"query": '{ __type(name: "Venue") { fields { name } } }'}, h)
+    print("VENUE velden:", [f["name"] for f in ((intro.get("data") or {}).get("__type") or {}).get("fields") or []])
+    from datetime import datetime, timedelta
+    d = datetime.now()
+    q = """query Q($f: FilterInputDtoInput){ eventListings(filters:$f, pageSize:6, page:1){ data { event { venue { id name } } } } }"""
+    res = http.post_json("https://ra.co/graphql", {"query": q, "variables": {"f": {"areas": {"eq": 29},
+        "listingDate": {"gte": d.strftime("%Y-%m-%dT00:00:00.000Z"), "lte": (d + timedelta(days=4)).strftime("%Y-%m-%dT23:59:59.999Z")}}}}, h)
+    ids = {r["event"]["venue"]["id"] for r in res["data"]["eventListings"]["data"] if r["event"].get("venue")}
+    for vid in list(ids)[:4]:
+        for f in ["socialMediaLinks { link platform }", "instagram", "website"]:
+            r = http.post_json("https://ra.co/graphql", {"query": '{ venue(id: "%s") { id name %s } }' % (vid, f)}, h)
+            print("VENUE", str(r)[:300])
+
+
 def ra_promoters():
     """Which promoter fields does RA expose, and who promotes in NL?"""
     http = Http(delay=1)
@@ -91,7 +108,9 @@ def ra_promoters():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:2] == ["ra-promoter-ids"]:
+    if sys.argv[1:] == ["ra-venue-socials"]:
+        ra_venue_socials()
+    elif sys.argv[1:2] == ["ra-promoter-ids"]:
         ra_promoter_ids(sys.argv[2])
     elif sys.argv[1:] == ["ra-promoters"]:
         ra_promoters()
