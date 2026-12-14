@@ -11,3 +11,4 @@ jobs:
       - run: pip install requests && python scraper/probe_gemini.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_SEARCH_KEY: ${{ secrets.GEMINI_SEARCH_KEY }}
