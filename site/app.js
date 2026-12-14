@@ -164,7 +164,7 @@
           // icon size follows the map scale, so a cloud stays the same size in kilometres when you zoom
           "icon-size": ["interpolate", ["exponential", 2], ["zoom"], 6, ["*", ["get", "s"], 0.002616], 16, ["*", ["get", "s"], 2.679]],
         },
-        paint: { "icon-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.8, 13.5, 0.6, 14.8, 0] } });
+        paint: { "icon-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.2, 13.5, 0.16, 14.8, 0] } });
       clouds.forEach(assignImg);
       renderClouds();
     });
