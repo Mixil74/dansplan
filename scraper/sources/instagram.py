@@ -64,7 +64,7 @@ def _save_cache(cache):
         json.dump(cache, f, ensure_ascii=False, separators=(",", ":"))
 
 
-GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta/openai"
+GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
 _gemini_model = None
 
 
@@ -77,8 +77,11 @@ def _pick_gemini_model(http, key, log):
     if forced:
         _gemini_model = forced
         return forced
-    r = http.s.get(f"{GEMINI_BASE}/models", headers={"Authorization": f"Bearer {key}"}, timeout=30)
-    ids = [m.get("id", "").split("/")[-1] for m in r.json().get("data", [])]
+    r = http.s.get(f"{GEMINI_BASE}/models", headers={"x-goog-api-key": key}, params={"pageSize": 1000}, timeout=30)
+    if r.status_code >= 400:
+        log(f"instagram: modellenlijst gaf {r.status_code}: {r.text[:300]!r}")
+    ids = [m.get("name", "").split("/")[-1] for m in r.json().get("models", [])
+           if "generateContent" in m.get("supportedGenerationMethods", [])]
     bad = ("image", "tts", "live", "audio", "embedding", "preview", "exp", "thinking", "native")
     flash = [i for i in ids if "flash" in i and not any(b in i for b in bad)]
     def version(i):
@@ -91,7 +94,7 @@ def _pick_gemini_model(http, key, log):
 
 
 def ask_model(prompt, http, log):
-    """Send one prompt to Gemini (free tier, OpenAI-compatible endpoint); return parsed JSON or None."""
+    """Send one prompt to Gemini (native endpoint; new AQ. keys don't work on the OpenAI one); return JSON or None."""
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         log("instagram: geen GEMINI_API_KEY voor het taalmodel")
@@ -99,11 +102,10 @@ def ask_model(prompt, http, log):
     model = _pick_gemini_model(http, key, log)
     for attempt in range(4):
         try:
-            r = http.s.post(f"{GEMINI_BASE}/chat/completions", timeout=90,
-                            headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json"},
-                            json={"model": model, "temperature": 0,
-                                  "response_format": {"type": "json_object"},
-                                  "messages": [{"role": "user", "content": prompt}]})
+            r = http.s.post(f"{GEMINI_BASE}/models/{model}:generateContent", timeout=90,
+                            headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+                            json={"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                                  "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}})
             if r.status_code == 429:
                 log("instagram: taalmodel-limiet, 30s wachten")
                 time.sleep(30)
@@ -112,7 +114,7 @@ def ask_model(prompt, http, log):
                 log(f"instagram: taalmodel gaf {r.status_code}: {r.text[:300]!r}")
                 time.sleep(3)
                 continue
-            text = r.json()["choices"][0]["message"]["content"]
+            text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
             text = re.sub(r"^```(json)?|```$", "", text.strip()).strip()
             return json.loads(text)
         except Exception as e:  # noqa: BLE001
