@@ -331,10 +331,11 @@ agenda_sites:
 # Per account: handle, name, en voor een vaste zaal venue + city.
 # open_days: dagen dat de zaak open is (0 = maandag); een feest op een andere dag krijgt "datum onzeker".
 instagram:
-  max_new_posts: 60      # per run naar het taalmodel
+  max_new_posts: 150     # per run naar het taalmodel
   accounts:
     - handle: bartheoamsterdam
       name: "Bar Theo"
+      open_days: [1, 2, 3, 4, 5, 6]
       venue: "Bar Theo"
       city: "Amsterdam"
       note: "suggested 2026-12-14"
@@ -343,3 +344,152 @@ instagram:
       venue: "PAMELA"
       city: "Amsterdam"
       note: "suggested 2026-12-14"
+    - handle: barbukowskiamsterdam
+      name: "Bar Bukowski"
+      venue: "Bar Bukowski"
+      city: "Amsterdam"
+    - handle: bardancingmultipla
+      name: "Bar Dancing Multipla"
+      venue: "Bar Dancing Multipla"
+      city: "Amsterdam"
+    - handle: benelux.bar
+      name: "Benelux Bar"
+      venue: "Benelux Bar"
+      city: "Amsterdam"
+    - handle: bitterzoet
+      name: "Bitterzoet"
+      venue: "Bitterzoet"
+      city: "Amsterdam"
+    - handle: bordelloaparigi
+      name: "Bordello a Parigi"
+      city: "Amsterdam"
+    - handle: br020
+      name: "BR020"
+      venue: "BR020"
+      city: "Amsterdam"
+    - handle: bret.bar
+      name: "BRET"
+      venue: "BRET"
+      city: "Amsterdam"
+    - handle: bubblingforever
+      name: "Bubbling Forever"
+      city: "Amsterdam"
+    - handle: cafebrecht
+      name: "Café Brecht"
+      venue: "Café Brecht"
+      city: "Amsterdam"
+    - handle: cue_amsterdam
+      name: "CUE"
+      venue: "CUE"
+      city: "Amsterdam"
+    - handle: denadamusicwinefoodbar
+      name: "De Nada"
+      venue: "De Nada"
+      city: "Amsterdam"
+    - handle: de_nieuwe_anita
+      name: "De Nieuwe Anita"
+      venue: "De Nieuwe Anita"
+      city: "Amsterdam"
+    - handle: dkmntl
+      name: "Dekmantel"
+      city: "Amsterdam"
+    - handle: east.technocollective
+      name: "EAST Techno Collective"
+      city: "Amsterdam"
+    - handle: fornaxcollective
+      name: "Fornax Collective"
+      city: "Amsterdam"
+    - handle: garagenoord
+      name: "Garage Noord"
+      venue: "Garage Noord"
+      city: "Amsterdam"
+    - handle: intercell_events
+      name: "Intercell"
+      city: "Amsterdam"
+    - handle: lagerwal
+      name: "Lagerwal"
+      venue: "Lagerwal"
+      city: "Amsterdam"
+    - handle: levenslang.amsterdam
+      name: "Levenslang"
+      venue: "Levenslang"
+      city: "Amsterdam"
+    - handle: loop51_ams
+      name: "Loop51"
+      venue: "Loop51"
+      city: "Amsterdam"
+    - handle: murmur.ams
+      name: "murmur"
+      venue: "murmur"
+      city: "Amsterdam"
+    - handle: nachtwinkel020
+      name: "Nachtwinkel"
+      city: "Amsterdam"
+    - handle: occii_amsterdam
+      name: "OCCII"
+      venue: "OCCII"
+      city: "Amsterdam"
+    - handle: oedipusbrewing
+      name: "Oedipus Craft Space"
+      venue: "Oedipus Craft Space"
+      city: "Amsterdam"
+    - handle: ot301adam
+      name: "OT301"
+      venue: "OT301"
+      city: "Amsterdam"
+    - handle: pllek_amsterdam
+      name: "Pllek"
+      venue: "Pllek"
+      city: "Amsterdam"
+    - handle: radioradio.radio
+      name: "Radio Radio"
+      venue: "Radio Radio"
+      city: "Amsterdam"
+    - handle: sexyland_world
+      name: "Sexyland"
+      venue: "Sexyland"
+      city: "Amsterdam"
+    - handle: sissis.amsterdam
+      name: "SISSI'S"
+      venue: "SISSI'S"
+      city: "Amsterdam"
+    - handle: skatecafeamsterdam
+      name: "Skatecafé"
+      venue: "Skatecafé"
+      city: "Amsterdam"
+    - handle: subbacultchaaaa
+      name: "Subbacultcha"
+      city: "Amsterdam"
+    - handle: toekomstmuziek.venue
+      name: "Toekomstmuziek"
+      venue: "Toekomstmuziek"
+      city: "Amsterdam"
+    - handle: tolhuistuin
+      name: "Tolhuistuin"
+      venue: "Tolhuistuin"
+      city: "Amsterdam"
+    - handle: vondelbunker
+      name: "Vondelbunker"
+      venue: "Vondelbunker"
+      city: "Amsterdam"
+    - handle: warehouseelementenstraat
+      name: "Warehouse Elementenstraat"
+      venue: "Warehouse Elementenstraat"
+      city: "Amsterdam"
+    - handle: westweelde
+      name: "WestWeelde"
+      venue: "WestWeelde"
+      city: "Amsterdam"
+    - handle: yellowhouse.amsterdam
+      name: "Yellow House"
+      venue: "Yellow House"
+      city: "Amsterdam"
+    - handle: minor.am
+      name: "Minor AM"
+      city: "Amsterdam"
+    - handle: phase.amsterdam
+      name: "Phase Amsterdam"
+      city: "Amsterdam"
+    - handle: pontoonbookings
+      name: "Pontoon Bookings"
+      city: "Amsterdam"
