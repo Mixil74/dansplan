@@ -68,15 +68,15 @@ GEMINI_BASE = "https://generativelanguage.googleapis.com/v1beta"
 _gemini_model = None
 
 
-def _pick_gemini_model(http, key, log):
-    """Google renames Flash models often: take the newest text 'flash' model the key can use."""
+def _gemini_candidates(http, key, log):
+    """Flash models the key can use, newest first. Google renames them often, so ask instead of hardcoding."""
     global _gemini_model
-    if _gemini_model:
+    if isinstance(_gemini_model, list):
         return _gemini_model
     forced = os.environ.get("GEMINI_MODEL")
     if forced:
-        _gemini_model = forced
-        return forced
+        _gemini_model = [forced]
+        return _gemini_model
     r = http.s.get(f"{GEMINI_BASE}/models", headers={"x-goog-api-key": key}, params={"pageSize": 1000}, timeout=30)
     if r.status_code >= 400:
         log(f"instagram: modellenlijst gaf {r.status_code}: {r.text[:300]!r}")
@@ -84,42 +84,55 @@ def _pick_gemini_model(http, key, log):
            if "generateContent" in m.get("supportedGenerationMethods", [])]
     bad = ("image", "tts", "live", "audio", "embedding", "preview", "exp", "thinking", "native")
     flash = [i for i in ids if "flash" in i and not any(b in i for b in bad)]
+
     def version(i):
         m = re.search(r"(\d+(?:\.\d+)?)", i)
         return (float(m.group(1)) if m else 0, "lite" not in i)
     flash.sort(key=version, reverse=True)
-    _gemini_model = flash[0] if flash else "gemini-flash-latest"
-    log(f"instagram: taalmodel {_gemini_model} (uit {len(ids)} modellen)")
+    _gemini_model = (flash or ["gemini-flash-latest"])[:5]
+    log(f"instagram: taalmodellen {', '.join(_gemini_model)} (uit {len(ids)})")
     return _gemini_model
 
 
 def ask_model(prompt, http, log):
-    """Send one prompt to Gemini (native endpoint; new AQ. keys don't work on the OpenAI one); return JSON or None."""
+    """Send one prompt to Gemini (native endpoint; new AQ. keys don't work on the OpenAI one); return JSON or None.
+    Busy model (503/timeout) -> try the next one; the one that answers moves to the front."""
     key = os.environ.get("GEMINI_API_KEY")
     if not key:
         log("instagram: geen GEMINI_API_KEY voor het taalmodel")
         return None
-    model = _pick_gemini_model(http, key, log)
-    for attempt in range(4):
-        try:
-            r = http.s.post(f"{GEMINI_BASE}/models/{model}:generateContent", timeout=90,
-                            headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-                            json={"contents": [{"role": "user", "parts": [{"text": prompt}]}],
-                                  "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}})
+    models = _gemini_candidates(http, key, log)
+    for model in list(models):
+        for attempt in range(2):
+            try:
+                r = http.s.post(f"{GEMINI_BASE}/models/{model}:generateContent", timeout=45,
+                                headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+                                json={"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                                      "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}})
+            except Exception as e:  # noqa: BLE001
+                log(f"instagram: {model} reageert niet ({type(e).__name__}), volgende model")
+                break
             if r.status_code == 429:
-                log("instagram: taalmodel-limiet, 30s wachten")
-                time.sleep(30)
+                log(f"instagram: {model} limiet, 20s wachten")
+                time.sleep(20)
                 continue
-            if r.status_code >= 400 or "json" not in r.headers.get("content-type", ""):
-                log(f"instagram: taalmodel gaf {r.status_code}: {r.text[:300]!r}")
-                time.sleep(3)
-                continue
-            text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
-            text = re.sub(r"^```(json)?|```$", "", text.strip()).strip()
-            return json.loads(text)
-        except Exception as e:  # noqa: BLE001
-            log(f"instagram: taalmodel-fout ({e})")
-            time.sleep(3)
+            if r.status_code in (500, 503, 404):
+                log(f"instagram: {model} gaf {r.status_code}, volgende model")
+                break
+            if r.status_code >= 400:
+                log(f"instagram: {model} gaf {r.status_code}: {r.text[:300]!r}")
+                return None
+            try:
+                text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
+                text = re.sub(r"^```(json)?|```$", "", text.strip()).strip()
+                out = json.loads(text)
+            except Exception as e:  # noqa: BLE001
+                log(f"instagram: {model} gaf onleesbaar antwoord ({e})")
+                break
+            if models[0] != model:
+                models.remove(model)
+                models.insert(0, model)
+            return out
     return None
 
 
