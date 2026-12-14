@@ -64,6 +64,14 @@ def ra_probe():
     print("introspectie:", str(intro)[:1500])
 
 
+def ra_promoter_ids(ids):
+    http = Http(delay=1)
+    h = {"Content-Type": "application/json", "Referer": "https://ra.co/", "Origin": "https://ra.co"}
+    for pid in ids.split(","):
+        r = http.post_json("https://ra.co/graphql", {"query": '{ promoter(id: "%s") { id name instagram facebook website socialMediaLinks { link platform } } }' % pid}, h)
+        print("PROMO", str(r)[:400])
+
+
 def ra_promoters():
     """Which promoter fields does RA expose, and who promotes in NL?"""
     http = Http(delay=1)
@@ -83,7 +91,9 @@ def ra_promoters():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["ra-promoters"]:
+    if sys.argv[1:2] == ["ra-promoter-ids"]:
+        ra_promoter_ids(sys.argv[2])
+    elif sys.argv[1:] == ["ra-promoters"]:
         ra_promoters()
     elif sys.argv[1:] == ["ra-venue"]:
         ra_probe()
