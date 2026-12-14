@@ -1279,7 +1279,7 @@
   "ra": "https://ra.co/promoters/50079",
   "instagram": null,
   "website": "https://www.vault-sessions.com",
-  "followers": 807,
+  "followers": 808,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -2012,7 +2012,7 @@
   "ra": "https://ra.co/promoters/117681",
   "instagram": "wetplayground",
   "website": "https://kittyguide.online",
-  "followers": 671,
+  "followers": 672,
   "area": "Barcelona",
   "sources": [
    "Resident Advisor"
@@ -2132,7 +2132,7 @@
   "ra": "https://ra.co/promoters/113390",
   "instagram": "ratherlost_",
   "website": "https://www.instagram.com/ratherlost_/",
-  "followers": 245,
+  "followers": 246,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -2805,6 +2805,26 @@
    "Amsterdam"
   ],
   "next": "2027-02-06",
+  "is_venue": false
+ },
+ {
+  "name": "Wherever",
+  "ra": "https://ra.co/promoters/162017",
+  "instagram": "wherever.official",
+  "website": null,
+  "followers": 5,
+  "area": "Madrid",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Tha Dogg House, a Snoop Dogg Store"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -4986,6 +5006,26 @@
   ],
   "next": "2027-01-23",
   "is_venue": true
+ },
+ {
+  "name": "Lars ten Voorde",
+  "ra": "https://ra.co/promoters/114261",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Utrecht",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "DB's Studio"
+  ],
+  "cities": [
+   "Utrecht"
+  ],
+  "next": "2027-01-23",
+  "is_venue": false
  },
  {
   "name": "CLUBFEVER",

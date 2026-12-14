@@ -17,6 +17,12 @@
   "lat": 51.55787,
   "lon": 5.09284
  },
+ "a sense of place|": {
+  "city": null,
+  "how": "source",
+  "lat": 52.38,
+  "lon": 4.88
+ },
  "afas live|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -618,6 +624,12 @@
   "lat": 51.9061149,
   "lon": 4.487379,
   "q": "Wilhelminakade 699, Rotterdam"
+ },
+ "db s studio|utrecht": {
+  "city": "Utrecht",
+  "how": "source",
+  "lat": 52.102177,
+  "lon": 5.089701
  },
  "de avenue|all": {
   "city": "All",
@@ -2530,6 +2542,12 @@
  "tba|den haag": {
   "miss": true,
   "t": 1796226690.5674362
+ },
+ "tha dogg house a snoop dogg store|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.372702,
+  "lon": 4.876164
  },
  "the basement eindhoven|eindhoven": {
   "city": "Eindhoven",
