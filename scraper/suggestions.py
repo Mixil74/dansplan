@@ -225,6 +225,18 @@ def _site_ok(http, url, name):
     return not words or any(w in page for w in words)
 
 
+def _ig_ok(http, handle):
+    """Is this a real business/creator account? A model guessing handles gets them wrong surprisingly often."""
+    handle = str(handle).strip().lstrip("@").lower()
+    try:
+        ig_facts(http, handle)
+        return True
+    except LookupError:
+        return True  # no Instagram connection to check with: let the normal flow decide later
+    except Exception:  # noqa: BLE001
+        return False
+
+
 def lookup_name(http, text, note, search=False):
     """A bare name ("bar pamela moet er ook in"): the light model names the site from what it knows, our code
     checks the site is real. With search=True (the backburner), a heavier model googles it with the paid key."""
@@ -241,6 +253,9 @@ def lookup_name(http, text, note, search=False):
                 return found
             log("  website klopt niet of is niet te openen")
             found["website"] = None
+        if found and found.get("instagram") and not _ig_ok(http, found["instagram"]):
+            log(f"  Instagram @{found['instagram']} bestaat niet als zakelijk account")
+            found["instagram"] = None
         return found if found and found.get("instagram") else None
     skey = os.environ.get("GEMINI_SEARCH_KEY") or key
     heavy = [m for m in models if "lite" not in m] + [m for m in models if "lite" in m]
@@ -250,6 +265,8 @@ def lookup_name(http, text, note, search=False):
         kind, url = classify(str(found["website"]))
         if kind != "web" or not _site_ok(http, url, found.get("name") or text):
             found["website"] = None
+    if found and found.get("instagram") and not _ig_ok(http, found["instagram"]):
+        found["instagram"] = None
     return found if found and (found.get("website") or found.get("instagram")) else None
 
 
