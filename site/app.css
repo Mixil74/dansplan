@@ -90,6 +90,32 @@ input[type="range"] { accent-color: var(--stamp); width: 100%; }
 
 .foot { display: flex; justify-content: space-between; gap: 12px; padding: 10px 20px; border-top: 1px solid var(--line); font-size: 12px; color: var(--mute); }
 
+/* ---- wolkjes boven de kaart ---- */
+#map { position: relative; }
+.sky { position: absolute; inset: 0; z-index: 1; pointer-events: none; overflow: hidden; }
+.cloud {
+  position: absolute; left: -40%;
+  background:
+    radial-gradient(closest-side, #e8eaff 70%, transparent 100%) 8% 55% / 46% 70% no-repeat,
+    radial-gradient(closest-side, #e8eaff 70%, transparent 100%) 34% 30% / 46% 82% no-repeat,
+    radial-gradient(closest-side, #e8eaff 70%, transparent 100%) 62% 40% / 44% 76% no-repeat,
+    radial-gradient(closest-side, #e8eaff 70%, transparent 100%) 90% 60% / 34% 56% no-repeat;
+  filter: blur(1.5px) drop-shadow(0 6px 0 rgba(7, 8, 26, .35));
+  animation: drift linear infinite;
+}
+@keyframes drift { from { transform: translateX(0); } to { transform: translateX(260vw); } }
+.sky.rain::after {
+  content: ""; position: absolute; inset: -20%;
+  background: repeating-linear-gradient(105deg, transparent 0 14px, rgba(200, 210, 255, .07) 14px 15px);
+  animation: pour 1.4s linear infinite;
+}
+@keyframes pour { from { transform: translate(0, 0); } to { transform: translate(-6px, 30px); } }
+@media (prefers-reduced-motion: reduce) {
+  .cloud { animation: none; left: auto; }
+  .cloud:nth-child(odd) { left: 10%; } .cloud:nth-child(even) { left: 55%; }
+  .sky.rain::after { animation: none; }
+}
+
 /* ---- ticker met bronnen ---- */
 .ticker {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000; height: var(--ticker);

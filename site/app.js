@@ -238,6 +238,60 @@
     }
     drawMap(list);
     renderTicker();
+    updateWeather();
+  }
+
+  // ---------- weather: drifting clouds over the map, as cloudy as the forecast for party time ----------
+  const weatherCache = new Map();
+  let weatherKey = "";
+  const sky = document.createElement("div");
+  sky.className = "sky";
+  sky.setAttribute("aria-hidden", "true");
+  $("map").appendChild(sky);
+
+  async function forecast(ll) {
+    const k = ll.map((x) => x.toFixed(1)).join(",");
+    if (!weatherCache.has(k)) {
+      const url = `https://api.open-meteo.com/v1/forecast?latitude=${ll[0].toFixed(2)}&longitude=${ll[1].toFixed(2)}` +
+        "&hourly=cloud_cover,precipitation&timezone=Europe%2FAmsterdam&forecast_days=16";
+      weatherCache.set(k, fetch(url).then((r) => r.json()).catch(() => null));
+    }
+    return weatherCache.get(k);
+  }
+
+  async function updateWeather() {
+    const key = `${state.date}|${state.place.ll.map((x) => x.toFixed(1))}`;
+    if (key === weatherKey) return;
+    weatherKey = key;
+    const js = await forecast(state.place.ll);
+    if (key !== weatherKey) return; // the user moved on meanwhile
+    const next = fromIso(state.date); next.setDate(next.getDate() + 1);
+    const want = new Set([21, 22, 23].map((h) => `${state.date}T${String(h).padStart(2, "0")}:00`)
+      .concat([0, 1, 2, 3].map((h) => `${iso(next)}T0${h}:00`)));
+    let cloud = 0, rain = 0, n = 0;
+    (js?.hourly?.time || []).forEach((t, i) => {
+      if (want.has(t)) { cloud += js.hourly.cloud_cover[i] || 0; rain += js.hourly.precipitation[i] || 0; n++; }
+    });
+    drawSky(n ? cloud / n : 0, n ? rain / n : 0);
+  }
+
+  function drawSky(cover, rain) {
+    sky.innerHTML = "";
+    sky.classList.toggle("rain", rain >= 0.3);
+    const count = Math.round((cover / 100) * 12);
+    for (let i = 0; i < count; i++) {
+      const c = document.createElement("div");
+      c.className = "cloud";
+      const w = 140 + Math.random() * 220;
+      c.style.width = `${w}px`;
+      c.style.height = `${w * 0.42}px`;
+      c.style.top = `${Math.random() * 85}%`;
+      c.style.animationDuration = `${90 + Math.random() * 120}s`;
+      c.style.animationDelay = `${-Math.random() * 200}s`;
+      c.style.opacity = (0.10 + (cover / 100) * 0.12 + Math.random() * 0.05).toFixed(2);
+      sky.appendChild(c);
+    }
+    sky.title = "";
   }
 
   // ---------- ticker: de bronnen die feesten leveren binnen de straal ----------
