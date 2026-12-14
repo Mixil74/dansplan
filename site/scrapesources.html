@@ -42,11 +42,14 @@
   .scope button { background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 6px 14px; font: inherit; cursor: pointer; }
   .scope button[aria-pressed="true"] { background: var(--stamp); border-color: var(--stamp); color: var(--night); }
   .ig { color: var(--mute); font-size: 13px; margin-left: 6px; }
-  #suggest { grid-template-columns: 1fr; }
-  #suggest textarea { background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; font: 16px var(--body); min-height: 70px; resize: vertical; }
+  #suggest { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 10px 14px; }
+  #suggest label { color: var(--ink); font-size: 15px; white-space: nowrap; }
+  #suggest button { grid-column: 2; }
+  #suggest .thanks { grid-column: 1 / -1; margin: 0; }
+  #thanks { font: 600 26px/1.2 var(--display); color: var(--stamp); margin-top: 40px; }
   .thanks { color: var(--ink); font-size: 16px; }
   .thanks.err { color: var(--sun); }
-  @media (max-width: 600px) { form { grid-template-columns: 1fr; } td.hide, th.hide { display: none; } }
+  @media (max-width: 600px) { form, #suggest { grid-template-columns: 1fr; } #suggest button { grid-column: 1; } td.hide, th.hide { display: none; } }
 </style>
 </head>
 <body>
@@ -66,16 +69,19 @@
     <tbody id="rows"></tbody>
   </table>
 
-  <h2>Mis je een club, collectief of feest?</h2>
-  <p>Stuur de website, het Instagram-account of alleen de naam. Onze agent zoekt het op, kijkt of het over dansfeesten gaat en of de agenda uit te lezen is.
-    Zo ja, dan staat het er binnen een dag bij.</p>
-  <form id="suggest">
-    <label>Website, Instagram of gewoon de naam <input name="input" required maxlength="300" placeholder="clubx.nl, @clubx of Club X in Utrecht" autocomplete="off"></label>
-    <label>Wat is het? (optioneel) <textarea name="note" maxlength="500" placeholder="Bijv. technofeesten in Utrecht, elke maand in een loods"></textarea></label>
-    <input name="website_url" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
-    <button type="submit">Insturen</button>
-    <p id="thanks" class="thanks" aria-live="polite"></p>
-  </form>
+  <section id="box">
+    <h2>Suggestion box</h2>
+    <form id="suggest">
+      <label for="sIn">Web, insta or just the name:</label>
+      <input id="sIn" name="input" required maxlength="300" autocomplete="off">
+      <label for="sNote">Description (optional):</label>
+      <input id="sNote" name="note" maxlength="500" autocomplete="off">
+      <input name="website_url" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Submit</button>
+      <p id="err" class="thanks err" aria-live="polite"></p>
+    </form>
+  </section>
+  <p id="thanks" class="thanks" hidden>Our agents are investigating, thanks for your help.</p>
 </div>
 <script src="settings.js"></script>
 <script src="cities.js"></script>
@@ -146,20 +152,20 @@ Promise.all([
 $("suggest").addEventListener("submit", async (ev) => {
   ev.preventDefault();
   const f = new FormData(ev.target);
-  const out = $("thanks");
-  if (f.get("website_url")) return; // spamfilter: dit veld zien mensen niet
+  const err = $("err");
+  const done = () => { $("box").hidden = true; $("thanks").hidden = false; };
+  if (f.get("website_url")) return done(); // spam trap: people never see this field
   const url = (window.DANSPLAN || {}).suggestUrl;
-  if (!url) { out.className = "thanks err"; out.textContent = "Insturen werkt nog niet: de brievenbus is nog niet aangesloten."; return; }
-  const btn = ev.target.querySelector("button"); btn.disabled = true;
+  if (!url) { err.textContent = "The suggestion box isn't connected yet."; return; }
+  const btn = ev.target.querySelector("button"); btn.disabled = true; err.textContent = "";
   try {
     await fetch(url, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" },
       body: JSON.stringify({ input: f.get("input").trim(), note: (f.get("note") || "").trim(), page: location.href.split("#")[0] }) });
-    out.className = "thanks";
-    out.textContent = "Ontvangen. De agent kijkt ernaar; als het past, staat het er binnen een dag bij.";
-    ev.target.reset();
+    done();
   } catch (e) {
-    out.className = "thanks err"; out.textContent = "Insturen mislukt. Probeer het later nog eens.";
-  } finally { btn.disabled = false; }
+    err.textContent = "Couldn't send that. Try again later.";
+    btn.disabled = false;
+  }
 });
 </script>
 </body>
