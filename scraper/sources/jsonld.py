@@ -135,6 +135,31 @@ def is_dance(o, strict=False):
     return bool(DANCE.search(text))
 
 
+def _organizers(o, src):
+    """schema.org organizer(s) as promoters; Instagram from sameAs/url when present."""
+    org = o.get("organizer") or []
+    if isinstance(org, dict) or isinstance(org, str):
+        org = [org]
+    out = []
+    for g in org:
+        if isinstance(g, str):
+            g = {"name": g}
+        if not isinstance(g, dict) or not g.get("name"):
+            continue
+        links = g.get("sameAs") or []
+        if isinstance(links, str):
+            links = [links]
+        links = links + [g.get("url")] if isinstance(g.get("url"), str) else links
+        ig = next((l for l in links if isinstance(l, str) and "instagram.com/" in l), None)
+        site = next((l for l in links if isinstance(l, str) and "instagram.com/" not in l), None)
+        name = str(g["name"]).strip()
+        if name.lower() in {(src.get("name") or "").lower(), (src.get("venue") or "").lower()}:
+            continue  # the source itself isn't news
+        out.append({"id": None, "name": name, "url": site, "instagram": ig, "website": site,
+                    "followers": None, "area": None, "source": src["name"]})
+    return out
+
+
 def to_event(o, src, page_url):
     if src.get("dance_only") and not is_dance(o, strict=src.get("dance_only") == "strict"):
         return None
@@ -157,6 +182,7 @@ def to_event(o, src, page_url):
     if venue_url and urlparse(urljoin(page_url, venue_url)).netloc == urlparse(page_url).netloc:
         venue_url = None
     return make_event(
+        promoters=_organizers(o, src),
         venue_url=venue_url or src.get("venue_url"),
         title=o.get("name"),
         start=st,

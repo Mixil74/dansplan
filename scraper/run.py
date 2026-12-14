@@ -37,9 +37,16 @@ def write_promoters(events, out_dir):
     agg = {}
     for e in events:
         for p in e.get("promoters", []):
-            a = agg.setdefault(p["name"], {"name": p["name"], "ra": p.get("url"), "instagram": ig_handle(p.get("instagram")),
-                                           "followers": p.get("followers"), "area": p.get("area"),
-                                           "events": 0, "venues": Counter(), "cities": Counter(), "next": None})
+            key = " ".join(p["name"].lower().split())
+            a = agg.setdefault(key, {"name": p["name"].strip(), "ra": None, "instagram": None, "website": None,
+                                     "followers": None, "area": p.get("area"), "sources": set(),
+                                     "events": 0, "venues": Counter(), "cities": Counter(), "next": None})
+            if p.get("url") and "ra.co" in p["url"]:
+                a["ra"] = a["ra"] or p["url"]
+            a["instagram"] = a["instagram"] or ig_handle(p.get("instagram"))
+            a["website"] = a["website"] or p.get("website")
+            a["followers"] = a["followers"] or p.get("followers")
+            a["sources"].add(p.get("source") or "Resident Advisor")
             a["events"] += 1
             if e.get("venue"):
                 a["venues"][e["venue"]] += 1
@@ -51,6 +58,7 @@ def write_promoters(events, out_dir):
     for a in agg.values():
         a["venues"] = [v for v, _ in a["venues"].most_common(3)]
         a["cities"] = [c for c, _ in a["cities"].most_common(2)]
+        a["sources"] = sorted(a["sources"])
         rows.append(a)
     rows.sort(key=lambda a: (-a["events"], -(a["followers"] or 0)))
     with open(os.path.join(out_dir, "promoters.json"), "w", encoding="utf-8") as f:
