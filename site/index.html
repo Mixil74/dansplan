@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
@@ -56,8 +56,13 @@
   <a class="ticker-label" id="tickerLabel" href="scrapesources.html">SCRAPE SOURCES:</a>
   <div class="ticker-track"><div class="ticker-run" id="tickerRun"></div></div>
 </nav>
-<script src="vendor/leaflet.js"></script>
 <script src="cities.js"></script>
-<script src="app.js"></script>
+<script type="module">
+  import * as maplibregl from "./vendor/maplibre/maplibre-gl.mjs";
+  window.maplibregl = maplibregl;
+  const s = document.createElement("script");
+  s.src = "app.js";
+  document.body.appendChild(s);
+</script>
 </body>
 </html>

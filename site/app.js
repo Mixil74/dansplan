@@ -76,14 +76,77 @@
   }
 
   // ---------- kaart ----------
-  const map = L.map("map", { zoomControl: true, attributionControl: true }).setView([52.2, 5.3], 8);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 18,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-  }).addTo(map);
-  const layer = L.layerGroup().addTo(map);
-  let circle = null, youMarker = null;
+  // Vector map (MapLibre + OpenFreeMap), recoloured to the night palette, with extruded buildings
+  // seen almost isometrically: steep pitch and a very narrow field of view.
+  const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const VIEW = { pitch: 55, bearing: -20 };
+  const C = { land: "#1b1f47", water: "#0e1230", park: "#1c2b47", road: "#2c3370", major: "#4a529c",
+              rail: "#2a2f63", label: "#a3a9d8", halo: "#161a3b", ink: "#07081a" };
+  const ROOFS = ["#2e3578", "#3b3486", "#2a4275", "#46397c", "#333d8c", "#7a3d77", "#6f6342", "#30447f", "#40357a"];
+  const map = new maplibregl.Map({
+    container: "map", style: "https://tiles.openfreemap.org/styles/liberty",
+    center: [5.3, 52.2], zoom: 7, ...VIEW, maxPitch: 70, attributionControl: { compact: true },
+  });
+  map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "top-left");
+  let styleReady = false, pending = null, youMarker = null;
   const markers = new Map(); // venueKey -> marker
+
+  function paint(id, prop, val) { try { map.setPaintProperty(id, prop, val); } catch (e) { /* not this layer type */ } }
+  function restyle() {
+    const style = map.getStyle();
+    const vec = Object.keys(style.sources).find((k) => style.sources[k].type === "vector");
+    for (const l of style.layers) {
+      const id = l.id, sl = l["source-layer"] || "";
+      if (l.type === "background") paint(id, "background-color", C.land);
+      else if (sl === "building" || l.type === "fill-extrusion") map.removeLayer(id);
+      else if (l.type === "fill") {
+        if (/water/.test(id + sl)) paint(id, "fill-color", C.water);
+        else if (/park|wood|grass|forest|landcover|green|cemetery|pitch/.test(id + sl)) paint(id, "fill-color", C.park);
+        else paint(id, "fill-color", C.land);
+        paint(id, "fill-outline-color", C.ink);
+      } else if (l.type === "line") {
+        if (/water|river|canal/.test(id + sl)) paint(id, "line-color", C.water);
+        else if (/boundary|admin/.test(id + sl)) map.setLayoutProperty(id, "visibility", "none");
+        else if (/rail|transit/.test(id)) paint(id, "line-color", C.rail);
+        else if (/motorway|trunk|primary/.test(id)) paint(id, "line-color", C.major);
+        else if (sl === "transportation") paint(id, "line-color", C.road);
+        if (/casing/.test(id)) paint(id, "line-color", C.ink);
+      } else if (l.type === "symbol") {
+        if (/poi|shield|aerodrome|oneway/.test(id) || sl === "poi") map.setLayoutProperty(id, "visibility", "none");
+        else { paint(id, "text-color", C.label); paint(id, "text-halo-color", C.halo); paint(id, "text-halo-width", 1.4); }
+      }
+    }
+    // Buildings: flat comic colours, no shading, a dark ink line along the foot of every wall.
+    map.addLayer({ id: "dp-building-ink", type: "line", source: vec, "source-layer": "building", minzoom: 14,
+      paint: { "line-color": C.ink, "line-width": ["interpolate", ["linear"], ["zoom"], 14, 0.6, 18, 2] } });
+    map.addLayer({ id: "dp-buildings", type: "fill-extrusion", source: vec, "source-layer": "building", minzoom: 13,
+      paint: {
+        "fill-extrusion-color": ["match", ["%", ["floor", ["*", ["coalesce", ["get", "render_height"], 6], 3.7]], ROOFS.length],
+          ...ROOFS.slice(0, -1).flatMap((c, i) => [i, c]), ROOFS[ROOFS.length - 1]],
+        "fill-extrusion-height": ["interpolate", ["linear"], ["zoom"], 13, 0, 14.5, ["coalesce", ["get", "render_height"], 6]],
+        "fill-extrusion-base": ["coalesce", ["get", "render_min_height"], 0],
+        "fill-extrusion-vertical-gradient": false,
+        "fill-extrusion-opacity": 1,
+      } });
+    map.addSource("dp-radius", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+    map.addLayer({ id: "dp-radius-fill", type: "fill", source: "dp-radius", paint: { "fill-color": "#ff4fb4", "fill-opacity": 0.05 } });
+    map.addLayer({ id: "dp-radius-line", type: "line", source: "dp-radius", paint: { "line-color": "#ff4fb4", "line-width": 1.5, "line-opacity": 0.7 } });
+  }
+  map.on("style.load", () => {
+    if (map.setVerticalFieldOfView) map.setVerticalFieldOfView(12);
+    restyle();
+    styleReady = true;
+    if (pending) { drawMap(pending); pending = null; }
+  });
+
+  function circlePoly(ll, km) {
+    const pts = [], lat = ll[0] * Math.PI / 180;
+    for (let i = 0; i <= 72; i++) {
+      const a = (i / 72) * 2 * Math.PI;
+      pts.push([ll[1] + (km / (111.32 * Math.cos(lat))) * Math.cos(a), ll[0] + (km / 110.57) * Math.sin(a)]);
+    }
+    return { type: "Feature", geometry: { type: "Polygon", coordinates: [pts] } };
+  }
 
   // ---------- render ----------
   const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -216,41 +279,50 @@
   }
 
   function drawMap(list) {
-    layer.clearLayers();
+    if (!styleReady) { pending = list; return; }
+    markers.forEach((m) => m.remove());
     markers.clear();
     const here = state.place.ll;
-    circle = L.circle(here, { radius: state.radius * 1000, color: "#ff4fb4", weight: 1, opacity: .6, fillOpacity: .04 }).addTo(layer);
-    youMarker = L.marker(here, { icon: L.divIcon({ className: "", html: '<div class="you"></div>', iconSize: [14, 14] }), keyboard: false, interactive: false }).addTo(layer);
+    const poly = circlePoly(here, state.radius);
+    map.getSource("dp-radius").setData({ type: "FeatureCollection", features: [poly] });
+    if (youMarker) youMarker.remove();
+    const you = document.createElement("div"); you.className = "you";
+    youMarker = new maplibregl.Marker({ element: you }).setLngLat([here[1], here[0]]).addTo(map);
 
     const groups = new Map();
     list.forEach((e) => { const k = vkey(e); (groups.get(k) || groups.set(k, []).get(k)).push(e); });
     groups.forEach((evs, k) => {
       const fest = evs.every((e) => e.kind === "festival");
       const size = evs.length > 1 ? 26 : 20;
-      const icon = L.divIcon({ className: "", iconSize: [size, size],
-        html: `<div class="pin ${fest ? "fest" : ""}" style="width:${size}px;height:${size}px">${evs.length > 1 ? evs.length : ""}</div>` });
+      const el = document.createElement("button");
+      el.type = "button"; el.className = "pinwrap";
+      el.setAttribute("aria-label", evs[0].venue || evs[0].city || "Party");
+      el.innerHTML = `<div class="pin ${fest ? "fest" : ""}" style="width:${size}px;height:${size}px">${evs.length > 1 ? evs.length : ""}</div>`;
       const venue = evs[0].venue || evs[0].city || "";
-      const m = L.marker([evs[0].lat, evs[0].lon], { icon, title: venue })
-        .bindPopup(`<b>${esc(venue)}</b><ul>${evs.map((e) => `<li>${esc(e.title)}</li>`).join("")}</ul>`)
-        .on("click", () => select(k, true))
-        .addTo(layer);
+      const popup = new maplibregl.Popup({ offset: 16, closeButton: false })
+        .setHTML(`<b>${esc(venue)}</b><ul>${evs.map((e) => `<li>${esc(e.title)}</li>`).join("")}</ul>`);
+      const m = new maplibregl.Marker({ element: el, anchor: "bottom" }).setLngLat([evs[0].lon, evs[0].lat]).setPopup(popup).addTo(map);
+      el.addEventListener("click", () => select(k, true));
       markers.set(k, m);
     });
-    map.fitBounds(circle.getBounds(), { padding: [20, 20] });
+    const xs = poly.geometry.coordinates[0].map((p) => p[0]), ys = poly.geometry.coordinates[0].map((p) => p[1]);
+    map.fitBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]],
+      { padding: 30, ...VIEW, duration: REDUCED ? 0 : 900 });
   }
 
   function select(k, fromMap) {
     state.sel = k;
     document.querySelectorAll(".ev").forEach((li) => li.classList.toggle("on", li.dataset.v === k));
-    markers.forEach((m, mk) => m.getElement()?.firstElementChild?.classList.toggle("on", mk === k));
+    markers.forEach((m, mk) => m.getElement().firstElementChild?.classList.toggle("on", mk === k));
     const m = markers.get(k);
     if (!m) return;
     if (fromMap) {
       const li = document.querySelector(`.ev[data-v="${k}"]`);
-      li?.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      li?.scrollIntoView({ block: "nearest", behavior: REDUCED ? "auto" : "smooth" });
     } else {
-      map.panTo(m.getLatLng());
-      m.openPopup();
+      // Fly in close enough for the buildings to rise around the venue.
+      map.flyTo({ center: m.getLngLat(), zoom: Math.max(map.getZoom(), 15.5), ...VIEW, duration: REDUCED ? 0 : 1400 });
+      if (!m.getPopup().isOpen()) m.togglePopup();
     }
   }
 
