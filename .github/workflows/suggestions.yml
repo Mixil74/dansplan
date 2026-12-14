@@ -28,16 +28,19 @@ jobs:
           SUGGEST_URL: ${{ secrets.SUGGEST_URL }}
           SUGGEST_KEY: ${{ secrets.SUGGEST_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_SEARCH_KEY: ${{ secrets.GEMINI_SEARCH_KEY }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
         run: python -m scraper.suggestions
       - name: Nieuwe bronnen opslaan en agenda verversen
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet config.yaml; then echo "Niets toegevoegd."; exit 0; fi
+          git add data/suggestion_state.json 2>/dev/null || true
+          if git diff --quiet config.yaml && git diff --cached --quiet; then echo "Niets toegevoegd."; exit 0; fi
           git config user.name "dansplan-bot"
           git config user.email "actions@users.noreply.github.com"
           git add config.yaml
+          git add data/suggestion_state.json 2>/dev/null || true
           git commit -m "Bronnen toegevoegd via de brievenbus"
           git pull --rebase && git push
           gh workflow run scrape.yml

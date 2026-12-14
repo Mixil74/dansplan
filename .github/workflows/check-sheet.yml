@@ -16,6 +16,7 @@ jobs:
       - run: python -m scraper.check_sheet
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_SEARCH_KEY: ${{ secrets.GEMINI_SEARCH_KEY }}
       - name: Save new sources and refresh
         env:
           GH_TOKEN: ${{ github.token }}

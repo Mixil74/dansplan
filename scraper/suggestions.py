@@ -179,28 +179,28 @@ LOOKUP = """Iemand stuurde deze tip in voor Dansplan, een kaart met dansfeesten 
 "{input}"
 Toelichting: {note}
 
-Zoek op internet welke club, bar, collectief of festival hiermee bedoeld wordt (meestal in Amsterdam of elders in NL/BE)
-en vind de officiële website en het officiële Instagram-account. Verzin niets: wat je niet zeker vindt, wordt null.
+Welke club, bar, collectief of festival wordt hiermee bedoeld (meestal in Amsterdam of elders in NL/BE)?
+Geef de officiële website en het officiële Instagram-account. Verzin niets: wat je niet zeker weet, wordt null.
 Antwoord alleen met JSON, zonder uitleg eromheen:
 {{"name": "...", "city": "...", "website": "https://... of null", "instagram": "handle zonder @ of null"}}"""
 
+STATE = os.path.join(ROOT, "data", "suggestion_state.json")
 
-def lookup_name(http, text, note):
-    """A bare name ("bar pamela moet er ook in"): let Gemini search the web for its site and Instagram."""
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
-        return None
-    for model in ig._gemini_candidates(http, key, log):
+
+def _ask_lookup(http, key, models, text, note, search):
+    body = {"contents": [{"role": "user", "parts": [{"text": LOOKUP.format(input=text, note=note or "(geen)")}]}],
+            "generationConfig": {"temperature": 0}}
+    if search:
+        body["tools"] = [{"google_search": {}}]
+    for model in models:
         try:
-            r = http.s.post(f"{ig.GEMINI_BASE}/models/{model}:generateContent", timeout=60,
-                            headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-                            json={"contents": [{"role": "user", "parts": [{"text": LOOKUP.format(input=text, note=note or "(geen)")}]}],
-                                  "tools": [{"google_search": {}}], "generationConfig": {"temperature": 0}})
+            r = http.s.post(f"{ig.GEMINI_BASE}/models/{model}:generateContent", timeout=60, json=body,
+                            headers={"x-goog-api-key": key, "Content-Type": "application/json"})
         except Exception as e:  # noqa: BLE001
-            log(f"  zoeken met {model}: {type(e).__name__}")
+            log(f"  {model}: {type(e).__name__}")
             continue
         if r.status_code != 200:
-            log(f"  zoeken met {model} gaf {r.status_code}: {r.text[:200]!r}")
+            log(f"  {model} {'met zoeken ' if search else ''}gaf {r.status_code}: {r.text[:160]!r}")
             continue
         try:
             txt = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"])
@@ -208,9 +208,63 @@ def lookup_name(http, text, note):
             found = json.loads(m.group(0)) if m else None
         except Exception:  # noqa: BLE001
             found = None
-        log(f"  gevonden: {found}")
         return found if isinstance(found, dict) else None
     return None
+
+
+def _site_ok(http, url, name):
+    """Does this address open, and does the page mention the name? Guards against invented URLs."""
+    try:
+        r = http.s.get(url, timeout=20)
+    except Exception:  # noqa: BLE001
+        return False
+    if r.status_code >= 400:
+        return False
+    words = [w for w in re.findall(r"[a-z0-9]{3,}", (name or "").lower()) if w not in ("bar", "club", "the", "amsterdam", "cafe")]
+    page = (r.url + " " + r.text[:200000]).lower()
+    return not words or any(w in page for w in words)
+
+
+def lookup_name(http, text, note, search=False):
+    """A bare name ("bar pamela moet er ook in"): the light model names the site from what it knows, our code
+    checks the site is real. With search=True (the backburner), a heavier model googles it with the paid key."""
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        return None
+    models = ig._gemini_candidates(http, key, log)
+    if not search:
+        found = _ask_lookup(http, key, models, text, note, False)
+        log(f"  uit kennis: {found}")
+        if found and found.get("website"):
+            kind, url = classify(str(found["website"]))
+            if kind == "web" and _site_ok(http, url, found.get("name") or text):
+                return found
+            log("  website klopt niet of is niet te openen")
+            found["website"] = None
+        return found if found and found.get("instagram") else None
+    skey = os.environ.get("GEMINI_SEARCH_KEY") or key
+    heavy = [m for m in models if "lite" not in m] + [m for m in models if "lite" in m]
+    found = _ask_lookup(http, skey, heavy, text, note, True)
+    log(f"  via zoeken: {found}")
+    if found and found.get("website"):
+        kind, url = classify(str(found["website"]))
+        if kind != "web" or not _site_ok(http, url, found.get("name") or text):
+            found["website"] = None
+    return found if found and (found.get("website") or found.get("instagram")) else None
+
+
+def _load_state():
+    try:
+        with open(STATE, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return {}
+
+
+def _save_state(st):
+    os.makedirs(os.path.dirname(STATE), exist_ok=True)
+    with open(STATE, "w", encoding="utf-8") as f:
+        json.dump(st, f, ensure_ascii=False, indent=1)
 
 
 def handle_one(http, box, item):
@@ -222,8 +276,15 @@ def handle_one(http, box, item):
     extra = []
     if not kind:
         # Gewoon een naam of een zin: eerst opzoeken wat er bedoeld wordt.
-        found = lookup_name(http, inp, note)
+        st = _load_state()
+        sid = f"{row}:{inp}"
+        tries = st.get(sid, 0)
+        found = lookup_name(http, inp, note, search=tries >= 1)
         if not found or not (found.get("website") or found.get("instagram")):
+            if tries == 0:
+                st[sid] = 1
+                _save_state(st)
+                return box.mark(row, "wacht", "Not found right away; a web search follows in the next round.")
             return box.mark(row, "rejected", "Couldn't find a website or Instagram for this name. Send the link or the @ account.")
         h = str(found.get("instagram") or "").strip().lstrip("@").lower() or None
         if found.get("website"):

@@ -18,7 +18,10 @@ VENUES = ["Bar Bukowski", "Bar Dancing Multipla", "Bar Theo", "Benelux Bar", "Bi
 def main():
     http = Http(delay=1)
     for name in VENUES:
-        found = lookup_name(http, f"{name}, Amsterdam (club, bar or venue with DJ nights)", "")
+        q = f"{name}, Amsterdam (club, bar or venue with DJ nights)"
+        found = lookup_name(http, q, "")
+        if not (found or {}).get("website"):
+            found = lookup_name(http, q, "", search=True)  # backburner: google it with the paid key
         site = (found or {}).get("website")
         kind, url = classify(str(site)) if site else (None, None)
         if kind != "web":
