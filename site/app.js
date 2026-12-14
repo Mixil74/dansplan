@@ -259,10 +259,18 @@
     return weatherCache.get(k);
   }
 
+  // ?weatherdemo shows a made-up week: rain tonight, then 60%, 30% and clear skies.
+  const WEATHER_DEMO = new URLSearchParams(location.search).has("weatherdemo");
+
   async function updateWeather() {
     const key = `${state.date}|${state.place.ll.map((x) => x.toFixed(1))}`;
     if (key === weatherKey) return;
     weatherKey = key;
+    if (WEATHER_DEMO) {
+      const days = Math.round((fromIso(state.date) - fromIso(iso(partyToday()))) / 86400000);
+      drawSky([95, 60, 30][days] ?? 0, days === 0 ? 1 : 0);
+      return;
+    }
     const js = await forecast(state.place.ll);
     if (key !== weatherKey) return; // the user moved on meanwhile
     const next = fromIso(state.date); next.setDate(next.getDate() + 1);
