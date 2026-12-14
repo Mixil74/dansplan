@@ -185,3 +185,22 @@ def test_add_source_finds_detail_pattern(tmp_path, monkeypatch):
     srcs = yaml.safe_load(cfg.read_text())["jsonld_sources"]
     new = srcs[-1]
     assert new["name"] == "Club X" and "events" in new["follow"] and new["city"] == "Utrecht"
+
+
+def test_agenda_reader_events_and_links():
+    from datetime import date, timedelta
+    from bs4 import BeautifulSoup
+    from scraper.sources import agenda
+    soup = BeautifulSoup('<html><body><nav><a href="/agenda">Agenda</a></nav><h1>Fri</h1>'
+                         '<a href="/e/1">Night with DJ X</a><script>x()</script></body></html>', "html.parser")
+    text, links = agenda.page_text(soup, "https://club.nl/agenda")
+    assert "Night with DJ X" in text and "x()" not in text
+    assert "https://club.nl/e/1" in links
+    d = (date.today() + timedelta(days=3)).isoformat()
+    old = (date.today() - timedelta(days=3)).isoformat()
+    site = {"name": "Club X", "url": "https://club.nl", "city": "Amsterdam"}
+    evs = agenda._events(site, "https://club.nl/agenda", [
+        {"date": d, "start": "23:00", "end": "05:00", "title": "Night", "artists": ["DJ X"], "url": "https://club.nl/e/1"},
+        {"date": old, "title": "Past"}, {"date": "no date", "title": "Bad"}], {"days_ahead": 60})
+    assert len(evs) == 1 and evs[0]["venue"] == "Club X" and evs[0]["sources"][0]["url"] == "https://club.nl/e/1"
+    assert evs[0]["date"] == d

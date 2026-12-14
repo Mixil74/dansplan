@@ -6,7 +6,7 @@ on:
     - cron: "23 14 * * *"   # 15:23 / 16:23
   workflow_dispatch: {}     # handmatig starten via het tabblad Actions
   push:
-    paths: ["site/**", "scraper/**", "config.yaml", "!scraper/debug_fetch.py", "!scraper/candidates.yaml", "!scraper/test_candidates.py", "!scraper/add_source.py", "!scraper/test_instagram_parse.py", "!scraper/sources/instagram.py", "!scraper/find_instagram.py"]
+    paths: ["site/**", "scraper/**", "config.yaml", "!scraper/debug_fetch.py", "!scraper/candidates.yaml", "!scraper/test_candidates.py", "!scraper/add_source.py", "!scraper/test_instagram_parse.py", "!scraper/sources/instagram.py", "!scraper/sources/agenda.py", "!scraper/find_instagram.py"]
 
 permissions:
   contents: write
@@ -41,7 +41,7 @@ jobs:
         run: |
           git config user.name "dansplan-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add site/events.json site/status.json site/promoters.json data/venues.json data/detail_cache.json data/ig_cache.json
+          git add site/events.json site/status.json site/promoters.json data/venues.json data/detail_cache.json data/ig_cache.json data/agenda_cache.json
           git diff --cached --quiet || git commit -m "Agenda bijgewerkt $(date -u +%Y-%m-%dT%H:%M)"
           git push || echo "push mislukt (waarschijnlijk tegelijk met een andere commit); volgende run probeert opnieuw"
 

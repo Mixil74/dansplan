@@ -17,10 +17,10 @@ import yaml
 from .common import Http, event_id
 from .dedupe import merge
 from .geo import Geocoder
-from .sources import instagram, jsonld, ra
+from .sources import agenda, instagram, jsonld, ra
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SOURCES = {"ra": ra.scrape, "jsonld": jsonld.scrape, "instagram": instagram.scrape}
+SOURCES = {"ra": ra.scrape, "jsonld": jsonld.scrape, "agenda": agenda.scrape, "instagram": instagram.scrape}
 
 
 def ig_handle(v):
@@ -88,6 +88,9 @@ def sources_overview(cfg, raw, listed):
     for s in cfg.get("jsonld_sources", []):
         out.append({"name": s["name"], "site": s.get("site") or s["listing_urls"][0],
                     "enabled": s.get("enabled", True) is not False, "note": s.get("note", "")})
+    for a in cfg.get("agenda_sites", []):
+        out.append({"name": a["name"], "site": a.get("url"), "enabled": a.get("enabled", True) is not False,
+                    "note": "agenda read by language model"})
     for a in (cfg.get("instagram") or {}).get("accounts", []):
         out.append({"name": "@" + a["handle"], "site": f"https://www.instagram.com/{a['handle']}/",
                     "enabled": a.get("enabled", True) is not False, "note": a.get("name", ""), "instagram": True})

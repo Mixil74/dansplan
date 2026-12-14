@@ -234,6 +234,97 @@ jsonld_sources:
     always_follow: true
     max_details: 100
 
+# Venue websites without event data in the page: a language model reads the agenda page.
+# Found from the homepage unless 'agenda:' is given. Re-read only when the page changes.
+agenda_max_reads: 40     # language-model reads per run
+agenda_sites:
+  - name: "Bar Bukowski"
+    url: https://barbukowski.nl
+    city: Amsterdam
+  - name: "Bar Dancing Multipla"
+    url: https://multipla.amsterdam
+    city: Amsterdam
+  - name: "Benelux Bar"
+    url: https://be-ne-lux.bar
+    city: Amsterdam
+  - name: "Bitterzoet"
+    url: https://www.bitterzoet.com
+    city: Amsterdam
+  - name: "BRET"
+    url: https://www.bret.bar
+    city: Amsterdam
+  - name: "Café Brecht"
+    url: https://cafebrecht.nl
+    city: Amsterdam
+  - name: "Club John Doe"
+    url: https://clubjohndoe.nl
+    city: Amsterdam
+  - name: "Club RAUM"
+    url: https://clubraum.nl
+    city: Amsterdam
+  - name: "CUE"
+    url: https://cue.amsterdam
+    city: Amsterdam
+  - name: "De Nada"
+    url: https://denada.amsterdam
+    city: Amsterdam
+  - name: "De Nieuwe Anita"
+    url: https://www.denieuweanita.nl
+    city: Amsterdam
+  - name: "Garage Noord"
+    url: https://garagenoord.com
+    city: Amsterdam
+  - name: "Loop51"
+    url: https://loop51.nl
+    city: Amsterdam
+  - name: "Oedipus Craft Space"
+    url: https://oedipus.com
+    city: Amsterdam
+  - name: "OT301"
+    url: https://ot301.nl
+    city: Amsterdam
+  - name: "Pllek"
+    url: https://www.pllek.nl
+    city: Amsterdam
+  - name: "Radio Radio"
+    url: https://radioradio.radio
+    city: Amsterdam
+  - name: "Radion"
+    url: https://radion.amsterdam
+    city: Amsterdam
+  - name: "Sexyland"
+    url: https://sexyland.world
+    city: Amsterdam
+  - name: "SISSI'S"
+    url: https://www.sissisamsterdam.nl
+    city: Amsterdam
+  - name: "Skatecafé"
+    url: https://skatecafe.nl
+    city: Amsterdam
+  - name: "Supperclub"
+    url: https://supper.nl
+    city: Amsterdam
+  - name: "Thuishaven"
+    url: https://thuishaven.nl
+    city: Amsterdam
+  - name: "Toekomstmuziek"
+    url: https://toekomstmuziek.nl
+    city: Amsterdam
+  - name: "Tolhuistuin"
+    url: https://tolhuistuin.nl
+    city: Amsterdam
+  - name: "Warehouse Elementenstraat"
+    url: https://www.elementenstraat.nl
+    city: Amsterdam
+  - name: "Yellow House"
+    url: https://yellowhouse.amsterdam
+    city: Amsterdam
+  - name: "Volkshotel (Canvas, Doka)"
+    url: https://www.volkshotel.nl
+    agenda: https://www.volkshotel.nl/agenda
+    venue: Volkshotel
+    city: Amsterdam
+
 # Instagram: posts van deze accounts worden met een taalmodel omgezet in feesten.
 # Nodig: secrets IG_TOKEN (Meta) en GEMINI_API_KEY (Google AI Studio).
 # Per account: handle, name, en voor een vaste zaal venue + city.
