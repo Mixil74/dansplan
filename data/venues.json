@@ -1973,6 +1973,13 @@
   "lat": 52.07,
   "lon": 4.31
  },
+ "pamela|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3659799,
+  "lon": 4.8718685,
+  "q": "PAMELA, Amsterdam"
+ },
  "panama|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
