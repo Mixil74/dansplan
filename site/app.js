@@ -79,7 +79,7 @@
   // Vector map (MapLibre + OpenFreeMap), recoloured to the night palette, with extruded buildings
   // seen almost isometrically: steep pitch and a very narrow field of view.
   const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const VIEW = { pitch: 38, bearing: 70 }; // more top-down; turned so the Vondelpark runs almost vertically
+  const VIEW = { pitch: 38, bearing: 25 }; // fairly top-down, turned a little
   const C = { land: "#1b1f47", water: "#0e1230", park: "#1c2b47", road: "#2c3370", major: "#4a529c",
               rail: "#2a2f63", label: "#a3a9d8", halo: "#161a3b", ink: "#07081a" };
   const ROOFS = ["#2e3578", "#3b3486", "#2a4275", "#46397c", "#333d8c", "#7a3d77", "#6f6342", "#30447f", "#40357a"];
@@ -128,7 +128,21 @@
         "fill-extrusion-vertical-gradient": false,
         "fill-extrusion-opacity": 1,
       } });
-    map.addSource("dp-radius", { type: "geojson", data: { type: "FeatureCollection", features: [] } });
+    const empty = { type: "FeatureCollection", features: [] };
+    map.addSource("dp-cloud-shadows", { type: "geojson", data: empty });
+    map.addSource("dp-clouds", { type: "geojson", data: empty });
+    map.addLayer({ id: "dp-cloud-shadows", type: "fill", source: "dp-cloud-shadows",
+      paint: { "fill-color": "#05061a", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.22, 14, 0.1, 15, 0] } }, "dp-building-ink");
+    map.addLayer({ id: "dp-clouds", type: "fill-extrusion", source: "dp-clouds",
+      paint: {
+        "fill-extrusion-color": ["interpolate", ["linear"], ["get", "tone"], 0, "#8d93bd", 0.5, "#c9cdee", 1, "#eef0ff"],
+        "fill-extrusion-base": ["get", "b"], "fill-extrusion-height": ["get", "t"],
+        "fill-extrusion-vertical-gradient": true,
+        // Fade out when you zoom in to street level, so the clouds never block the view.
+        "fill-extrusion-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.78, 13.5, 0.6, 14.8, 0],
+      } });
+    map.setLight({ anchor: "map", position: [1.4, 315, 40], color: "#ffffff", intensity: 0.45 });
+    map.addSource("dp-radius", { type: "geojson", data: empty });
     map.addLayer({ id: "dp-radius-fill", type: "fill", source: "dp-radius", paint: { "fill-color": "#ff4fb4", "fill-opacity": 0.05 } });
     map.addLayer({ id: "dp-radius-line", type: "line", source: "dp-radius", paint: { "line-color": "#ff4fb4", "line-width": 1.5, "line-opacity": 0.7 } });
   }
@@ -137,6 +151,7 @@
     restyle();
     styleReady = true;
     if (pending) { drawMap(pending); pending = null; }
+    renderClouds();
   });
 
   function circlePoly(ll, km) {
@@ -241,65 +256,110 @@
     updateWeather();
   }
 
-  // ---------- weather: drifting clouds over the map, as cloudy as the forecast for party time ----------
+  // ---------- weather: 3D clouds floating over the map, as cloudy as the forecast for party time ----------
+  // Each cloud is a stack of puffs (extruded circles hung at an altitude), so it sits in the scene:
+  // it moves, turns and tilts with the map. A soft shadow on the ground, drift along the real wind.
   const weatherCache = new Map();
-  let weatherKey = "";
-  const sky = document.createElement("div");
-  sky.className = "sky";
-  sky.setAttribute("aria-hidden", "true");
-  $("map").appendChild(sky);
+  let weatherKey = "", clouds = [], wind = { dx: 1, dy: 0 }, cloudTimer = null;
+  const WEATHER_DEMO = new URLSearchParams(location.search).has("weatherdemo");
 
   async function forecast(ll) {
     const k = ll.map((x) => x.toFixed(1)).join(",");
     if (!weatherCache.has(k)) {
       const url = `https://api.open-meteo.com/v1/forecast?latitude=${ll[0].toFixed(2)}&longitude=${ll[1].toFixed(2)}` +
-        "&hourly=cloud_cover,precipitation&timezone=Europe%2FAmsterdam&forecast_days=16";
+        "&hourly=cloud_cover,precipitation,wind_direction_10m&timezone=Europe%2FAmsterdam&forecast_days=16";
       weatherCache.set(k, fetch(url).then((r) => r.json()).catch(() => null));
     }
     return weatherCache.get(k);
   }
 
-  // ?weatherdemo shows a made-up week: rain tonight, then 60%, 30% and clear skies.
-  const WEATHER_DEMO = new URLSearchParams(location.search).has("weatherdemo");
-
   async function updateWeather() {
-    const key = `${state.date}|${state.place.ll.map((x) => x.toFixed(1))}`;
+    const key = `${state.date}|${state.place.ll.map((x) => x.toFixed(1))}|${state.radius}`;
     if (key === weatherKey) return;
     weatherKey = key;
     if (WEATHER_DEMO) {
       const days = Math.round((fromIso(state.date) - fromIso(iso(partyToday()))) / 86400000);
-      drawSky([95, 60, 30][days] ?? 0, days === 0 ? 1 : 0);
-      return;
+      return makeClouds([95, 60, 30][days] ?? 0, days === 0 ? 1 : 0, 250);
     }
     const js = await forecast(state.place.ll);
     if (key !== weatherKey) return; // the user moved on meanwhile
     const next = fromIso(state.date); next.setDate(next.getDate() + 1);
     const want = new Set([21, 22, 23].map((h) => `${state.date}T${String(h).padStart(2, "0")}:00`)
       .concat([0, 1, 2, 3].map((h) => `${iso(next)}T0${h}:00`)));
-    let cloud = 0, rain = 0, n = 0;
+    let cloud = 0, rain = 0, sx = 0, sy = 0, n = 0;
     (js?.hourly?.time || []).forEach((t, i) => {
-      if (want.has(t)) { cloud += js.hourly.cloud_cover[i] || 0; rain += js.hourly.precipitation[i] || 0; n++; }
+      if (!want.has(t)) return;
+      cloud += js.hourly.cloud_cover[i] || 0; rain += js.hourly.precipitation[i] || 0;
+      const d = (js.hourly.wind_direction_10m[i] || 0) * Math.PI / 180; sx += Math.sin(d); sy += Math.cos(d); n++;
     });
-    drawSky(n ? cloud / n : 0, n ? rain / n : 0);
+    // wind_direction is where the wind comes FROM: the clouds go the other way.
+    makeClouds(n ? cloud / n : 0, n ? rain / n : 0, n ? Math.atan2(sx, sy) * 180 / Math.PI : 250);
   }
 
-  function drawSky(cover, rain) {
-    sky.innerHTML = "";
-    sky.classList.toggle("rain", rain >= 0.3);
-    const count = Math.round((cover / 100) * 12);
+  function rnd(a, b) { return a + Math.random() * (b - a); }
+
+  function makeClouds(cover, rain, fromDeg) {
+    const to = (fromDeg + 180) * Math.PI / 180;
+    wind = { dx: Math.sin(to), dy: Math.cos(to) };
+    const km = state.radius;
+    const count = Math.round((cover / 100) * 11);
+    clouds = [];
     for (let i = 0; i < count; i++) {
-      const c = document.createElement("div");
-      c.className = "cloud";
-      const w = 140 + Math.random() * 220;
-      c.style.width = `${w}px`;
-      c.style.height = `${w * 0.42}px`;
-      c.style.top = `${Math.random() * 85}%`;
-      c.style.animationDuration = `${90 + Math.random() * 120}s`;
-      c.style.animationDelay = `${-Math.random() * 200}s`;
-      c.style.opacity = (0.10 + (cover / 100) * 0.12 + Math.random() * 0.05).toFixed(2);
-      sky.appendChild(c);
+      const size = Math.min(10, Math.max(1.6, km * rnd(0.2, 0.45))); // cloud width in km
+      const base = Math.max(350, km * rnd(45, 70));                  // metres above the city
+      const puffs = [];
+      const nb = 3 + Math.floor(Math.random() * 4);
+      for (let j = 0; j < nb; j++) {                                 // flat, wide bottom row
+        puffs.push({ x: (j - (nb - 1) / 2) * size * 0.28 + rnd(-.08, .08) * size, y: rnd(-.12, .12) * size,
+          r: size * rnd(0.2, 0.3), b: base, t: base + size * rnd(90, 140), ground: true });
+      }
+      const nt = 1 + Math.floor(Math.random() * 3);
+      for (let j = 0; j < nt; j++) {                                 // a few higher, rounder heads
+        puffs.push({ x: rnd(-.3, .3) * size, y: rnd(-.1, .1) * size, r: size * rnd(0.17, 0.26),
+          b: base + size * 60, t: base + size * rnd(200, 320) });
+      }
+      clouds.push({ x: rnd(-1.1, 1.1) * km, y: rnd(-1.1, 1.1) * km, puffs, speed: rnd(0.8, 1.4),
+        tone: rain >= 0.3 ? rnd(0, 0.15) : rnd(0.55, 1) });
     }
-    sky.title = "";
+    renderClouds();
+    clearInterval(cloudTimer);
+    if (clouds.length && !REDUCED) cloudTimer = setInterval(() => {
+      const lim = state.radius * 1.5;
+      clouds.forEach((c) => {
+        c.x += wind.dx * c.speed * state.radius * 0.0012;
+        c.y += wind.dy * c.speed * state.radius * 0.0012;
+        if (Math.abs(c.x) > lim) c.x = -Math.sign(c.x) * lim * 0.95;
+        if (Math.abs(c.y) > lim) c.y = -Math.sign(c.y) * lim * 0.95;
+      });
+      renderClouds();
+    }, 120);
+  }
+
+  function puffPoly(lon, lat, rKm, n = 18) {
+    const pts = [], cl = Math.cos(lat * Math.PI / 180);
+    for (let i = 0; i <= n; i++) {
+      const a = (i / n) * 2 * Math.PI;
+      pts.push([lon + (rKm / (111.32 * cl)) * Math.cos(a), lat + (rKm / 110.57) * Math.sin(a)]);
+    }
+    return [pts];
+  }
+
+  function renderClouds() {
+    if (!styleReady || !map.getSource("dp-clouds")) return;
+    const [lat0, lon0] = state.place.ll, cl = Math.cos(lat0 * Math.PI / 180);
+    const toLL = (xKm, yKm) => [lon0 + xKm / (111.32 * cl), lat0 + yKm / 110.57];
+    const puffs = [], shadows = [];
+    clouds.forEach((c) => c.puffs.forEach((p) => {
+      const [lon, lat] = toLL(c.x + p.x, c.y + p.y);
+      puffs.push({ type: "Feature", properties: { b: p.b, t: p.t, tone: c.tone }, geometry: { type: "Polygon", coordinates: puffPoly(lon, lat, p.r) } });
+      if (p.ground) {
+        // The moon is low in the north-west tonight; shadows fall a little to the south-east.
+        const [slon, slat] = toLL(c.x + p.x + p.r * 0.6, c.y + p.y - p.r * 0.6);
+        shadows.push({ type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates: puffPoly(slon, slat, p.r * 1.05) } });
+      }
+    }));
+    map.getSource("dp-clouds").setData({ type: "FeatureCollection", features: puffs });
+    map.getSource("dp-cloud-shadows").setData({ type: "FeatureCollection", features: shadows });
   }
 
   // ---------- ticker: de bronnen die feesten leveren binnen de straal ----------
