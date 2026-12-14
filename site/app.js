@@ -1,9 +1,9 @@
 (() => {
   "use strict";
   const $ = (id) => document.getElementById(id);
-  const DAYS = ["zo", "ma", "di", "wo", "do", "vr", "za"];
-  const DAYS_LONG = ["zondag", "maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag"];
-  const MONTHS = ["jan", "feb", "mrt", "apr", "mei", "jun", "jul", "aug", "sep", "okt", "nov", "dec"];
+  const DAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
+  const DAYS_LONG = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
+  const MONTHS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"];
 
   const state = { date: null, win: null, place: null, radius: 25, club: true, fest: true, sel: null };
   let EVENTS = [];
@@ -21,8 +21,8 @@
   function dayLabel(s) {
     const today = iso(partyToday());
     const t = fromIso(today); t.setDate(t.getDate() + 1);
-    if (s === today) return "vandaag";
-    if (s === iso(t)) return "morgen";
+    if (s === today) return "tonight";
+    if (s === iso(t)) return "tomorrow";
     const d = fromIso(s);
     return `${DAYS_LONG[d.getDay()]} ${d.getDate()} ${MONTHS[d.getMonth()]}`;
   }
@@ -57,7 +57,7 @@
   function writeHash() {
     const p = new URLSearchParams();
     p.set("d", state.date);
-    if (state.place) p.set("p", state.place.name === "Mijn locatie" ? state.place.ll.map((x) => x.toFixed(3)).join(",") : state.place.name);
+    if (state.place) p.set("p", state.place.name === "My location" ? state.place.ll.map((x) => x.toFixed(3)).join(",") : state.place.name);
     p.set("r", state.radius);
     if (!state.club) p.set("club", "0");
     if (!state.fest) p.set("fest", "0");
@@ -72,7 +72,7 @@
     state.fest = p.get("fest") !== "0";
     const pl = p.get("p") || "Amsterdam";
     const m = pl.match(/^(-?\d+\.\d+),(-?\d+\.\d+)$/);
-    state.place = m ? { name: "Mijn locatie", ll: [+m[1], +m[2]] } : (await resolvePlace(pl)) || { name: "Amsterdam", ll: window.CITIES.Amsterdam };
+    state.place = m ? { name: "My location", ll: [+m[1], +m[2]] } : (await resolvePlace(pl)) || { name: "Amsterdam", ll: window.CITIES.Amsterdam };
   }
 
   // ---------- kaart ----------
@@ -142,8 +142,8 @@
   function render() {
     fitWindow();
     renderDays();
-    $("placeInput").value = state.place.name === "Mijn locatie" ? "" : state.place.name;
-    $("placeInput").placeholder = state.place.name === "Mijn locatie" ? "Mijn locatie" : "Waar ben je? Bijv. Utrecht";
+    $("placeInput").value = state.place.name === "My location" ? "" : state.place.name;
+    $("placeInput").placeholder = state.place.name === "My location" ? "My location" : "Where are you? E.g. Utrecht";
     $("radius").value = state.radius;
     $("radiusOut").textContent = state.radius;
     $("kClub").checked = state.club;
@@ -151,15 +151,15 @@
     writeHash();
 
     const list = filtered();
-    const where = state.place.name === "Mijn locatie" ? "jouw locatie" : state.place.name;
+    const where = state.place.name === "My location" ? "your location" : state.place.name;
     $("summary").textContent = list.length
-      ? `${list.length} ${list.length === 1 ? "feest" : "feesten"} binnen ${state.radius} km van ${where}`
+      ? `${list.length} ${list.length === 1 ? "party" : "parties"} within ${state.radius} km of ${where}`
       : "";
 
     if (!list.length) {
       const bigger = Math.min(150, state.radius * 2);
-      $("results").innerHTML = `<li class="empty">Niets gevonden binnen ${state.radius} km van ${esc(where)} op ${esc(dayLabel(state.date))}.
-        ${state.radius < 150 ? `<button type="button" id="widen">Zoek binnen ${bigger} km</button>` : ""}</li>`;
+      $("results").innerHTML = `<li class="empty">Nothing found within ${state.radius} km of ${esc(where)} ${state.date === iso(partyToday()) ? "tonight" : "on " + esc(dayLabel(state.date))}.
+        ${state.radius < 150 ? `<button type="button" id="widen">Search within ${bigger} km</button>` : ""}</li>`;
       const w = $("widen");
       if (w) w.onclick = () => { state.radius = bigger; render(); };
     } else {
@@ -168,9 +168,9 @@
           <span class="time">${esc(timeCell(e))}</span>
           <h2><a href="${esc(e.venue_url || e.sources[0].url)}" target="_blank" rel="noopener">${esc(e.title)}</a></h2>
           <span class="km">${e.km < 1 ? "<1" : Math.round(e.km)} km</span>
-          <span class="place">${esc([e.venue, e.city].filter(Boolean).join(", "))}${e.approx ? ' <span class="approx">(locatie bij benadering)</span>' : ""}</span>
-          ${e.artists.length ? `<p class="lineup">${esc(e.artists.slice(0, 8).join(", "))}${e.artists.length > 8 ? ` en ${e.artists.length - 8} meer` : ""}</p>` : ""}
-          <div class="links">${e.venue_url ? `<a href="${esc(e.venue_url)}" target="_blank" rel="noopener">${esc(e.venue || "Zaal")}</a>` : ""}${e.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("")}</div>
+          <span class="place">${esc([e.venue, e.city].filter(Boolean).join(", "))}${e.approx ? ' <span class="approx">(approximate location)</span>' : ""}</span>
+          ${e.artists.length ? `<p class="lineup">${esc(e.artists.slice(0, 8).join(", "))}${e.artists.length > 8 ? ` and ${e.artists.length - 8} more` : ""}</p>` : ""}
+          <div class="links">${e.venue_url ? `<a href="${esc(e.venue_url)}" target="_blank" rel="noopener">${esc(e.venue || "Venue")}</a>` : ""}${e.sources.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join("")}</div>
         </li>`).join("");
     }
     drawMap(list);
@@ -191,15 +191,15 @@
     });
     const known = new Map(SOURCES.map((s) => [s.name, s]));
     const items = [...names].map((n) => known.get(n)).filter(Boolean)
-      .sort((a, b) => a.name.localeCompare(b.name, "nl"));
-    const p = new URLSearchParams({ p: state.place.name === "Mijn locatie" ? state.place.ll.map((x) => x.toFixed(3)).join(",") : state.place.name,
+      .sort((a, b) => a.name.localeCompare(b.name, "en"));
+    const p = new URLSearchParams({ p: state.place.name === "My location" ? state.place.ll.map((x) => x.toFixed(3)).join(",") : state.place.name,
       ll: state.place.ll.map((x) => x.toFixed(4)).join(","), r: state.radius });
     $("tickerLabel").href = `scrapesources.html#${p}`;
     const key = items.map((s) => s.name).join("|");
     if (key === tickerKey) return;
     tickerKey = key;
     const run = $("tickerRun");
-    if (!items.length) { run.innerHTML = '<span class="ticker-none">geen bronnen binnen deze straal</span>'; run.style.animation = "none"; return; }
+    if (!items.length) { run.innerHTML = '<span class="ticker-none">no sources within this radius</span>'; run.style.animation = "none"; return; }
     const one = items.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener"${s.ig ? ' class="ig"' : ""}>${esc(s.name)}</a>`).join("");
     run.style.animation = "none";
     run.innerHTML = `<span class="ticker-set">${one}</span>`;
@@ -267,14 +267,14 @@
   $("placeInput").addEventListener("change", async (ev) => {
     const p = await resolvePlace(ev.target.value);
     if (p) { state.place = p; render(); }
-    else { $("summary").textContent = `"${ev.target.value}" niet gevonden. Probeer een plaatsnaam.`; }
+    else { $("summary").textContent = `Couldn't find "${ev.target.value}". Try a town name.`; }
   });
   $("locBtn").addEventListener("click", () => {
     if (!navigator.geolocation) return;
-    $("summary").textContent = "Locatie opvragen…";
+    $("summary").textContent = "Finding your location…";
     navigator.geolocation.getCurrentPosition(
-      (pos) => { state.place = { name: "Mijn locatie", ll: [pos.coords.latitude, pos.coords.longitude] }; render(); },
-      () => { $("summary").textContent = "Locatie niet beschikbaar. Typ een plaats."; },
+      (pos) => { state.place = { name: "My location", ll: [pos.coords.latitude, pos.coords.longitude] }; render(); },
+      () => { $("summary").textContent = "Location not available. Type a place."; },
       { timeout: 10000 });
   });
   // Klik op een event: eventpagina in een nieuw tabblad en de plek op de kaart tonen.
@@ -303,9 +303,9 @@
         } catch (e) { /* ticker blijft leeg */ }
       }
       const g = new Date(js.generated);
-      $("updated").textContent = `Bijgewerkt ${g.getDate()} ${MONTHS[g.getMonth()]} ${String(g.getHours()).padStart(2, "0")}:${String(g.getMinutes()).padStart(2, "0")}`;
+      $("updated").textContent = `Updated ${g.getDate()} ${MONTHS[g.getMonth()]} ${String(g.getHours()).padStart(2, "0")}:${String(g.getMinutes()).padStart(2, "0")}`;
     } catch (e) {
-      $("summary").textContent = "De agenda kon niet geladen worden (events.json ontbreekt).";
+      $("summary").textContent = "Couldn't load the parties (events.json is missing).";
     }
     render();
   })();

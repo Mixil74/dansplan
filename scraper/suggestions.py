@@ -39,7 +39,7 @@ Wat we over de bron weten:
 Beslis of deze bron feesten in NL of BE aankondigt die op Dansplan horen. Concertzalen met vooral bandjes,
 restaurants, kroegen zonder DJ-avonden, artiesten zelf, boekingskantoren, platenlabels en spam horen er niet op.
 Antwoord alleen met JSON:
-{{"relevant": true/false, "reason": "één korte zin in het Nederlands",
+{{"relevant": true/false, "reason": "one short sentence in English",
   "name": "naam van de club/het collectief", "city": "plaats of null",
   "venue": "naam van de vaste zaal als het één locatie is, anders null",
   "kind": "club" | "festival" | "collectief" | "dj-cafe" | "anders"}}"""
@@ -135,18 +135,18 @@ def page_facts(http, url):
 def ig_facts(http, handle):
     token = ig.ig_token()
     if not token:
-        raise LookupError("nog geen Instagram-koppeling")
+        raise LookupError("Instagram connection not set up yet")
     user = os.environ.get("IG_USER_ID") or ig.resolve_ig_user(http, token, log)
     if not user:
-        raise LookupError("nog geen Instagram-koppeling")
+        raise LookupError("Instagram connection not set up yet")
     fields = (f"business_discovery.username({handle}){{username,name,biography,website,followers_count,"
               f"media.limit(6){{caption,timestamp}}}}")
     data = http.s.get(f"{ig.GRAPH}/{user}", params={"fields": fields, "access_token": token}, timeout=30).json()
     if "error" in data:
         msg = data["error"].get("message", "")
         if data["error"].get("code") in (10, 190, 200) or "permission" in msg.lower():
-            raise LookupError(f"Instagram-koppeling werkt nog niet ({msg[:80]})")
-        raise RuntimeError("account niet gevonden, of het is geen zakelijk/creator-account")
+            raise LookupError(f"Instagram connection not working yet ({msg[:80]})")
+        raise RuntimeError("account not found, or not a business/creator account")
     bd = data.get("business_discovery") or {}
     caps = [(m.get("timestamp", "")[:10], (m.get("caption") or "")[:500]) for m in (bd.get("media") or {}).get("data", [])]
     facts = (f"Instagram @{handle} ({bd.get('name')}), {bd.get('followers_count')} volgers\n"
@@ -171,7 +171,7 @@ def add_ig(handle, verdict, cfg):
         return False
     insert_ig_account(CONFIG, {"handle": handle, "name": verdict.get("name") or handle,
                                "venue": verdict.get("venue"), "city": verdict.get("city"),
-                               "note": f"inzending {date.today().isoformat()}"})
+                               "note": f"suggested {date.today().isoformat()}"})
     return True
 
 
@@ -224,7 +224,7 @@ def handle_one(http, box, item):
         # Gewoon een naam of een zin: eerst opzoeken wat er bedoeld wordt.
         found = lookup_name(http, inp, note)
         if not found or not (found.get("website") or found.get("instagram")):
-            return box.mark(row, "afgewezen", "Kon geen website of Instagram vinden bij deze naam. Stuur de link of het @-account.")
+            return box.mark(row, "rejected", "Couldn't find a website or Instagram for this name. Send the link or the @ account.")
         h = str(found.get("instagram") or "").strip().lstrip("@").lower() or None
         if found.get("website"):
             kind, value = classify(str(found["website"]))
@@ -232,44 +232,44 @@ def handle_one(http, box, item):
         if not kind and h:
             kind, value = "instagram", h
         if not kind:
-            return box.mark(row, "afgewezen", "Kon geen website of Instagram vinden bij deze naam.")
-        note = f"{note} (gevonden: {found.get('name')}, {found.get('city')})".strip()
+            return box.mark(row, "rejected", "Couldn't find a website or Instagram for this name.")
+        note = f"{note} (found: {found.get('name')}, {found.get('city')})".strip()
     if known(cfg, kind, value):
-        return box.mark(row, "al bekend", "Deze bron staat er al in.")
+        return box.mark(row, "already listed", "Already listed.")
 
     if kind == "instagram":
         try:
             facts = ig_facts(http, value)
         except LookupError as e:
-            return box.mark(row, "wacht", f"{e}; later opnieuw.")
+            return box.mark(row, "wacht", f"{e}; will retry later.")
         except Exception as e:  # noqa: BLE001
-            return box.mark(row, "afgewezen", str(e))
+            return box.mark(row, "rejected", str(e))
         v = judge(http, "@" + value, note, facts)
         if not v:
-            return box.mark(row, "wacht", "Taalmodel gaf geen antwoord; later opnieuw.")
+            return box.mark(row, "wacht", "No answer from the language model; will retry later.")
         if not v.get("relevant"):
-            return box.mark(row, "afgewezen", v.get("reason") or "Geen dansfeesten.")
+            return box.mark(row, "rejected", v.get("reason") or "Not about dance parties.")
         add_ig(value, v, cfg)
-        return box.mark(row, "toegevoegd", f"Instagram @{value}: {v.get('reason', '')}")
+        return box.mark(row, "added", f"Instagram @{value}: {v.get('reason', '')}")
 
     try:
         facts, handles = page_facts(http, value)
     except Exception as e:  # noqa: BLE001
-        return box.mark(row, "afgewezen", f"Site niet te openen: {e}")
+        return box.mark(row, "rejected", f"Couldn't open the site: {e}")
     v = judge(http, value, note, facts)
     if not v:
-        return box.mark(row, "wacht", "Taalmodel gaf geen antwoord; later opnieuw.")
+        return box.mark(row, "wacht", "No answer from the language model; will retry later.")
     if not v.get("relevant"):
-        return box.mark(row, "afgewezen", v.get("reason") or "Geen dansfeesten.")
+        return box.mark(row, "rejected", v.get("reason") or "Not about dance parties.")
     if add_website(value, v) == 0:
-        return box.mark(row, "toegevoegd", f"Website: {v.get('reason', '')}")
+        return box.mark(row, "added", f"Website: {v.get('reason', '')}")
     with open(CONFIG, encoding="utf-8") as f:
         cfg = yaml.safe_load(f)
     for h in (extra + handles)[:1]:
         if add_ig(h, v, cfg):
-            return box.mark(row, "toegevoegd", f"Agenda niet uit te lezen, wel Instagram @{h} toegevoegd.")
-        return box.mark(row, "al bekend", f"Het Instagram-account @{h} staat er al in.")
-    return box.mark(row, "interessant", "Past bij Dansplan, maar de agenda is niet automatisch uit te lezen en er is geen Instagram gevonden.")
+            return box.mark(row, "added", f"Agenda not readable, added Instagram @{h} instead.")
+        return box.mark(row, "already listed", f"Instagram @{h} is already listed.")
+    return box.mark(row, "interesting", "Fits Dansplan, but the agenda can't be read automatically and no Instagram was found.")
 
 
 def main():

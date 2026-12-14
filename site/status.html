@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="nl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Dansplan: status van het scrapen</title>
+<title>Dansplan: scrape status</title>
 <link rel="stylesheet" href="app.css">
 <style>
   body { overflow: auto; }
@@ -23,14 +23,14 @@
 <div class="wrap">
   <h1>Status</h1>
   <p id="meta">Laden…</p>
-  <p><a href="./">Terug naar de kaart</a> &nbsp; <a href="scrapesources.html">Scrape sources</a></p>
-  <h2>Per bron</h2>
-  <p>Ruw: wat de scraper vond. Op de kaart: na ontdubbelen, alleen met locatie. Een bron met 0 is kapot of geblokkeerd; zie de log.</p>
-  <table><thead><tr><th>Bron</th><th>Ruw</th><th>Op de kaart</th></tr></thead><tbody id="src"></tbody></table>
-  <h2>Zonder locatie</h2>
-  <p>Hiervan kon zelfs de plaats niet gevonden worden. Ontbreekt de plaats, of is OpenStreetMap traag geweest? Dan lukt het meestal bij de volgende run.</p>
+  <p><a href="./">Back to the map</a> &nbsp; <a href="scrapesources.html">Scrape sources</a></p>
+  <h2>Per source</h2>
+  <p>Raw: what the scraper found. On the map: after merging duplicates, only with a location. A source with 0 is broken or blocked; see the log.</p>
+  <table><thead><tr><th>Source</th><th>Raw</th><th>On the map</th></tr></thead><tbody id="src"></tbody></table>
+  <h2>Without a location</h2>
+  <p>Not even the town could be found for these. Either the town is missing or OpenStreetMap was slow; the next run usually fixes it.</p>
   <ul id="noloc"></ul>
-  <h2>Log van de laatste run</h2>
+  <h2>Log of the last run</h2>
   <pre id="log"></pre>
 </div>
 <script>

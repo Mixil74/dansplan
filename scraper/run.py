@@ -84,7 +84,7 @@ def write_promoters(events, out_dir):
 def sources_overview(cfg, raw, listed):
     """All configured sources, alphabetical, with today's counts (for site/scrapesources.html)."""
     out = [{"name": "Resident Advisor", "site": cfg["ra"].get("site", "https://ra.co"), "enabled": True,
-            "note": f"{len(cfg['ra']['areas'])} gebieden"}]
+            "note": f"{len(cfg['ra']['areas'])} areas"}]
     for s in cfg.get("jsonld_sources", []):
         out.append({"name": s["name"], "site": s.get("site") or s["listing_urls"][0],
                     "enabled": s.get("enabled", True) is not False, "note": s.get("note", "")})

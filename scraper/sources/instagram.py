@@ -94,7 +94,9 @@ def _gemini_candidates(http, key, log):
         m = re.search(r"(\d+(?:\.\d+)?)", i)
         return (float(m.group(1)) if m else 0, "lite" not in i)
     flash.sort(key=version, reverse=True)
-    _gemini_model = (flash or ["gemini-flash-latest"])[:5]
+    # The newest lite model first: fast, plenty for reading captions, and rarely overloaded.
+    lite = [i for i in flash if "lite" in i][:1]
+    _gemini_model = (lite + [i for i in flash if i not in lite] or ["gemini-flash-latest"])[:5]
     log(f"instagram: taalmodellen {', '.join(_gemini_model)} (uit {len(ids)})")
     return _gemini_model
 

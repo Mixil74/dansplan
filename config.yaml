@@ -41,7 +41,7 @@ jsonld_sources:
   - name: Partyflock
     site: https://partyflock.nl
     enabled: false
-    note: Weigert verzoeken van GitHub (403)
+    note: Refuses requests from GitHub (403)
     kind: club
     listing_urls:
       - https://partyflock.nl/agenda
@@ -81,7 +81,7 @@ jsonld_sources:
     site: https://www.djguide.nl
     kind: club
     enabled: false
-    note: Weigert verzoeken van GitHub (403)
+    note: Refuses requests from GitHub (403)
     listing_urls:
       - https://www.djguide.nl/events.p
     follow: 'djguide\.nl/(event|party|feest)[^?#]*\d'
@@ -92,7 +92,7 @@ jsonld_sources:
   - name: Shelter
     site: https://shelteramsterdam.nl
     enabled: false
-    note: Geen eventgegevens op de site; staat al op Resident Advisor
+    note: No event data on the site; already on Resident Advisor
     kind: club
     venue: Shelter
     city: Amsterdam
@@ -217,9 +217,9 @@ instagram:
       name: "Bar Theo"
       venue: "Bar Theo"
       city: "Amsterdam"
-      note: "inzending 2026-12-14"
+      note: "suggested 2026-12-14"
     - handle: pamela.amsterdam
       name: "PAMELA"
       venue: "PAMELA"
       city: "Amsterdam"
-      note: "inzending 2026-12-14"
+      note: "suggested 2026-12-14"

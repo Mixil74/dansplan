@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="nl">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -55,17 +55,17 @@
 <body>
 <div class="wrap">
   <h1>Scrape sources</h1>
-  <p class="nav"><a href="./" id="back">Terug naar de kaart</a></p>
-  <p id="meta">Laden…</p>
+  <p class="nav"><a href="./" id="back">Back to the map</a></p>
+  <p id="meta">Loading…</p>
 
-  <div class="scope" role="group" aria-label="Welke bronnen">
-    <button type="button" id="scopeNear" aria-pressed="true">Binnen de straal</button>
-    <button type="button" id="scopeAll" aria-pressed="false">Alle bronnen</button>
+  <div class="scope" role="group" aria-label="Which sources">
+    <button type="button" id="scopeNear" aria-pressed="true">Within the radius</button>
+    <button type="button" id="scopeAll" aria-pressed="false">All sources</button>
     <span id="scopeText"></span>
   </div>
 
   <table>
-    <thead><tr><th>Bron</th><th>Status</th><th class="n" id="countHead">Feesten</th></tr></thead>
+    <thead><tr><th>Source</th><th>Status</th><th class="n" id="countHead">Parties</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 
@@ -101,7 +101,7 @@ const radius = Math.min(150, Math.max(5, +hp.get("r") || 25));
 let placeName = hp.get("p") || "Amsterdam";
 let ll = null;
 const m = placeName.match(/^(-?\d+\.\d+),(-?\d+\.\d+)$/);
-if (m) { ll = [+m[1], +m[2]]; placeName = "jouw locatie"; }
+if (m) { ll = [+m[1], +m[2]]; placeName = "your location"; }
 const llp = (hp.get("ll") || "").match(/^(-?\d+\.\d+),(-?\d+\.\d+)$/);
 if (llp) ll = [+llp[1], +llp[2]];
 if (hp.get("p")) $("back").href = `./#p=${encodeURIComponent(hp.get("p"))}&r=${radius}`;
@@ -116,15 +116,15 @@ function render() {
     if (e.end_date < today || km(ll, [e.lat, e.lon]) > radius) return;
     e.sources.forEach((s) => count.set(s.name, (count.get(s.name) || 0) + 1));
   });
-  let list = STATUS.sources.slice().sort((a, b) => a.name.localeCompare(b.name, "nl"));
+  let list = STATUS.sources.slice().sort((a, b) => a.name.localeCompare(b.name, "en"));
   if (near && ll) list = list.filter((x) => x.enabled && count.get(x.name));
   $("scopeNear").setAttribute("aria-pressed", String(near));
   $("scopeAll").setAttribute("aria-pressed", String(!near));
-  $("scopeText").textContent = near && ll ? `${list.length} bronnen met feesten binnen ${radius} km van ${placeName}` : `${list.length} bronnen in totaal`;
-  $("countHead").textContent = near && ll ? `Feesten binnen ${radius} km` : "Feesten op de kaart";
+  $("scopeText").textContent = near && ll ? `${list.length} sources with parties within ${radius} km of ${placeName}` : `${list.length} sources in total`;
+  $("countHead").textContent = near && ll ? `Parties within ${radius} km` : "Parties on the map";
   $("rows").innerHTML = list.map((x) => {
     const dot = !x.enabled ? "" : x.raw > 0 ? "ok" : "zero";
-    const state = !x.enabled ? "Uit" : x.raw > 0 ? "Werkt" : "Niets gevonden bij de laatste run";
+    const state = !x.enabled ? "Off" : x.raw > 0 ? "Working" : "Nothing found in the last run";
     const n = near && ll ? count.get(x.name) || 0 : x.listed;
     return `<tr class="${x.enabled ? "" : "off"}">
       <td><a href="${esc(x.site)}" target="_blank" rel="noopener">${esc(x.name)}</a>${x.instagram && x.note ? `<span class="ig">${esc(x.note)}</span>` : ""}</td>
@@ -144,10 +144,10 @@ Promise.all([
     const k = Object.keys(window.CITIES).find((c) => c.toLowerCase() === placeName.toLowerCase());
     ll = window.CITIES[k || "Amsterdam"]; if (!k) placeName = "Amsterdam";
   }
-  const g = s.generated.replace("T", " om ");
-  $("meta").textContent = `Laatst opgehaald ${g}. ${s.total} feesten op de kaart.`;
+  const g = s.generated.replace("T", " at ");
+  $("meta").textContent = `Last fetched ${g}. ${s.total} parties on the map.`;
   render();
-}).catch(() => { $("meta").textContent = "Nog geen gegevens: de scraper heeft nog niet gedraaid."; });
+}).catch(() => { $("meta").textContent = "No data yet: the scraper hasn't run."; });
 
 $("suggest").addEventListener("submit", async (ev) => {
   ev.preventDefault();
