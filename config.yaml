@@ -212,4 +212,14 @@ jsonld_sources:
 # open_days: dagen dat de zaak open is (0 = maandag); een feest op een andere dag krijgt "datum onzeker".
 instagram:
   max_new_posts: 60      # per run naar het taalmodel
-  accounts: []
+  accounts:
+    - handle: bartheoamsterdam
+      name: "Bar Theo"
+      venue: "Bar Theo"
+      city: "Amsterdam"
+      note: "inzending 2026-12-14"
+    - handle: pamela.amsterdam
+      name: "PAMELA"
+      venue: "PAMELA"
+      city: "Amsterdam"
+      note: "inzending 2026-12-14"
