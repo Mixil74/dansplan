@@ -7,6 +7,7 @@
 
   const state = { date: null, win: null, place: null, radius: 25, club: true, fest: true, sel: null };
   let EVENTS = [];
+  let SOURCES = []; // [{name, url, ig}]: what we scrape
 
   // ---------- datums ----------
   const iso = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -173,6 +174,45 @@
         </li>`).join("");
     }
     drawMap(list);
+    renderTicker();
+  }
+
+  // ---------- ticker: de bronnen die feesten leveren binnen de straal ----------
+  let tickerKey = "";
+  function renderTicker() {
+    const here = state.place.ll;
+    const today = iso(partyToday());
+    const names = new Set();
+    EVENTS.forEach((e) => {
+      if (e.end_date < today) return;
+      if (!(e.kind === "festival" ? state.fest : state.club)) return;
+      if (km(here, [e.lat, e.lon]) > state.radius) return;
+      e.sources.forEach((s) => names.add(s.name));
+    });
+    const known = new Map(SOURCES.map((s) => [s.name, s]));
+    const items = [...names].map((n) => known.get(n)).filter(Boolean)
+      .sort((a, b) => a.name.localeCompare(b.name, "nl"));
+    const p = new URLSearchParams({ p: state.place.name === "Mijn locatie" ? state.place.ll.map((x) => x.toFixed(3)).join(",") : state.place.name,
+      ll: state.place.ll.map((x) => x.toFixed(4)).join(","), r: state.radius });
+    $("tickerLabel").href = `bronnen.html#${p}`;
+    const key = items.map((s) => s.name).join("|");
+    if (key === tickerKey) return;
+    tickerKey = key;
+    const run = $("tickerRun");
+    if (!items.length) { run.innerHTML = '<span class="ticker-none">geen bronnen binnen deze straal</span>'; run.style.animation = "none"; return; }
+    const one = items.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener"${s.ig ? ' class="ig"' : ""}>${esc(s.name)}</a>`).join("");
+    run.style.animation = "none";
+    run.innerHTML = `<span class="ticker-set">${one}</span>`;
+    requestAnimationFrame(() => {
+      // Een korte lijst herhalen tot hij de balk vult, en dan alles nog een keer voor een naadloze lus.
+      const w1 = run.firstElementChild.getBoundingClientRect().width || 1;
+      const reps = Math.max(1, Math.ceil(run.parentElement.clientWidth / w1));
+      const set = one.repeat(reps);
+      const quiet = set.replace(/<a /g, '<a tabindex="-1" ');
+      run.innerHTML = `<span class="ticker-set">${one}${quiet.slice(one.replace(/<a /g, '<a tabindex="-1" ').length)}</span><span class="ticker-set" aria-hidden="true">${quiet}</span>`;
+      run.style.animationDuration = `${Math.max(12, (w1 * reps) / 45)}s`;
+      run.style.animation = "";
+    });
   }
 
   function drawMap(list) {
@@ -254,6 +294,14 @@
       const res = await fetch("events.json", { cache: "no-cache" });
       const js = await res.json();
       EVENTS = js.events || [];
+      SOURCES = js.sources || [];
+      if (!SOURCES.length) {
+        // Oudere events.json zonder bronnenlijst: haal hem uit status.json.
+        try {
+          const st = await (await fetch("status.json", { cache: "no-cache" })).json();
+          SOURCES = (st.sources || []).filter((x) => x.enabled).map((x) => ({ name: x.name, url: x.site, ig: !!x.instagram }));
+        } catch (e) { /* ticker blijft leeg */ }
+      }
       const g = new Date(js.generated);
       $("updated").textContent = `Bijgewerkt ${g.getDate()} ${MONTHS[g.getMonth()]} ${String(g.getHours()).padStart(2, "0")}:${String(g.getMinutes()).padStart(2, "0")}`;
     } catch (e) {

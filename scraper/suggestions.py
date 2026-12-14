@@ -1,0 +1,230 @@
+"""The agent behind the suggestion box: reads new submissions, judges them, adds the good ones.
+
+Submissions live in a Google Sheet behind tools/brievenbus.gs (SUGGEST_URL + SUGGEST_KEY).
+- A website: a language model judges whether it's about dance parties in NL/BE. If so, the
+  agenda is tested (scraper.add_source); if that can't be read, its Instagram account is used.
+- An Instagram account: bio and recent captions via the Graph API, judged the same way.
+Writes changes to config.yaml; the workflow commits them and starts a scrape.
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+from datetime import date
+from urllib.parse import urlparse
+
+import requests
+import yaml
+from bs4 import BeautifulSoup
+
+from .common import Http
+from .config_edit import insert_ig_account
+from .find_instagram import SKIP
+from .sources import instagram as ig
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CONFIG = os.path.join(ROOT, "config.yaml")
+MAX_PER_RUN = 10
+
+JUDGE = """Je beoordeelt een inzending voor Dansplan, een kaart met dansfeesten in Nederland en België
+(clubnachten, raves, festivals, DJ-cafés en collectieven met elektronische muziek: techno, house, disco, drum & bass enz.).
+
+Inzending: {input}
+Toelichting van de inzender: {note}
+
+Wat we over de bron weten:
+{facts}
+
+Beslis of deze bron feesten in NL of BE aankondigt die op Dansplan horen. Concertzalen met vooral bandjes,
+restaurants, kroegen zonder DJ-avonden, artiesten zelf, boekingskantoren, platenlabels en spam horen er niet op.
+Antwoord alleen met JSON:
+{{"relevant": true/false, "reason": "één korte zin in het Nederlands",
+  "name": "naam van de club/het collectief", "city": "plaats of null",
+  "venue": "naam van de vaste zaal als het één locatie is, anders null",
+  "kind": "club" | "festival" | "collectief" | "dj-cafe" | "anders"}}"""
+
+
+def log(msg):
+    print(msg, flush=True)
+
+
+class Box:
+    def __init__(self):
+        self.url = os.environ.get("SUGGEST_URL", "").strip()
+        self.key = os.environ.get("SUGGEST_KEY", "").strip()
+
+    def ok(self):
+        return bool(self.url and self.key)
+
+    def pending(self):
+        r = requests.get(self.url, params={"key": self.key, "action": "list"}, timeout=30)
+        try:
+            return r.json()
+        except ValueError:
+            raise RuntimeError(f"brievenbus gaf geen JSON: {r.text[:200]!r}") from None
+
+    def mark(self, row, status, note):
+        log(f"  -> rij {row}: {status}: {note}")
+        requests.get(self.url, params={"key": self.key, "action": "mark", "row": row,
+                                       "status": status, "note": note[:480]}, timeout=30)
+
+
+def classify(text):
+    """('instagram', handle) or ('web', url) or (None, None)."""
+    t = text.strip().strip("<>").strip()
+    m = re.search(r"instagram\.com/([A-Za-z0-9_.]{1,30})", t)
+    if m:
+        if m.group(1).lower() in SKIP:
+            return None, None  # a link to a single post or reel, not an account
+        return "instagram", m.group(1).rstrip(".").lower()
+    m = re.fullmatch(r"@?([A-Za-z0-9_.]{1,30})", t)
+    if m and (t.startswith("@") or "." not in t):
+        return "instagram", m.group(1).rstrip(".").lower()
+    if re.search(r"\s", t) or "." not in t:
+        return None, None
+    if not re.match(r"https?://", t):
+        t = "https://" + t
+    return "web", t
+
+
+def known(cfg, kind, value):
+    if kind == "instagram":
+        return any(a["handle"].lower() == value for a in (cfg.get("instagram") or {}).get("accounts", []))
+    host = urlparse(value).netloc.lower().removeprefix("www.")
+    blob = json.dumps(cfg.get("jsonld_sources", [])).lower()
+    return bool(host) and host in blob
+
+
+def judge(http, inp, note, facts):
+    out = ig.ask_model(JUDGE.format(input=inp, note=note or "(geen)", facts=facts), http, log)
+    if isinstance(out, list):
+        out = out[0] if out else None
+    return out if isinstance(out, dict) else None
+
+
+def page_facts(http, url):
+    r = http.s.get(url, timeout=25)
+    if r.status_code >= 400:
+        raise RuntimeError(f"de site gaf foutcode {r.status_code}")
+    soup = BeautifulSoup(r.text, "html.parser")
+    title = soup.title.get_text(" ", strip=True) if soup.title else ""
+    desc = soup.find("meta", attrs={"name": "description"})
+    for t in soup(["script", "style", "noscript", "svg"]):
+        t.decompose()
+    body = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))[:3500]
+    handles = []
+    for h in re.findall(r"instagram\.com/([A-Za-z0-9_.]{2,30})", r.text):
+        h = h.rstrip(".").lower()
+        if h not in SKIP and h not in handles:
+            handles.append(h)
+    facts = f"Website {url}\nTitel: {title}\nOmschrijving: {desc.get('content', '') if desc else ''}\nTekst: {body}"
+    return facts, handles
+
+
+def ig_facts(http, handle):
+    token = os.environ.get("IG_TOKEN")
+    if not token:
+        raise LookupError("nog geen Instagram-koppeling")
+    user = os.environ.get("IG_USER_ID") or ig.resolve_ig_user(http, token, log)
+    if not user:
+        raise LookupError("nog geen Instagram-koppeling")
+    fields = (f"business_discovery.username({handle}){{username,name,biography,website,followers_count,"
+              f"media.limit(6){{caption,timestamp}}}}")
+    data = http.s.get(f"{ig.GRAPH}/{user}", params={"fields": fields, "access_token": token}, timeout=30).json()
+    if "error" in data:
+        msg = data["error"].get("message", "")
+        if data["error"].get("code") in (10, 190, 200) or "permission" in msg.lower():
+            raise LookupError(f"Instagram-koppeling werkt nog niet ({msg[:80]})")
+        raise RuntimeError("account niet gevonden, of het is geen zakelijk/creator-account")
+    bd = data.get("business_discovery") or {}
+    caps = [(m.get("timestamp", "")[:10], (m.get("caption") or "")[:500]) for m in (bd.get("media") or {}).get("data", [])]
+    facts = (f"Instagram @{handle} ({bd.get('name')}), {bd.get('followers_count')} volgers\n"
+             f"Bio: {bd.get('biography')}\nWebsite: {bd.get('website')}\nRecente posts:\n"
+             + "\n".join(f"- {d}: {c}" for d, c in caps))
+    return facts
+
+
+def add_website(url, verdict):
+    kind = "festival" if verdict.get("kind") == "festival" else "club"
+    cmd = [sys.executable, "-m", "scraper.add_source", "--url", url, "--name", verdict.get("name") or urlparse(url).netloc,
+           "--kind", kind, "--report", "/tmp/add_report.md"]
+    if verdict.get("city"):
+        cmd += ["--city", verdict["city"]]
+    res = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=600)
+    log(res.stdout[-1500:])
+    return res.returncode
+
+
+def add_ig(handle, verdict, cfg):
+    if known(cfg, "instagram", handle):
+        return False
+    insert_ig_account(CONFIG, {"handle": handle, "name": verdict.get("name") or handle,
+                               "venue": verdict.get("venue"), "city": verdict.get("city"),
+                               "note": f"inzending {date.today().isoformat()}"})
+    return True
+
+
+def handle_one(http, box, item):
+    row, inp, note = item["row"], str(item["input"]), str(item.get("note") or "")
+    log(f"Rij {row}: {inp!r}")
+    with open(CONFIG, encoding="utf-8") as f:
+        cfg = yaml.safe_load(f)
+    kind, value = classify(inp)
+    if not kind:
+        return box.mark(row, "afgewezen", "Geen website of Instagram-account herkend.")
+    if known(cfg, kind, value):
+        return box.mark(row, "al bekend", "Deze bron staat er al in.")
+
+    if kind == "instagram":
+        try:
+            facts = ig_facts(http, value)
+        except LookupError as e:
+            return box.mark(row, "wacht", f"{e}; later opnieuw.")
+        except Exception as e:  # noqa: BLE001
+            return box.mark(row, "afgewezen", str(e))
+        v = judge(http, "@" + value, note, facts)
+        if not v:
+            return box.mark(row, "wacht", "Taalmodel gaf geen antwoord; later opnieuw.")
+        if not v.get("relevant"):
+            return box.mark(row, "afgewezen", v.get("reason") or "Geen dansfeesten.")
+        add_ig(value, v, cfg)
+        return box.mark(row, "toegevoegd", f"Instagram @{value}: {v.get('reason', '')}")
+
+    try:
+        facts, handles = page_facts(http, value)
+    except Exception as e:  # noqa: BLE001
+        return box.mark(row, "afgewezen", f"Site niet te openen: {e}")
+    v = judge(http, value, note, facts)
+    if not v:
+        return box.mark(row, "wacht", "Taalmodel gaf geen antwoord; later opnieuw.")
+    if not v.get("relevant"):
+        return box.mark(row, "afgewezen", v.get("reason") or "Geen dansfeesten.")
+    if add_website(value, v) == 0:
+        return box.mark(row, "toegevoegd", f"Website: {v.get('reason', '')}")
+    with open(CONFIG, encoding="utf-8") as f:
+        cfg = yaml.safe_load(f)
+    for h in handles[:1]:
+        if add_ig(h, v, cfg):
+            return box.mark(row, "toegevoegd", f"Agenda niet uit te lezen, wel Instagram @{h} toegevoegd.")
+        return box.mark(row, "al bekend", f"Het Instagram-account @{h} staat er al in.")
+    return box.mark(row, "interessant", "Past bij Dansplan, maar de agenda is niet automatisch uit te lezen en er is geen Instagram gevonden.")
+
+
+def main():
+    box = Box()
+    if not box.ok():
+        log("Geen SUGGEST_URL/SUGGEST_KEY: brievenbus nog niet aangesloten.")
+        return
+    items = box.pending()
+    log(f"{len(items)} inzendingen te doen")
+    http = Http(delay=1)
+    for item in items[:MAX_PER_RUN]:
+        try:
+            handle_one(http, box, item)
+        except Exception as e:  # noqa: BLE001
+            log(f"  fout bij rij {item.get('row')}: {e}")
+
+
+if __name__ == "__main__":
+    main()

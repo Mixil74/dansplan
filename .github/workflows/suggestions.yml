@@ -1,0 +1,43 @@
+name: Inzendingen beoordelen
+
+# De agent achter de brievenbus op de bronnenpagina: kijkt elke twee uur naar nieuwe inzendingen.
+on:
+  schedule:
+    - cron: "41 */2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: suggestions
+  cancel-in-progress: false
+
+jobs:
+  judge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Inzendingen beoordelen
+        env:
+          SUGGEST_URL: ${{ secrets.SUGGEST_URL }}
+          SUGGEST_KEY: ${{ secrets.SUGGEST_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+        run: python -m scraper.suggestions
+      - name: Nieuwe bronnen opslaan en agenda verversen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet config.yaml; then echo "Niets toegevoegd."; exit 0; fi
+          git config user.name "dansplan-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add config.yaml
+          git commit -m "Bronnen toegevoegd via de brievenbus"
+          git pull --rebase && git push
+          gh workflow run scrape.yml

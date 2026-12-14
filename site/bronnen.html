@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Dansplan: bronnen</title>
+<title>Dansplan: scrape sources</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
@@ -38,64 +38,128 @@
     border-radius: 999px; padding: 10px 20px; font: 700 16px var(--body); cursor: pointer;
   }
   .nav { display: flex; gap: 20px; font-size: 14px; }
+  .scope { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 14px; color: var(--mute); margin: 18px 0 10px; }
+  .scope button { background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 6px 14px; font: inherit; cursor: pointer; }
+  .scope button[aria-pressed="true"] { background: var(--stamp); border-color: var(--stamp); color: var(--night); }
+  .ig { color: var(--mute); font-size: 13px; margin-left: 6px; }
+  #suggest { grid-template-columns: 1fr; }
+  #suggest textarea { background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; font: 16px var(--body); min-height: 70px; resize: vertical; }
+  .thanks { color: var(--ink); font-size: 16px; }
+  .thanks.err { color: var(--sun); }
   @media (max-width: 600px) { form { grid-template-columns: 1fr; } td.hide, th.hide { display: none; } }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Bronnen</h1>
-  <p class="nav"><a href="./">Terug naar de kaart</a> <a href="status.html">Log van de laatste run</a></p>
+  <h1>Scrape sources</h1>
+  <p class="nav"><a href="./" id="back">Terug naar de kaart</a></p>
   <p id="meta">Laden…</p>
 
+  <div class="scope" role="group" aria-label="Welke bronnen">
+    <button type="button" id="scopeNear" aria-pressed="true">Binnen de straal</button>
+    <button type="button" id="scopeAll" aria-pressed="false">Alle bronnen</button>
+    <span id="scopeText"></span>
+  </div>
+
   <table>
-    <thead><tr><th>Bron</th><th>Status</th><th class="n">Op de kaart</th><th class="n hide">Gevonden</th></tr></thead>
+    <thead><tr><th>Bron</th><th>Status</th><th class="n" id="countHead">Feesten</th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
-  <p>Gevonden telt alles wat de scraper binnenhaalde; op de kaart is wat overblijft na het samenvoegen van dubbele feesten.</p>
 
-  <h2>Site toevoegen</h2>
-  <p>Vul de agendapagina in. Je komt dan op GitHub uit met een ingevuld formulier: klik daar op <em>Create</em>.
-    Een paar minuten later staat er een antwoord bij: toegevoegd, of waarom het niet lukte. Dit werkt alleen met het GitHub-account van de eigenaar.</p>
-  <form id="add">
-    <label class="wide">Agendapagina <input name="website" type="url" required placeholder="https://club.nl/agenda"></label>
-    <label>Naam <input name="naam" required placeholder="Club X"></label>
-    <label>Plaats (optioneel) <input name="plaats" placeholder="Utrecht"></label>
-    <label>Soort
-      <select name="soort"><option>club</option><option>festival</option></select>
-    </label>
-    <button type="submit">Naar GitHub</button>
+  <h2>Mis je een club, collectief of feest?</h2>
+  <p>Stuur de website of het Instagram-account. Onze agent kijkt of het over dansfeesten gaat en of de agenda uit te lezen is.
+    Zo ja, dan staat het er binnen een dag bij.</p>
+  <form id="suggest">
+    <label>Website of Instagram <input name="input" required maxlength="300" placeholder="clubx.nl/agenda of @clubx" autocomplete="off"></label>
+    <label>Wat is het? (optioneel) <textarea name="note" maxlength="500" placeholder="Bijv. technofeesten in Utrecht, elke maand in een loods"></textarea></label>
+    <input name="website_url" class="sr" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Insturen</button>
+    <p id="thanks" class="thanks" aria-live="polite"></p>
   </form>
 </div>
+<script src="settings.js"></script>
+<script src="cities.js"></script>
 <script>
-const REPO = "https://github.com/Mixil74/partyplanner";
 const esc = (x) => String(x ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const $ = (id) => document.getElementById(id);
+function km(a, b) {
+  const R = 6371, r = Math.PI / 180;
+  const dLat = (b[0] - a[0]) * r, dLon = (b[1] - a[1]) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * r) * Math.cos(b[0] * r) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
 
-fetch("status.json", { cache: "no-cache" }).then((r) => r.json()).then((s) => {
-  const list = (s.sources || []).slice().sort((a, b) => a.name.localeCompare(b.name, "nl"));
-  const on = list.filter((x) => x.enabled).length;
-  const g = s.generated.replace("T", " om ");
-  document.getElementById("meta").textContent = `${list.length} bronnen, ${on} actief. Laatste run ${g}, ${s.total} feesten op de kaart.`;
-  document.getElementById("rows").innerHTML = list.map((x) => {
-    const cls = !x.enabled ? "off" : "";
+// Plaats en straal komen mee van de kaart (#p=Utrecht&r=25).
+const hp = new URLSearchParams(location.hash.slice(1));
+const radius = Math.min(150, Math.max(5, +hp.get("r") || 25));
+let placeName = hp.get("p") || "Amsterdam";
+let ll = null;
+const m = placeName.match(/^(-?\d+\.\d+),(-?\d+\.\d+)$/);
+if (m) { ll = [+m[1], +m[2]]; placeName = "jouw locatie"; }
+const llp = (hp.get("ll") || "").match(/^(-?\d+\.\d+),(-?\d+\.\d+)$/);
+if (llp) ll = [+llp[1], +llp[2]];
+if (hp.get("p")) $("back").href = `./#p=${encodeURIComponent(hp.get("p"))}&r=${radius}`;
+
+let STATUS = null, EVENTS = [], near = true;
+
+function render() {
+  if (!STATUS) return;
+  const today = new Date().toISOString().slice(0, 10);
+  const count = new Map();
+  if (ll) EVENTS.forEach((e) => {
+    if (e.end_date < today || km(ll, [e.lat, e.lon]) > radius) return;
+    e.sources.forEach((s) => count.set(s.name, (count.get(s.name) || 0) + 1));
+  });
+  let list = STATUS.sources.slice().sort((a, b) => a.name.localeCompare(b.name, "nl"));
+  if (near && ll) list = list.filter((x) => x.enabled && count.get(x.name));
+  $("scopeNear").setAttribute("aria-pressed", String(near));
+  $("scopeAll").setAttribute("aria-pressed", String(!near));
+  $("scopeText").textContent = near && ll ? `${list.length} bronnen met feesten binnen ${radius} km van ${placeName}` : `${list.length} bronnen in totaal`;
+  $("countHead").textContent = near && ll ? `Feesten binnen ${radius} km` : "Feesten op de kaart";
+  $("rows").innerHTML = list.map((x) => {
     const dot = !x.enabled ? "" : x.raw > 0 ? "ok" : "zero";
     const state = !x.enabled ? "Uit" : x.raw > 0 ? "Werkt" : "Niets gevonden bij de laatste run";
-    return `<tr class="${cls}">
-      <td><a href="${esc(x.site)}" target="_blank" rel="noopener">${esc(x.name)}</a></td>
-      <td class="state"><span class="dot ${dot}"></span>${state}${x.note ? `<small>${esc(x.note)}</small>` : ""}</td>
-      <td class="n">${x.enabled ? x.listed : ""}</td>
-      <td class="n hide">${x.enabled ? x.raw : ""}</td></tr>`;
+    const n = near && ll ? count.get(x.name) || 0 : x.listed;
+    return `<tr class="${x.enabled ? "" : "off"}">
+      <td><a href="${esc(x.site)}" target="_blank" rel="noopener">${esc(x.name)}</a>${x.instagram && x.note ? `<span class="ig">${esc(x.note)}</span>` : ""}</td>
+      <td class="state"><span class="dot ${dot}"></span>${state}${!x.instagram && x.note ? `<small>${esc(x.note)}</small>` : ""}</td>
+      <td class="n">${x.enabled ? n : ""}</td></tr>`;
   }).join("");
-}).catch(() => { document.getElementById("meta").textContent = "Nog geen gegevens: de scraper heeft nog niet gedraaid."; });
+}
+$("scopeNear").onclick = () => { near = true; render(); };
+$("scopeAll").onclick = () => { near = false; render(); };
 
-document.getElementById("add").addEventListener("submit", (ev) => {
+Promise.all([
+  fetch("status.json", { cache: "no-cache" }).then((r) => r.json()),
+  fetch("events.json", { cache: "no-cache" }).then((r) => r.json()).catch(() => ({ events: [] })),
+]).then(([s, e]) => {
+  STATUS = s; EVENTS = e.events || [];
+  if (!ll && window.CITIES) {
+    const k = Object.keys(window.CITIES).find((c) => c.toLowerCase() === placeName.toLowerCase());
+    ll = window.CITIES[k || "Amsterdam"]; if (!k) placeName = "Amsterdam";
+  }
+  const g = s.generated.replace("T", " om ");
+  $("meta").textContent = `Laatst opgehaald ${g}. ${s.total} feesten op de kaart.`;
+  render();
+}).catch(() => { $("meta").textContent = "Nog geen gegevens: de scraper heeft nog niet gedraaid."; });
+
+$("suggest").addEventListener("submit", async (ev) => {
   ev.preventDefault();
   const f = new FormData(ev.target);
-  const q = new URLSearchParams({
-    template: "bron.yml",
-    title: `Bron: ${f.get("naam")}`,
-    website: f.get("website"), naam: f.get("naam"), plaats: f.get("plaats") || "", soort: f.get("soort"),
-  });
-  window.open(`${REPO}/issues/new?${q}`, "_blank", "noopener");
+  const out = $("thanks");
+  if (f.get("website_url")) return; // spamfilter: dit veld zien mensen niet
+  const url = (window.DANSPLAN || {}).suggestUrl;
+  if (!url) { out.className = "thanks err"; out.textContent = "Insturen werkt nog niet: de brievenbus is nog niet aangesloten."; return; }
+  const btn = ev.target.querySelector("button"); btn.disabled = true;
+  try {
+    await fetch(url, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" },
+      body: JSON.stringify({ input: f.get("input").trim(), note: (f.get("note") || "").trim(), page: location.href.split("#")[0] }) });
+    out.className = "thanks";
+    out.textContent = "Ontvangen. De agent kijkt ernaar; als het past, staat het er binnen een dag bij.";
+    ev.target.reset();
+  } catch (e) {
+    out.className = "thanks err"; out.textContent = "Insturen mislukt. Probeer het later nog eens.";
+  } finally { btn.disabled = false; }
 });
 </script>
 </body>

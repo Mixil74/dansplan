@@ -88,6 +88,9 @@ def sources_overview(cfg, raw, listed):
     for s in cfg.get("jsonld_sources", []):
         out.append({"name": s["name"], "site": s.get("site") or s["listing_urls"][0],
                     "enabled": s.get("enabled", True) is not False, "note": s.get("note", "")})
+    for a in (cfg.get("instagram") or {}).get("accounts", []):
+        out.append({"name": "@" + a["handle"], "site": f"https://www.instagram.com/{a['handle']}/",
+                    "enabled": a.get("enabled", True) is not False, "note": a.get("name", ""), "instagram": True})
     for o in out:
         o["raw"] = raw.get(o["name"], 0)
         o["listed"] = listed.get(o["name"], 0)
@@ -151,7 +154,10 @@ def main():
     os.makedirs(args.out, exist_ok=True)
     now = datetime.now().isoformat(timespec="minutes")
     with open(os.path.join(args.out, "events.json"), "w", encoding="utf-8") as f:
-        json.dump({"generated": now, "events": events}, f, ensure_ascii=False, separators=(",", ":"))
+        # Sources go along so the map page can show which ones cover the chosen area.
+        src_list = [{"name": o["name"], "url": o["site"], "ig": bool(o.get("instagram"))}
+                    for o in sources_overview(cfg, {}, {}) if o["enabled"]]
+        json.dump({"generated": now, "sources": src_list, "events": events}, f, ensure_ascii=False, separators=(",", ":"))
 
     write_promoters(events, args.out)
 

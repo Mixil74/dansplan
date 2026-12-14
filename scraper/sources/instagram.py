@@ -175,7 +175,7 @@ def to_events(acc, post, parsed, cfg):
             venue=e.get("venue") or acc.get("venue"), city=e.get("city") or acc.get("city"),
             kind=e.get("kind") or "club", artists=e.get("artists") or [],
             venue_url=f"https://www.instagram.com/{acc['handle']}/",
-            source="Instagram", url=post.get("permalink") or f"https://www.instagram.com/{acc['handle']}/",
+            source="@" + acc["handle"], url=post.get("permalink") or f"https://www.instagram.com/{acc['handle']}/",
         )
         if uncertain:
             ev["date_uncertain"] = True
