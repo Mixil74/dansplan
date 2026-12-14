@@ -194,7 +194,7 @@
       .sort((a, b) => a.name.localeCompare(b.name, "nl"));
     const p = new URLSearchParams({ p: state.place.name === "Mijn locatie" ? state.place.ll.map((x) => x.toFixed(3)).join(",") : state.place.name,
       ll: state.place.ll.map((x) => x.toFixed(4)).join(","), r: state.radius });
-    $("tickerLabel").href = `bronnen.html#${p}`;
+    $("tickerLabel").href = `scrapesources.html#${p}`;
     const key = items.map((s) => s.name).join("|");
     if (key === tickerKey) return;
     tickerKey = key;
