@@ -1569,6 +1569,13 @@
   "lat": 52.39,
   "lon": 4.64
  },
+ "lofi amsterdam|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3912546,
+  "lon": 4.8242219,
+  "q": "Basisweg 63, Amsterdam"
+ },
  "lofi|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
