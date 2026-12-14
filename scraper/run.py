@@ -32,14 +32,25 @@ def ig_handle(v):
     return v or None
 
 
+CITY_WORDS = {"amsterdam", "rotterdam", "utrecht", "eindhoven", "den", "haag", "groningen", "nijmegen", "maastricht",
+              "club", "the", "events", "presents", "nl", "020", "010", "030", "ams", "adam"}
+
+
+def promoter_key(name):
+    """'Lofi Amsterdam' and 'Lofi' are one promoter; 'RADION ' and 'Radion' too."""
+    from .common import norm
+    words = [w for w in norm(name).split() if w not in CITY_WORDS]
+    return " ".join(words) or norm(name)
+
+
 def write_promoters(events, out_dir):
     """Promoters/collectives behind the coming events, most active first (site/promoters.json)."""
     agg = {}
     for e in events:
         for p in e.get("promoters", []):
-            key = " ".join(p["name"].lower().split())
+            key = promoter_key(p["name"])
             a = agg.setdefault(key, {"name": p["name"].strip(), "ra": None, "instagram": None, "website": None,
-                                     "followers": None, "area": p.get("area"), "sources": set(),
+                                     "followers": None, "area": p.get("area"), "sources": set(), "names": Counter(),
                                      "events": 0, "venues": Counter(), "cities": Counter(), "next": None})
             if p.get("url") and "ra.co" in p["url"]:
                 a["ra"] = a["ra"] or p["url"]
@@ -47,6 +58,7 @@ def write_promoters(events, out_dir):
             a["website"] = a["website"] or p.get("website")
             a["followers"] = a["followers"] or p.get("followers")
             a["sources"].add(p.get("source") or "Resident Advisor")
+            a["names"][p["name"].strip()] += 1
             a["events"] += 1
             if e.get("venue"):
                 a["venues"][e["venue"]] += 1
@@ -59,6 +71,10 @@ def write_promoters(events, out_dir):
         a["venues"] = [v for v, _ in a["venues"].most_common(3)]
         a["cities"] = [c for c, _ in a["cities"].most_common(2)]
         a["sources"] = sorted(a["sources"])
+        a["name"] = max(a.pop("names").items(), key=lambda kv: (len(kv[0]), kv[1]))[0]  # the fullest spelling
+        # A promoter whose name is (in) the venue it books is the venue itself.
+        a["is_venue"] = any(promoter_key(v) and (promoter_key(v) in promoter_key(a["name"]) or promoter_key(a["name"]) in promoter_key(v))
+                            for v in a["venues"])
         rows.append(a)
     rows.sort(key=lambda a: (-a["events"], -(a["followers"] or 0)))
     with open(os.path.join(out_dir, "promoters.json"), "w", encoding="utf-8") as f:
