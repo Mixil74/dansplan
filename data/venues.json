@@ -77,6 +77,13 @@
   "lon": 4.8571055,
   "q": "Amsterdamse Bos, Amsterdamse Bos, Amstelveen"
  },
+ "amsterdam|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3730796,
+  "lon": 4.8924534,
+  "q": "Amsterdam, Amsterdam"
+ },
  "antia|": {
   "city": null,
   "how": "source",
@@ -1282,6 +1289,10 @@
   "miss": true,
   "t": 1796226625.4886758
  },
+ "ijcatcher|amsterdam": {
+  "miss": true,
+  "t": 1797249901.3021622
+ },
  "ijland|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -1609,6 +1620,10 @@
   "lat": 51.846097,
   "lon": 5.8691183,
   "q": "Merleyn, Nijmegen"
+ },
+ "mewe amsterdam|amsterdam": {
+  "miss": true,
+  "t": 1797249896.6282585
  },
  "mezrab|amsterdam": {
   "city": "Amsterdam",
@@ -2244,6 +2259,10 @@
   "lat": 51.4172976,
   "lon": 5.6736044,
   "q": "Meervensedijk 4, Lierop"
+ },
+ "shelter amsterdam a dam toren|amsterdam": {
+  "miss": true,
+  "t": 1797249899.7740006
  },
  "shelter amsterdam|amsterdam": {
   "city": "Amsterdam",
