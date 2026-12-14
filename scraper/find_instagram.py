@@ -33,11 +33,41 @@ SITES = {
     "Warehouse Elementenstraat": ["https://elementenstraat.nl/"],
     "WestWeelde": ["http://www.westweelde.nl/"],
 }
+AGENCIES = {
+    "Triangle Agency": ["https://triangleagency.com", "https://www.triangleagency.com/contact"],
+    "Octopus Agents": ["https://octopus-agents.com", "https://octopus-agents.com/contact"],
+    "Pontoon Bookings": ["https://pontoonbookings.com", "https://www.pontoonbookings.com/contact"],
+    "KLS Bookings": ["https://klsbookings.com", "https://www.klsbookings.com/contact"],
+    "First Frequency": ["https://firstfrequency.nl", "https://www.firstfrequency.nl/contact"],
+    "Strength in Sound": ["https://strengthinsound.nl", "https://www.strengthinsound.nl/contact"],
+    "2Twenty Agency": ["https://2twentyagency.com", "https://www.2twentyagency.com/contact"],
+    "Spektre": ["https://spektre.nl"],
+    "GEM Bookings": ["https://gembookings.nl"],
+    "Bureau Punt": ["https://bureaupunt.nl"],
+    "Jackmode": ["https://jackmode.com"],
+    "Phuture West": ["https://phuturewest.com/contact", "https://phuturewest.com/about"],
+    "Liwyn": ["https://liwyn.com/contact", "https://liwyn.com/about"],
+    "Peoples Agency": ["https://peoplesagency.nl"],
+    "Anna Agency": ["https://www.annaagency.com", "https://anna-agency.com", "https://www.anna.agency"],
+    "Delia Bookings": ["https://deliabookings.com", "https://www.delia-bookings.com", "https://delia.agency"],
+    "AMS Bookings": ["https://amsbookings.com"],
+    "Submit Agency": ["https://submit-agency.nl"],
+    "Razzmatazz": ["https://razzmatazz.nl", "https://www.razzmatazzagency.com", "https://razzmatazz.agency"],
+    "Making Patterns": ["https://makingpatterns.com", "https://making-patterns.com"],
+    "Spray / Proxy": ["https://proxyagency.co"],
+    "Temporary Secretary": ["https://temporary-secretary.net/contact"],
+    "Analog Agency": ["https://analog-a.com/contact"],
+    "Orchid AM": ["https://orchid-am.com/contact"],
+    "Rhythmic Culture": ["https://rhythmicculture.com"],
+    "Nightshift Agency": ["https://nightshift-agency.com"],
+    "Apelago": ["https://apelago.com"],
+}
 SKIP = {"p", "reel", "reels", "explore", "stories", "accounts", "about", "developer", "legal", "sharer", "tv"}
 
 if __name__ == "__main__":
     http = Http(delay=0.5)
-    for name, urls in SITES.items():
+    todo = AGENCIES if sys.argv[1:] == ["agencies"] else SITES
+    for name, urls in todo.items():
         found = Counter()
         status = []
         for url in urls:
