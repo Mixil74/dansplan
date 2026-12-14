@@ -83,7 +83,10 @@ def ask_model(prompt, http, log, model="openai/gpt-4o-mini"):
                 log(f"instagram: taalmodel-limiet, {wait}s wachten")
                 time.sleep(min(wait, 90))
                 continue
-            r.raise_for_status()
+            if r.status_code >= 400 or "json" not in r.headers.get("content-type", ""):
+                log(f"instagram: taalmodel gaf {r.status_code} {r.headers.get('content-type')} na {r.url}: {r.text[:300]!r}")
+                time.sleep(3)
+                continue
             text = r.json()["choices"][0]["message"]["content"]
             text = re.sub(r"^```(json)?|```$", "", text.strip()).strip()
             return json.loads(text)
