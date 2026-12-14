@@ -132,14 +132,14 @@
     map.addSource("dp-cloud-shadows", { type: "geojson", data: empty });
     map.addSource("dp-clouds", { type: "geojson", data: empty });
     map.addLayer({ id: "dp-cloud-shadows", type: "fill", source: "dp-cloud-shadows",
-      paint: { "fill-color": "#05061a", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.22, 14, 0.1, 15, 0] } }, "dp-building-ink");
+      paint: { "fill-color": "#05061a", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.08, 14, 0.05, 15, 0] } }, "dp-building-ink");
     map.addLayer({ id: "dp-clouds", type: "fill-extrusion", source: "dp-clouds",
       paint: {
-        "fill-extrusion-color": ["interpolate", ["linear"], ["get", "tone"], 0, "#8d93bd", 0.5, "#c9cdee", 1, "#eef0ff"],
+        "fill-extrusion-color": ["interpolate", ["linear"], ["get", "tone"], 0, "#aab0d6", 0.5, "#e4e7fb", 1, "#ffffff"],
         "fill-extrusion-base": ["get", "b"], "fill-extrusion-height": ["get", "t"],
         "fill-extrusion-vertical-gradient": true,
         // Fade out when you zoom in to street level, so the clouds never block the view.
-        "fill-extrusion-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.78, 13.5, 0.6, 14.8, 0],
+        "fill-extrusion-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.15, 13.5, 0.13, 14.8, 0],
       } });
     map.setLight({ anchor: "map", position: [1.4, 315, 40], color: "#ffffff", intensity: 0.45 });
     map.addSource("dp-radius", { type: "geojson", data: empty });
@@ -307,16 +307,17 @@
     for (let i = 0; i < count; i++) {
       const size = Math.min(10, Math.max(1.6, km * rnd(0.2, 0.45))); // cloud width in km
       const base = Math.max(350, km * rnd(45, 70));                  // metres above the city
+      // A cumulus: many overlapping puffs of different sizes on a flat base, tallest in the middle,
+      // stretched a little along its length.
       const puffs = [];
-      const nb = 3 + Math.floor(Math.random() * 4);
-      for (let j = 0; j < nb; j++) {                                 // flat, wide bottom row
-        puffs.push({ x: (j - (nb - 1) / 2) * size * 0.28 + rnd(-.08, .08) * size, y: rnd(-.12, .12) * size,
-          r: size * rnd(0.2, 0.3), b: base, t: base + size * rnd(90, 140), ground: true });
-      }
-      const nt = 1 + Math.floor(Math.random() * 3);
-      for (let j = 0; j < nt; j++) {                                 // a few higher, rounder heads
-        puffs.push({ x: rnd(-.3, .3) * size, y: rnd(-.1, .1) * size, r: size * rnd(0.17, 0.26),
-          b: base + size * 60, t: base + size * rnd(200, 320) });
+      const np = 10 + Math.floor(Math.random() * 8);
+      for (let j = 0; j < np; j++) {
+        const ang = Math.random() * 2 * Math.PI, d = Math.sqrt(Math.random()) * 0.45;
+        const x = Math.cos(ang) * d * size * 1.5, y = Math.sin(ang) * d * size * 0.75;
+        const centre = 1 - d / 0.45;                                    // 1 in the middle, 0 at the rim
+        puffs.push({ x, y, r: size * rnd(0.1, 0.22) * (0.7 + 0.5 * centre),
+          b: base + rnd(0, 25) + (1 - centre) * size * 25,
+          t: base + size * (60 + 220 * centre * rnd(0.6, 1.1)), ground: d < 0.35 });
       }
       clouds.push({ x: rnd(-1.1, 1.1) * km, y: rnd(-1.1, 1.1) * km, puffs, speed: rnd(0.8, 1.4),
         tone: rain >= 0.3 ? rnd(0, 0.15) : rnd(0.55, 1) });
@@ -335,7 +336,7 @@
     }, 120);
   }
 
-  function puffPoly(lon, lat, rKm, n = 18) {
+  function puffPoly(lon, lat, rKm, n = 28) {
     const pts = [], cl = Math.cos(lat * Math.PI / 180);
     for (let i = 0; i <= n; i++) {
       const a = (i / n) * 2 * Math.PI;
