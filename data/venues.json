@@ -2655,6 +2655,12 @@
   "lon": 6.8970561,
   "q": "Vliegbasis Twenthe, Enschede"
  },
+ "volta|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.386086,
+  "lon": 4.881839
+ },
  "voormalig cios terrein|sittard": {
   "city": null,
   "how": "nominatim",
