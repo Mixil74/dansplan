@@ -17,5 +17,13 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
-      - run: pip install -r requirements.txt
-      - run: python -m scraper.find_instagram agencies
+      - name: Welke secrets zijn er (alleen ja/nee)
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          META_APP_ID: ${{ secrets.META_APP_ID }}
+          META_APP_SECRET: ${{ secrets.META_APP_SECRET }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          for v in IG_TOKEN META_APP_ID META_APP_SECRET GEMINI_API_KEY; do
+            if [ -n "${!v}" ]; then echo "SECRET $v gezet"; else echo "SECRET $v ontbreekt"; fi
+          done
