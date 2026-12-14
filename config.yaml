@@ -301,6 +301,7 @@ agenda_sites:
   - name: "Skatecafé"
     url: https://skatecafe.nl
     city: Amsterdam
+    agenda: https://skatecafe.weticket.io/
   - name: "Supperclub"
     url: https://supper.nl
     city: Amsterdam
