@@ -133,7 +133,7 @@ def page_facts(http, url):
 
 
 def ig_facts(http, handle):
-    token = os.environ.get("IG_TOKEN")
+    token = ig.ig_token()
     if not token:
         raise LookupError("nog geen Instagram-koppeling")
     user = os.environ.get("IG_USER_ID") or ig.resolve_ig_user(http, token, log)

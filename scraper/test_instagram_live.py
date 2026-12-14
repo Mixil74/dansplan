@@ -16,8 +16,9 @@ def log(m):
 
 if __name__ == "__main__":
     http = Http(delay=0.5)
-    token = os.environ.get("IG_TOKEN", "")
-    print("token aanwezig:", bool(token), "lengte", len(token))
+    token = ig.ig_token()
+    raw = os.environ.get("IG_TOKEN", "")
+    print("token aanwezig:", bool(token), "lengte", len(token), "(ruw", len(raw), ")", "begint met EAA:", token.startswith("EAA"))
     me = http.s.get(f"{ig.GRAPH}/me", params={"fields": "id,name", "access_token": token}, timeout=30).json()
     print("ME", {k: v for k, v in me.items() if k != "id"} if "error" not in me else me["error"].get("message"))
     perms = http.s.get(f"{ig.GRAPH}/me/permissions", params={"access_token": token}, timeout=30).json()

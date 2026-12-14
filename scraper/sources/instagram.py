@@ -49,6 +49,11 @@ Antwoord ALLEEN met JSON in deze vorm, zonder uitleg:
 Geen feesten? Antwoord {{"events": []}}."""
 
 
+def ig_token():
+    """The Meta token from the secret, without stray spaces, line breaks or quotes from copy-pasting."""
+    return re.sub(r"[\s\"']", "", os.environ.get("IG_TOKEN", ""))
+
+
 def _load_cache():
     try:
         with open(CACHE_PATH, encoding="utf-8") as f:
@@ -206,7 +211,7 @@ def resolve_ig_user(http, token, log):
 
 
 def scrape(http, cfg, log):
-    token = os.environ.get("IG_TOKEN")
+    token = ig_token()
     accounts = [a for a in (cfg.get("instagram") or {}).get("accounts", []) if a.get("enabled", True)]
     if not token or not accounts:
         log("instagram: overgeslagen (geen IG_TOKEN of geen accounts)")
