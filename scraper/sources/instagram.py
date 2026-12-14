@@ -212,6 +212,22 @@ def resolve_ig_user(http, token, log):
     return None
 
 
+MENTION_RE = re.compile(r"(?<![\w.])@([A-Za-z0-9_](?:[A-Za-z0-9_.]{0,28}[A-Za-z0-9_])?)")
+
+
+def record_mentions(store, acc_handle, posts):
+    """Who do our sources tag? Handles tagged by several of them are the best leads for new sources."""
+    today = datetime.now().date().isoformat()
+    for post in posts:
+        for h in set(m.lower() for m in MENTION_RE.findall(post.get("caption") or "")):
+            if h == acc_handle.lower():
+                continue
+            e = store.setdefault(h, {"by": [], "last": today})
+            if acc_handle not in e["by"]:
+                e["by"].append(acc_handle)
+            e["last"] = today
+
+
 def scrape(http, cfg, log):
     token = ig_token()
     accounts = [a for a in (cfg.get("instagram") or {}).get("accounts", []) if a.get("enabled", True)]
@@ -222,6 +238,12 @@ def scrape(http, cfg, log):
     if not ig_user:
         return []
     cache = _load_cache()
+    mpath = os.path.join(os.path.dirname(CACHE_PATH), "ig_mentions.json")
+    try:
+        with open(mpath, encoding="utf-8") as f:
+            mentions = json.load(f)
+    except (OSError, ValueError):
+        mentions = {}
     events, new_posts = [], 0
     max_new = (cfg.get("instagram") or {}).get("max_new_posts", 60)
     for acc in accounts:
@@ -230,6 +252,7 @@ def scrape(http, cfg, log):
         except Exception as e:  # noqa: BLE001
             log(f"instagram: @{acc['handle']}: {e}")
             continue
+        record_mentions(mentions, acc["handle"], posts)
         n = 0
         for post in posts:
             pid = post["id"]
@@ -248,5 +271,7 @@ def scrape(http, cfg, log):
             n += len(got)
         log(f"instagram: @{acc['handle']}: {len(posts)} posts, {n} feesten")
     _save_cache(cache)
-    log(f"instagram: {new_posts} nieuwe posts door het taalmodel")
+    with open(mpath, "w", encoding="utf-8") as f:
+        json.dump(mentions, f, ensure_ascii=False, indent=0, sort_keys=True)
+    log(f"instagram: {new_posts} nieuwe posts door het taalmodel; {len(mentions)} getagde accounts bijgehouden")
     return events

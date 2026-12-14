@@ -1,0 +1,41 @@
+name: Discover new sources
+
+# The discovery agent: adds venue websites from Resident Advisor and judges new Instagram accounts
+# (RA collectives and accounts our sources tag). Weekly, Monday night.
+on:
+  schedule:
+    - cron: "37 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: discover
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m scraper.discover
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      - name: Save and refresh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "dansplan-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add config.yaml data/discover_state.json data/discover_report.md
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "New sources found by the discovery agent"
+          git pull --rebase && git push
+          gh workflow run scrape.yml

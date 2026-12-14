@@ -236,7 +236,7 @@ jsonld_sources:
 
 # Venue websites without event data in the page: a language model reads the agenda page.
 # Found from the homepage unless 'agenda:' is given. Re-read only when the page changes.
-agenda_max_reads: 40     # language-model reads per run
+agenda_max_reads: 60     # language-model reads per run
 agenda_sites:
   - name: "Bar Bukowski"
     url: https://barbukowski.nl

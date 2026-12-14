@@ -31,3 +31,24 @@ def insert_ig_account(path, acc):
         lines[end:end] = block
     with open(path, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
+
+
+def insert_agenda_site(path, site):
+    """Append a venue website to agenda_sites. site: name, url, and optionally city, agenda."""
+    with open(path, encoding="utf-8") as f:
+        lines = f.read().split("\n")
+    block = [f"  - name: {_q(site['name'])}", f"    url: {site['url']}"]
+    for k in ("agenda", "city"):
+        if site.get(k):
+            block.append(f"    {k}: {_q(site[k]) if k == 'city' else site[k]}")
+    start = next(i for i, l in enumerate(lines) if l.startswith("agenda_sites:"))
+    end = len(lines)
+    for i in range(start + 1, len(lines)):
+        if lines[i] and not lines[i].startswith(" "):
+            end = i
+            break
+    while end > start + 1 and (not lines[end - 1].strip() or lines[end - 1].startswith("#")):
+        end -= 1
+    lines[end:end] = block
+    with open(path, "w", encoding="utf-8") as f:
+        f.write("\n".join(lines))
