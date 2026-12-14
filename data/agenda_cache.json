@@ -1,1 +1,942 @@
-{}
+{
+"https://www.barbukowski.nl/agenda": {
+"h": "5bd7938410fc0625",
+"t": 1797286003.3628201,
+"e": [
+{
+"date": "2026-12-31",
+"start": "21:00",
+"end": "04:00",
+"title": "NEW YEAR'S EVE AT BAR BUKOWSKI",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+}
+]
+},
+"https://multipla.amsterdam/": {
+"h": "12bf18e791978a8e",
+"t": 1797286014.71939,
+"e": []
+},
+"https://www.bret.bar/club": {
+"h": "90335e46090b7aa8",
+"t": 1797286021.5490766,
+"e": []
+},
+"https://cafebrecht.nl/agenda": {
+"h": "ea4c08e300cac22f",
+"t": 1797286027.2029028,
+"e": []
+},
+"https://www.clubraum.nl/program": {
+"h": "2c180cd1deaec937",
+"t": 1797286037.0893457,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Interfering Grounds x Refractor",
+"artists": [],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/interfering-grounds-x-refractor",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Beste Hira, DJ Nobu, Mila Haj Kasem, Naone, PLO Man",
+"artists": [
+"Beste Hira",
+"DJ Nobu",
+"Mila Haj Kasem",
+"Naone",
+"PLO Man"
+],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/sat-19-dec-beste-hira-dj-nobu-mila-haj-kasem-naone-plo-man",
+"venue": null
+},
+{
+"date": "2026-12-20",
+"start": null,
+"end": null,
+"title": "KI/KI, Mary Lake, SPFDJ",
+"artists": [
+"KI/KI",
+"Mary Lake",
+"SPFDJ"
+],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/ki-ki-mary-lake-spfdj",
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": null,
+"end": null,
+"title": "Love on the Rocks",
+"artists": [],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/love-on-the-rocks",
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": null,
+"end": null,
+"title": "ONWARD 48H",
+"artists": [],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/onward-48h",
+"venue": null
+},
+{
+"date": "2027-01-10",
+"start": null,
+"end": null,
+"title": "amore",
+"artists": [],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/amore",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "Eric Cloutier, GNMR, Namer",
+"artists": [
+"Eric Cloutier",
+"GNMR",
+"Namer"
+],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/eric-cloutier-gnmr-namer",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "BLANKA, I-RO, Nørbak",
+"artists": [
+"BLANKA",
+"I-RO",
+"Nørbak"
+],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/blanka-i-ro-norbak",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "Altinbas All Night Long",
+"artists": [
+"Altinbas"
+],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/altinbass-all-night-long",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": null,
+"end": null,
+"title": "QEONE 5YRS",
+"artists": [],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/qeone-5yrs",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "Alex Kassian All Night Long",
+"artists": [
+"Alex Kassian"
+],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/alex-kassian-all-night-long",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "Garçon, Nera, Woody92",
+"artists": [
+"Garçon",
+"Nera",
+"Woody92"
+],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/garcon-nera-woody92",
+"venue": null
+}
+]
+},
+"https://www.denada.amsterdam/events": {
+"h": "04c7ea48fd32e557",
+"t": 1797286046.5832171,
+"e": []
+},
+"https://denieuweanita.nl/past-events/": {
+"h": "8407cc37e1532575",
+"t": 1797286055.956547,
+"e": []
+},
+"https://garagenoord.com/club": {
+"h": "c375c2258256c80b",
+"t": 1797286058.7016914,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "GN x South of North w/ pebblle, Magic Pony Productions, Vladimir Ivkovic, Fry Ry & Marathon Man + bar40 hosted by SUBURBIA",
+"artists": [
+"pebblle",
+"Magic Pony Productions",
+"Vladimir Ivkovic",
+"Fry Ry",
+"Marathon Man"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/gn-x-south-of-north-w-pebblle-magic-pony-productions-vladimir-ivkovic-fry-ry-marathon-man-bar40-hosted-by-suburbia",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Femme Bass Mafia w/silver pearl, Yushh, Soa420 b2b Dangermami",
+"artists": [
+"silver pearl",
+"Yushh",
+"Soa420",
+"Dangermami"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/femme-bass-mafia-w-silver-pearl-yushh-soa420-b2b-dangermami",
+"venue": null
+},
+{
+"date": "2026-12-20",
+"start": null,
+"end": null,
+"title": "Kebra Ethiopia Sound System on Covenant Sound",
+"artists": [
+"Kebra Ethiopia Sound System",
+"Covenant Sound"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/kebra-ethiopia-sound-system-on-covenant-sound",
+"venue": null
+},
+{
+"date": "2026-12-25",
+"start": null,
+"end": null,
+"title": "Yalda w/ Jooon",
+"artists": [
+"Jooon"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/yalda-w-jooon",
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": null,
+"end": null,
+"title": "Pacific Ondergronds x KRUISPUNT",
+"artists": [
+"Pacific Ondergronds",
+"KRUISPUNT"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/pacific-ondergronds-x-kruispunt",
+"venue": null
+}
+]
+},
+"https://www.loop51.nl/#agenda": {
+"h": "a99578a3b02abd63",
+"t": 1797286065.2560732,
+"e": []
+},
+"https://oedipus.com/": {
+"h": "e8171a6b5732e44c",
+"t": 1797286070.7174861,
+"e": []
+},
+"https://ot301.nl/agenda": {
+"h": "036d900b5c32727e",
+"t": 1797286076.5205772,
+"e": []
+},
+"https://pllek.nl/agenda/": {
+"h": "c0fa17dd05b3e4a5",
+"t": 1797286086.951032,
+"e": [
+{
+"date": "2026-12-18",
+"start": "16:45",
+"end": "01:00",
+"title": "Dine & DJ | DJ Marcelo Umaña",
+"artists": [
+"DJ Marcelo Umaña"
+],
+"kind": "club",
+"url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-cloned-2/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": "16:45",
+"end": "01:00",
+"title": "Dine & DJ | DJ Marcelo Umaña",
+"artists": [
+"DJ Marcelo Umaña"
+],
+"kind": "club",
+"url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-cloned-2/",
+"venue": null
+}
+]
+},
+"https://radion.amsterdam/program/": {
+"h": "846d81c2e8da7a19",
+"t": 1797286098.3488657,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "PAX-ROMANA: Saturnalia III",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "RADION Invites SPANDAU20",
+"artists": [
+"Elli Acula",
+"FJAAK",
+"I-RO",
+"STERAC"
+],
+"kind": "club",
+"url": "https://radion.amsterdam/program/radion-invites-spandau20/",
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": null,
+"end": null,
+"title": "RADION Invites VULGED",
+"artists": [
+"Beau Didier",
+"Isaiah",
+"Marie-Julie",
+"Paula Koski"
+],
+"kind": "club",
+"url": "https://radion.amsterdam/program/radion-invites-vulged/",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "DJ Bone Presents: FURTHER NYE 2026",
+"artists": [
+"DJ Bone"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": null,
+"end": null,
+"title": "Breakfast Club | The (Final) First Dance",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-02",
+"start": null,
+"end": null,
+"title": "RADION Invites: Labyrinth x Vault Sessions x Aura",
+"artists": [
+"Alexia Glensy",
+"Anabel Arroyo",
+"Hashashin",
+"Lobster"
+],
+"kind": "club",
+"url": "https://radion.amsterdam/program/radion-x-vault-slpfnk-aura-labyrinth/",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "FRENZY",
+"artists": [
+"AKUA",
+"JSPRV35",
+"Remco Beekwilder",
+"Valody"
+],
+"kind": "club",
+"url": "https://radion.amsterdam/program/frenzy/",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "RADION x ACTA New Years Gathering",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "RADION Invites Transition",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "BAILE TRAMA",
+"artists": [],
+"kind": "club",
+"url": "https://radion.amsterdam/program/baile-trama/",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": null,
+"end": null,
+"title": "AURA",
+"artists": [
+"Annalogue",
+"Hashashin",
+"Isabel Soto",
+"Just(e)Alex"
+],
+"kind": "club",
+"url": "https://radion.amsterdam/program/aura-2/",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "POING & THE PLANET",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "RADION Resident Night",
+"artists": [
+"BIANKA",
+"Flits",
+"Justine Perry",
+"Matrixxman"
+],
+"kind": "club",
+"url": "https://radion.amsterdam/program/radion-resident-night/",
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": null,
+"end": null,
+"title": "Vault Sessions 12YRS Weekender",
+"artists": [],
+"kind": "festival",
+"url": null,
+"venue": null
+}
+]
+},
+"https://www.sissisamsterdam.nl/private-events": {
+"h": "9c2ab6cdf91f3e33",
+"t": 1797286105.1682332,
+"e": []
+},
+"https://supper.nl/club/": {
+"h": "ab94a94624a6889a",
+"t": 1797286115.463923,
+"e": [
+{
+"date": "2026-12-18",
+"start": "23:00",
+"end": "04:00",
+"title": "favela",
+"artists": [
+"FAVELA SOUNDSYSTEM"
+],
+"kind": "club",
+"url": "https://feverup.com/m/650118",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": "23:00",
+"end": "04:00",
+"title": "SUPPERS HOUSE X SOURCE",
+"artists": [
+"MINK",
+"ARSANTO",
+"MAX KILLIAN",
+"RAMON JT"
+],
+"kind": "club",
+"url": "https://feverup.com/m/650242",
+"venue": null
+},
+{
+"date": "2026-12-20",
+"start": "23:30",
+"end": "05:00",
+"title": "Toko",
+"artists": [
+"ONDERKOFFER",
+"GIBA",
+"VIXY",
+"NELSON DIOR"
+],
+"kind": "club",
+"url": "https://shop.weeztix.com/75534125-5fb7-11ed-aa54-6a57c78572ab/tickets?utm_source=ig&utm_medium=social&utm_content=link_in_bio&fbclid=PAdGRleAVxEglleHRuA2FlbQIxMQBwZG9mAmZkaWQWUSz1QY7h-jFuwBgv1yIyRb3LAUgYXXNydGMGYXBwX2lkDzEyNDAyNDU3NDI4NzQxNAABp3NCzBVMFX-NgEyCxFF1gCLRGjSAp4mJfQnTcMAKoqYeC15LoeuQmrTIHfgH_aem_iSGQ38aLLxeQd4u4cBHblw&shop_code=3xsws4t9&original_referer=https%3A%2F%2Fl.instagram.com%2F",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "05:00",
+"title": "suppers house nye",
+"artists": [
+"MAX KILLIAN",
+"JULIAN JUSTIN",
+"CAMPZ",
+"GALANG KAI"
+],
+"kind": "club",
+"url": "https://feverup.com/m/803803/en",
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": "23:00",
+"end": "04:00",
+"title": "Nothing personal",
+"artists": [],
+"kind": "club",
+"url": "https://feverup.com/m/859671",
+"venue": null
+},
+{
+"date": "2027-01-02",
+"start": "23:00",
+"end": "04:00",
+"title": "suppers house",
+"artists": [],
+"kind": "club",
+"url": "https://feverup.com/m/650242",
+"venue": null
+},
+{
+"date": "2027-01-14",
+"start": "23:00",
+"end": "04:00",
+"title": "source",
+"artists": [],
+"kind": "club",
+"url": "https://feverup.com/m/650095",
+"venue": null
+},
+{
+"date": "2027-01-21",
+"start": "23:00",
+"end": "04:00",
+"title": "source x archive",
+"artists": [],
+"kind": "club",
+"url": "https://feverup.com/m/650095",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": "23:00",
+"end": "04:00",
+"title": "Favela",
+"artists": [
+"FAVELA SOUND SYSTEM"
+],
+"kind": "club",
+"url": "https://feverup.com/m/650118",
+"venue": null
+},
+{
+"date": "2027-01-28",
+"start": "23:00",
+"end": "04:00",
+"title": "source",
+"artists": [],
+"kind": "club",
+"url": "https://feverup.com/m/650095",
+"venue": null
+}
+]
+},
+"https://thuishaven.nl/#agenda": {
+"h": "617031d753fe9d54",
+"t": 1797286120.237858,
+"e": [
+{
+"date": "2026-12-19",
+"start": "13:00",
+"end": "23:00",
+"title": "Michel de Hey 10HRS",
+"artists": [
+"Michel de Hey",
+"bumpr b2b WNSTN",
+"Kasper b2b Nick James",
+"Miles b2b Mattisou",
+"SBRN b2b Djefferson",
+"Violet b2b Remmert"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/19-dec-michel-de-hey-10hrs-hou/",
+"venue": null
+},
+{
+"date": "2026-12-20",
+"start": "13:00",
+"end": "23:00",
+"title": "Mall Grab / Milion / Lucky Done Gone & more",
+"artists": [
+"Mall Grab",
+"Milion",
+"Lucky Done Gone B2B Tsepo",
+"La La",
+"Olivia Lensen B2B Rozie",
+"Estrella",
+"Loods",
+"M-High",
+"Suze Ijó",
+"Natalie Robinson",
+"Hervé",
+"benny2"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/20-dec-thuishaven-w-mall-grab-milion-lucky-done-gone-more/",
+"venue": null
+},
+{
+"date": "2026-12-27",
+"start": "13:00",
+"end": "23:00",
+"title": "Prunk / Benny Rodrigues / Boss Priester & more",
+"artists": [
+"Prunk",
+"Benny Rodrigues b2b Boss Priester",
+"Demi Riquísimo b2b Kamma",
+"dj sweet6teen",
+"Emvae",
+"Fabio Santos b2b Lizz.e"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/27-dec-prunk-benny-rodrigues-boss-priester-more-hou/",
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": "14:00",
+"end": "23:00",
+"title": "De Nieuwjaarsdans w/ Tjade & Friends",
+"artists": [
+"Tjade",
+"Cromby",
+"Merel Helderman",
+"Kinetiks",
+"Loods",
+"DJ Frank B2B Jenny Cara",
+"Kara Okay",
+"LYLO",
+"Mathijs Smit",
+"S3PPA"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/01-jan-de-thuishaven-nieuwjaarsdans-tra/",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": "13:00",
+"end": "23:00",
+"title": "IOSIO 10HRS",
+"artists": [
+"IOSIO"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/16-jan-thuishaven-w-iosio-10hrs-tra/",
+"venue": null
+},
+{
+"date": "2027-01-17",
+"start": "13:00",
+"end": "23:00",
+"title": "DIØN b2b Alignment 5HRS",
+"artists": [
+"DIØN B2B Alignment",
+"Alex Farell",
+"N00M1",
+"OLI’S"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/17-jan-dion-b2b-alignment-hte/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": "13:00",
+"end": "23:00",
+"title": "Enzo Siragusa 10HRS",
+"artists": [
+"Enzo Siragusa"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/30-jan-enzo-siragusa-10hrs-hou/",
+"venue": null
+},
+{
+"date": "2027-01-31",
+"start": "13:00",
+"end": "23:00",
+"title": "Morgan Seatree 5HRS",
+"artists": [
+"Morgan Seatree"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/31-jan-thuishaven-w-morgan-seatree-5hrs-tra/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": "13:00",
+"end": "23:00",
+"title": "Caleb Laurenson / Eliza Rose / Burnski & more",
+"artists": [
+"Burnski",
+"Caleb Laurenson",
+"Eliza Rose b2b La La",
+"Jesse Maas",
+"Mat Eclair",
+"Stefan Meser"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/06-feb-caleb-laurenson-eliza-rose-burnski-more/",
+"venue": null
+},
+{
+"date": "2027-02-07",
+"start": "13:00",
+"end": "23:00",
+"title": "DART B2B Kyle Starkey 5HRS",
+"artists": [
+"DART B2B Kyle Starkey"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/07-feb-thuishaven-w-dart-b2b-kyle-starkey-5hrs-tra/",
+"venue": null
+},
+{
+"date": "2027-02-13",
+"start": "13:00",
+"end": "23:00",
+"title": "L.P. Rhythm 5HRS",
+"artists": [
+"L.P. Rhythm"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/13-feb-l-p-rhythm-5hrs-hou/",
+"venue": null
+}
+]
+},
+"https://tolhuistuin.nl/agenda": {
+"h": "1538d5ee6a895933",
+"t": 1797286128.0740173,
+"e": []
+},
+"https://elementenstraat.nl/events": {
+"h": "a657d08e267a4d0f",
+"t": 1797286130.6419303,
+"e": [
+{
+"date": "2026-12-19",
+"start": "23:00",
+"end": "06:00",
+"title": "VYBZ The last dance",
+"artists": [
+"PACO OSUNA",
+"PHILOU LOUZOLO B2B RAYZIR",
+"RENDHER B2B SIROLF",
+"SYDNEY DÉ"
+],
+"kind": "club",
+"url": "https://vybzevents.com/pages/tickets?_su_rec=aQNYs3fxMEtYLfj5ZuTxnOHTS2rHVknUh6TtvaKG7_Bx5oec4gN1AUmFdCUfpJL0C8FJfOIXTNHEUHk-CMDNkB7w6nMoc_lvrWWf7sIPb1KYGbMhfWZzm15UFnmjFa2LGTYIsJqDlCIOL53-RTV9jGBpRUvCLKwGrIpZ9iQ7sNE6R-1wumvnZmW_-jqChlwoBRoA4ryr56e8hbq_j8G6PIgdB18fYfCaaDXlQEqJS83ultW7k2AJOhIoA2t-AzbHeyxHXMYLmgd_PdA2MJE3IVjwb5bRhkguUN8tUC1DJv6xa32LJRnKnjnxEeslhxGlitIKGu9h5Kx-&_su_rec_id=3a6137cc-c957-4051-85d5-7094f16a2b14-1796726629",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "05:00",
+"title": "Fiesta Macumba New Year's eve Xl Edition",
+"artists": [
+"Fiesta Macumba Soundsystem",
+"Balbino",
+"Jaff",
+"DJ Toni",
+"DJ Amazonika"
+],
+"kind": "club",
+"url": "https://shop.weeztix.com/4ae21f99-57e1-464d-b51c-55a76218c615/tickets?shop_code=8reqc2ad&original_referer=https%3A%2F%2Fwww.fiestamacumba.nl%2Fevents%2Famaze-9%2F",
+"venue": null
+}
+]
+},
+"https://yellowhouse.amsterdam/club-nights-cultural-events/": {
+"h": "cd32fb8ac8112927",
+"t": 1797286137.2973478,
+"e": []
+},
+"https://www.volkshotel.nl/agenda": {
+"h": "b42b97a36d18d04b",
+"t": 1797286145.3152628,
+"e": [
+{
+"date": "2026-12-18",
+"start": "23:59",
+"end": "06:00",
+"title": "Doka Studio w/ Stella Zekri | Eileen",
+"artists": [
+"Stella Zekri",
+"Eileen"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/doka/doka-studio-w-stella-zekri-eileen/",
+"venue": "Doka"
+},
+{
+"date": "2026-12-18",
+"start": "18:00",
+"end": "00:00",
+"title": "Station Werkplaats w/ Lucite",
+"artists": [
+"Lucite"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/station-werkplaats/station-werkplaats-w-lucite-3-2-2/",
+"venue": "Station Werkplaats"
+},
+{
+"date": "2026-12-18",
+"start": "20:00",
+"end": null,
+"title": "Canvas Nights w/ Pastimes",
+"artists": [
+"Pastimes"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/canvas/canvas-nights-w-pastimes/",
+"venue": "Canvas"
+},
+{
+"date": "2026-12-19",
+"start": "23:59",
+"end": "06:00",
+"title": "Doka Studio w/ Orpheu The Wizard | Actress",
+"artists": [
+"Orpheu The Wizard",
+"Actress"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/doka/doka-studio-w-orpheu-the-wizard-actress/",
+"venue": "Doka"
+},
+{
+"date": "2026-12-19",
+"start": "20:00",
+"end": null,
+"title": "Canvas Nights w/ Mish Mish",
+"artists": [
+"Mish Mish"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/canvas/canvas-nights-w-mish-mish/",
+"venue": "Canvas"
+},
+{
+"date": "2026-12-20",
+"start": "17:00",
+"end": "00:00",
+"title": "Ciranda Sundays x Doka Studio w/ Danilo Plessow | Mendel (SOLD OUT)",
+"artists": [
+"Danilo Plessow",
+"Mendel"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/doka/ciranda-sundays-x-doka-studio-w-danilo-plessow-mendel/",
+"venue": "Doka"
+},
+{
+"date": "2026-12-31",
+"start": "23:59",
+"end": "06:00",
+"title": "Doka Studio x Handy Records w/ Madvilla | Emmz | Bevan | DJ Pointless [NYE]",
+"artists": [
+"Madvilla",
+"Emmz",
+"Bevan",
+"DJ Pointless"
+],
+"kind": "club",
+"url": null,
+"venue": "Doka"
+}
+]
+}
+}
