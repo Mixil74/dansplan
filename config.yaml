@@ -617,3 +617,38 @@ instagram:
       venue: "Club John Doe"
       city: "Amsterdam"
       note: "found 2026-12-14"
+    - handle: volkshotel
+      name: "Canvas (Volkshotel)"
+      venue: "Volkshotel"
+      city: "Amsterdam"
+    - handle: clubjohndoe
+      name: "Club John Doe"
+      venue: "Club John Doe"
+      city: "Amsterdam"
+    - handle: clubraum
+      name: "Club RAUM"
+      venue: "Club RAUM"
+      city: "Amsterdam"
+    - handle: doka_amsterdam
+      name: "Doka"
+      venue: "Doka"
+      city: "Amsterdam"
+    - handle: kromantiagency
+      name: "Kromanti"
+      city: "Amsterdam"
+    - handle: lofi.amsterdam
+      name: "Lofi"
+      venue: "Lofi"
+      city: "Amsterdam"
+    - handle: radionamsterdam
+      name: "Radion"
+      venue: "Radion"
+      city: "Amsterdam"
+    - handle: shelteramsterdam
+      name: "Shelter"
+      venue: "Shelter"
+      city: "Amsterdam"
+    - handle: thuishaven
+      name: "Thuishaven"
+      venue: "Thuishaven"
+      city: "Amsterdam"
