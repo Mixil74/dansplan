@@ -325,6 +325,80 @@ agenda_sites:
     agenda: https://www.volkshotel.nl/agenda
     venue: Volkshotel
     city: Amsterdam
+  - name: "nachbar"
+    url: http://nachbar.stager.co/nachbar/tickets
+    city: "Amsterdam"
+  - name: "Madam"
+    url: http://madamamsterdam.nl/
+    city: "Amsterdam"
+  - name: "Melkweg"
+    url: http://www.melkweg.nl
+    city: "Amsterdam"
+  - name: "Toffler"
+    url: https://www.toffler.nl
+    city: "Rotterdam"
+  - name: "Het Sieraad"
+    url: http://www.edelamsterdam.nl
+    city: "Amsterdam"
+  - name: "Mezz"
+    url: http://www.mezz.nl/
+    city: "Breda"
+  - name: "Paradiso"
+    url: http://www.paradiso.nl
+    city: "Amsterdam"
+  - name: "Club Ruis"
+    url: https://www.clubruis.nl
+    city: "Haarlem"
+  - name: "NAR"
+    url: http://www.narcafederkunsten.nl/over-nar/
+    city: "Utrecht"
+  - name: "EKKO"
+    url: http://www.ekko.nl
+    city: "Utrecht"
+  - name: "Complex Maastricht"
+    url: http://www.complexmaastricht.nl
+    city: "Maastricht"
+  - name: "export"
+    url: https://exportrotterdam.nl/
+    city: "Rotterdam"
+  - name: "Panama"
+    url: http://www.panama.nl
+    city: "Amsterdam"
+  - name: "THE OTHER SIDE"
+    url: http://www.the-other-side.nl
+    city: "Amsterdam"
+  - name: "Bimhuis"
+    url: http://www.bimhuis.nl/
+    city: "Amsterdam"
+  - name: "Time is the new space"
+    url: http://timeisthenew.space
+    city: "Rotterdam"
+  - name: "Mezrab"
+    url: https://www.mezrab.nl
+    city: "Amsterdam"
+  - name: "ANTIA"
+    url: http://www.antia.nl
+  - name: "PIP Den Haag"
+    url: http://www.pipdenhaag.nl
+    city: "Den Haag"
+  - name: "Hemkade 48"
+    url: https://www.hemkade48.nl/
+    city: "Zaandam"
+  - name: "Zojazz Stage"
+    url: https://www.zojazzstage.com
+    city: "Amsterdam"
+  - name: "Koda"
+    url: http://www.luister.club
+    city: "Rotterdam"
+  - name: "Club Leidse"
+    url: https://leidse-amsterdam.com/
+    city: "Amsterdam"
+  - name: "The Grey Space In The Middle"
+    url: http://thegreyspace.net/
+    city: "Den Haag"
+  - name: "Onder Hans"
+    url: http://onderhans.com
+    city: "Amsterdam"
 
 # Instagram: posts van deze accounts worden met een taalmodel omgezet in feesten.
 # Nodig: secrets IG_TOKEN (Meta) en GEMINI_API_KEY (Google AI Studio).
@@ -493,3 +567,53 @@ instagram:
     - handle: pontoonbookings
       name: "Pontoon Bookings"
       city: "Amsterdam"
+    - handle: supper.nl
+      name: "SUPPER"
+      venue: "Supperclub Amsterdam"
+      city: "Amsterdam"
+      note: "found 2026-12-14"
+    - handle: raving.charlie
+      name: "Raving Charlie"
+      city: "Amsterdam"
+      note: "found 2026-12-14"
+    - handle: techno.tuesday.amsterdam
+      name: "Techno Tuesday Amsterdam"
+      venue: "Melkweg"
+      city: "Amsterdam"
+      note: "found 2026-12-14"
+    - handle: indeepndancerecords
+      name: "InDeep'n'Dance Records"
+      venue: "Melkweg Amsterdam"
+      city: "Amsterdam"
+      note: "found 2026-12-14"
+    - handle: happyfeelings.official
+      name: "Happy Feelings"
+      city: "Amsterdam"
+      note: "found 2026-12-14"
+    - handle: amstechnosessions
+      name: "Amsterdam Techno Sessions"
+      venue: "Club John Doe"
+      city: "Amsterdam"
+      note: "found 2026-12-14"
+    - handle: undrgrnd_amsterdam
+      name: "UNDRGRND"
+      venue: "Club John Doe"
+      city: "Amsterdam"
+      note: "found 2026-12-14"
+    - handle: watt_events
+      name: "WATT"
+      city: "Amsterdam"
+      note: "found 2026-12-14"
+    - handle: casa_productions_amsterdam
+      name: "Casa Productions"
+      city: "Amsterdam"
+      note: "found 2026-12-14"
+    - handle: hush.netherlands
+      name: "Hush"
+      city: "Utrecht"
+      note: "found 2026-12-14"
+    - handle: hard.mondays.official
+      name: "Hard Mondays"
+      venue: "Club John Doe"
+      city: "Amsterdam"
+      note: "found 2026-12-14"
