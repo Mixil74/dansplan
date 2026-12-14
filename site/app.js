@@ -79,7 +79,7 @@
   // Vector map (MapLibre + OpenFreeMap), recoloured to the night palette, with extruded buildings
   // seen almost isometrically: steep pitch and a very narrow field of view.
   const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const VIEW = { pitch: 55, bearing: -20 };
+  const VIEW = { pitch: 38, bearing: 70 }; // more top-down; turned so the Vondelpark runs almost vertically
   const C = { land: "#1b1f47", water: "#0e1230", park: "#1c2b47", road: "#2c3370", major: "#4a529c",
               rail: "#2a2f63", label: "#a3a9d8", halo: "#161a3b", ink: "#07081a" };
   const ROOFS = ["#2e3578", "#3b3486", "#2a4275", "#46397c", "#333d8c", "#7a3d77", "#6f6342", "#30447f", "#40357a"];
