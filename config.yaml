@@ -6,7 +6,7 @@ days_ahead: 60          # hoe ver vooruit we kijken
 delay_seconds: 1.5      # pauze tussen verzoeken naar dezelfde site
 max_geocode_lookups: 400
 # Nominatim (OpenStreetMap) wil een herkenbare User-Agent met contactmogelijkheid.
-nominatim_user_agent: "dansplan-nl/0.1 (persoonlijk project; github.com/Mixil74/partyplanner)"
+nominatim_user_agent: "dansplan-nl/0.1 (persoonlijk project; github.com/Mixil74/dansplan)"
 
 ra:
   site: https://ra.co/events/nl/amsterdam

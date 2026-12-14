@@ -29,7 +29,7 @@ misging. Daar kijk je als eerste als een bron 0 oplevert.
 ## Online zetten (GitHub, gratis)
 
 1. Maak een account op github.com als je dat nog niet hebt.
-2. Maak een nieuwe **openbare** repository, bijvoorbeeld `partyplanner`.
+2. Maak een nieuwe **openbare** repository, bijvoorbeeld `dansplan`.
    GitHub Pages en onbeperkt Actions zijn alleen gratis bij openbare repo's.
    De site krijgt `noindex`, dus zoekmachines laten hem met rust, maar wie de
    link heeft, kan hem openen.
@@ -37,7 +37,7 @@ misging. Daar kijk je als eerste als een bron 0 oplevert.
 4. In de repo: **Settings → Pages → Source: GitHub Actions**.
 5. **Actions → Agenda bijwerken → Run workflow** voor de eerste run.
    Daarna draait hij elke dag om ±05:20 en ±15:20.
-6. De site staat op `https://mixil74.github.io/partyplanner/`.
+6. De site staat op `https://mixil74.github.io/dansplan/`.
 7. Vul in `config.yaml` bij `nominatim_user_agent` je GitHub-naam in.
 
 ## Lokaal draaien
