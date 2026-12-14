@@ -188,8 +188,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "8407cc37e1532575",
-"t": 1797286055.956547,
+"h": "8addf11ee56f945c",
+"t": 1797286423.5456293,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -936,6 +936,92 @@
 "kind": "club",
 "url": null,
 "venue": "Doka"
+}
+]
+},
+"https://skatecafe.weticket.io/": {
+"h": "060f8b70f62d0256",
+"t": 1797286443.9065619,
+"e": [
+{
+"date": "2026-12-18",
+"start": "22:00",
+"end": null,
+"title": "NACHTWINKEL",
+"artists": [
+"Amaliah B2B Re:ni",
+"De Schuurman",
+"DJ Rtje",
+"Justme",
+"Richelle Soigni",
+"Shaun D",
+"Styn",
+"Torus",
+"Vesuvio Vortex"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": "22:00",
+"end": null,
+"title": "10 JAAR SKATE",
+"artists": [
+"Berkan V8",
+"Brass Rave Unit",
+"Cristel & Sjaak",
+"DJ 30seconds",
+"DJ Ba & Co B2B Max Vet",
+"DJ Schoolfeest",
+"Doppelgang",
+"Edgar Ramiro",
+"Eycee B2B Lieke Tr",
+"Funtastic 10",
+"Jan Koster",
+"Kleine Crack",
+"Kutteclub"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": "07:00",
+"end": null,
+"title": "Skatecafe ...IsBurning - New Year's Marathon",
+"artists": [],
+"kind": "club",
+"url": "https://skatecafe.weticket.io/skatecafe-isburning-new-year-s-marathon",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": "22:00",
+"end": null,
+"title": "CLUB NIGHT",
+"artists": [
+"I-F",
+"Benninja B2B DJ Purpur",
+"Fatmuska B2B Elli B",
+"James Bf B2B Pep",
+"Malou"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": "22:00",
+"end": null,
+"title": "DICK & DISKO",
+"artists": [],
+"kind": "club",
+"url": "https://skatecafe.weticket.io/dick-disko-3",
+"venue": null
 }
 ]
 }
