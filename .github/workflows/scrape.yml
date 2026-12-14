@@ -6,7 +6,7 @@ on:
     - cron: "23 14 * * *"   # 15:23 / 16:23
   workflow_dispatch: {}     # handmatig starten via het tabblad Actions
   push:
-    paths: ["site/**", "scraper/**", "config.yaml", "!scraper/debug_fetch.py", "!scraper/candidates.yaml", "!scraper/test_candidates.py", "!scraper/add_source.py"]
+    paths: ["site/**", "scraper/**", "config.yaml", "!scraper/debug_fetch.py", "!scraper/candidates.yaml", "!scraper/test_candidates.py", "!scraper/add_source.py", "!scraper/test_instagram_parse.py", "!scraper/sources/instagram.py"]
 
 permissions:
   contents: write

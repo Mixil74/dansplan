@@ -1,0 +1,202 @@
+"""Instagram posts of clubs, DJ bars and collectives -> events.
+
+Posts come from the Instagram Graph API (Business Discovery), which reads
+public business/creator accounts through our own linked account. The
+captions are turned into events by a language model (GitHub Models, free
+within its limits, using the workflow's GITHUB_TOKEN).
+
+Each post is parsed once; results are cached in data/ig_cache.json.
+Without IG_TOKEN this source does nothing.
+"""
+import json
+import os
+import re
+import time
+from datetime import datetime, timedelta
+
+from ..common import make_event, parse_dt
+
+GRAPH = "https://graph.facebook.com/v21.0"
+MODELS_URL = "https://models.github.ai/inference/chat/completions"
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+CACHE_PATH = os.path.join(ROOT, "data", "ig_cache.json")
+DAYS = ["maandag", "dinsdag", "woensdag", "donderdag", "vrijdag", "zaterdag", "zondag"]
+
+PROMPT = """Je leest Instagram-posts van clubs, DJ-cafés en feestcollectieven in Nederland en haalt er de feesten uit.
+
+Account: @{handle} ({name}){venue_line}
+Geplaatst op: {posted} ({posted_day})
+
+Onderschrift:
+\"\"\"
+{caption}
+\"\"\"
+
+Regels:
+- Geef alleen feesten/avonden met muziek die nog moeten komen of op de plaatsingsdag zijn. Geen terugblikken ("thanks for last night", foto's achteraf), geen merch, geen vacatures.
+- Datum: gebruik een expliciete datum als die er staat. Staan er alleen dagnamen:
+  * Een weekoverzicht ("this week", "another week", een rijtje dagen): alle dagen vallen in de week (maandag t/m zondag) waarin gepost is, ook als die dag al voorbij is.
+  * Een losse aankondiging ("this friday", "tonight", "tomorrow"): de eerstvolgende zo'n dag vanaf de plaatsingsdatum.
+- Kun je de datum niet met zekerheid bepalen, zet dan "date_uncertain": true.
+- Een avond die na middernacht doorloopt, hoort bij de datum waarop hij begint.
+- Zaal: als het onderschrift een andere plek noemt dan het account, gebruik die plek. Anders leeg laten.
+- title: de naam van de avond (bijv. "Bigger Fish To 2 Fry"), of de artiesten als er geen naam is. Kort.
+- artists: DJ's/artiesten als losse namen, zonder @ (gebruik de naam, niet de handle, als beide er staan).
+- kind: "club" voor clubnachten en bar-avonden, "festival" voor festivals.
+- bar_night: true voor een gewone baravond zonder line-up ("Barnight", "open bar with DJ").
+
+Antwoord ALLEEN met JSON in deze vorm, zonder uitleg:
+{{"events": [{{"date": "YYYY-MM-DD", "start": "HH:MM" of null, "end": "HH:MM" of null, "title": "...", "venue": "..." of null, "city": "..." of null, "artists": ["..."], "kind": "club", "bar_night": false, "date_uncertain": false}}]}}
+Geen feesten? Antwoord {{"events": []}}."""
+
+
+def _load_cache():
+    try:
+        with open(CACHE_PATH, encoding="utf-8") as f:
+            return json.load(f)
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def _save_cache(cache):
+    cutoff = time.time() - 60 * 86400
+    cache = {k: v for k, v in cache.items() if v.get("t", 0) > cutoff}
+    with open(CACHE_PATH, "w", encoding="utf-8") as f:
+        json.dump(cache, f, ensure_ascii=False, separators=(",", ":"))
+
+
+def ask_model(prompt, http, log, model="openai/gpt-4o-mini"):
+    """Send one prompt to GitHub Models; return parsed JSON or None."""
+    token = os.environ.get("GITHUB_TOKEN")
+    if not token:
+        log("instagram: geen GITHUB_TOKEN voor het taalmodel")
+        return None
+    for attempt in range(3):
+        try:
+            r = http.s.post(MODELS_URL, timeout=60, headers={"Authorization": f"Bearer {token}",
+                                                             "Content-Type": "application/json"},
+                            json={"model": model, "temperature": 0,
+                                  "response_format": {"type": "json_object"},
+                                  "messages": [{"role": "user", "content": prompt}]})
+            if r.status_code == 429:
+                wait = int(r.headers.get("retry-after", "20"))
+                log(f"instagram: taalmodel-limiet, {wait}s wachten")
+                time.sleep(min(wait, 90))
+                continue
+            r.raise_for_status()
+            text = r.json()["choices"][0]["message"]["content"]
+            text = re.sub(r"^```(json)?|```$", "", text.strip()).strip()
+            return json.loads(text)
+        except Exception as e:  # noqa: BLE001
+            log(f"instagram: taalmodel-fout ({e})")
+            time.sleep(3)
+    return None
+
+
+def parse_post(acc, post, http, log):
+    """One post -> list of raw event dicts from the model (not yet make_event)."""
+    posted = parse_dt(post["timestamp"]) or datetime.now()
+    venue_line = f"\nVaste zaal van dit account: {acc['venue']}, {acc.get('city', '')}" if acc.get("venue") else ""
+    prompt = PROMPT.format(handle=acc["handle"], name=acc.get("name", acc["handle"]), venue_line=venue_line,
+                           posted=posted.strftime("%Y-%m-%d %H:%M"), posted_day=DAYS[posted.weekday()],
+                           caption=(post.get("caption") or "")[:3000])
+    res = ask_model(prompt, http, log)
+    if not res:
+        return None
+    return res.get("events", [])
+
+
+def to_events(acc, post, parsed, cfg):
+    out = []
+    today = datetime.now().date().isoformat()
+    horizon = (datetime.now() + timedelta(days=cfg.get("days_ahead", 60))).date().isoformat()
+    open_days = acc.get("open_days")  # e.g. [1,2,3,4,5,6] = di..zo (0 = maandag)
+    for e in parsed or []:
+        d = parse_dt(e.get("date"))
+        if not d or not (today <= d.date().isoformat() <= horizon):
+            continue
+        if e.get("bar_night") and not acc.get("include_bar_nights", True):
+            continue
+        uncertain = bool(e.get("date_uncertain"))
+        if open_days is not None and d.weekday() not in open_days:
+            uncertain = True  # a party on a day the place is closed: probably a wrong date
+        start = parse_dt(f"{e['date']} {e['start']}") if e.get("start") else d
+        end = None
+        if e.get("end"):
+            end = parse_dt(f"{e['date']} {e['end']}")
+            if end and start and end <= start:
+                end += timedelta(days=1)
+        ev = make_event(
+            title=e.get("title") or ", ".join(e.get("artists") or [])[:80] or acc.get("name"),
+            start=start, end=end, has_time=bool(e.get("start")),
+            venue=e.get("venue") or acc.get("venue"), city=e.get("city") or acc.get("city"),
+            kind=e.get("kind") or "club", artists=e.get("artists") or [],
+            venue_url=f"https://www.instagram.com/{acc['handle']}/",
+            source="Instagram", url=post.get("permalink") or f"https://www.instagram.com/{acc['handle']}/",
+        )
+        if uncertain:
+            ev["date_uncertain"] = True
+        if e.get("bar_night"):
+            ev["bar_night"] = True
+        out.append(ev)
+    return out
+
+
+def fetch_posts(http, ig_user_id, handle, token, limit=8):
+    fields = f"business_discovery.username({handle}){{username,media.limit({limit}){{id,caption,timestamp,permalink,media_type}}}}"
+    r = http.s.get(f"{GRAPH}/{ig_user_id}", params={"fields": fields, "access_token": token}, timeout=30)
+    data = r.json()
+    if "error" in data:
+        raise RuntimeError(data["error"].get("message", str(data["error"]))[:200])
+    return ((data.get("business_discovery") or {}).get("media") or {}).get("data", [])
+
+
+def resolve_ig_user(http, token, log):
+    r = http.s.get(f"{GRAPH}/me/accounts", params={"fields": "name,instagram_business_account", "access_token": token}, timeout=30)
+    for page in r.json().get("data", []):
+        ig = page.get("instagram_business_account")
+        if ig:
+            log(f"instagram: gekoppeld via pagina {page.get('name')}")
+            return ig["id"]
+    log(f"instagram: geen gekoppeld Instagram-account gevonden ({str(r.json())[:200]})")
+    return None
+
+
+def scrape(http, cfg, log):
+    token = os.environ.get("IG_TOKEN")
+    accounts = [a for a in (cfg.get("instagram") or {}).get("accounts", []) if a.get("enabled", True)]
+    if not token or not accounts:
+        log("instagram: overgeslagen (geen IG_TOKEN of geen accounts)")
+        return []
+    ig_user = os.environ.get("IG_USER_ID") or resolve_ig_user(http, token, log)
+    if not ig_user:
+        return []
+    cache = _load_cache()
+    events, new_posts = [], 0
+    max_new = (cfg.get("instagram") or {}).get("max_new_posts", 60)
+    for acc in accounts:
+        try:
+            posts = fetch_posts(http, ig_user, acc["handle"], token)
+        except Exception as e:  # noqa: BLE001
+            log(f"instagram: @{acc['handle']}: {e}")
+            continue
+        n = 0
+        for post in posts:
+            pid = post["id"]
+            if pid in cache:
+                parsed = cache[pid]["e"]
+            elif new_posts < max_new and post.get("caption"):
+                parsed = parse_post(acc, post, http, log)
+                if parsed is None:
+                    continue  # model failed: try again next run
+                cache[pid] = {"t": time.time(), "e": parsed}
+                new_posts += 1
+            else:
+                continue
+            got = to_events(acc, post, parsed, cfg)
+            events.extend(got)
+            n += len(got)
+        log(f"instagram: @{acc['handle']}: {len(posts)} posts, {n} feesten")
+    _save_cache(cache)
+    log(f"instagram: {new_posts} nieuwe posts door het taalmodel")
+    return events
