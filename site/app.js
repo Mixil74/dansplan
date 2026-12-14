@@ -133,7 +133,7 @@
     map.addSource("dp-clouds", { type: "geojson", data: empty });
     map.addSource("dp-rain", { type: "geojson", data: empty });
     map.addLayer({ id: "dp-cloud-shadows", type: "fill", source: "dp-cloud-shadows",
-      paint: { "fill-color": "#05061a", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.38, 14, 0.25, 15, 0] } }, "dp-building-ink");
+      paint: { "fill-color": "#05061a", "fill-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.16, 14, 0.1, 15, 0] } }, "dp-building-ink");
     map.addLayer({ id: "dp-clouds", type: "fill-extrusion", source: "dp-clouds",
       paint: {
         "fill-extrusion-color": ["interpolate", ["linear"], ["get", "tone"], 0, "#aab0d6", 0.5, "#e4e7fb", 1, "#ffffff"],
@@ -146,6 +146,28 @@
       paint: { "fill-extrusion-color": "#b9c8ff", "fill-extrusion-base": ["get", "b"], "fill-extrusion-height": ["get", "t"],
         "fill-extrusion-vertical-gradient": false,
         "fill-extrusion-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.45, 14, 0.3, 15, 0] } }, "dp-clouds");
+    map.addSource("dp-cloud-points", { type: "geojson", data: empty });
+    // Realistic cloud photos (generated once, black keyed out) shown as floating sprites; the 3D puffs
+    // above stay only as a fallback when the textures can't load.
+    Promise.all(Array.from({ length: 10 }, (_, i) => {
+      const id = `cloud${String(i + 1).padStart(2, "0")}`;
+      return map.loadImage(`clouds/${id}.png`).then((r) => { map.addImage(id, r.data); return id; }).catch(() => null);
+    })).then((ids) => {
+      cloudImgs = ids.filter(Boolean);
+      if (!cloudImgs.length) return;
+      map.setLayoutProperty("dp-clouds", "visibility", "none");
+      map.addLayer({ id: "dp-cloud-sprites", type: "symbol", source: "dp-cloud-points",
+        layout: {
+          "icon-image": ["get", "img"], "icon-anchor": "bottom", "icon-rotate": ["get", "rot"],
+          "icon-allow-overlap": true, "icon-ignore-placement": true,
+          "icon-pitch-alignment": "viewport", "icon-rotation-alignment": "viewport",
+          // icon size follows the map scale, so a cloud stays the same size in kilometres when you zoom
+          "icon-size": ["interpolate", ["exponential", 2], ["zoom"], 6, ["*", ["get", "s"], 0.002616], 16, ["*", ["get", "s"], 2.679]],
+        },
+        paint: { "icon-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.8, 13.5, 0.6, 14.8, 0] } });
+      clouds.forEach(assignImg);
+      renderClouds();
+    });
     map.setLight({ anchor: "map", position: [1.4, 315, 40], color: "#ffffff", intensity: 0.45 });
     map.addSource("dp-radius", { type: "geojson", data: empty });
     map.addLayer({ id: "dp-radius-fill", type: "fill", source: "dp-radius", paint: { "fill-color": "#ff4fb4", "fill-opacity": 0.05 } });
@@ -265,7 +287,11 @@
   // Each cloud is a stack of puffs (extruded circles hung at an altitude), so it sits in the scene:
   // it moves, turns and tilts with the map. A soft shadow on the ground, drift along the real wind.
   const weatherCache = new Map();
-  let weatherKey = "", clouds = [], wind = { dx: 1, dy: 0 }, cloudTimer = null;
+  let weatherKey = "", clouds = [], wind = { dx: 1, dy: 0 }, cloudTimer = null, cloudImgs = [];
+  function assignImg(c) {
+    if (!cloudImgs.length) return;
+    c.img = c.drops.length && cloudImgs.includes("cloud08") ? "cloud08" : cloudImgs[Math.floor(Math.random() * cloudImgs.length)];
+  }
   const WEATHER_DEMO = new URLSearchParams(location.search).has("weatherdemo");
 
   async function forecast(ll) {
@@ -330,8 +356,10 @@
         const ang = Math.random() * 2 * Math.PI, d = Math.sqrt(Math.random()) * 0.4;
         drops.push({ x: Math.cos(ang) * d * size * 1.5, y: Math.sin(ang) * d * size * 0.75, phase: Math.random(), v: rnd(0.8, 1.2) });
       }
-      clouds.push({ x: rnd(-1.1, 1.1) * km, y: rnd(-1.1, 1.1) * km, puffs, speed: rnd(0.8, 1.4), base, size, drops,
-        tone: wet ? rnd(0, 0.15) : rnd(0.55, 1) });
+      const c = { x: rnd(-1.1, 1.1) * km, y: rnd(-1.1, 1.1) * km, puffs, speed: rnd(0.8, 1.4), base, size, drops,
+        tone: wet ? rnd(0, 0.15) : rnd(0.55, 1), rot: rnd(-8, 8) };
+      assignImg(c);
+      clouds.push(c);
     }
     renderClouds();
     clearInterval(cloudTimer);
@@ -369,12 +397,20 @@
     clouds.forEach((c) => c.puffs.forEach((p) => {
       const [lon, lat] = toLL(c.x + p.x, c.y + p.y);
       puffs.push({ type: "Feature", properties: { b: p.b, t: p.t, tone: c.tone }, geometry: { type: "Polygon", coordinates: puffPoly(lon, lat, p.r) } });
-      if (p.ground) {
-        // The moon is low in the north-west tonight; shadows fall a little to the south-east.
-        const [slon, slat] = toLL(c.x + p.x + p.r * 0.6, c.y + p.y - p.r * 0.6);
-        shadows.push({ type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates: puffPoly(slon, slat, p.r * 1.05) } });
-      }
     }));
+    // One soft oval shadow per cloud: three nested ovals, so it is darkest in the middle.
+    // The moon is low in the north-west tonight; shadows fall a little to the south-east.
+    clouds.forEach((c) => {
+      const cx = c.x + c.size * 0.25, cy = c.y - c.size * 0.25;
+      [1, 0.72, 0.45].forEach((k) => {
+        const pts = [];
+        for (let i = 0; i <= 36; i++) {
+          const a = (i / 36) * 2 * Math.PI;
+          pts.push(toLL(cx + Math.cos(a) * c.size * 0.8 * k, cy + Math.sin(a) * c.size * 0.38 * k));
+        }
+        shadows.push({ type: "Feature", properties: {}, geometry: { type: "Polygon", coordinates: [pts] } });
+      });
+    });
     // Rain: thin streaks falling from the cloud base to the street, each on its own clock.
     const rainF = [], now = performance.now() / 1000;
     clouds.forEach((c) => c.drops.forEach((d) => {
@@ -386,6 +422,8 @@
     }));
     map.getSource("dp-rain").setData({ type: "FeatureCollection", features: rainF });
     map.getSource("dp-clouds").setData({ type: "FeatureCollection", features: puffs });
+    map.getSource("dp-cloud-points").setData({ type: "FeatureCollection", features: clouds.filter((c) => c.img).map((c) => ({
+      type: "Feature", properties: { img: c.img, s: c.size * 1.7, rot: c.rot }, geometry: { type: "Point", coordinates: toLL(c.x, c.y) } })) });
     map.getSource("dp-cloud-shadows").setData({ type: "FeatureCollection", features: shadows });
   }
 
