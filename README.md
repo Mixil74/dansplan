@@ -1,4 +1,4 @@
-# Partyplanner
+# Dansplan
 
 Kies een datum en een plek, en zie welke clubnachten en dancefestivals er binnen
 een straal te doen zijn. De agenda wordt twee keer per dag automatisch opgehaald

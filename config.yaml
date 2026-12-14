@@ -1,4 +1,4 @@
-# Partyplanner: scraperinstellingen.
+# Dansplan: scraperinstellingen.
 # Na de eerste run staat in site/status.json per bron hoeveel er binnenkwam
 # en wat er misging. Bronnen die 0 opleveren: url/regex aanpassen of enabled: false.
 
@@ -6,7 +6,7 @@ days_ahead: 60          # hoe ver vooruit we kijken
 delay_seconds: 1.5      # pauze tussen verzoeken naar dezelfde site
 max_geocode_lookups: 400
 # Nominatim (OpenStreetMap) wil een herkenbare User-Agent met contactmogelijkheid.
-nominatim_user_agent: "partyplanner-nl/0.1 (persoonlijk project; github.com/Mixil74/partyplanner)"
+nominatim_user_agent: "dansplan-nl/0.1 (persoonlijk project; github.com/Mixil74/partyplanner)"
 
 ra:
   site: https://ra.co/events/nl/amsterdam
