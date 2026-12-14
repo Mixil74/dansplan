@@ -454,6 +454,30 @@
   "is_venue": true
  },
  {
+  "name": "The Basement Eindhoven",
+  "ra": "https://ra.co/promoters/180729",
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/marco-melissen-all-night-long-basement-amsterdam-basement-amsterdam-2027-01-30",
+  "followers": 177,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 8,
+  "venues": [
+   "Basement Amsterdam",
+   "Grand Café Heineken Hoek",
+   "The Basement Eindhoven"
+  ],
+  "cities": [
+   "Amsterdam",
+   "Eindhoven"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
   "name": "Dubble",
   "ra": "https://ra.co/promoters/195436",
   "instagram": "dubble.ams",
@@ -513,30 +537,6 @@
   ],
   "next": "2026-12-15",
   "is_venue": false
- },
- {
-  "name": "The Basement Eindhoven",
-  "ra": "https://ra.co/promoters/180729",
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/marco-melissen-all-night-long-basement-amsterdam-basement-amsterdam-2027-01-30",
-  "followers": 177,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 6,
-  "venues": [
-   "Basement Amsterdam",
-   "Basement-Amsterdam",
-   "The Basement Eindhoven"
-  ],
-  "cities": [
-   "Amsterdam",
-   "Leidseplein"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
  },
  {
   "name": "BRET",

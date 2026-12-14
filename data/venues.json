@@ -462,6 +462,13 @@
   "lon": 5.5296712,
   "q": "Verlengde Noordkade 10-12, Veghel"
  },
+ "club annie|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.364812,
+  "lon": 4.8818315,
+  "q": "Lijnbaansgracht 238, 1017 PH Amsterdam, Amsterdam"
+ },
  "club bollee|grebbeweg": {
   "city": "Grebbeweg",
   "how": "source",
@@ -1107,6 +1114,12 @@
   "how": "source",
   "lat": 53.214261,
   "lon": 6.597548
+ },
+ "grand cafe heineken hoek|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.363794,
+  "lon": 4.883298
  },
  "grolsch zaal kleine zaal cafe|den haag": {
   "city": null,
