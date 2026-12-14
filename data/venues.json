@@ -1921,6 +1921,12 @@
   "lon": 4.7348676,
   "q": "Paal 17, De Koog"
  },
+ "paard|": {
+  "city": null,
+  "how": "source",
+  "lat": 52.07,
+  "lon": 4.31
+ },
  "panama|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
