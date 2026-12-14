@@ -89,6 +89,30 @@ def ra_venue_socials():
             print("VENUE", str(r)[:300])
 
 
+def ra_artist_probe():
+    http = Http(delay=1)
+    h = {"Content-Type": "application/json", "Referer": "https://ra.co/", "Origin": "https://ra.co"}
+    intro = http.post_json("https://ra.co/graphql", {"query": '{ __type(name: "Artist") { fields { name type { name kind ofType { name } } } } }'}, h)
+    fields = ((intro.get("data") or {}).get("__type") or {}).get("fields") or []
+    print("ARTIST velden:", [(f["name"], (f["type"].get("name") or (f["type"].get("ofType") or {}).get("name"))) for f in fields])
+    from datetime import datetime, timedelta
+    d = datetime.now()
+    q = """query Q($f: FilterInputDtoInput){ eventListings(filters:$f, pageSize:5, page:1){ data { event { artists { id name } } } } }"""
+    res = http.post_json("https://ra.co/graphql", {"query": q, "variables": {"f": {"areas": {"eq": 29},
+        "listingDate": {"gte": d.strftime("%Y-%m-%dT00:00:00.000Z"), "lte": (d + timedelta(days=5)).strftime("%Y-%m-%dT23:59:59.999Z")}}}}, h)
+    arts = [a for r in res["data"]["eventListings"]["data"] for a in r["event"]["artists"]][:6]
+    cand = [f["name"] for f in fields if any(k in f["name"].lower() for k in ("book", "agent", "manage", "contact", "social", "instagram", "website", "label", "country", "area"))]
+    print("KANDIDAATVELDEN:", cand)
+    for a in arts:
+        for f in cand:
+            r = http.post_json("https://ra.co/graphql", {"query": '{ artist(id: "%s") { name %s } }' % (a["id"], f)}, h)
+            if "errors" in r:
+                r2 = http.post_json("https://ra.co/graphql", {"query": '{ artist(id: "%s") { name %s { __typename } } }' % (a["id"], f)}, h)
+                print("ART", a["name"], f, str(r2)[:250])
+            else:
+                print("ART", a["name"], f, str(r)[:250])
+
+
 def ra_promoters():
     """Which promoter fields does RA expose, and who promotes in NL?"""
     http = Http(delay=1)
@@ -108,7 +132,9 @@ def ra_promoters():
 
 
 if __name__ == "__main__":
-    if sys.argv[1:] == ["ra-venue-socials"]:
+    if sys.argv[1:] == ["ra-artist-probe"]:
+        ra_artist_probe()
+    elif sys.argv[1:] == ["ra-venue-socials"]:
         ra_venue_socials()
     elif sys.argv[1:2] == ["ra-promoter-ids"]:
         ra_promoter_ids(sys.argv[2])
