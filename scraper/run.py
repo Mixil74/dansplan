@@ -178,6 +178,11 @@ def main():
     }
     with open(os.path.join(args.out, "status.json"), "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=1)
+    try:
+        from .report import build as build_report
+        build_report(events, status, args.out)
+    except Exception as e:  # noqa: BLE001  (the mail is nice to have, never worth a failed scrape)
+        log(f"stats.json mislukt: {e}")
 
     # Fail the workflow only when everything came back empty (then keep yesterday's site).
     if not events:

@@ -87,3 +87,19 @@ function doGet(e) {
   }
   return text_("onbekende actie");
 }
+
+// Dagelijkse mail met statistieken. Eenmalig instellen: Triggers (wekker links) > Trigger toevoegen >
+// functie dailyMail, tijdgestuurd, dagtimer, 8 tot 9 uur. De mail gaat naar het adres in MAIL_TO.
+const MAIL_TO = "michiel@gmail.com";
+const STATS_URL = "https://mixil74.github.io/dansplan/stats.json";
+function dailyMail() {
+  const r = UrlFetchApp.fetch(STATS_URL + "?t=" + Date.now(), { muteHttpExceptions: true });
+  if (r.getResponseCode() !== 200) {
+    MailApp.sendEmail(MAIL_TO, "Dansplan: geen statistieken", "stats.json gaf " + r.getResponseCode());
+    return;
+  }
+  const s = JSON.parse(r.getContentText());
+  const age = (Date.now() - new Date(s.generated).getTime()) / 36e5;
+  const warn = age > 26 ? "LET OP: de laatste scrape is " + Math.round(age) + " uur oud.\n\n" : "";
+  MailApp.sendEmail(MAIL_TO, s.subject, warn + s.text);
+}
