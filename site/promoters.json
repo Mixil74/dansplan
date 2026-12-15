@@ -2135,7 +2135,7 @@
   "ra": "https://ra.co/promoters/117681",
   "instagram": "wetplayground",
   "website": "https://kittyguide.online",
-  "followers": 673,
+  "followers": 674,
   "area": "Barcelona",
   "sources": [
    "Resident Advisor"
@@ -2671,6 +2671,26 @@
   "is_venue": false
  },
  {
+  "name": "Give Soul",
+  "ra": "https://ra.co/promoters/38746",
+  "instagram": null,
+  "website": "https://www.givesoul.com",
+  "followers": 15,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Maassilo"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": false
+ },
+ {
   "name": "Subcultuur (NL)",
   "ra": "https://ra.co/promoters/78874",
   "instagram": "Subcultuur",
@@ -2908,6 +2928,26 @@
    "Amsterdam"
   ],
   "next": "2026-12-21",
+  "is_venue": false
+ },
+ {
+  "name": "Dalmata Daniel",
+  "ra": "https://ra.co/promoters/84612",
+  "instagram": "dalmatadanielrecords",
+  "website": "https://www.dalmatadaniel.com",
+  "followers": 6,
+  "area": "All",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "export"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2027-01-16",
   "is_venue": false
  },
  {
@@ -4529,6 +4569,26 @@
   ],
   "next": "2026-12-27",
   "is_venue": true
+ },
+ {
+  "name": "U92 NL",
+  "ra": "https://ra.co/promoters/199547",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Maassilo"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-27",
+  "is_venue": false
  },
  {
   "name": "Crowne Plaza Amsterdam South",

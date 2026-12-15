@@ -648,6 +648,10 @@
   "lon": 4.487379,
   "q": "Wilhelminakade 699, Rotterdam"
  },
+ "cue|amsterdam": {
+  "miss": true,
+  "t": 1797342064.6630714
+ },
  "db s studio|utrecht": {
   "city": "Utrecht",
   "how": "source",
@@ -712,6 +716,13 @@
   "lat": 51.6758557,
   "lon": 5.7815357,
   "q": "Frederiksweg, Mill"
+ },
+ "de nieuwe anita|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.374158,
+  "lon": 4.8726931,
+  "q": "De Nieuwe Anita, Amsterdam"
  },
  "de oude meerdijk|emmen": {
   "city": null,
@@ -1745,6 +1756,10 @@
   "lat": 52.373351,
   "lon": 4.879541
  },
+ "murmur kitchen|amsterdam": {
+  "miss": true,
+  "t": 1797342067.55515
+ },
  "murmur|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -2384,6 +2399,10 @@
   "lat": 52.3448289,
   "lon": 4.8425825,
   "q": "Anthony Fokkerweg 3, 1059 CM Amsterdam, Amsterdam"
+ },
+ "skatecafeamsterdam|amsterdam": {
+  "miss": true,
+  "t": 1797342068.9494357
  },
  "skatecafe|amsterdam": {
   "city": "Amsterdam",
