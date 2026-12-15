@@ -88,7 +88,8 @@
   const STREET = ["#ffb347", "#ff9a3c", "#ffd27a", "#ff8550", "#ffc061", "#f7a35c", "#ffe09a"];   // lowest band
   const DUSK = ["#a05a4e", "#8f4f52", "#a8735a", "#8a4a5a", "#a0684e", "#93605c", "#aa7f62"];     // middle band
   const HX = 3;
-  const CLOUDS = false;   // weather clouds switched off; the code stays for a later attempt
+  const CLOUDS = false;
+  const CITY3D = false;  // three.js buildings (city3d.js) parked: MapLibre's own extrusions look better for now   // weather clouds switched off; the code stays for a later attempt
   // The moon: upper right of the screen in the default view (bearing 25 + 45), 50 degrees from the zenith.
   const MOON = { az: 70, polar: 35 };                                                                                    // height exaggeration
   const bhash = (n) => ["%", ["floor", ["+", ["*", ["coalesce", ["get", "render_height"], 6], 37], ["to-number", ["coalesce", ["id"], 0]]]], n];
@@ -176,7 +177,7 @@
           }) });
       } catch (e) { console.warn("3D city failed", e); }
     };
-    if (window.dpCity3D) setTimeout(useCity3D, 0); else window.addEventListener("dp-city3d", useCity3D, { once: true });
+    if (CITY3D) { if (window.dpCity3D) setTimeout(useCity3D, 0); else window.addEventListener("dp-city3d", useCity3D, { once: true }); }
     // Hard moon shadows. MapLibre can't cast shadows, so each building's footprint is drawn again,
     // shifted away from the moon by its own shadow length, in a few steps so the copies join into
     // one solid shadow. Buildings are bucketed by height because a shift can't vary per building.
