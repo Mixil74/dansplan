@@ -399,6 +399,80 @@ agenda_sites:
   - name: "Onder Hans"
     url: http://onderhans.com
     city: "Amsterdam"
+  - name: "Laak"
+    url: http://laak.club/club/
+    city: "Den Haag"
+  - name: "Club Royal"
+    url: https://www.amsterdam-dance-event.nl/en/venues/club-royal/2890110/
+    city: "Rembrandtplein"
+  - name: "Worm"
+    url: https://www.worm.org
+    city: "Rotterdam"
+  - name: "TivoliVredenburg"
+    url: http://www.tivolivredenburg.nl/home/
+    city: "Utrecht"
+  - name: "Wibar"
+    url: http://wibar.nl
+    city: "Leiden"
+  - name: "Ijland"
+    url: http://www.ijland.nl
+    city: "Amsterdam"
+  - name: "Het Salon"
+    url: https://www.hetsalonateliers.com/
+    city: "Amsterdam"
+  - name: "a Sense of Place"
+    url: http://www.asenseofplace.nl
+  - name: "KABUL à GoGo"
+    url: http://kabulagogo.nl
+    city: "Utrecht"
+  - name: "LOU"
+    url: https://www.lourotterdam.nl/
+    city: "Rotterdam"
+  - name: "Now&Wow"
+    url: https://nowandwowclub.com
+    city: "Rotterdam"
+  - name: "Inter-City"
+    url: https://inter-city.nl
+    city: "Den Haag"
+  - name: "Walhalla"
+    url: http://www.walhalla-deventer.nl
+    city: "Deventer"
+  - name: "Noorderlicht Café"
+    url: http://noorderlichtcafe.nl/?p=program
+    city: "Amsterdam"
+  - name: "Mono"
+    url: http://www.mono.ooo
+    city: "Rotterdam"
+  - name: "Bambooz"
+    url: https://bambooz-rotterdam.nl/
+    city: "Rotterdam"
+  - name: "Cruise Terminal Rotterdam"
+    url: http://www.cruiseterminalrotterdam.nl/
+    city: "Rotterdam"
+  - name: "Q Factory"
+    url: https://q-factory.com
+    city: "Amsterdam"
+  - name: "Whitehouse"
+    url: http://whitehouse.nl/nl/
+    city: "Den Haag"
+  - name: "Maassilo"
+    url: http://www.maassilo.com/
+    city: "Rotterdam"
+  - name: "The Loft Amsterdam"
+    url: http://adamtoren.nl/
+    city: "Amsterdam"
+  - name: "Gietijzer"
+    url: https://gietijzerutrecht.nl/
+    city: "Utrecht"
+  - name: "Café Katoen"
+    url: http://cafekatoen.nl/
+    city: "Amsterdam"
+  - name: "Volta"
+    url: http://www.voltaamsterdam.nl
+    city: "Amsterdam"
+  - name: "Parallel"
+    url: https://parallel.am/
+    city: "Amsterdam"
 
 # Instagram: posts van deze accounts worden met een taalmodel omgezet in feesten.
 # Nodig: secrets IG_TOKEN (Meta) en GEMINI_API_KEY (Google AI Studio).
@@ -652,3 +726,444 @@ instagram:
       name: "Thuishaven"
       venue: "Thuishaven"
       city: "Amsterdam"
+    - handle: 100_procent_katoen
+      name: "100% Katoen"
+      venue: "Café Katoen"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: subcultuur
+      name: "Subcultuur"
+      venue: "De Vasim"
+      city: "Nijmegen"
+      note: "found 2026-12-15"
+    - handle: debinnenstad
+      name: "De Binnenstad"
+      venue: "Sissi’s"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: driftomtedansen
+      name: "Drift"
+      venue: "De Papierfabriek"
+      city: "Nijmegen"
+      note: "found 2026-12-15"
+    - handle: isburningamsterdam
+      name: "IsBurning"
+      venue: "Skatecafé"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: slapfunkrecords
+      name: "SlapFunk Records"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: rotterdamrave
+      name: "Rotterdam Rave"
+      city: "Rotterdam"
+      note: "found 2026-12-15"
+    - handle: vbx.nu
+      name: "VBX"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: danceatbubblehouse
+      name: "Bubble House"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: verkniptevents
+      name: "Verknipt"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: knit.amsterdam
+      name: "KNIT"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: onda.soundsystem
+      name: "Onda Collective"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: sonic.tonic.collective
+      name: "Sonic Tonic Collective"
+      venue: "Borisov"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: breakfastclub_amsterdam
+      name: "Breakfast Club"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: progressivehub.ams
+      name: "Progressive Hub Amsterdam"
+      venue: "Veronicaschip"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: intergalacticfm
+      name: "Intergalactic FM"
+      city: "The Hague"
+      note: "found 2026-12-15"
+    - handle: eastcollective_amsterdam
+      name: "EAST Collective"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: discosabotage_records
+      name: "Discosabotage"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: toytonics
+      name: "Toy Tonics"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: overbruggen_nl
+      name: "Overbruggen"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: paxromana.xxi
+      name: "PAX-ROMANA"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: mysticgardenfestival
+      name: "Mystic Garden Festival"
+      venue: "Sloterpark"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: kruispunt8
+      name: "KRUISPUNT"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: zwart_goud
+      name: "Zwart Goud"
+      venue: "Zwart Goud"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: lovelandnl
+      name: "Loveland"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: canapa_x_official
+      name: "Canapa-X"
+      venue: "Beurs Berlage / The Brokers Bar"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: audioobscura
+      name: "Audio Obscura"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: wavy_nl
+      name: "WAVY"
+      venue: "Vibes Eindhoven"
+      city: "Eindhoven"
+      note: "found 2026-12-15"
+    - handle: vybz.events
+      name: "VYBZ"
+      venue: "Warehouse Elementenstraat"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: poing_club
+      name: "POING"
+      venue: "RADION"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: klub.krai
+      name: "Klub Krai"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: guerrillaevents
+      name: "Guerrilla"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: pilot.amsterdam
+      name: "PILOT"
+      venue: "BRET"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: rooftoptapes
+      name: "Rooftop Tapes"
+      venue: "W Amsterdam"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: offbeat.house
+      name: "Offbeat House"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: herbivoxams
+      name: "Herbivox"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: wetplayground
+      name: "Wet Playground"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: ratherlost_
+      name: "Ratherlost"
+      venue: "Lofi"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: club.record
+      name: "CLUB.RECORD"
+      venue: "Shelter"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: vm_radio
+      name: "VM Radio"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: multigroove
+      name: "Multigroove"
+      venue: "WestWeelde"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: thegarden_events
+      name: "The Garden"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: fieldnotes.intl
+      name: "Field Notes"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: ogamsterdam
+      name: "OG Amsterdam"
+      venue: "Shelter"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: hunkeringnl
+      name: "Hunkering"
+      venue: "Anna Church"
+      city: "Amstelveen"
+      note: "found 2026-12-15"
+    - handle: highteamusic
+      name: "High Tea Music"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: piuma.ams
+      name: "Piuma"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: epiphany.records
+      name: "Epiphany Records"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: 0danye0
+      name: "0danye0"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: unmute.nl
+      name: "UNMUTE"
+      venue: "Boomerang Beach"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: rdblcknl
+      name: "RDBLCK"
+      venue: "Litterbox"
+      city: "Rotterdam"
+      note: "found 2026-12-15"
+    - handle: bythecreekfestival
+      name: "By the Creek"
+      venue: "Recreatiegebied Middelwaard"
+      city: "Utrecht"
+      note: "found 2026-12-15"
+    - handle: wherever.official
+      name: "Wherever"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: sandunga.events
+      name: "Sandunga"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: wearebackfestival
+      name: "We Are Back"
+      venue: "POPEI"
+      city: "Eindhoven"
+      note: "found 2026-12-15"
+    - handle: carmela_collective
+      name: "Carmela Collective"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: homegroundevents_
+      name: "HOMEGROUND"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: psychedelicromance
+      name: "Psychedelic Romance"
+      venue: "Ingang"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: hotbox.events
+      name: "Hotbox Events"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: softfocus.sounds
+      name: "Soft Focus"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: adonis.adonis.adonis
+      name: "ADONIS"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: divedeeplabel
+      name: "DIVE DEEP"
+      venue: "Madam"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: stupid.amsterdam
+      name: "Stupid Crew"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: micro_trax
+      name: "Micro Trax"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: alexkaje1
+      name: "Alex Bolano van Hessen"
+      venue: "The Brokers Bar"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: united.identities
+      name: "United Identities"
+      venue: "Doka"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: thegardensofbabylon
+      name: "The Gardens of Babylon"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: artistsforpresident
+      name: "Artists for President"
+      city: "Utrecht"
+      note: "found 2026-12-15"
+    - handle: seveneight_.78
+      name: "SevenEight"
+      venue: "Toekomstmuziek"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: fiberfestival
+      name: "FIBER Festival"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: transition_ofc
+      name: "Transition"
+      venue: "RADION"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: steppinintotomorrow
+      name: "Steppin' Into Tomorrow"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: fermi.ams
+      name: "FERMI"
+      venue: "Radio Radio"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: namazucollective
+      name: "NAMAZU"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: oursociety.eu
+      name: "Our Society"
+      venue: "Doka"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: vertieft_events
+      name: "VERTIEFT"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: cush.amsterdam
+      name: "CUSH"
+      venue: "Het Dorp"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: poised.collective
+      name: "POISED"
+      venue: "TILLATEC"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: pornceptual
+      name: "Pornceptual"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: tropicalnomads.events
+      name: "Tropical Nomads"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: libero_records
+      name: "Libero"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: dnbxlevents
+      name: "DnB XL"
+      venue: "Kashmir Lounge"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: seenlasttime
+      name: "Last Seen"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: orphicamsterdam
+      name: "ORPHIC"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: papitutmirleid
+      name: "Papi"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: __rpu__
+      name: "RPU"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: bops.ams
+      name: "BOPS"
+      venue: "The Other Side"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: yereyere.nl
+      name: "YEREYERE"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: kurumbuamsterdam
+      name: "Kurumbu"
+      venue: "Papillon"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: howlworldwide
+      name: "HOWL"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: kinetic.nl
+      name: "Kinetic"
+      city: "Alkmaar"
+      note: "found 2026-12-15"
+    - handle: behaerd
+      name: "BeHaerd"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: pintai_
+      name: "Pintai"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: ritmo_amsterdam
+      name: "Ritmo"
+      venue: "Troost Westergas"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: het_concept
+      name: "Het Concept"
+      venue: "Club UP"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: soberclubbing
+      name: "Sober Clubbing"
+      venue: "Parallel"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: tilt.label
+      name: "TILT"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: tederevents
+      name: "TEDER"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: heissgelaufen
+      name: "Heissgelaufen"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
+    - handle: g.a.l.e.j
+      name: "GALEJ"
+      venue: "De Sering"
+      city: "Amsterdam"
+      note: "found 2026-12-15"
