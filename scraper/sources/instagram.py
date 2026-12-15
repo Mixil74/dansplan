@@ -104,15 +104,34 @@ def _gemini_candidates(http, key, log):
 def ask_model(prompt, http, log):
     """Send one prompt to Gemini (native endpoint; new AQ. keys don't work on the OpenAI one); return JSON or None.
     Busy model (503/timeout) -> try the next one; the one that answers moves to the front."""
-    key = os.environ.get("GEMINI_API_KEY")
-    if not key:
+    keys = [k for k in (os.environ.get("GEMINI_API_KEY"), os.environ.get("GEMINI_SEARCH_KEY")) if k]
+    if not keys:
         log("instagram: geen GEMINI_API_KEY voor het taalmodel")
         return None
+    global _PAID_ONLY
+    if _PAID_ONLY and len(keys) > 1:
+        keys = keys[1:]
+    for i, key in enumerate(keys):
+        out = _ask_with_key(prompt, http, log, key, paid=(i > 0 or _PAID_ONLY))
+        if out is not None:
+            return out
+        if i == 0 and len(keys) > 1:
+            log("instagram: gratis key lukt niet, door met de betaalde key")
+            _PAID_ONLY = True
+    return None
+
+
+_PAID_ONLY = False
+
+
+def _ask_with_key(prompt, http, log, key, paid=False):
     models = _gemini_candidates(http, key, log)
+    if paid:   # paid key: the cheap lite model is plenty, and it isn't overloaded like the free tier
+        models = [m for m in models if "lite" in m][:2] or models[:2]
     for model in list(models):
         for attempt in range(2):
             try:
-                r = http.s.post(f"{GEMINI_BASE}/models/{model}:generateContent", timeout=45,
+                r = http.s.post(f"{GEMINI_BASE}/models/{model}:generateContent", timeout=30,
                                 headers={"x-goog-api-key": key, "Content-Type": "application/json"},
                                 json={"contents": [{"role": "user", "parts": [{"text": prompt}]}],
                                       "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}})
@@ -120,6 +139,8 @@ def ask_model(prompt, http, log):
                 log(f"instagram: {model} reageert niet ({type(e).__name__}), volgende model")
                 break
             if r.status_code == 429:
+                if attempt == 1:
+                    break
                 log(f"instagram: {model} limiet, 20s wachten")
                 time.sleep(20)
                 continue
@@ -151,9 +172,15 @@ def parse_post(acc, post, http, log):
                            posted=posted.strftime("%Y-%m-%d %H:%M"), posted_day=DAYS[posted.weekday()],
                            caption=(post.get("caption") or "")[:3000])
     res = ask_model(prompt, http, log)
-    if not res:
+    if res is None:
         return None
-    return res.get("events", [])
+    if isinstance(res, list):   # model sometimes answers with the bare list, or [{"events": [...]}]
+        if len(res) == 1 and isinstance(res[0], dict) and "events" in res[0]:
+            res = res[0]
+        else:
+            res = {"events": res}
+    evs = res.get("events", []) if isinstance(res, dict) else []
+    return [e for e in evs if isinstance(e, dict)]
 
 
 def to_events(acc, post, parsed, cfg):
@@ -252,9 +279,13 @@ def scrape(http, cfg, log):
         except Exception as e:  # noqa: BLE001
             log(f"instagram: @{acc['handle']}: {e}")
             continue
-        record_mentions(mentions, acc["handle"], posts)
+        try:
+            record_mentions(mentions, acc["handle"], posts)
+        except Exception as e:  # noqa: BLE001
+            log(f"instagram: @{acc['handle']}: mentions: {e}")
         n = 0
         for post in posts:
+          try:
             pid = post["id"]
             if pid in cache:
                 parsed = cache[pid]["e"]
@@ -266,9 +297,11 @@ def scrape(http, cfg, log):
                 new_posts += 1
             else:
                 continue
-            got = to_events(acc, post, parsed, cfg)
+            got = to_events(acc, post, [e for e in parsed if isinstance(e, dict)] if isinstance(parsed, list) else [], cfg)
             events.extend(got)
             n += len(got)
+          except Exception as e:  # noqa: BLE001
+            log(f"instagram: @{acc['handle']}: post {post.get('id')}: {e}")
         log(f"instagram: @{acc['handle']}: {len(posts)} posts, {n} feesten")
     _save_cache(cache)
     with open(mpath, "w", encoding="utf-8") as f:
