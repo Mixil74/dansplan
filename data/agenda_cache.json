@@ -189,7 +189,7 @@
 },
 "https://denieuweanita.nl/past-events/": {
 "h": "e9987e36907b7615",
-"t": 1797342308.2673101,
+"t": 1797343831.206272,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -1290,8 +1290,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "f7023e8c2b23abec",
-"t": 1797342344.8341804,
+"h": "46eef5dfd81ad8a8",
+"t": 1797343876.2183034,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -2614,8 +2614,8 @@
 ]
 },
 "https://adamtoren.nl/adam-events/": {
-"h": "7abe798f890148a0",
-"t": 1797335179.7610989,
+"h": "5e9a5390d2025de3",
+"t": 1797343986.9509337,
 "e": []
 },
 "https://gietijzerutrecht.nl/evenementen/dance-events": {
@@ -2645,5 +2645,461 @@
 "venue": null
 }
 ]
+},
+"https://www.melkweg.nl/nl/agenda/?profile=Clubnacht": {
+"h": "c9a807035dc82bc4",
+"t": 1797343867.6125646,
+"e": [
+{
+"date": "2026-12-15",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Esther Dune",
+"artists": [
+"Esther Dune",
+"Dexon",
+"Dj Blue Elephant"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-esther-dune-15-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-16",
+"start": null,
+"end": null,
+"title": "STOMP Queer Line Dance",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/stomp-queer-line-dance-16-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "90's NOW",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/90s-now-18-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Funkshun Nightmarket",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/funkshun-nightmarket-18-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Fiesta Macumba",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/fiesta-macumba-18-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Emo Night Mainland",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/emo-night-mainland-19-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Only Fire",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/only-fire-19-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Raving Charlie",
+"artists": [
+"SUPRA",
+"BØBUS",
+"UTOPIA",
+"POKEDECKS",
+"HRTLESS ANGL"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/raving-charlie-19-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Luminosity 19 Year Anniversary",
+"artists": [
+"KEY4050",
+"Mark Sherry",
+"The Thrillseekers"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/luminosity-19-year-anniversary-19-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-21",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: CHEEKY x JUNGLISM!",
+"artists": [
+"Cheeky x Junglism",
+"Bojcot",
+"Multiplex",
+"Majestic",
+"Spud",
+"FLF",
+"Default",
+"Vita Noctis"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-jessee-28-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-22",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon",
+"Alix",
+"JP aka Lonestriker"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-22-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-28",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: JESSEE!",
+"artists": [
+"Jessee",
+"Karimooo",
+"Sinistah",
+"Tamza",
+"Multiplex"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-jessee-28-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-29",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Inez Akker",
+"artists": [
+"Inez Akker",
+"Dexon",
+"A.R.T."
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-inez-akker-29-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "Encore New Years Eve 2026",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/encore-new-years-eve-2026-31-12-2026/",
+"venue": null
+},
+{
+"date": "2027-01-08",
+"start": null,
+"end": null,
+"title": "gladde paling presenteert: VISSA",
+"artists": [
+"René le Blanc",
+"gladde paling",
+"explorers of the internet",
+"Runerave"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/80s-verantwoord-15-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "Hart Verloren",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/hart-verloren-09-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "Homohop",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/homohop-09-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-12",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon",
+"The Baptist",
+"Unbekannt"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-12-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "80's verantwoord",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/80s-verantwoord-15-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "Disco Snolly",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/disco-snolly-16-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "Cybersex presents: Amsterdams Finest",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-19",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Juan Sanchez & Dexon extended sets",
+"artists": [
+"Juan Sanchez",
+"Dexon"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-juan-sanchez-dexon-extended-sets-19-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "Italorator",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/qmusic-the-party-4-uur-fout-23-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": null,
+"end": null,
+"title": "Qmusic the Party - 4 Uur Fout",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/qmusic-the-party-4-uur-fout-23-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": null,
+"end": null,
+"title": "Only 10s",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/only-10s-23-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-26",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Jayzo",
+"artists": [
+"Jayzo",
+"Azin",
+"Dexon"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-jayzo-26-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-28",
+"start": null,
+"end": null,
+"title": "DJ Habibeats",
+"artists": [
+"DJ Habibeats"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/dj-habibeats-28-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "Lagos in NL",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/lagos-in-nl-29-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "Blendsworld",
+"artists": [
+"Funky QLA",
+"Henry X",
+"Piero Farho",
+"Kitty Amor",
+"Mörda",
+"Ricks",
+"Thakzin",
+"Gary Black"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/tony-junior-presents-30-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "TONY JUNIOR PRESENTS",
+"artists": [
+"Anouque",
+"Beau Collins",
+"Imarly",
+"Raveyed",
+"RSCL",
+"Rul3",
+"S3PPA",
+"Tina Turnup",
+"TONY JUNIOR"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/tony-junior-presents-30-01-2027/",
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": null,
+"end": null,
+"title": "ALTÉGO",
+"artists": [
+"ALTÉGO"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/altego-05-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": null,
+"end": null,
+"title": "Dusky",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/dusky-05-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "Curated by Ivy Lab",
+"artists": [
+"Ivy Lab",
+"Neffa-T",
+"Madam X",
+"Thys",
+"Fryware",
+"Minnie"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/tdj-06-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "TDJ",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/tdj-06-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-08",
+"start": null,
+"end": null,
+"title": "ALTÉGO",
+"artists": [
+"ALTÉGO"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/altego-08-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-13",
+"start": null,
+"end": null,
+"title": "EAST",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/east-13-02-2027/",
+"venue": null
+}
+]
+},
+"http://noorderlichtcafe.nl/?p=program": {
+"h": "1d2de761a4a9fa5e",
+"t": 1797343974.4931207,
+"e": []
 }
 }
