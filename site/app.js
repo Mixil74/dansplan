@@ -368,10 +368,10 @@
     const to = (fromDeg + 180) * Math.PI / 180;
     wind = { dx: Math.sin(to), dy: Math.cos(to) };
     const km = state.radius;
-    const count = Math.round((cover / 100) * 11);
+    const count = Math.round((cover / 100) * 28);
     clouds = [];
     for (let i = 0; i < count; i++) {
-      const size = Math.min(10, Math.max(1.6, km * rnd(0.2, 0.45))); // cloud width in km
+      const size = Math.min(5, Math.max(0.9, km * rnd(0.1, 0.24)));  // cloud width in km
       const base = rnd(5000, 10000);                                  // metres up: where clouds really hang
       // A cumulus: many overlapping puffs of different sizes on a flat base, tallest in the middle,
       // stretched a little along its length.
@@ -559,6 +559,11 @@
       { padding: 30, ...VIEW, duration: REDUCED ? 0 : 900 });
   }
 
+  // Zoom at which about 500 m fills the shorter side of the map.
+  function zoomFor(metres, lat) {
+    const c = map.getCanvas(), px = Math.min(c.clientWidth, c.clientHeight);
+    return Math.log2(40075016.686 * Math.cos(lat * Math.PI / 180) * px / (512 * metres));
+  }
   function select(k, fromMap) {
     state.sel = k;
     document.querySelectorAll(".ev").forEach((li) => li.classList.toggle("on", li.dataset.v === k));
@@ -570,7 +575,7 @@
       li?.scrollIntoView({ block: "nearest", behavior: REDUCED ? "auto" : "smooth" });
     } else {
       // Fly in close enough for the buildings to rise around the venue.
-      map.flyTo({ center: m.getLngLat(), zoom: Math.max(map.getZoom(), 15.5), ...VIEW, duration: REDUCED ? 0 : 1400 });
+      map.flyTo({ center: m.getLngLat(), zoom: zoomFor(500, m.getLngLat().lat), ...VIEW, duration: REDUCED ? 0 : 1400 });
       if (!m.getPopup().isOpen()) m.togglePopup();
     }
   }
@@ -605,6 +610,24 @@
     select(li.dataset.v, false);
     if (!ev.target.closest("a")) window.open(li.querySelector("h2 a").href, "_blank", "noopener");
   });
+  // Hover over an event: glide to it. A short pause first, so sweeping the mouse down the list
+  // doesn't send the map back and forth.
+  let hoverTimer = null, hoverKey = null;
+  $("results").addEventListener("mouseover", (ev) => {
+    const li = ev.target.closest(".ev");
+    if (!li || li.dataset.v === hoverKey) return;
+    hoverKey = li.dataset.v;
+    clearTimeout(hoverTimer);
+    hoverTimer = setTimeout(() => {
+      const m = markers.get(hoverKey);
+      if (!m) return;
+      document.querySelectorAll(".ev").forEach((x) => x.classList.toggle("on", x.dataset.v === hoverKey));
+      markers.forEach((mm, mk) => mm.getElement().firstElementChild?.classList.toggle("on", mk === hoverKey));
+      map.flyTo({ center: m.getLngLat(), zoom: zoomFor(500, m.getLngLat().lat), ...VIEW,
+        duration: REDUCED ? 0 : 1600, curve: 1.3, essential: false });
+    }, 220);
+  });
+  $("results").addEventListener("mouseleave", () => { clearTimeout(hoverTimer); hoverKey = null; });
   $("prevDays").addEventListener("click", () => shiftWindow(-7));
   $("nextDays").addEventListener("click", () => shiftWindow(7));
 
