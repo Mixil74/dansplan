@@ -1,0 +1,2009 @@
+{
+ "a sense of place|amsterdam": {
+  "address": "Willemsstraat 141, 1015 JC Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.2,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "a Sense of Place"
+ },
+ "ahoy|rotterdam": {
+  "address": "Ahoyweg 10, 3084 BA Rotterdam",
+  "city": "Rotterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Ahoy"
+ },
+ "amstelveld|amsterdam": {
+  "address": "Amstelveld, 1017 JD Amsterdam",
+  "city": "Amsterdam",
+  "note": "Public square used for open-air nightlife and festival events",
+  "off_km": 0.1,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Amstelveld"
+ },
+ "amsterdam centrum|amsterdam": {
+  "city": "Amsterdam",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Amsterdam centrum"
+ },
+ "amsterdamse bos zuid|amstelveen": {
+  "address": "Nieuwe Meerlaan 1, 1187 NW Amstelveen",
+  "city": "Amstelveen",
+  "note": "Outdoor festival and event grounds in Amsterdamse Bos Zuid (Land van Bosse)",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Amsterdamse Bos (Zuid)"
+ },
+ "amsterdamse bos|amstelveen": {
+  "address": "Nieuwe Meerlaan 3, 1182 DB Amstelveen",
+  "city": "Amstelveen",
+  "note": "",
+  "off_km": 2.7,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Amsterdamse Bos"
+ },
+ "apeldoorn centrum|apeldoorn": {
+  "city": "Apeldoorn",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Apeldoorn centrum"
+ },
+ "aquabest|best": {
+  "address": "Ekkersweijer 1, 5681 RZ Best",
+  "city": "Best",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Aquabest"
+ },
+ "azorra beachclub|den haag": {
+  "address": "Strand Noord 66, 2586 ZZ Den Haag",
+  "city": "Den Haag",
+  "note": "",
+  "off_km": 0.36,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Azorra Beachclub"
+ },
+ "bajes|amsterdam": {
+  "address": "H.J.E. Wenckebachweg 48, 1096 AN Amsterdam",
+  "city": "Amsterdam",
+  "note": "Club and event space at the former Bijlmerbajes prison",
+  "off_km": 0.02,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Bajes"
+ },
+ "bar bukowski|amsterdam": {
+  "address": "Oosterpark 10, 1092 AE Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Bar Bukowski"
+ },
+ "bar theo|amsterdam": {
+  "address": "Rozengracht 160, 1016 NJ Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Bar Theo"
+ },
+ "bavaria brouwerij|lieshout": {
+  "address": "De Stater 1, 5737 RV Lieshout",
+  "city": "Lieshout",
+  "note": "Brewery grounds host festivals/events; the brewery café is at Heuvel 5",
+  "off_km": 0.83,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Bavaria Brouwerij"
+ },
+ "beachclub fuel|bloemendaal": {
+  "address": "Zeeweg 86C, 2051 EB Bloemendaal aan Zee",
+  "city": "Bloemendaal",
+  "note": "",
+  "off_km": 0.34,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Beachclub Fuel"
+ },
+ "beekse bergen|hilvarenbeek": {
+  "address": "Beekse Bergen 1, 5081 NJ Hilvarenbeek",
+  "city": "Hilvarenbeek",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Beekse Bergen"
+ },
+ "bekkerveld|heerlen": {
+  "address": "Bekkerweg, Heerlen",
+  "city": "Heerlen",
+  "note": "Open-air festival grounds in Park Bekkerveld, bordered by Bekkerweg",
+  "off_km": 0.72,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Bekkerveld"
+ },
+ "berkendonk|helmond": {
+  "address": "Raktweg 1, 5703 KE Helmond",
+  "city": "Helmond",
+  "note": "Recreational lake and outdoor festival / event grounds",
+  "off_km": 0.34,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Berkendonk"
+ },
+ "bernie s beach club|zandvoort": {
+  "address": "Boulevard Barnaart 65, 2041 JA Zandvoort",
+  "city": "Zandvoort",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Bernie's Beach Club"
+ },
+ "bevrijdingspark|uden": {
+  "address": "Meerloseweg 22, 5402 XH Uden",
+  "city": "Uden",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Bevrijdingspark"
+ },
+ "bijhuub|alkmaar": {
+  "address": "Nijenburgerweg 5, 1812 LT Alkmaar",
+  "city": "Alkmaar",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "BijHuub"
+ },
+ "billybird park drakenrijk|reuver": {
+  "address": "Drakenrijkstraat 1, 5953 TR Reuver",
+  "city": "Reuver",
+  "note": "",
+  "off_km": 0.5,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "BillyBird Park Drakenrijk"
+ },
+ "brabantpark|etten leur": {
+  "address": "Stijn Streuvelslaan, 4873 EN Etten-Leur",
+  "city": "Etten-Leur",
+  "note": "Public park and outdoor event grounds without a specific house number",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Brabantpark"
+ },
+ "breda airport|bosschenhoofd": {
+  "address": "Pastoor van Breugelstraat 93, 4744 RC Bosschenhoofd",
+  "city": "Bosschenhoofd",
+  "note": "",
+  "off_km": 0.13,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Breda Airport"
+ },
+ "breepark|breda": {
+  "address": "Bavelseparklaan 7, 4817 ZX Breda",
+  "city": "Breda",
+  "note": "",
+  "off_km": 0.2,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Breepark"
+ },
+ "breezze|vierpolders": {
+  "address": "Veckhoekse Sluisweg 2, 3237 LW Vierpolders",
+  "city": "Vierpolders",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Breezze"
+ },
+ "brieltjenspolder|made": {
+  "address": "Brieltjenspolder 1, 4921 PK Made",
+  "city": "Made",
+  "note": "Outdoor festival and event grounds",
+  "off_km": 0.28,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Brieltjenspolder"
+ },
+ "brouwersdam|ouddorp": {
+  "address": "Ossenhoek 1, 3253 MH Ouddorp",
+  "city": "Ouddorp",
+  "note": "",
+  "off_km": 0.77,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Brouwersdam"
+ },
+ "cauberg|valkenburg": {
+  "address": "Cauberg 28, 6301 BT Valkenburg",
+  "city": "Valkenburg",
+  "note": "Outdoor festival grounds and event area (Kuurpark) atop the Cauberg",
+  "off_km": 0.3,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Cauberg"
+ },
+ "chasseveld|breda": {
+  "address": "Chasséveld 17, 4811 DH Breda",
+  "city": "Breda",
+  "note": "Public square and outdoor event grounds",
+  "off_km": 0.09,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Chasséveld"
+ },
+ "christoffel plantijngracht|amsterdam": {
+  "address": "Christoffel Plantijngracht 4, 1065 DA Amsterdam",
+  "city": "Amsterdam",
+  "note": "Venue located here is Phono Lake / Boothuis",
+  "off_km": 0.02,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Christoffel Plantijngracht"
+ },
+ "club annie|amsterdam": {
+  "address": "Lijnbaansgracht 238, 1017 PH Amsterdam",
+  "city": "Amsterdam",
+  "note": "Club and creative space by Melkweg, also known as ANN / Annie",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Club Annie"
+ },
+ "club holy moly|breda": {
+  "address": "Torenstraat 17, 4811 XV Breda",
+  "city": "Breda",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Club Holy Moly"
+ },
+ "club leidse|amsterdam": {
+  "address": "Kleine-Gartmanplantsoen 11-H, 1017 RP Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Club Leidse"
+ },
+ "club raum|amsterdam": {
+  "address": "Humberweg 3, 1043 AC Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "CLUB RAUM"
+ },
+ "complex|maastricht": {
+  "address": "Griend 6-7, 6221 AJ Maastricht",
+  "city": "Maastricht",
+  "note": "",
+  "off_km": 0.27,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Complex"
+ },
+ "concertzaal|deventer": {
+  "address": "Bagijnenstraat 9, 7411 PT Deventer",
+  "city": "Deventer",
+  "note": "Main concert hall of poppodium Burgerweeshuis",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Concertzaal"
+ },
+ "crowne plaza amsterdam south|amsterdam": {
+  "address": "George Gershwinlaan 101, 1082 MT Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Crowne Plaza Amsterdam South"
+ },
+ "cue|amsterdam": {
+  "address": "Utrechtsestraat 30A, 1017 VN Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 1.02,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "CUE"
+ },
+ "de berendonck|wijchen": {
+  "address": "Weg door de Berendonck 29, 6603 LP Wijchen",
+  "city": "Wijchen",
+  "note": "Recreation area and festival venue",
+  "off_km": 0.71,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "De Berendonck"
+ },
+ "de boulevard|bergen op zoom": {
+  "address": "De Boulevard Noord 8, 4617 HD Bergen op Zoom",
+  "city": "Bergen op Zoom",
+  "note": "Event and festival grounds (Evenemententerrein De Boulevard)",
+  "off_km": 0.54,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "De Boulevard"
+ },
+ "de markt delft|delft": {
+  "address": "Markt, 2611 GR Delft",
+  "city": "Delft",
+  "note": "Historic town square hosting open-air nightlife events and festivals",
+  "off_km": 0.05,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "De Markt (Delft)"
+ },
+ "de middengaarde|nieuwegein": {
+  "address": "Galecopperzoom 7, 3437 PJ Nieuwegein",
+  "city": "Nieuwegein",
+  "note": "Outdoor event terrain and festival venue",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "De Middengaarde"
+ },
+ "de nieuwe anita|amsterdam": {
+  "address": "Frederik Hendrikstraat 111, 1052 HN Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "De Nieuwe Anita"
+ },
+ "de oude meerdijk|emmen": {
+  "address": "Stadionplein 1, 7825 SG Emmen",
+  "city": "Emmen",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "De Oude Meerdijk"
+ },
+ "de roost|erp": {
+  "address": "Keldonkseweg 8, 5469 EP Erp",
+  "city": "Erp",
+  "note": "Outdoor festival grounds hosting events like 7th Sunday Festival and Harmony of Hardcore",
+  "off_km": 1.44,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "De Roost"
+ },
+ "de rozeboom|bovenkarspel": {
+  "address": "De Gouw 19, 1611 BS Bovenkarspel",
+  "city": "Bovenkarspel",
+  "note": "Outdoor festival and event grounds at Sportpark De Rozeboom",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "De Rozeboom"
+ },
+ "de ulesprong|doniaga": {
+  "address": "Tsjûkemarwei 24, 8521 NA Sint Nicolaasga",
+  "city": "Doniaga",
+  "note": "Recreation and event site at the border of Sint Nicolaasga and Doniaga",
+  "off_km": 2.35,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "De Ulesprong"
+ },
+ "de ven|velsen zuid": {
+  "address": "De Ven 2, 1981 LW Velsen-Zuid",
+  "city": "Velsen-Zuid",
+  "note": "Outdoor festival and event grounds in Spaarnwoude",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "De Ven"
+ },
+ "de weijver|hoogwoud": {
+  "address": "De Weijver 6, 1718 MS Hoogwoud",
+  "city": "Hoogwoud",
+  "note": "",
+  "off_km": 0.18,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "De Weijver"
+ },
+ "de wilgenspot|reusel": {
+  "address": "Lage Mierdsedijk 2, 5541 PM Reusel",
+  "city": "Reusel",
+  "note": "Outdoor festival and event grounds",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "De Wilgenspot"
+ },
+ "deelplan houtrak|halfweg": {
+  "city": "Halfweg",
+  "note": "Outdoor festival grounds in Spaarnwoude Park with no fixed street address",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Deelplan Houtrak"
+ },
+ "den haag centrum|den haag": {
+  "city": "Den Haag",
+  "note": "no fixed venue, city centre area used for multi-venue events and festivals",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Den Haag (centrum)"
+ },
+ "deventer centrum|deventer": {
+  "city": "Deventer",
+  "note": "no fixed venue, refers to the city center area",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Deventer (centrum)"
+ },
+ "drafbaan stadspark|groningen": {
+  "address": "Concourslaan 10, 9727 KD Groningen",
+  "city": "Groningen",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Drafbaan Stadspark"
+ },
+ "dru park|ulft": {
+  "address": "Hutteweg 24, 7071 BV Ulft",
+  "city": "Ulft",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "DRU Park"
+ },
+ "ds partycenter|culemborg": {
+  "address": "Beesdseweg 1A, 4104 AW Culemborg",
+  "city": "Culemborg",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "DS Partycenter"
+ },
+ "dubble|amsterdam": {
+  "address": "Bilderdijkstraat 46H, 1052 NB Amsterdam",
+  "city": "Amsterdam",
+  "note": "Listening café and music venue in Amsterdam Oud-West",
+  "off_km": 5841.13,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "dubble"
+ },
+ "e3 strand|eersel": {
+  "address": "Buivensedreef 10, 5521 RN Eersel",
+  "city": "Eersel",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "E3 Strand"
+ },
+ "eersel postelseweg|eersel": {
+  "address": "Postelseweg, Eersel",
+  "city": "Eersel",
+  "note": "Outdoor festival grounds (Gildeterrein) with no assigned house number",
+  "off_km": 0.79,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Eersel Postelseweg"
+ },
+ "engelermeer|den bosch": {
+  "address": "Meerheuvelweg 1, 5221 TP 's-Hertogenbosch",
+  "city": "Den Bosch",
+  "note": "Main entrance/strandbad address; also listed at Engeler Visserspad on Resident Advisor and Google Maps",
+  "off_km": 0.2,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Engelermeer"
+ },
+ "escape delux club|amsterdam": {
+  "address": "Rembrandtplein 11, 1017 CT Amsterdam",
+  "city": "Amsterdam",
+  "note": "Part of the Escape venue complex",
+  "off_km": 0.41,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Escape DeLux CLUB"
+ },
+ "esplanade|almere": {
+  "address": "Esplanade, 1315 TA Almere",
+  "city": "Almere",
+  "note": "Outdoor public square and event grounds on the Weerwater",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Esplanade"
+ },
+ "export|rotterdam": {
+  "address": "Keilestraat 7E, 3029 BP Rotterdam",
+  "city": "Rotterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "export"
+ },
+ "festivalterrein bregepop|scharsterbrug": {
+  "address": "Hollandiastraat 118, 8517 HK Scharsterbrug",
+  "city": "Scharsterbrug",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Festivalterrein Bregepop"
+ },
+ "festivalterrein jera on air|ysselsteyn": {
+  "address": "Zeilbergseweg, 5813 AK Ysselsteyn",
+  "city": "Ysselsteyn",
+  "note": "Outdoor festival grounds located along Zeilbergseweg without an official house number",
+  "off_km": 1.03,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Festivalterrein Jera on Air"
+ },
+ "festivalterrein kaatsheuvel|kaatsheuvel": {
+  "address": "Erasstraat 36, 5171 VH Kaatsheuvel",
+  "city": "Kaatsheuvel",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Festivalterrein Kaatsheuvel"
+ },
+ "festivalterrein koggeweg|hem": {
+  "address": "Koggeweg 45B, 1607 MT Hem",
+  "city": "Hem",
+  "note": "Outdoor festival grounds (venue for Deine Festival and De Zomerborrel)",
+  "off_km": 0.08,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Festivalterrein koggeweg"
+ },
+ "festivalterrein leek|leek": {
+  "address": "Oosterheerdtstraat 7, 9351 BK Leek",
+  "city": "Leek",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Festivalterrein Leek"
+ },
+ "festivalterrein oosterburen|middelstum": {
+  "address": "Oosterburen 1, 9991 NB Middelstum",
+  "city": "Middelstum",
+  "note": "",
+  "off_km": 0.01,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Festivalterrein Oosterburen"
+ },
+ "festivalterrein oude veerseweg|middelburg": {
+  "address": "Oude Veerseweg 110, 4332 SJ Middelburg",
+  "city": "Middelburg",
+  "note": "Outdoor festival grounds",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Festivalterrein Oude Veerseweg"
+ },
+ "festivalterrein t zand|t zand": {
+  "address": "Koning Willem II-weg 4, 1756 BH 't Zand",
+  "city": "'t Zand",
+  "note": "Outdoor festival grounds, home to events such as Zandstock",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Festivalterrein 't Zand"
+ },
+ "flevopark|amsterdam": {
+  "address": "Flevopark, 1095 KE Amsterdam",
+  "city": "Amsterdam",
+  "note": "Public park used as an outdoor festival and event venue",
+  "off_km": 0.36,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Flevopark"
+ },
+ "flint theater|amersfoort": {
+  "address": "Coninckstraat 60, 3811 WK Amersfoort",
+  "city": "Amersfoort",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Flint Theater"
+ },
+ "fort bij vechten|bunnik": {
+  "address": "Achterdijk 12, 3981 HB Bunnik",
+  "city": "Bunnik",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Fort bij Vechten"
+ },
+ "gaasperpark|amsterdam": {
+  "address": "Valburgdreef 1000, 1108 AW Amsterdam",
+  "city": "Amsterdam",
+  "note": "Public park and festival venue, also referenced at Loosdrechtdreef (1108 AZ)",
+  "off_km": 1.68,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Gaasperpark"
+ },
+ "galderse meren|galder": {
+  "address": "Rijsbergsebaan 15, 4836 MC Breda",
+  "city": "Galder",
+  "note": "",
+  "off_km": 1.4,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Galderse Meren"
+ },
+ "gashouder|amsterdam": {
+  "address": "Klönneplein 1, 1014 DD Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "GASHOUDER"
+ },
+ "geestmerambacht|koedijk": {
+  "address": "Klaregroetweg 1, 1723 PW Noord-Scharwoude",
+  "city": "Koedijk",
+  "note": "Recreation and festival grounds bordering Koedijk; official address is in Noord-Scharwoude",
+  "off_km": 1.58,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Geestmerambacht"
+ },
+ "gelredome|arnhem": {
+  "address": "Batavierenweg 25, 6841 HN Arnhem",
+  "city": "Arnhem",
+  "note": "",
+  "off_km": 0.24,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Gelredome"
+ },
+ "goffertpark|nijmegen": {
+  "address": "Aalbersestraat 1, 6532 WS Nijmegen",
+  "city": "Nijmegen",
+  "note": "Public park and outdoor concert/festival grounds",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Goffertpark"
+ },
+ "grote kerk den haag|den haag": {
+  "address": "Rond de Grote Kerk 12, 2513 AM Den Haag",
+  "city": "Den Haag",
+  "note": "",
+  "off_km": 0.03,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Grote Kerk Den Haag"
+ },
+ "grote zaal|eindhoven": {
+  "address": "Dommelstraat 2, 5611 CK Eindhoven",
+  "city": "Eindhoven",
+  "note": "Main hall of music and nightlife venue Effenaar",
+  "off_km": 0.93,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Grote zaal"
+ },
+ "haarlemmermeerse bos|hoofddorp": {
+  "address": "Paviljoenlaan 1, 2131 LZ Hoofddorp",
+  "city": "Hoofddorp",
+  "note": "Recreational park and event/festival grounds",
+  "off_km": 0.91,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Haarlemmermeerse Bos"
+ },
+ "hal 25|alkmaar": {
+  "address": "Pettemerstraat 15, 1823 CW Alkmaar",
+  "city": "Alkmaar",
+  "note": "",
+  "off_km": 0.01,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "HAL 25"
+ },
+ "havenpark|amsterdam": {
+  "address": "Wethouder van Essenweg 1, 1047 AV Amsterdam",
+  "city": "Amsterdam",
+  "note": "Outdoor festival and event grounds",
+  "off_km": 0.64,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Havenpark"
+ },
+ "hemelrijk|volkel": {
+  "address": "Zeelandsedijk 34a, 5408 SM Volkel",
+  "city": "Volkel",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Hemelrijk"
+ },
+ "hemkade 48|zaandam": {
+  "address": "Hemkade 48, 1506 PS Zaandam",
+  "city": "Zaandam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Hemkade 48"
+ },
+ "het rutbeek|enschede": {
+  "address": "Jacobsrietweg 182, 7546 RG Enschede",
+  "city": "Enschede",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Het Rutbeek"
+ },
+ "het salon|amsterdam": {
+  "address": "Condensatorweg 36, 1014 AX Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Het Salon"
+ },
+ "het twiske|oostzaan": {
+  "address": "Noorderlaaik 1, 1511 BX Oostzaan",
+  "city": "Oostzaan",
+  "note": "Recreation area and outdoor festival venue (hosts Lentekabinet)",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Het Twiske"
+ },
+ "hotel lumen|zwolle": {
+  "address": "Stadionplein 20, 8025 CP Zwolle",
+  "city": "Zwolle",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Hotel Lumen"
+ },
+ "hunnerpark|nijmegen": {
+  "address": "Kelfkensbos 60, 6511 TB Nijmegen",
+  "city": "Nijmegen",
+  "note": "Public park and event venue; also listed as Hunnerpark 1 on Resident Advisor",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Hunnerpark"
+ },
+ "ijsclub de magnusrijders|erp": {
+  "address": "Snevert 1M, 1741 NE Schagen",
+  "city": "Erp",
+  "note": "Located in Schagen, not Erp (mislabeled on festival aggregators)",
+  "off_km": 142.61,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "IJsclub De Magnusrijders"
+ },
+ "ijzeren man|eindhoven": {
+  "address": "Javalaan 149, 5631 DB Eindhoven",
+  "city": "Eindhoven",
+  "note": "",
+  "off_km": 0.07,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "IJzeren Man"
+ },
+ "ingang|amsterdam": {
+  "address": "Gedempt Hamerkanaal 86, 1021 KR Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 1.35,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "ingang"
+ },
+ "jan van galenstraat|amsterdam": {
+  "city": "Amsterdam",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Jan van Galenstraat"
+ },
+ "jasmin garden|sneek": {
+  "address": "Graaf Adolfstraat 37A, 8606 BT Sneek",
+  "city": "Sneek",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Jasmin Garden"
+ },
+ "julianapark hoorn|hoorn": {
+  "address": "Nieuwe Wal 1, 1621 MB Hoorn",
+  "city": "Hoorn",
+  "note": "Public park hosting open-air festivals and dance events",
+  "off_km": 0.18,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Julianapark Hoorn"
+ },
+ "julianapark venlo|venlo": {
+  "address": "Deken van Oppensingel 6, 5911 AD Venlo",
+  "city": "Venlo",
+  "note": "Public park used as an outdoor event and festival venue",
+  "off_km": 0.11,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Julianapark Venlo"
+ },
+ "jutterseiland de meent|beusichem": {
+  "address": "Klassenburgerstraat 5a, 4112 NG Beusichem",
+  "city": "Beusichem",
+  "note": "Recreation and event area located within Recreatiepark De Meent",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Jutterseiland De Meent"
+ },
+ "kaap oost|amsterdam": {
+  "address": "IJdijk 10, 1095 KN Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Kaap Oost"
+ },
+ "kadinsky cafe|amsterdam": {
+  "address": "Zoutsteeg 11, 1012 LX Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.01,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Kadinsky Cafe"
+ },
+ "kasteel de berckt|baarlo": {
+  "address": "De Berckt 1, 5991 PD Baarlo",
+  "city": "Baarlo",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Kasteel de Berckt"
+ },
+ "kelder|amsterdam": {
+  "address": "Oudezijds Achterburgwal 175, 1012 DJ Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.37,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Kelder"
+ },
+ "koepelhal|tilburg": {
+  "address": "Burgemeester Brokxlaan 2, 5041 SB Tilburg",
+  "city": "Tilburg",
+  "note": "",
+  "off_km": 0.04,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Koepelhal"
+ },
+ "kralingse bos|rotterdam": {
+  "address": "Prinses Beatrixlaan 24, 3062 CM Rotterdam",
+  "city": "Rotterdam",
+  "note": "Public park and outdoor festival venue",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Kralingse Bos"
+ },
+ "laagravenseplas|nieuwegein": {
+  "address": "Ravensewetering 1, 3439 ZZ Nieuwegein",
+  "city": "Nieuwegein",
+  "note": "Recreation and festival grounds at the lake (often listed without house number)",
+  "off_km": 0.01,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Laagravenseplas"
+ },
+ "lagerwal|amsterdam": {
+  "address": "tt. Melissaweg 57, 1033 SP Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Lagerwal"
+ },
+ "landgoed groeneveld|baarn": {
+  "address": "Groeneveld 2, 3744 ML Baarn",
+  "city": "Baarn",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Landgoed Groeneveld"
+ },
+ "landsard beach|eindhoven": {
+  "address": "Landsardseweg 47, 5657 AB Eindhoven",
+  "city": "Eindhoven",
+  "note": "",
+  "off_km": 0.43,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Landsard Beach"
+ },
+ "laurenskerk|rotterdam": {
+  "address": "Grotekerkplein 15, 3011 GC Rotterdam",
+  "city": "Rotterdam",
+  "note": "Also referenced as Grotekerkplein 27",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Laurenskerk"
+ },
+ "leidseplein|amsterdam": {
+  "city": "Amsterdam",
+  "note": "public square, no fixed venue",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Leidseplein"
+ },
+ "levenslang amsterdam|amsterdam": {
+  "address": "H.J.E. Wenckebachweg 48, 1096 AN Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Levenslang Amsterdam"
+ },
+ "levenslang|amsterdam": {
+  "address": "H.J.E. Wenckebachweg 48, 1096 AN Amsterdam",
+  "city": "Amsterdam",
+  "note": "Located in the former boiler room of the Bijlmerbajes",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Levenslang"
+ },
+ "limburgse peel|america": {
+  "address": "Peelheideweg 25, 5966 PJ America",
+  "city": "America",
+  "note": "Center Parcs holiday park and event location",
+  "off_km": 0.39,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Limburgse Peel"
+ },
+ "maarsseveense plassen|maarssen": {
+  "address": "Herenweg 53, 3602 AN Maarssen",
+  "city": "Maarssen",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Maarsseveense Plassen"
+ },
+ "maasplassen|roermond": {
+  "address": "De Weerd 1, 6041 TK Roermond",
+  "city": "Roermond",
+  "note": "Outdoor festival venue at the Noorderplas / Area X recreation area",
+  "off_km": 2.36,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Maasplassen"
+ },
+ "martiniplaza|groningen": {
+  "address": "Leonard Springerlaan 2, 9727 KB Groningen",
+  "city": "Groningen",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Martiniplaza"
+ },
+ "meerpark|amsterdam": {
+  "address": "Radioweg, 1098 TZ Amsterdam",
+  "city": "Amsterdam",
+  "note": "Public park used as an outdoor festival and event venue",
+  "off_km": 0.93,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Meerpark"
+ },
+ "mewe amsterdam|amsterdam": {
+  "address": "Korte Leidsedwarsstraat 14, 1017 RC Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 1.13,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "MeWe Amsterdam"
+ },
+ "middelwaard|vianen": {
+  "address": "Middelwaard 2-4, 4133 LB Vianen",
+  "city": "Vianen",
+  "note": "Recreation and outdoor festival grounds by the Lek bridge",
+  "off_km": 0.49,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Middelwaard"
+ },
+ "mob complex|tilburg": {
+  "address": "IJpelareweg 55, 5048 TA Tilburg",
+  "city": "Tilburg",
+  "note": "",
+  "off_km": 0.35,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "MOB-Complex"
+ },
+ "murmur kitchen|amsterdam": {
+  "address": "Aambeeldstraat 60, 1021 KB Amsterdam",
+  "city": "Amsterdam",
+  "note": "Also listed at Johan van Hasseltweg 39 HS",
+  "off_km": 2.78,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "murmur kitchen"
+ },
+ "musis|arnhem": {
+  "address": "Velperbinnensingel 15, 6811 BP Arnhem",
+  "city": "Arnhem",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Musis"
+ },
+ "nar cafe der kunsten|utrecht": {
+  "address": "Nijverheidsweg 6, 3534 AM Utrecht",
+  "city": "Utrecht",
+  "note": "",
+  "off_km": 4.39,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "NAR café der kunsten"
+ },
+ "nar|utrecht": {
+  "address": "Nijverheidsweg 6, 3534 AM Utrecht",
+  "city": "Utrecht",
+  "note": "",
+  "off_km": 0.1,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "NAR"
+ },
+ "ndsm werf|amsterdam": {
+  "address": "NDSM-plein 90c, 1033 WB Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.15,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "NDSM-werf"
+ },
+ "netl de wildste tuin|kraggenburg": {
+  "address": "Leemringweg 19, 8317 RD Kraggenburg",
+  "city": "Kraggenburg",
+  "note": "",
+  "off_km": 0.57,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Netl de Wildste Tuin"
+ },
+ "noord aa|zoetermeer": {
+  "address": "Aziëweg 5, 2725 KE Zoetermeer",
+  "city": "Zoetermeer",
+  "note": "Outdoor recreation area and festival venue at Zoetermeerse Plas",
+  "off_km": 0.53,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Noord Aa"
+ },
+ "noordplein|rotterdam": {
+  "address": "Noordplein, 3035 EC Rotterdam",
+  "city": "Rotterdam",
+  "note": "public square used as an open-air event and festival venue",
+  "off_km": 0.06,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Noordplein"
+ },
+ "now wow club|rotterdam": {
+  "address": "Maashaven Zuidzijde 1-2, 3081 AE Rotterdam",
+  "city": "Rotterdam",
+  "note": "Located on the 10th floor of Maassilo",
+  "off_km": 2.93,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Now&Wow Club"
+ },
+ "nyma|nijmegen": {
+  "address": "Winselingseweg 41, 6541 AH Nijmegen",
+  "city": "Nijmegen",
+  "note": "",
+  "off_km": 0.2,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "NYMA"
+ },
+ "oldehoofsterkerkhof|leeuwarden": {
+  "address": "Oldehoofsterkerkhof, 8911 DH Leeuwarden",
+  "city": "Leeuwarden",
+  "note": "Public square used as an open-air festival and event venue",
+  "off_km": 0.08,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Oldehoofsterkerkhof"
+ },
+ "oliva|amsterdam": {
+  "address": "Rembrandtplein 17, 1017 CT Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Oliva"
+ },
+ "olympisch stadion|amsterdam": {
+  "address": "Olympisch Stadion 2, 1076 DE Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Olympisch Stadion"
+ },
+ "omweg|assendelft": {
+  "address": "Omweg, 1566 HP Assendelft",
+  "city": "Assendelft",
+  "note": "outdoor event and festival grounds without a specific house number",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Omweg"
+ },
+ "onderzeebootloods|rotterdam": {
+  "address": "RDM-straat 1, 3089 JS Rotterdam",
+  "city": "Rotterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Onderzeebootloods"
+ },
+ "oosterplas|den bosch": {
+  "address": "Oosterplasweg 25, 5215 HT 's-Hertogenbosch",
+  "city": "Den Bosch",
+  "note": "Outdoor lake and recreational area used for open-air festivals and events",
+  "off_km": 0.44,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Oosterplas"
+ },
+ "orangerie|den bosch": {
+  "address": "Sint Josephstraat 15, 5211 NH 's-Hertogenbosch",
+  "city": "Den Bosch",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Orangerie"
+ },
+ "outdoor delft|delft": {
+  "address": "Rotterdamseweg 193, 2629 HH Delft",
+  "city": "Delft",
+  "note": "Outdoor activity and festival venue",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Outdoor Delft"
+ },
+ "outdoor valley|bergschenhoek": {
+  "address": "Hoeksekade 141, 2661 JL Bergschenhoek",
+  "city": "Bergschenhoek",
+  "note": "",
+  "off_km": 0.05,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Outdoor Valley"
+ },
+ "paal 17|de koog": {
+  "address": "Ruijslaan 94, 1796 AZ De Koog",
+  "city": "De Koog",
+  "note": "",
+  "off_km": 0.18,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Paal 17"
+ },
+ "pamela|amsterdam": {
+  "address": "Jacob van Lennepstraat 86, 1053 HM Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "PAMELA"
+ },
+ "papierfabriek|nijmegen": {
+  "address": "Ambachtsweg 2, 6541 DB Nijmegen",
+  "city": "Nijmegen",
+  "note": "",
+  "off_km": 0.04,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Papierfabriek"
+ },
+ "paradigm|groningen": {
+  "address": "Suikerlaan 2, 9743 DA Groningen",
+  "city": "Groningen",
+  "note": "Located on the former Suikerunieterrein",
+  "off_km": 0.31,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Paradigm"
+ },
+ "park vredeoord|dongen": {
+  "address": "Hoge Ham, 5104 JK Dongen",
+  "city": "Dongen",
+  "note": "Public park and outdoor event location",
+  "off_km": 0.19,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Park Vredeoord"
+ },
+ "paterskerk|eindhoven": {
+  "address": "Kanaalstraat 4, 5611 CT Eindhoven",
+  "city": "Eindhoven",
+  "note": "Event venue within the DOMUSDELA complex (historically Tramstraat 37)",
+  "off_km": 0.06,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Paterskerk"
+ },
+ "pettelaarse schans|den bosch": {
+  "address": "De Pettelaarse Schans 1, 5216 CG 's-Hertogenbosch",
+  "city": "Den Bosch",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Pettelaarse Schans"
+ },
+ "pier 14|amsterdam": {
+  "address": "De Ruijterkade 14, 1012 AA Amsterdam",
+  "city": "Amsterdam",
+  "note": "Pier/dock (Steiger 14) behind Amsterdam Centraal used for boat parties and club cruises",
+  "off_km": 2.39,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Pier 14"
+ },
+ "pixl club gebouw sff|eindhoven": {
+  "address": "Torenallee 49, 5617 BA Eindhoven",
+  "city": "Eindhoven",
+  "note": "Pop-up club located in the basement of Gebouw SFF at Strijp-S",
+  "off_km": 0.96,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "PIXL Club - Gebouw SFF"
+ },
+ "pixl club|eindhoven": {
+  "address": "Torenallee 49, 5617 BD Eindhoven",
+  "city": "Eindhoven",
+  "note": "Located in Gebouw SFF (former Bosch building) at Strijp-S",
+  "off_km": 0.13,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Pixl Club"
+ },
+ "poppodium 013|tilburg": {
+  "address": "Veemarktstraat 44, 5038 CV Tilburg",
+  "city": "Tilburg",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Poppodium 013"
+ },
+ "poppodium max|alphen aan den rijn": {
+  "address": "Olympiaweg 2a, 2406 LG Alphen aan den Rijn",
+  "city": "Alphen aan den Rijn",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Poppodium MAX"
+ },
+ "prins bernhardplantsoen|hengelo": {
+  "address": "Prins Bernhardplantsoen 1, 7551 JJ Hengelo",
+  "city": "Hengelo",
+  "note": "City park and event location with an on-site pavilion",
+  "off_km": 0.17,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Prins Bernhardplantsoen"
+ },
+ "prinsengracht|amsterdam": {
+  "city": "Amsterdam",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Prinsengracht"
+ },
+ "raamse akkers|haaren": {
+  "address": "Raamse Akkers, 5076 PC Haaren",
+  "city": "Haaren",
+  "note": "Outdoor festival grounds (home to REBiRTH Festival)",
+  "off_km": 0.14,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Raamse Akkers"
+ },
+ "rai|amsterdam": {
+  "address": "Europaplein 24, 1078 GZ Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "RAI"
+ },
+ "recreatiegebied stroombroek|braamt": {
+  "address": "Het Stroombroek 1, 7047 AS Braamt",
+  "city": "Braamt",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Recreatiegebied Stroombroek"
+ },
+ "reguliersdwarsstraat|amsterdam": {
+  "city": "Amsterdam",
+  "note": "nightlife street/area, not a specific venue",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Reguliersdwarsstraat"
+ },
+ "rembrandtpark|amsterdam": {
+  "address": "Orteliuskade 57, 1057 AL Amsterdam",
+  "city": "Amsterdam",
+  "note": "Public park used as an outdoor event venue",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Rembrandtpark"
+ },
+ "reurpop festivalterrein|ruurlo": {
+  "address": "Wiersseweg 47, 7261 MB Ruurlo",
+  "city": "Ruurlo",
+  "note": "Located along Wiersseweg opposite house number 47",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Reurpop festivalterrein"
+ },
+ "rhederlaag|lathum": {
+  "address": "Muggenwaard, 6988 BX Lathum",
+  "city": "Lathum",
+  "note": "Recreation area and festival grounds hosting outdoor music events like Dreamfields",
+  "off_km": 1.7,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Rhederlaag"
+ },
+ "riekerhaven|amsterdam": {
+  "address": "Overschiestraat 190, 1062 XK Amsterdam",
+  "city": "Amsterdam",
+  "note": "Outdoor festival and event grounds (Sportpark Riekerhaven)",
+  "off_km": 0.42,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Riekerhaven"
+ },
+ "roel langerakpark|rotterdam": {
+  "address": "Roel Langerakweg 25B, 3041 JA Rotterdam",
+  "city": "Rotterdam",
+  "note": "Public park used for festivals; also listed as Energieweg 2 on Resident Advisor",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Roel Langerakpark"
+ },
+ "rotterdam centrum|rotterdam": {
+  "city": "Rotterdam",
+  "note": "no fixed venue, refers to the city center area",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Rotterdam centrum"
+ },
+ "ruigenhoekse polder|groenekan": {
+  "address": "Ruigenhoeksedijk, 3737 MR Groenekan",
+  "city": "Groenekan",
+  "note": "Outdoor recreation area and festival grounds",
+  "off_km": 0.15,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Ruigenhoekse polder"
+ },
+ "ruigoord|amsterdam": {
+  "address": "Ruigoord 76, 1047 HH Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.41,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Ruigoord"
+ },
+ "ruis alkmaar|alkmaar": {
+  "address": "Koelmalaan 350, 1812 PS Alkmaar",
+  "city": "Alkmaar",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Ruis Alkmaar"
+ },
+ "scouting lierop|lierop": {
+  "address": "Piet Cortoomswegske 1, 5715 BS Lierop",
+  "city": "Lierop",
+  "note": "",
+  "off_km": 0.61,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Scouting Lierop"
+ },
+ "shelter amsterdam a dam toren|amsterdam": {
+  "address": "Overhoeksplein 3, 1031 KS Amsterdam",
+  "city": "Amsterdam",
+  "note": "Located in the basement of A'DAM Toren",
+  "off_km": 1.37,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Shelter Amsterdam - A’DAM Toren"
+ },
+ "silverdome|zoetermeer": {
+  "address": "Van der Hagenstraat 20, 2722 NT Zoetermeer",
+  "city": "Zoetermeer",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "SilverDome"
+ },
+ "sissi s amsterdam|amsterdam": {
+  "address": "Anthony Fokkerweg 3, 1059 CM Amsterdam",
+  "city": "Amsterdam",
+  "note": "Relocated from its previous Mr. Treublaan location",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "SISSI'S Amsterdam"
+ },
+ "sloterpark|amsterdam": {
+  "address": "President Allendelaan 3, 1064 GW Amsterdam",
+  "city": "Amsterdam",
+  "note": "Public park used as an outdoor electronic music festival venue",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Sloterpark"
+ },
+ "sneek centrum|sneek": {
+  "city": "Sneek",
+  "note": "no fixed venue, town centre area",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Sneek centrum"
+ },
+ "soia|utrecht": {
+  "address": "Kanaalweg 199, 3533 HL Utrecht",
+  "city": "Utrecht",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "SOIA"
+ },
+ "spaarnwoude|velsen zuid": {
+  "address": "Genieweg 46, 1981 LN Velsen-Zuid",
+  "city": "Velsen-Zuid",
+  "note": "Recreation area and festival venue hosting events like Dance Valley and Awakenings",
+  "off_km": 1.45,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Spaarnwoude"
+ },
+ "spijkernisserbrug|spijkenisse": {
+  "address": "Tennispad 1, 3202 AA Spijkenisse",
+  "city": "Spijkenisse",
+  "note": "Outdoor festival location situated underneath the Spijkenisserbrug",
+  "off_km": 0.57,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Spijkernisserbrug"
+ },
+ "sportpark d n donk|elshout": {
+  "address": "Dekkerseweg 17, 5154 PJ Elshout",
+  "city": "Elshout",
+  "note": "Home sports ground and event complex of SC Elshout",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Sportpark d'n Donk"
+ },
+ "sportpark de drenkeling|rockanje": {
+  "address": "Korteweg 10, 3235 CH Rockanje",
+  "city": "Rockanje",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Sportpark De Drenkeling"
+ },
+ "sportpark uden|uden": {
+  "address": "Parklaan 4, 5404 NH Uden",
+  "city": "Uden",
+  "note": "",
+  "off_km": 0.4,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Sportpark Uden"
+ },
+ "stadhuisplein|eindhoven": {
+  "address": "Stadhuisplein, 5611 EM Eindhoven",
+  "city": "Eindhoven",
+  "note": "Public square used for open-air events and festivals",
+  "off_km": 0.09,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Stadhuisplein"
+ },
+ "stadsblokken|arnhem": {
+  "address": "Stadsblokkenweg 1, 6841 HG Arnhem",
+  "city": "Arnhem",
+  "note": "outdoor festival and event grounds",
+  "off_km": 0.11,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Stadsblokken"
+ },
+ "stadspark groningen|groningen": {
+  "address": "Concourslaan 10, 9727 KD Groningen",
+  "city": "Groningen",
+  "note": "Main festival and event grounds (Drafbaan / Evenemententerrein)",
+  "off_km": 0.19,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Stadspark Groningen"
+ },
+ "stadspark t zoet|breda": {
+  "address": "Markkade 43, 4815 HJ Breda",
+  "city": "Breda",
+  "note": "",
+  "off_km": 0.34,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Stadspark 't Zoet"
+ },
+ "station werkplaats|amsterdam": {
+  "address": "Wibautstraat 150, 1091 GR Amsterdam",
+  "city": "Amsterdam",
+  "note": "Located inside Volkshotel (Werkplaats)",
+  "off_km": 2.51,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Station Werkplaats"
+ },
+ "stationsplein|steenwijk": {
+  "address": "Stationsplein, 8331 GM Steenwijk",
+  "city": "Steenwijk",
+  "note": "outdoor event and festival grounds at the station square",
+  "off_km": 0.14,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Stationsplein"
+ },
+ "strijkviertel|utrecht": {
+  "address": "Strijkviertel 72, 3454 PP Utrecht",
+  "city": "Utrecht",
+  "note": "Outdoor lake and festival grounds in De Meern, Utrecht",
+  "off_km": 0.41,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Strijkviertel"
+ },
+ "sugarfactory|halfweg": {
+  "address": "Kristalpromenade 7, 1165 PD Halfweg",
+  "city": "Halfweg",
+  "note": "Event and nightlife venue located at SugarCity",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "SugarFactory"
+ },
+ "suikerunie|groningen": {
+  "address": "Van Heemskerckstraat 60, 9726 GM Groningen",
+  "city": "Groningen",
+  "note": "",
+  "off_km": 15.72,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Suikerunie"
+ },
+ "swite terrein|lichtenvoorde": {
+  "address": "Hendrik Leemreizestraat 2, 7131 ZT Lichtenvoorde",
+  "city": "Lichtenvoorde",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Swite terrein"
+ },
+ "tba announced only to the ticket holders via email 48h before the event|amsterdam": {
+  "city": "Amsterdam",
+  "note": "secret location, announced to ticket holders before the event",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "TBA - announced only to the ticket holders via email 48h before the event"
+ },
+ "tba iykyk|amsterdam": {
+  "city": "Amsterdam",
+  "note": "no fixed venue, secret location (TBA)",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "TBA - IYKYK"
+ },
+ "tba lab03|amsterdam": {
+  "city": "Amsterdam",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "TBA - Lab03"
+ },
+ "tba oudegracht|utrecht": {
+  "city": "Utrecht",
+  "note": "Location TBA (undisclosed wharf cellar on Oudegracht)",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "TBA - Oudegracht"
+ },
+ "tba rotterdam oost|rotterdam": {
+  "city": "Rotterdam",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "TBA - Rotterdam Oost"
+ },
+ "tba vibes eindhoven|eindhoven": {
+  "address": "Lardinoisstraat 8, 5611 ZZ Eindhoven",
+  "city": "Eindhoven",
+  "note": "Vibes Eindhoven is located in the former Beursgebouw",
+  "off_km": 0.46,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "TBA - Vibes Eindhoven"
+ },
+ "tba wtc expo leeuwarden|leeuwarden": {
+  "address": "Heliconweg 52, 8914 AT Leeuwarden",
+  "city": "Leeuwarden",
+  "note": "Exhibition and event complex WTC Expo",
+  "off_km": 0.51,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "TBA -  WTC Expo, Leeuwarden"
+ },
+ "tba|amsterdam": {
+  "city": "Amsterdam",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "TBA"
+ },
+ "the other side|amsterdam": {
+  "address": "Rigakade 10, 1013 BC Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "THE OTHER SIDE"
+ },
+ "the tba voco hotel hague|den haag": {
+  "address": "Kneuterdijk 8, 2514 EN Den Haag",
+  "city": "Den Haag",
+  "note": "Located at voco The Hague hotel",
+  "off_km": 1.4,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "The TBA - Voco Hotel Hague"
+ },
+ "tilburgse spoorzone|tilburg": {
+  "address": "NS Plein 65, 5014 DK Tilburg",
+  "city": "Tilburg",
+  "note": "",
+  "off_km": 0.36,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Tilburgse Spoorzone"
+ },
+ "time is the new space|rotterdam": {
+  "address": "Schiekade 185, 3013 BR Rotterdam",
+  "city": "Rotterdam",
+  "note": "Located in Schieblock",
+  "off_km": 0.01,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Time is the new space"
+ },
+ "treehouse ndsm|amsterdam": {
+  "address": "T.T. Neveritaweg 55-57, 1033 WB Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "result": "address not on OSM",
+  "t": 1797342839.5900946,
+  "venue": "Treehouse NDSM"
+ },
+ "tuinen van west|amsterdam": {
+  "address": "Tom Schreursweg 48, 1067 MC Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 6.51,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Tuinen van West"
+ },
+ "universiteit twente|enschede": {
+  "address": "Drienerlolaan 5, 7522 NB Enschede",
+  "city": "Enschede",
+  "note": "",
+  "off_km": 0.39,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Universiteit Twente"
+ },
+ "utrecht centrum|utrecht": {
+  "city": "Utrecht",
+  "note": "no fixed venue, refers to Utrecht city centre",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Utrecht centrum"
+ },
+ "veerplas|haarlem": {
+  "address": "A. Hofmanweg 62, 2031 BL Haarlem",
+  "city": "Haarlem",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Veerplas"
+ },
+ "vibes|eindhoven": {
+  "address": "Lardinoisstraat 8, 5611 ZZ Eindhoven",
+  "city": "Eindhoven",
+  "note": "Located in the former Beursgebouw",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Vibes"
+ },
+ "vliegbasis twenthe|enschede": {
+  "address": "Vliegveldweg 345, 7524 PT Enschede",
+  "city": "Enschede",
+  "note": "",
+  "off_km": 0.17,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Vliegbasis Twenthe"
+ },
+ "voormalig cios terrein|sittard": {
+  "address": "Sportcentrumlaan 2, 6136 KX Sittard",
+  "city": "Sittard",
+  "note": "Outdoor festival and event grounds (also referred to as voormalig ESCS-terrein)",
+  "off_km": 0.44,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Voormalig CIOS terrein"
+ },
+ "voorveldse polder|utrecht": {
+  "address": "Lo Bruntpad, 3573 PT Utrecht",
+  "city": "Utrecht",
+  "note": "Public park used as an outdoor festival and event location",
+  "off_km": 0.42,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Voorveldse Polder"
+ },
+ "vriezenveen centrum|vriezenveen": {
+  "city": "Vriezenveen",
+  "note": "no fixed venue, outdoor town center area",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Vriezenveen centrum"
+ },
+ "waalkade|tiel": {
+  "address": "Waalkade, 4001 NJ Tiel",
+  "city": "Tiel",
+  "note": "Outdoor festival and event grounds along the Waal",
+  "off_km": 0.19,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Waalkade"
+ },
+ "walibi holland|biddinghuizen": {
+  "address": "Spijkweg 30, 8256 RJ Biddinghuizen",
+  "city": "Biddinghuizen",
+  "note": "",
+  "off_km": 0.44,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Walibi Holland"
+ },
+ "waterhouse studios|amsterdam": {
+  "address": "Danzigerkade 1, 1013 AP Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Waterhouse Studios"
+ },
+ "werkspoorkathedraal|utrecht": {
+  "address": "Tractieweg 41i, 3534 AP Utrecht",
+  "city": "Utrecht",
+  "note": "",
+  "off_km": 0.06,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Werkspoorkathedraal"
+ },
+ "westermarkt|amsterdam": {
+  "city": "Amsterdam",
+  "note": "public square used for outdoor events, no fixed venue",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Westermarkt"
+ },
+ "westerpark|amsterdam": {
+  "address": "Haarlemmerweg 8-10, 1014 BE Amsterdam",
+  "city": "Amsterdam",
+  "note": "Park and event grounds venue listing on Resident Advisor",
+  "off_km": 0.11,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Westerpark"
+ },
+ "westerstraat|amsterdam": {
+  "city": "Amsterdam",
+  "note": "Public street used for open-air events, no fixed address",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Westerstraat"
+ },
+ "westwood|den haag": {
+  "address": "Laan van Poot 7, 2566 EV Den Haag",
+  "city": "Den Haag",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Westwood"
+ },
+ "wijthmenerplas|zwolle": {
+  "address": "Zalnéweg 102, 8026 PZ Zwolle",
+  "city": "Zwolle",
+  "note": "Recreation area used as an outdoor festival and event venue",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Wijthmenerplas"
+ },
+ "wilminktheater en muziekcentrum enschede|enschede": {
+  "address": "Wenninkgaarde 40-42, 7511 PH Enschede",
+  "city": "Enschede",
+  "note": "",
+  "off_km": 0.16,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Wilminktheater en Muziekcentrum Enschede"
+ },
+ "yellow house|amsterdam": {
+  "address": "Danzigerbocht 45-R, 1013 AM Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797342839.5900946,
+  "venue": "Yellow House"
+ },
+ "zegerplas|alphen aan den rijn": {
+  "address": "De Bijlen, 2406 LB Alphen aan den Rijn",
+  "city": "Alphen aan den Rijn",
+  "note": "Outdoor lake and festival grounds at De Bijlen",
+  "off_km": 0.73,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Zegerplas"
+ },
+ "zevenhuizerplas|rotterdam": {
+  "city": "Rotterdam",
+  "note": "Recreational lake and outdoor event area with no fixed street address",
+  "result": "unknown",
+  "t": 1797342839.5900946,
+  "venue": "Zevenhuizerplas"
+ },
+ "ziggo dome|amsterdam": {
+  "address": "De Passage 100, 1101 AX Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.26,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Ziggo Dome"
+ },
+ "zuiderpark den haag|den haag": {
+  "address": "Loevesteinlaan, Den Haag",
+  "city": "Den Haag",
+  "note": "Public park used for festivals; Google Maps lists Loevesteinlaan as the address",
+  "off_km": 0.93,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Zuiderpark (Den Haag)"
+ },
+ "zuiderpark rotterdam|rotterdam": {
+  "address": "Zuiderparkweg, 3084 ND Rotterdam",
+  "city": "Rotterdam",
+  "note": "public park and outdoor event location",
+  "off_km": 0.67,
+  "result": "fixed",
+  "t": 1797342839.5900946,
+  "venue": "Zuiderpark (Rotterdam)"
+ }
+}

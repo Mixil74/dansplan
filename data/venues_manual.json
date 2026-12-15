@@ -1,4 +1,611 @@
 {
-  "_uitleg": "Handmatige locaties. Sleutel = zaalnaam|plaats in kleine letters zonder leestekens. Deze gaan voor op de automatische geocoder.",
-  "shelter|amsterdam": {"lat": 52.3843, "lon": 4.9025, "city": "Amsterdam", "how": "manual"}
+ "_uitleg": "Handmatige locaties. Sleutel = zaalnaam|plaats in kleine letters zonder leestekens. Deze gaan voor op de automatische geocoder.",
+ "shelter|amsterdam": {
+  "lat": 52.3843,
+  "lon": 4.9025,
+  "city": "Amsterdam",
+  "how": "manual"
+ },
+ "dubble|amsterdam": {
+  "lat": 52.371215,
+  "lon": 4.870275,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Bilderdijkstraat 46H, 1052 NB Amsterdam"
+ },
+ "breepark|breda": {
+  "lat": 51.580181,
+  "lon": 4.837612,
+  "city": "Breda",
+  "how": "audit",
+  "address": "Bavelseparklaan 7, 4817 ZX Breda"
+ },
+ "paradigm|groningen": {
+  "lat": 53.210289,
+  "lon": 6.543866,
+  "city": "Groningen",
+  "how": "audit",
+  "address": "Suikerlaan 2, 9743 DA Groningen"
+ },
+ "beachclub fuel|bloemendaal": {
+  "lat": 52.403385,
+  "lon": 4.547687,
+  "city": "Bloemendaal aan Zee",
+  "how": "audit",
+  "address": "Zeeweg 86C, 2051 EB Bloemendaal aan Zee"
+ },
+ "universiteit twente|enschede": {
+  "lat": 52.243207,
+  "lon": 6.851593,
+  "city": "Enschede",
+  "how": "audit",
+  "address": "Drienerlolaan 5, 7522 NB Enschede"
+ },
+ "zegerplas|alphen aan den rijn": {
+  "lat": 52.130088,
+  "lon": 4.67855,
+  "city": "Alphen aan den Rijn",
+  "how": "audit",
+  "address": "De Bijlen, 2406 LB Alphen aan den Rijn"
+ },
+ "a sense of place|amsterdam": {
+  "lat": 52.380876,
+  "lon": 4.882618,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Willemsstraat 141, 1015 JC Amsterdam"
+ },
+ "now wow club|rotterdam": {
+  "lat": 51.897514,
+  "lon": 4.492802,
+  "city": "Rotterdam",
+  "how": "audit",
+  "address": "Maashaven Zuidzijde 1-2, 3081 AE Rotterdam"
+ },
+ "suikerunie|groningen": {
+  "lat": 53.165534,
+  "lon": 6.761155,
+  "city": "Groningen",
+  "how": "audit",
+  "address": "Van Heemskerckstraat 60, 9726 GM Groningen"
+ },
+ "ziggo dome|amsterdam": {
+  "lat": 52.314079,
+  "lon": 4.939934,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "De Passage 100, 1101 AX Amsterdam"
+ },
+ "haarlemmermeerse bos|hoofddorp": {
+  "lat": 52.329403,
+  "lon": 4.669688,
+  "city": "Hoofddorp",
+  "how": "audit",
+  "address": "Paviljoenlaan 1, 2131 LZ Hoofddorp"
+ },
+ "gelredome|arnhem": {
+  "lat": 51.962727,
+  "lon": 5.890231,
+  "city": "Arnhem",
+  "how": "audit",
+  "address": "Batavierenweg 25, 6841 HN Arnhem"
+ },
+ "stadspark t zoet|breda": {
+  "lat": 51.595861,
+  "lon": 4.76748,
+  "city": "Breda",
+  "how": "audit",
+  "address": "Markkade 43, 4815 HJ Breda"
+ },
+ "zuiderpark den haag|den haag": {
+  "lat": 52.045967,
+  "lon": 4.287974,
+  "city": "Den Haag",
+  "how": "audit",
+  "address": "Loevesteinlaan, Den Haag"
+ },
+ "meerpark|amsterdam": {
+  "lat": 52.343995,
+  "lon": 4.955265,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Radioweg, 1098 TZ Amsterdam"
+ },
+ "tuinen van west|amsterdam": {
+  "lat": 52.381749,
+  "lon": 4.774689,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Tom Schreursweg 48, 1067 MC Amsterdam"
+ },
+ "de roost|erp": {
+  "lat": 51.590029,
+  "lon": 5.60639,
+  "city": "Erp",
+  "how": "audit",
+  "address": "Keldonkseweg 8, 5469 EP Erp"
+ },
+ "billybird park drakenrijk|reuver": {
+  "lat": 51.267953,
+  "lon": 6.076861,
+  "city": "Reuver",
+  "how": "audit",
+  "address": "Drakenrijkstraat 1, 5953 TR Reuver"
+ },
+ "cauberg|valkenburg": {
+  "lat": 50.86237,
+  "lon": 5.823885,
+  "city": "Valkenburg",
+  "how": "audit",
+  "address": "Cauberg 28, 6301 BT Valkenburg"
+ },
+ "amsterdamse bos|amstelveen": {
+  "lat": 52.311447,
+  "lon": 4.820043,
+  "city": "Amstelveen",
+  "how": "audit",
+  "address": "Nieuwe Meerlaan 3, 1182 DB Amstelveen"
+ },
+ "gaasperpark|amsterdam": {
+  "lat": 52.301935,
+  "lon": 4.998181,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Valburgdreef 1000, 1108 AW Amsterdam"
+ },
+ "ruigoord|amsterdam": {
+  "lat": 52.410314,
+  "lon": 4.749113,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Ruigoord 76, 1047 HH Amsterdam"
+ },
+ "netl de wildste tuin|kraggenburg": {
+  "lat": 52.68225,
+  "lon": 5.874384,
+  "city": "Kraggenburg",
+  "how": "audit",
+  "address": "Leemringweg 19, 8317 RD Kraggenburg"
+ },
+ "de weijver|hoogwoud": {
+  "lat": 52.708698,
+  "lon": 4.936161,
+  "city": "Hoogwoud",
+  "how": "audit",
+  "address": "De Weijver 6, 1718 MS Hoogwoud"
+ },
+ "landsard beach|eindhoven": {
+  "lat": 51.462662,
+  "lon": 5.375029,
+  "city": "Eindhoven",
+  "how": "audit",
+  "address": "Landsardseweg 47, 5657 AB Eindhoven"
+ },
+ "noord aa|zoetermeer": {
+  "lat": 52.084019,
+  "lon": 4.516154,
+  "city": "Zoetermeer",
+  "how": "audit",
+  "address": "Aziëweg 5, 2725 KE Zoetermeer"
+ },
+ "cue|amsterdam": {
+  "lat": 52.36443,
+  "lon": 4.897927,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Utrechtsestraat 30A, 1017 VN Amsterdam"
+ },
+ "murmur kitchen|amsterdam": {
+  "lat": 52.38543,
+  "lon": 4.927981,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Aambeeldstraat 60, 1021 KB Amsterdam"
+ },
+ "station werkplaats|amsterdam": {
+  "lat": 52.353752,
+  "lon": 4.911791,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Wibautstraat 150, 1091 GR Amsterdam"
+ },
+ "escape delux club|amsterdam": {
+  "lat": 52.366419,
+  "lon": 4.896319,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Rembrandtplein 11, 1017 CT Amsterdam"
+ },
+ "tba wtc expo leeuwarden|leeuwarden": {
+  "lat": 53.200092,
+  "lon": 5.773445,
+  "city": "Leeuwarden",
+  "how": "audit",
+  "address": "Heliconweg 52, 8914 AT Leeuwarden"
+ },
+ "pixl club gebouw sff|eindhoven": {
+  "lat": 51.445877,
+  "lon": 5.457693,
+  "city": "Eindhoven",
+  "how": "audit",
+  "address": "Torenallee 49, 5617 BA Eindhoven"
+ },
+ "tba vibes eindhoven|eindhoven": {
+  "lat": 51.443112,
+  "lon": 5.475935,
+  "city": "Eindhoven",
+  "how": "audit",
+  "address": "Lardinoisstraat 8, 5611 ZZ Eindhoven"
+ },
+ "the tba voco hotel hague|den haag": {
+  "lat": 52.080698,
+  "lon": 4.308949,
+  "city": "Den Haag",
+  "how": "audit",
+  "address": "Kneuterdijk 8, 2514 EN Den Haag"
+ },
+ "pier 14|amsterdam": {
+  "lat": 52.38033,
+  "lon": 4.899959,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "De Ruijterkade 14, 1012 AA Amsterdam"
+ },
+ "ingang|amsterdam": {
+  "lat": 52.384161,
+  "lon": 4.921005,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Gedempt Hamerkanaal 86, 1021 KR Amsterdam"
+ },
+ "tilburgse spoorzone|tilburg": {
+  "lat": 51.561783,
+  "lon": 5.09234,
+  "city": "Tilburg",
+  "how": "audit",
+  "address": "NS Plein 65, 5014 DK Tilburg"
+ },
+ "kelder|amsterdam": {
+  "lat": 52.370923,
+  "lon": 4.896592,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Oudezijds Achterburgwal 175, 1012 DJ Amsterdam"
+ },
+ "grote zaal|eindhoven": {
+  "lat": 51.441716,
+  "lon": 5.483113,
+  "city": "Eindhoven",
+  "how": "audit",
+  "address": "Dommelstraat 2, 5611 CK Eindhoven"
+ },
+ "mewe amsterdam|amsterdam": {
+  "lat": 52.364922,
+  "lon": 4.882212,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Korte Leidsedwarsstraat 14, 1017 RC Amsterdam"
+ },
+ "wilminktheater en muziekcentrum enschede|enschede": {
+  "lat": 52.223341,
+  "lon": 6.89563,
+  "city": "Enschede",
+  "how": "audit",
+  "address": "Wenninkgaarde 40-42, 7511 PH Enschede"
+ },
+ "shelter amsterdam a dam toren|amsterdam": {
+  "lat": 52.383826,
+  "lon": 4.901997,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Overhoeksplein 3, 1031 KS Amsterdam"
+ },
+ "nar cafe der kunsten|utrecht": {
+  "lat": 52.100668,
+  "lon": 5.082479,
+  "city": "Utrecht",
+  "how": "audit",
+  "address": "Nijverheidsweg 6, 3534 AM Utrecht"
+ },
+ "limburgse peel|america": {
+  "lat": 51.446391,
+  "lon": 5.968009,
+  "city": "America",
+  "how": "audit",
+  "address": "Peelheideweg 25, 5966 PJ America"
+ },
+ "park vredeoord|dongen": {
+  "lat": 51.628027,
+  "lon": 4.940604,
+  "city": "Dongen",
+  "how": "audit",
+  "address": "Hoge Ham, 5104 JK Dongen"
+ },
+ "nyma|nijmegen": {
+  "lat": 51.855566,
+  "lon": 5.840488,
+  "city": "Nijmegen",
+  "how": "audit",
+  "address": "Winselingseweg 41, 6541 AH Nijmegen"
+ },
+ "prins bernhardplantsoen|hengelo": {
+  "lat": 52.262574,
+  "lon": 6.797958,
+  "city": "Hengelo",
+  "how": "audit",
+  "address": "Prins Bernhardplantsoen 1, 7551 JJ Hengelo"
+ },
+ "voormalig cios terrein|sittard": {
+  "lat": 51.009066,
+  "lon": 5.876288,
+  "city": "Sittard",
+  "how": "audit",
+  "address": "Sportcentrumlaan 2, 6136 KX Sittard"
+ },
+ "de boulevard|bergen op zoom": {
+  "lat": 51.486605,
+  "lon": 4.278318,
+  "city": "Bergen op Zoom",
+  "how": "audit",
+  "address": "De Boulevard Noord 8, 4617 HD Bergen op Zoom"
+ },
+ "ruigenhoekse polder|groenekan": {
+  "lat": 52.129549,
+  "lon": 5.1325,
+  "city": "Groenekan",
+  "how": "audit",
+  "address": "Ruigenhoeksedijk, 3737 MR Groenekan"
+ },
+ "de berendonck|wijchen": {
+  "lat": 51.811463,
+  "lon": 5.771212,
+  "city": "Wijchen",
+  "how": "audit",
+  "address": "Weg door de Berendonck 29, 6603 LP Wijchen"
+ },
+ "eersel postelseweg|eersel": {
+  "lat": 51.353897,
+  "lon": 5.306458,
+  "city": "Eersel",
+  "how": "audit",
+  "address": "Postelseweg, Eersel"
+ },
+ "scouting lierop|lierop": {
+  "lat": 51.422491,
+  "lon": 5.670575,
+  "city": "Lierop",
+  "how": "audit",
+  "address": "Piet Cortoomswegske 1, 5715 BS Lierop"
+ },
+ "berkendonk|helmond": {
+  "lat": 51.473275,
+  "lon": 5.728655,
+  "city": "Helmond",
+  "how": "audit",
+  "address": "Raktweg 1, 5703 KE Helmond"
+ },
+ "ijsclub de magnusrijders|erp": {
+  "lat": 52.787775,
+  "lon": 4.815084,
+  "city": "Schagen",
+  "how": "audit",
+  "address": "Snevert 1M, 1741 NE Schagen"
+ },
+ "azorra beachclub|den haag": {
+  "lat": 52.114477,
+  "lon": 4.281411,
+  "city": "Den Haag",
+  "how": "audit",
+  "address": "Strand Noord 66, 2586 ZZ Den Haag"
+ },
+ "de ulesprong|doniaga": {
+  "lat": 52.913676,
+  "lon": 5.779876,
+  "city": "Sint Nicolaasga",
+  "how": "audit",
+  "address": "Tsjûkemarwei 24, 8521 NA Sint Nicolaasga"
+ },
+ "flevopark|amsterdam": {
+  "lat": 52.359773,
+  "lon": 4.949708,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Flevopark, 1095 KE Amsterdam"
+ },
+ "sportpark uden|uden": {
+  "lat": 51.649987,
+  "lon": 5.630534,
+  "city": "Uden",
+  "how": "audit",
+  "address": "Parklaan 4, 5404 NH Uden"
+ },
+ "festivalterrein jera on air|ysselsteyn": {
+  "lat": 51.478403,
+  "lon": 5.879606,
+  "city": "Ysselsteyn",
+  "how": "audit",
+  "address": "Zeilbergseweg, 5813 AK Ysselsteyn"
+ },
+ "walibi holland|biddinghuizen": {
+  "lat": 52.442466,
+  "lon": 5.766224,
+  "city": "Biddinghuizen",
+  "how": "audit",
+  "address": "Spijkweg 30, 8256 RJ Biddinghuizen"
+ },
+ "engelermeer|den bosch": {
+  "lat": 51.702903,
+  "lon": 5.246581,
+  "city": "'s-Hertogenbosch",
+  "how": "audit",
+  "address": "Meerheuvelweg 1, 5221 TP 's-Hertogenbosch"
+ },
+ "bavaria brouwerij|lieshout": {
+  "lat": 51.517188,
+  "lon": 5.607716,
+  "city": "Lieshout",
+  "how": "audit",
+  "address": "De Stater 1, 5737 RV Lieshout"
+ },
+ "galderse meren|galder": {
+  "lat": 51.523113,
+  "lon": 4.749707,
+  "city": "Breda",
+  "how": "audit",
+  "address": "Rijsbergsebaan 15, 4836 MC Breda"
+ },
+ "zuiderpark rotterdam|rotterdam": {
+  "lat": 51.879376,
+  "lon": 4.479361,
+  "city": "Rotterdam",
+  "how": "audit",
+  "address": "Zuiderparkweg, 3084 ND Rotterdam"
+ },
+ "spijkernisserbrug|spijkenisse": {
+  "lat": 51.85791,
+  "lon": 4.332323,
+  "city": "Spijkenisse",
+  "how": "audit",
+  "address": "Tennispad 1, 3202 AA Spijkenisse"
+ },
+ "rhederlaag|lathum": {
+  "lat": 51.988956,
+  "lon": 6.049645,
+  "city": "Lathum",
+  "how": "audit",
+  "address": "Muggenwaard, 6988 BX Lathum"
+ },
+ "paal 17|de koog": {
+  "lat": 53.079414,
+  "lon": 4.737223,
+  "city": "De Koog",
+  "how": "audit",
+  "address": "Ruijslaan 94, 1796 AZ De Koog"
+ },
+ "voorveldse polder|utrecht": {
+  "lat": 52.100906,
+  "lon": 5.150564,
+  "city": "Utrecht",
+  "how": "audit",
+  "address": "Lo Bruntpad, 3573 PT Utrecht"
+ },
+ "bekkerveld|heerlen": {
+  "lat": 50.881928,
+  "lon": 5.980657,
+  "city": "Heerlen",
+  "how": "audit",
+  "address": "Bekkerweg, Heerlen"
+ },
+ "waalkade|tiel": {
+  "lat": 51.885022,
+  "lon": 5.439579,
+  "city": "Tiel",
+  "how": "audit",
+  "address": "Waalkade, 4001 NJ Tiel"
+ },
+ "geestmerambacht|koedijk": {
+  "lat": 52.691738,
+  "lon": 4.76942,
+  "city": "Noord-Scharwoude",
+  "how": "audit",
+  "address": "Klaregroetweg 1, 1723 PW Noord-Scharwoude"
+ },
+ "complex|maastricht": {
+  "lat": 50.854103,
+  "lon": 5.698582,
+  "city": "Maastricht",
+  "how": "audit",
+  "address": "Griend 6-7, 6221 AJ Maastricht"
+ },
+ "maasplassen|roermond": {
+  "lat": 51.205444,
+  "lon": 5.975866,
+  "city": "Roermond",
+  "how": "audit",
+  "address": "De Weerd 1, 6041 TK Roermond"
+ },
+ "brouwersdam|ouddorp": {
+  "lat": 51.753969,
+  "lon": 3.852222,
+  "city": "Ouddorp",
+  "how": "audit",
+  "address": "Ossenhoek 1, 3253 MH Ouddorp"
+ },
+ "spaarnwoude|velsen zuid": {
+  "lat": 52.430839,
+  "lon": 4.683374,
+  "city": "Velsen-Zuid",
+  "how": "audit",
+  "address": "Genieweg 46, 1981 LN Velsen-Zuid"
+ },
+ "brieltjenspolder|made": {
+  "lat": 51.673714,
+  "lon": 4.809723,
+  "city": "Made",
+  "how": "audit",
+  "address": "Brieltjenspolder 1, 4921 PK Made"
+ },
+ "vliegbasis twenthe|enschede": {
+  "lat": 52.263945,
+  "lon": 6.897058,
+  "city": "Enschede",
+  "how": "audit",
+  "address": "Vliegveldweg 345, 7524 PT Enschede"
+ },
+ "julianapark hoorn|hoorn": {
+  "lat": 52.640746,
+  "lon": 5.071324,
+  "city": "Hoorn",
+  "how": "audit",
+  "address": "Nieuwe Wal 1, 1621 MB Hoorn"
+ },
+ "oosterplas|den bosch": {
+  "lat": 51.688734,
+  "lon": 5.346136,
+  "city": "'s-Hertogenbosch",
+  "how": "audit",
+  "address": "Oosterplasweg 25, 5215 HT 's-Hertogenbosch"
+ },
+ "stadspark groningen|groningen": {
+  "lat": 53.202845,
+  "lon": 6.546148,
+  "city": "Groningen",
+  "how": "audit",
+  "address": "Concourslaan 10, 9727 KD Groningen"
+ },
+ "strijkviertel|utrecht": {
+  "lat": 52.078875,
+  "lon": 5.058382,
+  "city": "Utrecht",
+  "how": "audit",
+  "address": "Strijkviertel 72, 3454 PP Utrecht"
+ },
+ "mob complex|tilburg": {
+  "lat": 51.594577,
+  "lon": 5.06628,
+  "city": "Tilburg",
+  "how": "audit",
+  "address": "IJpelareweg 55, 5048 TA Tilburg"
+ },
+ "riekerhaven|amsterdam": {
+  "lat": 52.343733,
+  "lon": 4.838825,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Overschiestraat 190, 1062 XK Amsterdam"
+ },
+ "middelwaard|vianen": {
+  "lat": 51.983219,
+  "lon": 5.062794,
+  "city": "Vianen",
+  "how": "audit",
+  "address": "Middelwaard 2-4, 4133 LB Vianen"
+ },
+ "havenpark|amsterdam": {
+  "lat": 52.392436,
+  "lon": 4.770819,
+  "city": "Amsterdam",
+  "how": "audit",
+  "address": "Wethouder van Essenweg 1, 1047 AV Amsterdam"
+ }
 }

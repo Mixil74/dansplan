@@ -1,0 +1,113 @@
+## 2026-12-15: 228 zalen gecontroleerd
+86 verplaatst, 119 klopten al, 23 zonder vast adres
+
+- verplaatst: dubble (Amsterdam) 5841.1 km naar Bilderdijkstraat 46H, 1052 NB Amsterdam
+- verplaatst: Breepark (Breda) 0.2 km naar Bavelseparklaan 7, 4817 ZX Breda
+- verplaatst: Paradigm (Groningen) 0.3 km naar Suikerlaan 2, 9743 DA Groningen
+- verplaatst: Beachclub Fuel (Bloemendaal) 0.3 km naar Zeeweg 86C, 2051 EB Bloemendaal aan Zee
+- verplaatst: Universiteit Twente (Enschede) 0.4 km naar Drienerlolaan 5, 7522 NB Enschede
+- verplaatst: Zegerplas (Alphen aan den Rijn) 0.7 km naar De Bijlen, 2406 LB Alphen aan den Rijn
+- verplaatst: a Sense of Place (Amsterdam) 0.2 km naar Willemsstraat 141, 1015 JC Amsterdam
+- verplaatst: Now&Wow Club (Rotterdam) 2.9 km naar Maashaven Zuidzijde 1-2, 3081 AE Rotterdam
+- verplaatst: Suikerunie (Groningen) 15.7 km naar Van Heemskerckstraat 60, 9726 GM Groningen
+- verplaatst: Ziggo Dome (Amsterdam) 0.3 km naar De Passage 100, 1101 AX Amsterdam
+- verplaatst: Haarlemmermeerse Bos (Hoofddorp) 0.9 km naar Paviljoenlaan 1, 2131 LZ Hoofddorp
+- verplaatst: Gelredome (Arnhem) 0.2 km naar Batavierenweg 25, 6841 HN Arnhem
+- verplaatst: Stadspark 't Zoet (Breda) 0.3 km naar Markkade 43, 4815 HJ Breda
+- verplaatst: Zuiderpark (Den Haag) (Den Haag) 0.9 km naar Loevesteinlaan, Den Haag
+- verplaatst: Meerpark (Amsterdam) 0.9 km naar Radioweg, 1098 TZ Amsterdam
+- verplaatst: Tuinen van West (Amsterdam) 6.5 km naar Tom Schreursweg 48, 1067 MC Amsterdam
+- verplaatst: De Roost (Erp) 1.4 km naar Keldonkseweg 8, 5469 EP Erp
+- verplaatst: BillyBird Park Drakenrijk (Reuver) 0.5 km naar Drakenrijkstraat 1, 5953 TR Reuver
+- verplaatst: Cauberg (Valkenburg) 0.3 km naar Cauberg 28, 6301 BT Valkenburg
+- verplaatst: Amsterdamse Bos (Amstelveen) 2.7 km naar Nieuwe Meerlaan 3, 1182 DB Amstelveen
+- verplaatst: Gaasperpark (Amsterdam) 1.7 km naar Valburgdreef 1000, 1108 AW Amsterdam
+- verplaatst: Ruigoord (Amsterdam) 0.4 km naar Ruigoord 76, 1047 HH Amsterdam
+- verplaatst: Netl de Wildste Tuin (Kraggenburg) 0.6 km naar Leemringweg 19, 8317 RD Kraggenburg
+- verplaatst: De Weijver (Hoogwoud) 0.2 km naar De Weijver 6, 1718 MS Hoogwoud
+- verplaatst: Landsard Beach (Eindhoven) 0.4 km naar Landsardseweg 47, 5657 AB Eindhoven
+- verplaatst: Noord Aa (Zoetermeer) 0.5 km naar Aziëweg 5, 2725 KE Zoetermeer
+- verplaatst: CUE (Amsterdam) 1.0 km naar Utrechtsestraat 30A, 1017 VN Amsterdam
+- verplaatst: murmur kitchen (Amsterdam) 2.8 km naar Aambeeldstraat 60, 1021 KB Amsterdam
+- verplaatst: Station Werkplaats (Amsterdam) 2.5 km naar Wibautstraat 150, 1091 GR Amsterdam
+- verplaatst: Escape DeLux CLUB (Amsterdam) 0.4 km naar Rembrandtplein 11, 1017 CT Amsterdam
+- verplaatst: TBA -  WTC Expo, Leeuwarden (Leeuwarden) 0.5 km naar Heliconweg 52, 8914 AT Leeuwarden
+- verplaatst: PIXL Club - Gebouw SFF (Eindhoven) 1.0 km naar Torenallee 49, 5617 BA Eindhoven
+- verplaatst: TBA - Vibes Eindhoven (Eindhoven) 0.5 km naar Lardinoisstraat 8, 5611 ZZ Eindhoven
+- verplaatst: The TBA - Voco Hotel Hague (Den Haag) 1.4 km naar Kneuterdijk 8, 2514 EN Den Haag
+- verplaatst: Pier 14 (Amsterdam) 2.4 km naar De Ruijterkade 14, 1012 AA Amsterdam
+- verplaatst: ingang (Amsterdam) 1.3 km naar Gedempt Hamerkanaal 86, 1021 KR Amsterdam
+- verplaatst: Tilburgse Spoorzone (Tilburg) 0.4 km naar NS Plein 65, 5014 DK Tilburg
+- verplaatst: Kelder (Amsterdam) 0.4 km naar Oudezijds Achterburgwal 175, 1012 DJ Amsterdam
+- verplaatst: Grote zaal (Eindhoven) 0.9 km naar Dommelstraat 2, 5611 CK Eindhoven
+- verplaatst: MeWe Amsterdam (Amsterdam) 1.1 km naar Korte Leidsedwarsstraat 14, 1017 RC Amsterdam
+- verplaatst: Wilminktheater en Muziekcentrum Enschede (Enschede) 0.2 km naar Wenninkgaarde 40-42, 7511 PH Enschede
+- verplaatst: Shelter Amsterdam - A’DAM Toren (Amsterdam) 1.4 km naar Overhoeksplein 3, 1031 KS Amsterdam
+- verplaatst: NAR café der kunsten (Utrecht) 4.4 km naar Nijverheidsweg 6, 3534 AM Utrecht
+- verplaatst: Limburgse Peel (America) 0.4 km naar Peelheideweg 25, 5966 PJ America
+- verplaatst: Park Vredeoord (Dongen) 0.2 km naar Hoge Ham, 5104 JK Dongen
+- verplaatst: NYMA (Nijmegen) 0.2 km naar Winselingseweg 41, 6541 AH Nijmegen
+- verplaatst: Prins Bernhardplantsoen (Hengelo) 0.2 km naar Prins Bernhardplantsoen 1, 7551 JJ Hengelo
+- verplaatst: Voormalig CIOS terrein (Sittard) 0.4 km naar Sportcentrumlaan 2, 6136 KX Sittard
+- verplaatst: De Boulevard (Bergen op Zoom) 0.5 km naar De Boulevard Noord 8, 4617 HD Bergen op Zoom
+- verplaatst: Ruigenhoekse polder (Groenekan) 0.2 km naar Ruigenhoeksedijk, 3737 MR Groenekan
+- verplaatst: De Berendonck (Wijchen) 0.7 km naar Weg door de Berendonck 29, 6603 LP Wijchen
+- verplaatst: Eersel Postelseweg (Eersel) 0.8 km naar Postelseweg, Eersel
+- verplaatst: Scouting Lierop (Lierop) 0.6 km naar Piet Cortoomswegske 1, 5715 BS Lierop
+- verplaatst: Berkendonk (Helmond) 0.3 km naar Raktweg 1, 5703 KE Helmond
+- verplaatst: IJsclub De Magnusrijders (Erp) 142.6 km naar Snevert 1M, 1741 NE Schagen
+- verplaatst: Azorra Beachclub (Den Haag) 0.4 km naar Strand Noord 66, 2586 ZZ Den Haag
+- verplaatst: De Ulesprong (Doniaga) 2.3 km naar Tsjûkemarwei 24, 8521 NA Sint Nicolaasga
+- verplaatst: Flevopark (Amsterdam) 0.4 km naar Flevopark, 1095 KE Amsterdam
+- verplaatst: Sportpark Uden (Uden) 0.4 km naar Parklaan 4, 5404 NH Uden
+- verplaatst: Festivalterrein Jera on Air (Ysselsteyn) 1.0 km naar Zeilbergseweg, 5813 AK Ysselsteyn
+- verplaatst: Walibi Holland (Biddinghuizen) 0.4 km naar Spijkweg 30, 8256 RJ Biddinghuizen
+- verplaatst: Engelermeer (Den Bosch) 0.2 km naar Meerheuvelweg 1, 5221 TP 's-Hertogenbosch
+- verplaatst: Bavaria Brouwerij (Lieshout) 0.8 km naar De Stater 1, 5737 RV Lieshout
+- verplaatst: Galderse Meren (Galder) 1.4 km naar Rijsbergsebaan 15, 4836 MC Breda
+- verplaatst: Zuiderpark (Rotterdam) (Rotterdam) 0.7 km naar Zuiderparkweg, 3084 ND Rotterdam
+- verplaatst: Spijkernisserbrug (Spijkenisse) 0.6 km naar Tennispad 1, 3202 AA Spijkenisse
+- verplaatst: Rhederlaag (Lathum) 1.7 km naar Muggenwaard, 6988 BX Lathum
+- verplaatst: Paal 17 (De Koog) 0.2 km naar Ruijslaan 94, 1796 AZ De Koog
+- verplaatst: Voorveldse Polder (Utrecht) 0.4 km naar Lo Bruntpad, 3573 PT Utrecht
+- verplaatst: Bekkerveld (Heerlen) 0.7 km naar Bekkerweg, Heerlen
+- verplaatst: Waalkade (Tiel) 0.2 km naar Waalkade, 4001 NJ Tiel
+- verplaatst: Geestmerambacht (Koedijk) 1.6 km naar Klaregroetweg 1, 1723 PW Noord-Scharwoude
+- verplaatst: Complex (Maastricht) 0.3 km naar Griend 6-7, 6221 AJ Maastricht
+- verplaatst: Maasplassen (Roermond) 2.4 km naar De Weerd 1, 6041 TK Roermond
+- verplaatst: Brouwersdam (Ouddorp) 0.8 km naar Ossenhoek 1, 3253 MH Ouddorp
+- verplaatst: Spaarnwoude (Velsen-Zuid) 1.4 km naar Genieweg 46, 1981 LN Velsen-Zuid
+- verplaatst: Brieltjenspolder (Made) 0.3 km naar Brieltjenspolder 1, 4921 PK Made
+- verplaatst: Vliegbasis Twenthe (Enschede) 0.2 km naar Vliegveldweg 345, 7524 PT Enschede
+- verplaatst: Julianapark Hoorn (Hoorn) 0.2 km naar Nieuwe Wal 1, 1621 MB Hoorn
+- verplaatst: Oosterplas (Den Bosch) 0.4 km naar Oosterplasweg 25, 5215 HT 's-Hertogenbosch
+- verplaatst: Stadspark Groningen (Groningen) 0.2 km naar Concourslaan 10, 9727 KD Groningen
+- verplaatst: Strijkviertel (Utrecht) 0.4 km naar Strijkviertel 72, 3454 PP Utrecht
+- verplaatst: MOB-Complex (Tilburg) 0.3 km naar IJpelareweg 55, 5048 TA Tilburg
+- verplaatst: Riekerhaven (Amsterdam) 0.4 km naar Overschiestraat 190, 1062 XK Amsterdam
+- verplaatst: Middelwaard (Vianen) 0.5 km naar Middelwaard 2-4, 4133 LB Vianen
+- verplaatst: Havenpark (Amsterdam) 0.6 km naar Wethouder van Essenweg 1, 1047 AV Amsterdam
+- onbekend: Westermarkt (Amsterdam) public square used for outdoor events, no fixed venue
+- onbekend: TBA (Amsterdam) no fixed venue
+- onbekend: Westerstraat (Amsterdam) Public street used for open-air events, no fixed address
+- onbekend: Leidseplein (Amsterdam) public square, no fixed venue
+- onbekend: Deventer (centrum) (Deventer) no fixed venue, refers to the city center area
+- onbekend: Deelplan Houtrak (Halfweg) Outdoor festival grounds in Spaarnwoude Park with no fixed street address
+- onbekend: Amsterdam centrum (Amsterdam) no fixed venue
+- onbekend: TBA - Lab03 (Amsterdam) no fixed venue
+- onbekend: TBA - IYKYK (Amsterdam) no fixed venue, secret location (TBA)
+- onbekend: TBA - announced only to the ticket holders via email 48h before the event (Amsterdam) secret location, announced to ticket holders before the event
+- onbekend: Treehouse NDSM (Amsterdam) adres T.T. Neveritaweg 55-57, 1033 WB Amsterdam niet gevonden op de kaart
+- onbekend: TBA - Rotterdam Oost (Rotterdam) no fixed venue
+- onbekend: TBA - Oudegracht (Utrecht) Location TBA (undisclosed wharf cellar on Oudegracht)
+- onbekend: Sneek centrum (Sneek) no fixed venue, town centre area
+- onbekend: Den Haag (centrum) (Den Haag) no fixed venue, city centre area used for multi-venue events and festivals
+- onbekend: Reguliersdwarsstraat (Amsterdam) nightlife street/area, not a specific venue
+- onbekend: Apeldoorn centrum (Apeldoorn) no fixed venue
+- onbekend: Vriezenveen centrum (Vriezenveen) no fixed venue, outdoor town center area
+- onbekend: Utrecht centrum (Utrecht) no fixed venue, refers to Utrecht city centre
+- onbekend: Prinsengracht (Amsterdam) no fixed venue
+- onbekend: Jan van Galenstraat (Amsterdam) no fixed venue
+- onbekend: Zevenhuizerplas (Rotterdam) Recreational lake and outdoor event area with no fixed street address
+- onbekend: Rotterdam centrum (Rotterdam) no fixed venue, refers to the city center area
+
