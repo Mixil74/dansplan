@@ -479,7 +479,7 @@ agenda_sites:
 # Per account: handle, name, en voor een vaste zaal venue + city.
 # open_days: dagen dat de zaak open is (0 = maandag); een feest op een andere dag krijgt "datum onzeker".
 instagram:
-  max_new_posts: 150     # per run naar het taalmodel
+  max_new_posts: 1000     # per run naar het taalmodel
   accounts:
     - handle: bartheoamsterdam
       name: "Bar Theo"
