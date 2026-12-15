@@ -145,13 +145,24 @@
     const H = ["*", ["coalesce", ["get", "render_height"], 6], HX], B0 = ["*", ["coalesce", ["get", "render_min_height"], 0], HX];
     const at = (f) => ["+", B0, ["*", ["-", H, B0], f]];
     const grow = (v) => ["interpolate", ["linear"], ["zoom"], 13, 0, 14.5, v];
-    // Some buildings stay dark: offices after hours.
-    const dark = ["==", ["%", bhash(991), 6], 0];
-    const bands = [
-      ["dp-buildings", at(0.42), H, pick(ROOFS, 0)],
-      ["dp-buildings-mid", at(0.16), at(0.42), ["case", dark, pick(ROOFS, 3), pick(DUSK, 1)]],
-      ["dp-buildings-low", B0, at(0.16), ["case", dark, pick(ROOFS, 5), pick(STREET, 2)]],
-    ];
+    // Street light up the walls as a smooth gradient: thin bands near the street, fading into the
+    // dark roof colour. Each building gets its own warm tint and strength; one in six stays dark.
+    const NB = 9, LIT = 0.6, NIGHT = "#1f2860";
+    const hex = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
+    const mix = (a, b, t) => "#" + hex(a).map((v, i) => Math.round(v + (hex(b)[i] - v) * t).toString(16).padStart(2, "0")).join("");
+    const STRENGTH = [0, 0.45, 0.75, 1, 0.6, 0.9];
+    const variant = ["+", ["*", ["%", bhash(991), STRENGTH.length], STREET.length], ["%", bhash(997), STREET.length]];
+    const bandColor = (f) => {
+      const fall = Math.pow(1 - f, 1.8);           // strong at the street, gone by the top of the lit part
+      const cols = [];
+      STRENGTH.forEach((st) => STREET.forEach((c) => cols.push(mix(NIGHT, c, fall * st))));
+      return ["match", variant, ...cols.slice(0, -1).flatMap((c, i) => [i, c]), cols[cols.length - 1]];
+    };
+    const edges = Array.from({ length: NB + 1 }, (_, i) => LIT * Math.pow(i / NB, 1.6));  // thinner bands low down
+    const bands = [["dp-buildings", at(LIT), H, pick(ROOFS, 0)]];
+    for (let i = 0; i < NB; i++) {
+      bands.push([`dp-buildings-${i}`, i === 0 ? B0 : at(edges[i]), at(edges[i + 1]), bandColor((edges[i] + edges[i + 1]) / 2 / LIT)]);
+    }
     // Hard moon shadows. MapLibre can't cast shadows, so each building's footprint is drawn again,
     // shifted away from the moon by its own shadow length, in a few steps so the copies join into
     // one solid shadow. Buildings are bucketed by height because a shift can't vary per building.
