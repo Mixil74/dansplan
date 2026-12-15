@@ -114,7 +114,7 @@ def ra_history(http, cfg):
                 a = agg.setdefault(pr["id"], {"name": pr["name"], "events": 0, "cities": [], "venues": set(), "instagram": None})
                 a["events"] += 1
                 a["venues"].add(vname)
-                if area.get("city") not in a["cities"]:
+                if area.get("city") and area.get("city") not in a["cities"]:
                     a["cities"].append(area.get("city"))
                 if ig:
                     m = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", ig)
@@ -134,7 +134,7 @@ def ig_candidates(cfg, promoters, mentions):
         h = (p.get("instagram") or "").lower().strip("@/ ")
         # Venues come in through their website; on Instagram we look for the collectives.
         if h and h not in have and p.get("events", 0) >= 2 and not p.get("is_venue"):
-            cands[h] = {"why": f"RA promoter, {p.get('events')} events ({', '.join(p.get('cities') or [])})",
+            cands[h] = {"why": f"RA promoter, {p.get('events')} events ({', '.join(c for c in p.get('cities') or [] if c)})",
                         "score": p.get("events", 0), "city": (p.get("cities") or [None])[0]}
     for h, m in mentions.items():
         n = len(m.get("by", []))
