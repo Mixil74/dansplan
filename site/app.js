@@ -86,7 +86,9 @@
               rail: "#1a2150", label: "#9aa5d6", halo: "#0b1029", ink: "#04050f" };
   // Night: dark blue roofs and walls, moonlight from a fixed angle, the feet of the buildings lit
   // warm by the street (three hard bands: a graphic gradient), varying in colour and strength per building.
-  const ROOFS = ["#3b4766", "#455170", "#36425e", "#4a5577", "#3f4b6a", "#505a7c", "#34405c"];
+  // One blue per building, from slate to indigo to steel, so a row of houses reads as separate roofs.
+  const ROOFS = ["#3b4766", "#2c3d6e", "#4a5d8c", "#36425e", "#5a6a96", "#28335a", "#43577e",
+                 "#3a3f78", "#5b6688", "#2f4a6c", "#4b4f86", "#64739e"];
   const STREET = ["#ffb347", "#ff9a3c", "#ffd27a", "#ff8550", "#ffc061", "#f7a35c", "#ffe09a"];   // lowest band
   const DUSK = ["#a05a4e", "#8f4f52", "#a8735a", "#8a4a5a", "#a0684e", "#93605c", "#aa7f62"];     // middle band
   const HX = 3;
