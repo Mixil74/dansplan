@@ -282,6 +282,10 @@
   "lon": 4.9217565,
   "q": "Gedempt Hamerkanaal 83, 1021 KP Amsterdam, Netherlands, Amsterdam"
  },
+ "berghain panorama bar|berlin": {
+  "miss": true,
+  "t": 1797342973.6359916
+ },
  "berkendonk|helmond": {
   "city": null,
   "how": "nominatim",
@@ -439,6 +443,13 @@
   "lat": 52.36778,
   "lon": 4.894169
  },
+ "cafe krom|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3629227,
+  "lon": 4.8985161,
+  "q": "Café Krom, Amsterdam"
+ },
  "cafe restaurant de krachtcentrale|huizen": {
   "city": "Huizen",
   "how": "source",
@@ -484,6 +495,13 @@
   "lat": 51.6158495,
   "lon": 5.5296712,
   "q": "Verlengde Noordkade 10-12, Veghel"
+ },
+ "cinetol|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3527374,
+  "lon": 4.9066741,
+  "q": "Cinetol, Amsterdam"
  },
  "club annie|amsterdam": {
   "city": null,
@@ -669,6 +687,10 @@
   "how": "source",
   "lat": 51.586533,
   "lon": 4.774624
+ },
+ "de benedenkamer|amsterdam": {
+  "miss": true,
+  "t": 1797342993.600908
  },
  "de berendonck|wijchen": {
   "city": null,
@@ -1225,6 +1247,10 @@
   "lon": 4.5194422,
   "q": "Watertorenweg 200, Rotterdam"
  },
+ "halocpt|cape town": {
+  "miss": true,
+  "t": 1797342986.3830302
+ },
  "havenpark|amsterdam": {
   "city": null,
   "how": "nominatim",
@@ -1307,6 +1333,10 @@
   "lon": 6.1201356,
   "q": "Stadionplein 20, Zwolle"
  },
+ "hourbaar|haarlem": {
+  "miss": true,
+  "t": 1797342983.6097596
+ },
  "houtbaar haarlem|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -1318,6 +1348,13 @@
   "how": "source",
   "lat": 52.38,
   "lon": 4.67
+ },
+ "houtbaar|haarlem": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3836087,
+  "lon": 4.6713142,
+  "q": "Houtbaar, Haarlem"
  },
  "houtse heuvel|den hout": {
   "city": null,
@@ -1695,6 +1732,14 @@
   "lon": 4.9445667,
   "q": "Radioweg 64, Amsterdam"
  },
+ "melkweg amsterdam max hall|amsterdam": {
+  "miss": true,
+  "t": 1797342980.9906836
+ },
+ "melkweg max hall|amsterdam": {
+  "miss": true,
+  "t": 1797342982.301283
+ },
  "melkweg|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -2039,6 +2084,13 @@
   "lat": 52.3659799,
   "lon": 4.8718685,
   "q": "PAMELA, Amsterdam"
+ },
+ "panama amsterdam|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.374949,
+  "lon": 4.9303305,
+  "q": "Panama Amsterdam, Amsterdam"
  },
  "panama|amsterdam": {
   "city": "Amsterdam",
@@ -2400,6 +2452,13 @@
   "lon": 4.8425825,
   "q": "Anthony Fokkerweg 3, 1059 CM Amsterdam, Amsterdam"
  },
+ "sissi s|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3448289,
+  "lon": 4.8425825,
+  "q": "SISSI'S, Amsterdam"
+ },
  "skatecafeamsterdam|amsterdam": {
   "miss": true,
   "t": 1797342068.9494357
@@ -2553,6 +2612,10 @@
   "lon": 6.5372016,
   "q": "Suikerlaan 20, Groningen"
  },
+ "supperclub amsterdam|amsterdam": {
+  "miss": true,
+  "t": 1797342978.0718324
+ },
  "supperclub cruise|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -2703,6 +2766,10 @@
   "lat": 52.09262,
   "lon": 5.112978
  },
+ "toekomstmuziek primo s|amsterdam": {
+  "miss": true,
+  "t": 1797342970.9972649
+ },
  "toekomstmuziek|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -2714,6 +2781,13 @@
   "how": "source",
   "lat": 51.923439,
   "lon": 4.474325
+ },
+ "tolhuistuin|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3837067,
+  "lon": 4.9049297,
+  "q": "Tolhuistuin, Amsterdam"
  },
  "transit|amsterdam": {
   "city": "Amsterdam",
@@ -3093,6 +3167,13 @@
   "lon": 4.5016775,
   "q": "Bergschenhoek, Nederland"
  },
+ "|berlin": {
+  "city": null,
+  "how": "town",
+  "lat": 51.2156089,
+  "lon": 4.4023315,
+  "q": "Berlin"
+ },
  "|best": {
   "city": null,
   "how": "town",
@@ -3134,6 +3215,10 @@
   "lat": 52.0391518,
   "lon": 5.2203198,
   "q": "Bunnik, Nederland"
+ },
+ "|cape town": {
+  "miss": true,
+  "t": 1797342992.3193848
  },
  "|de koog": {
   "city": null,
