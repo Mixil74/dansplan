@@ -1167,3 +1167,7 @@ instagram:
       venue: "De Sering"
       city: "Amsterdam"
       note: "found 2026-12-15"
+    - handle: koma_amsterdam
+      name: "Koma Amsterdam"
+      city: "Amsterdam"
+      note: "suggested 2026-12-15"
