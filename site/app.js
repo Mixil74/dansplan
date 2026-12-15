@@ -80,9 +80,16 @@
   // seen almost isometrically: steep pitch and a very narrow field of view.
   const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const VIEW = { pitch: 38, bearing: 25 }; // fairly top-down, turned a little
-  const C = { land: "#1b1f47", water: "#0e1230", park: "#1c2b47", road: "#2c3370", major: "#4a529c",
-              rail: "#2a2f63", label: "#a3a9d8", halo: "#161a3b", ink: "#07081a" };
-  const ROOFS = ["#2e3578", "#3b3486", "#2a4275", "#46397c", "#333d8c", "#7a3d77", "#6f6342", "#30447f", "#40357a"];
+  const C = { land: "#0f1636", water: "#070b22", park: "#101c36", road: "#1d2758", major: "#34407f",
+              rail: "#1a2150", label: "#9aa5d6", halo: "#0b1029", ink: "#04050f" };
+  // Night: dark blue roofs and walls, moonlight from a fixed angle, the feet of the buildings lit
+  // warm by the street (three hard bands: a graphic gradient), varying in colour and strength per building.
+  const ROOFS = ["#1c2656", "#222b62", "#1a2a5a", "#262a66", "#1f2d68", "#2a2a5e", "#1b2550"];
+  const STREET = ["#ffb347", "#ff9a3c", "#ffd27a", "#ff8550", "#ffc061", "#f7a35c", "#ffe09a"];   // lowest band
+  const DUSK = ["#a05a4e", "#8f4f52", "#a8735a", "#8a4a5a", "#a0684e", "#93605c", "#aa7f62"];     // middle band
+  const HX = 3;                                                                                    // height exaggeration
+  const bhash = (n) => ["%", ["floor", ["+", ["*", ["coalesce", ["get", "render_height"], 6], 37], ["to-number", ["coalesce", ["id"], 0]]]], n];
+  const pick = (arr, salt) => ["match", ["%", ["+", bhash(997), salt], arr.length], ...arr.slice(0, -1).flatMap((c, i) => [i, c]), arr[arr.length - 1]];
   const map = new maplibregl.Map({
     container: "map", style: "https://tiles.openfreemap.org/styles/liberty",
     center: [5.3, 52.2], zoom: 7, ...VIEW, maxPitch: 70, attributionControl: { compact: true },
@@ -121,15 +128,33 @@
     // Buildings: flat comic colours, no shading, a dark ink line along the foot of every wall.
     map.addLayer({ id: "dp-building-ink", type: "line", source: vec, "source-layer": "building", minzoom: 14,
       paint: { "line-color": C.ink, "line-width": ["interpolate", ["linear"], ["zoom"], 14, 0.6, 18, 2] } });
-    map.addLayer({ id: "dp-buildings", type: "fill-extrusion", source: vec, "source-layer": "building", minzoom: 13,
+    // City glow on the ground: a heat map over the place labels, so it is strongest in the dense
+    // centres and patchy at the edges.
+    map.addLayer({ id: "dp-citylight", type: "heatmap", source: vec, "source-layer": "place",
+      filter: ["in", ["get", "class"], ["literal", ["city", "town", "village", "suburb", "quarter", "neighbourhood"]]],
       paint: {
-        "fill-extrusion-color": ["match", ["%", ["floor", ["*", ["coalesce", ["get", "render_height"], 6], 3.7]], ROOFS.length],
-          ...ROOFS.slice(0, -1).flatMap((c, i) => [i, c]), ROOFS[ROOFS.length - 1]],
-        "fill-extrusion-height": ["interpolate", ["linear"], ["zoom"], 13, 0, 14.5, ["coalesce", ["get", "render_height"], 6]],
-        "fill-extrusion-base": ["coalesce", ["get", "render_min_height"], 0],
-        "fill-extrusion-vertical-gradient": false,
-        "fill-extrusion-opacity": 1,
-      } });
+        "heatmap-weight": ["match", ["get", "class"], "city", 1, "town", 0.7, "suburb", 0.6, "quarter", 0.5, "neighbourhood", 0.4, 0.35],
+        "heatmap-radius": ["interpolate", ["exponential", 2], ["zoom"], 6, 6, 10, 40, 14, 260, 16, 900],
+        "heatmap-intensity": ["interpolate", ["linear"], ["zoom"], 6, 0.6, 14, 1.2],
+        "heatmap-color": ["interpolate", ["linear"], ["heatmap-density"],
+          0, "rgba(0,0,0,0)", 0.2, "rgba(120,60,60,0.25)", 0.5, "rgba(230,120,50,0.45)", 0.8, "rgba(255,170,70,0.6)", 1, "rgba(255,215,130,0.7)"],
+        "heatmap-opacity": ["interpolate", ["linear"], ["zoom"], 6, 0.5, 13, 0.4, 17, 0.25],
+      } }, "dp-building-ink");
+    const H = ["*", ["coalesce", ["get", "render_height"], 6], HX], B0 = ["*", ["coalesce", ["get", "render_min_height"], 0], HX];
+    const at = (f) => ["+", B0, ["*", ["-", H, B0], f]];
+    const grow = (v) => ["interpolate", ["linear"], ["zoom"], 13, 0, 14.5, v];
+    // Some buildings stay dark: offices after hours.
+    const dark = ["==", ["%", bhash(991), 6], 0];
+    const bands = [
+      ["dp-buildings", at(0.42), H, pick(ROOFS, 0)],
+      ["dp-buildings-mid", at(0.16), at(0.42), ["case", dark, pick(ROOFS, 3), pick(DUSK, 1)]],
+      ["dp-buildings-low", B0, at(0.16), ["case", dark, pick(ROOFS, 5), pick(STREET, 2)]],
+    ];
+    for (const [id, base, top, color] of bands) {
+      map.addLayer({ id, type: "fill-extrusion", source: vec, "source-layer": "building", minzoom: 13,
+        paint: { "fill-extrusion-color": color, "fill-extrusion-height": grow(top), "fill-extrusion-base": grow(base),
+          "fill-extrusion-vertical-gradient": false, "fill-extrusion-opacity": 1 } });
+    }
     const empty = { type: "FeatureCollection", features: [] };
     map.addSource("dp-cloud-shadows", { type: "geojson", data: empty });
     map.addSource("dp-clouds", { type: "geojson", data: empty });
@@ -180,7 +205,8 @@
     let moveQueued = false;
     map.on("move", () => { if (moveQueued) return; moveQueued = true; requestAnimationFrame(() => { moveQueued = false; renderClouds(); }); });
     map.on("idle", () => { const n = places.length; refreshPlaces(); if (places.length !== n) renderClouds(); });
-    map.setLight({ anchor: "map", position: [1.4, 315, 40], color: "#ffffff", intensity: 0.45 });
+    // Moonlight: cool, from the south-west, fixed to the map so it doesn't turn with the view.
+    map.setLight({ anchor: "map", position: [1.5, 215, 55], color: "#bcd0ff", intensity: 0.55 });
     map.addSource("dp-radius", { type: "geojson", data: empty });
     map.addLayer({ id: "dp-radius-fill", type: "fill", source: "dp-radius", paint: { "fill-color": "#ff4fb4", "fill-opacity": 0.05 } });
     map.addLayer({ id: "dp-radius-line", type: "line", source: "dp-radius", paint: { "line-color": "#ff4fb4", "line-width": 1.5, "line-opacity": 0.7 } });
@@ -368,15 +394,15 @@
     const to = (fromDeg + 180) * Math.PI / 180;
     wind = { dx: Math.sin(to), dy: Math.cos(to) };
     const km = state.radius;
-    const count = Math.round((cover / 100) * 28);
+    const count = Math.round((cover / 100) * 130);
     clouds = [];
     for (let i = 0; i < count; i++) {
-      const size = Math.min(5, Math.max(0.9, km * rnd(0.1, 0.24)));  // cloud width in km
+      const size = Math.min(1, Math.max(0.18, km * rnd(0.02, 0.048))); // cloud width in km
       const base = rnd(5000, 10000);                                  // metres up: where clouds really hang
       // A cumulus: many overlapping puffs of different sizes on a flat base, tallest in the middle,
       // stretched a little along its length.
       const puffs = [];
-      const np = 10 + Math.floor(Math.random() * 8);
+      const np = 5 + Math.floor(Math.random() * 4);
       for (let j = 0; j < np; j++) {
         const ang = Math.random() * 2 * Math.PI, d = Math.sqrt(Math.random()) * 0.45;
         const x = Math.cos(ang) * d * size * 1.5, y = Math.sin(ang) * d * size * 0.75;
@@ -387,7 +413,7 @@
       }
       const wet = rain >= 0.3;
       const drops = [];
-      if (wet) for (let j = 0; j < 70; j++) {
+      if (wet) for (let j = 0; j < 14; j++) {
         const ang = Math.random() * 2 * Math.PI, d = Math.sqrt(Math.random()) * 0.4;
         drops.push({ x: Math.cos(ang) * d * size * 1.5, y: Math.sin(ang) * d * size * 0.75, phase: Math.random(), v: rnd(0.8, 1.2) });
       }
