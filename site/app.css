@@ -103,7 +103,7 @@ input[type="range"] { accent-color: var(--stamp); width: 100%; }
 }
 .ticker-label:hover { color: var(--ink); }
 .ticker-track { flex: 1; overflow: hidden; display: flex; align-items: center; min-width: 0; }
-.ticker-run { display: flex; white-space: nowrap; animation: tick 40s linear infinite; }
+.ticker-run { display: flex; white-space: nowrap; animation: tick 80s linear infinite; }
 .ticker:hover .ticker-run, .ticker:focus-within .ticker-run { animation-play-state: paused; }
 .ticker-set { display: flex; }
 .ticker-run a { color: var(--night); text-decoration: none; padding: 0 18px; position: relative; }

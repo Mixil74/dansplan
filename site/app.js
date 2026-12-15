@@ -597,7 +597,7 @@
       const set = one.repeat(reps);
       const quiet = set.replace(/<a /g, '<a tabindex="-1" ');
       run.innerHTML = `<span class="ticker-set">${one}${quiet.slice(one.replace(/<a /g, '<a tabindex="-1" ').length)}</span><span class="ticker-set" aria-hidden="true">${quiet}</span>`;
-      run.style.animationDuration = `${Math.max(12, (w1 * reps) / 45)}s`;
+      run.style.animationDuration = `${Math.max(24, (w1 * reps) / 22.5)}s`;
       run.style.animation = "";
     });
   }
