@@ -90,7 +90,7 @@
   const HX = 3;
   const CLOUDS = false;   // weather clouds switched off; the code stays for a later attempt
   // The moon: upper right of the screen in the default view (bearing 25 + 45), 50 degrees from the zenith.
-  const MOON = { az: 70, polar: 50 };                                                                                    // height exaggeration
+  const MOON = { az: 70, polar: 35 };                                                                                    // height exaggeration
   const bhash = (n) => ["%", ["floor", ["+", ["*", ["coalesce", ["get", "render_height"], 6], 37], ["to-number", ["coalesce", ["id"], 0]]]], n];
   const pick = (arr, salt) => ["match", ["%", ["+", bhash(997), salt], arr.length], ...arr.slice(0, -1).flatMap((c, i) => [i, c]), arr[arr.length - 1]];
   const map = new maplibregl.Map({

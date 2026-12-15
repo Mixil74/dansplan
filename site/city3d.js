@@ -4,7 +4,7 @@
 import * as THREE from "./vendor/three/three-dp.min.js";
 
 const STREET = ["#ffb347", "#ff9a3c", "#ffd27a", "#ff8550", "#ffc061", "#f7a35c", "#ffe09a"];
-const ROOFS = ["#3a4a9a", "#4652a8", "#34509a", "#4a4aa6", "#3c55ae", "#5048a0", "#38468e"];
+const ROOFS = ["#4a5cc0", "#5a66cc", "#4262b8", "#6258c4", "#4c6ad0", "#6a5ab8", "#4456aa", "#7a6cc8"];
 const STRENGTH = [0, 0.5, 0.75, 1, 0.65, 0.9];   // 0: a dark building
 
 function hash(n) {
@@ -13,7 +13,7 @@ function hash(n) {
 }
 
 export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 70, el: 40 }, onReady } = {}) {
-  let renderer, scene, camera, ground, sun, mesh = null, origin = null, built = "";
+  let renderer, scene, camera, ground, sun, mesh = null, lines = null, origin = null, built = "";
   const tmp = new THREE.Matrix4();
 
   // Local frame around `origin`: x east, y north, z up, in metres.
@@ -39,7 +39,7 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
     built = sig;
     origin = frame(c.lng, c.lat);
 
-    const pos = [], nrm = [], col = [], lit = [];
+    const pos = [], nrm = [], col = [], lit = [], ink = [];
     const seen = new Set();
     const maxR = 4500;
     for (const f of feats) {
@@ -66,10 +66,11 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
           pos.push(x, y, z); nrm.push(nx, ny, nz); col.push(roof.r, roof.g, roof.b);
           lit.push(warm.r * strength, warm.g * strength, warm.b * strength, litTop);
         };
-        // Walls
+        // Walls, plus ink lines along the roof edge and down the corners (the comic outline)
         for (const ring of [outer, ...holes]) {
           for (let i = 0; i < ring.length - 1; i++) {
             const [x1, y1] = ring[i], [x2, y2] = ring[i + 1];
+            ink.push(x1, y1, h + 0.05, x2, y2, h + 0.05, x1, y1, b, x1, y1, h);
             const dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy) || 1;
             const nx = dy / len, ny = -dx / len;
             push(x1, y1, b, nx, ny, 0); push(x2, y2, b, nx, ny, 0); push(x2, y2, h, nx, ny, 0);
@@ -90,6 +91,10 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
     geo.setAttribute("normal", new THREE.Float32BufferAttribute(nrm, 3));
     geo.setAttribute("color", new THREE.Float32BufferAttribute(col, 3));
     geo.setAttribute("aLit", new THREE.Float32BufferAttribute(lit, 4));
+    const lg = new THREE.BufferGeometry();
+    lg.setAttribute("position", new THREE.Float32BufferAttribute(ink, 3));
+    if (lines) { lines.geometry.dispose(); lines.geometry = lg; }
+    else { lines = new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: "#05061a", transparent: true, opacity: 0.85 })); scene.add(lines); }
     if (mesh) { mesh.geometry.dispose(); mesh.geometry = geo; mesh.visible = true; }
     else {
       const mat = new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide });
@@ -116,15 +121,15 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
     onAdd(m, gl) {
       camera = new THREE.Camera();
       scene = new THREE.Scene();
-      scene.add(new THREE.AmbientLight("#3a46a0", 1.3));
-      sun = new THREE.DirectionalLight("#c4d4ff", 3.2);
+      scene.add(new THREE.AmbientLight("#26307a", 0.7));
+      sun = new THREE.DirectionalLight("#d4e0ff", 4.5);
       sun.castShadow = true;
       sun.shadow.mapSize.set(4096, 4096);
       sun.shadow.bias = -0.0008;
       sun.shadow.normalBias = 0.6;
       scene.add(sun, sun.target);
       ground = new THREE.Mesh(new THREE.PlaneGeometry(20000, 20000),
-        new THREE.ShadowMaterial({ color: "#02040f", opacity: 0.6 }));
+        new THREE.ShadowMaterial({ color: "#02040f", opacity: 0.45 }));
       ground.receiveShadow = true;
       scene.add(ground);
       renderer = new THREE.WebGLRenderer({ canvas: m.getCanvas(), context: gl, antialias: true });
@@ -137,6 +142,7 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
     },
     render(gl, args) {
       if (!mesh || !mesh.visible || !origin) return;
+      if (lines) lines.visible = map.getZoom() > 14.3;
       // Shadow camera follows the view, sized to what is on screen.
       const c = map.getCenter();
       const [cx, cy] = toLocal(c.lng, c.lat);
