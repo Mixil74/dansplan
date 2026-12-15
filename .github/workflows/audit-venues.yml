@@ -1,0 +1,42 @@
+name: Check venue addresses
+
+# Looks up the real street address of venues the map placed by name only, and corrects the ones
+# that are off. Monthly, plus on demand.
+on:
+  schedule:
+    - cron: "47 3 2 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: audit-venues
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python -m scraper.audit_venues
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_SEARCH_KEY: ${{ secrets.GEMINI_SEARCH_KEY }}
+      - name: Save and refresh
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "dansplan-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/venues_manual.json data/venue_audit.json data/venue_audit_report.md
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Venue addresses checked"
+          git pull --rebase && git push
+          gh workflow run scrape.yml
