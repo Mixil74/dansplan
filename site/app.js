@@ -88,6 +88,7 @@
   const STREET = ["#ffb347", "#ff9a3c", "#ffd27a", "#ff8550", "#ffc061", "#f7a35c", "#ffe09a"];   // lowest band
   const DUSK = ["#a05a4e", "#8f4f52", "#a8735a", "#8a4a5a", "#a0684e", "#93605c", "#aa7f62"];     // middle band
   const HX = 3;
+  const CLOUDS = false;   // weather clouds switched off; the code stays for a later attempt
   // The moon: upper right of the screen in the default view (bearing 25 + 45), 50 degrees from the zenith.
   const MOON = { az: 70, polar: 50 };                                                                                    // height exaggeration
   const bhash = (n) => ["%", ["floor", ["+", ["*", ["coalesce", ["get", "render_height"], 6], 37], ["to-number", ["coalesce", ["id"], 0]]]], n];
@@ -212,7 +213,7 @@
       6, ["*", ["/", ["get", "s"], ["get", "w"]], 1.3393 * k], 16, ["*", ["/", ["get", "s"], ["get", "w"]], 1371.5 * k]];
     const fade = (v) => ["interpolate", ["linear"], ["zoom"], 9, v, 13.5, ["*", v, 0.8], 14.8, 0];
     const load = (id) => map.loadImage(`clouds/${id}.png`).then((r) => { map.addImage(id, r.data); imgWidth[id] = r.data.width; return id; });
-    Promise.all(Array.from({ length: 16 }, (_, i) => {
+    if (CLOUDS) Promise.all(Array.from({ length: 16 }, (_, i) => {
       const id = `cloud${String(i + 1).padStart(2, "0")}`;
       return Promise.all([load(id), load(`${id}-glow`)]).then(() => id).catch(() => null);
     })).then((ids) => {
@@ -398,6 +399,7 @@
   }
 
   async function updateWeather() {
+    if (!CLOUDS) return;
     const key = `${state.date}|${state.place.ll.map((x) => x.toFixed(1))}|${state.radius}`;
     if (key === weatherKey) return;
     weatherKey = key;
@@ -503,6 +505,7 @@
   }
 
   function renderClouds() {
+    if (!CLOUDS) return;
     if (!styleReady || !map.getSource("dp-clouds")) return;
     const [lat0, lon0] = state.place.ll, cl = Math.cos(lat0 * Math.PI / 180);
     const toLL = (xKm, yKm) => [lon0 + xKm / (111.32 * cl), lat0 + yKm / 110.57];
