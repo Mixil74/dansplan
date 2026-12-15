@@ -87,6 +87,7 @@
     container: "map", style: "https://tiles.openfreemap.org/styles/liberty",
     center: [5.3, 52.2], zoom: 7, ...VIEW, maxPitch: 70, attributionControl: { compact: true },
   });
+  window.dpMap = map;
   map.addControl(new maplibregl.NavigationControl({ visualizePitch: true }), "top-left");
   let styleReady = false, pending = null, youMarker = null;
   const markers = new Map(); // venueKey -> marker
@@ -95,6 +96,7 @@
   function restyle() {
     const style = map.getStyle();
     const vec = Object.keys(style.sources).find((k) => style.sources[k].type === "vector");
+    vecSource = vec;
     for (const l of style.layers) {
       const id = l.id, sl = l["source-layer"] || "";
       if (l.type === "background") paint(id, "background-color", C.land);
@@ -149,25 +151,35 @@
     map.addSource("dp-cloud-points", { type: "geojson", data: empty });
     // Realistic cloud photos (generated once, black keyed out) shown as floating sprites; the 3D puffs
     // above stay only as a fallback when the textures can't load.
-    Promise.all(Array.from({ length: 10 }, (_, i) => {
+    const sizeExpr = (k) => ["interpolate", ["exponential", 2], ["zoom"],
+      6, ["*", ["/", ["get", "s"], ["get", "w"]], 1.3393 * k], 16, ["*", ["/", ["get", "s"], ["get", "w"]], 1371.5 * k]];
+    const fade = (v) => ["interpolate", ["linear"], ["zoom"], 9, v, 13.5, ["*", v, 0.8], 14.8, 0];
+    const load = (id) => map.loadImage(`clouds/${id}.png`).then((r) => { map.addImage(id, r.data); imgWidth[id] = r.data.width; return id; });
+    Promise.all(Array.from({ length: 16 }, (_, i) => {
       const id = `cloud${String(i + 1).padStart(2, "0")}`;
-      return map.loadImage(`clouds/${id}.png`).then((r) => { map.addImage(id, r.data); return id; }).catch(() => null);
+      return Promise.all([load(id), load(`${id}-glow`)]).then(() => id).catch(() => null);
     })).then((ids) => {
       cloudImgs = ids.filter(Boolean);
       if (!cloudImgs.length) return;
       map.setLayoutProperty("dp-clouds", "visibility", "none");
-      map.addLayer({ id: "dp-cloud-sprites", type: "symbol", source: "dp-cloud-points",
-        layout: {
-          "icon-image": ["get", "img"], "icon-anchor": "bottom", "icon-rotate": ["get", "rot"],
-          "icon-allow-overlap": true, "icon-ignore-placement": true,
-          "icon-pitch-alignment": "viewport", "icon-rotation-alignment": "viewport",
-          // icon size follows the map scale, so a cloud stays the same size in kilometres when you zoom
-          "icon-size": ["interpolate", ["exponential", 2], ["zoom"], 6, ["*", ["get", "s"], 0.002616], 16, ["*", ["get", "s"], 2.679]],
-        },
-        paint: { "icon-opacity": ["interpolate", ["linear"], ["zoom"], 9, 0.2, 13.5, 0.16, 14.8, 0] } });
+      const layout = (img) => ({
+        "icon-image": img, "icon-anchor": "center", "icon-rotate": ["get", "rot"],
+        "icon-allow-overlap": true, "icon-ignore-placement": true,
+        "icon-pitch-alignment": "viewport", "icon-rotation-alignment": "viewport",
+        "icon-size": sizeExpr(1),   // follows the map scale: a cloud keeps its size in kilometres
+      });
+      map.addLayer({ id: "dp-cloud-sprites", type: "symbol", source: "dp-cloud-points", layout: layout(["get", "img"]),
+        paint: { "icon-opacity": ["*", ["get", "vis"], 0.25] } });
+      // The red rim of the original sheet, recoloured warm: only lit above towns and villages.
+      map.addLayer({ id: "dp-cloud-glow", type: "symbol", source: "dp-cloud-points", layout: layout(["concat", ["get", "img"], "-glow"]),
+        paint: { "icon-opacity": ["*", ["get", "vis"], ["get", "lit"], 0.7] } });
       clouds.forEach(assignImg);
+      refreshPlaces();
       renderClouds();
     });
+    let moveQueued = false;
+    map.on("move", () => { if (moveQueued) return; moveQueued = true; requestAnimationFrame(() => { moveQueued = false; renderClouds(); }); });
+    map.on("idle", () => { const n = places.length; refreshPlaces(); if (places.length !== n) renderClouds(); });
     map.setLight({ anchor: "map", position: [1.4, 315, 40], color: "#ffffff", intensity: 0.45 });
     map.addSource("dp-radius", { type: "geojson", data: empty });
     map.addLayer({ id: "dp-radius-fill", type: "fill", source: "dp-radius", paint: { "fill-color": "#ff4fb4", "fill-opacity": 0.05 } });
@@ -287,10 +299,33 @@
   // Each cloud is a stack of puffs (extruded circles hung at an altitude), so it sits in the scene:
   // it moves, turns and tilts with the map. A soft shadow on the ground, drift along the real wind.
   const weatherCache = new Map();
-  let weatherKey = "", clouds = [], wind = { dx: 1, dy: 0 }, cloudTimer = null, cloudImgs = [];
+  let weatherKey = "", clouds = [], wind = { dx: 1, dy: 0 }, cloudTimer = null, cloudImgs = [], vecSource = null;
+  const imgWidth = {};
+  // Towns and villages in view (from the map's own place labels): clouds above them catch the city light.
+  let places = [];
+  const PLACE_R = { city: 7, town: 3.5, village: 1.6, suburb: 2, quarter: 1.2, neighbourhood: 0.8 };
+  function refreshPlaces() {
+    if (!vecSource) return;
+    try {
+      places = map.querySourceFeatures(vecSource, { sourceLayer: "place" })
+        .filter((f) => PLACE_R[f.properties.class] && f.geometry.type === "Point")
+        .map((f) => ({ lon: f.geometry.coordinates[0], lat: f.geometry.coordinates[1], r: PLACE_R[f.properties.class] }));
+    } catch (e) { places = []; }
+    if (!places.length && window.CITIES) places = Object.values(window.CITIES).map((ll) => ({ lat: ll[0], lon: ll[1], r: 4 }));
+  }
+  function cityLight(lon, lat, rKm) {
+    const cl = Math.cos(lat * Math.PI / 180);
+    let lit = 0;
+    for (const p of places) {
+      const d = Math.hypot((p.lon - lon) * 111.32 * cl, (p.lat - lat) * 110.57);
+      const reach = p.r + rKm * 0.5;
+      if (d < reach) lit = Math.max(lit, 1 - (d / reach) ** 2);
+    }
+    return lit;
+  }
   function assignImg(c) {
     if (!cloudImgs.length) return;
-    c.img = c.drops.length && cloudImgs.includes("cloud08") ? "cloud08" : cloudImgs[Math.floor(Math.random() * cloudImgs.length)];
+    c.img = cloudImgs[Math.floor(Math.random() * cloudImgs.length)];
   }
   const WEATHER_DEMO = new URLSearchParams(location.search).has("weatherdemo");
 
@@ -337,7 +372,7 @@
     clouds = [];
     for (let i = 0; i < count; i++) {
       const size = Math.min(10, Math.max(1.6, km * rnd(0.2, 0.45))); // cloud width in km
-      const base = Math.max(350, km * rnd(45, 70));                  // metres above the city
+      const base = rnd(5000, 10000);                                  // metres up: where clouds really hang
       // A cumulus: many overlapping puffs of different sizes on a flat base, tallest in the middle,
       // stretched a little along its length.
       const puffs = [];
@@ -389,6 +424,26 @@
     return [[[lon - dx, lat - dy], [lon + dx, lat - dy], [lon + dx, lat + dy], [lon - dx, lat + dy], [lon - dx, lat - dy]]];
   }
 
+  // Where the camera's line of sight through a cloud at altitude h meets the ground: draw the sprite
+  // there, scaled up because it is closer to the camera. Gives true parallax against the streets.
+  function camera() {
+    const c = map.getCenter(), z = map.getZoom(), pitch = map.getPitch() * Math.PI / 180, bear = map.getBearing() * Math.PI / 180;
+    const fov = (map.getVerticalFieldOfView ? map.getVerticalFieldOfView() : 36.87) * Math.PI / 180;
+    const mpp = 40075016.686 * Math.cos(c.lat * Math.PI / 180) / (512 * 2 ** z);
+    const dist = (map.getCanvas().clientHeight / 2) / Math.tan(fov / 2) * mpp;
+    return { lon: c.lng, lat: c.lat, alt: dist * Math.cos(pitch),
+             e: -Math.sin(bear) * dist * Math.sin(pitch), n: -Math.cos(bear) * dist * Math.sin(pitch) };
+  }
+  function lift(cam, lon, lat, h) {
+    const cl = Math.cos(cam.lat * Math.PI / 180);
+    const pe = (lon - cam.lon) * 111320 * cl, pn = (lat - cam.lat) * 110570;
+    const ratio = cam.alt / h;
+    if (ratio < 1.15) return null;                                    // camera at or under the clouds
+    const t = cam.alt / (cam.alt - h);
+    const ge = cam.e + (pe - cam.e) * t, gn = cam.n + (pn - cam.n) * t;
+    return { lon: cam.lon + ge / (111320 * cl), lat: cam.lat + gn / 110570, scale: t, vis: Math.min(1, (ratio - 1.15) / 0.6) };
+  }
+
   function renderClouds() {
     if (!styleReady || !map.getSource("dp-clouds")) return;
     const [lat0, lon0] = state.place.ll, cl = Math.cos(lat0 * Math.PI / 180);
@@ -422,8 +477,15 @@
     }));
     map.getSource("dp-rain").setData({ type: "FeatureCollection", features: rainF });
     map.getSource("dp-clouds").setData({ type: "FeatureCollection", features: puffs });
-    map.getSource("dp-cloud-points").setData({ type: "FeatureCollection", features: clouds.filter((c) => c.img).map((c) => ({
-      type: "Feature", properties: { img: c.img, s: c.size * 1.7, rot: c.rot }, geometry: { type: "Point", coordinates: toLL(c.x, c.y) } })) });
+    const cam = camera(), pts = [];
+    clouds.filter((c) => c.img).forEach((c) => {
+      const [lon, lat] = toLL(c.x, c.y);
+      const g = lift(cam, lon, lat, c.base);
+      if (!g) return;
+      pts.push({ type: "Feature", properties: { img: c.img, w: imgWidth[c.img] || 256, s: c.size * 1.7 * g.scale, rot: c.rot,
+        vis: +g.vis.toFixed(2), lit: +cityLight(lon, lat, c.size).toFixed(2) }, geometry: { type: "Point", coordinates: [g.lon, g.lat] } });
+    });
+    map.getSource("dp-cloud-points").setData({ type: "FeatureCollection", features: pts });
     map.getSource("dp-cloud-shadows").setData({ type: "FeatureCollection", features: shadows });
   }
 
