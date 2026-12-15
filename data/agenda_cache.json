@@ -188,13 +188,13 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "e0633b07687a269b",
-"t": 1797347180.15611,
+"h": "d9ea34f2925996f6",
+"t": 1797348088.294756,
 "e": []
 },
 "https://garagenoord.com/club": {
 "h": "47e420f20c352318",
-"t": 1797347290.0989351,
+"t": 1797348101.9803667,
 "e": [
 {
 "date": "2026-12-18",
@@ -626,7 +626,7 @@
 },
 "https://thuishaven.nl/#agenda": {
 "h": "40b9dd258a9a9299",
-"t": 1797347313.2022252,
+"t": 1797348214.536977,
 "e": [
 {
 "date": "2026-12-19",
@@ -1175,10 +1175,10 @@
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
 "h": "d7bad854a9d38c70",
-"t": 1797347349.6970842,
+"t": 1797348230.192797,
 "e": [
 {
-"date": "2026-12-18",
+"date": "2025-12-18",
 "start": "23:59",
 "end": null,
 "title": "House of LIV",
@@ -1188,7 +1188,7 @@
 "venue": null
 },
 {
-"date": "2026-12-19",
+"date": "2025-12-19",
 "start": "23:59",
 "end": null,
 "title": "Disco Arabesquo",
@@ -1198,7 +1198,7 @@
 "venue": null
 },
 {
-"date": "2026-12-31",
+"date": "2025-12-31",
 "start": "22:00",
 "end": null,
 "title": "WaveCave",
@@ -1208,17 +1208,27 @@
 "venue": "Kelder"
 },
 {
-"date": "2027-01-14",
+"date": "2026-01-14",
 "start": "23:59",
 "end": null,
 "title": "DIP - CLUB KIDS Presents: LUXTURA",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/di-club-kids-presents-luxtura/2952721",
+"url": "https://www.paradiso.nl/programma/luxtura/2962529",
 "venue": null
 },
 {
-"date": "2027-01-22",
+"date": "2026-01-16",
+"start": "23:59",
+"end": null,
+"title": "DAY 16",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/day16/2962528",
+"venue": "Parallel"
+},
+{
+"date": "2026-01-22",
 "start": "23:59",
 "end": null,
 "title": "Distant",
@@ -1228,7 +1238,7 @@
 "venue": null
 },
 {
-"date": "2027-01-23",
+"date": "2026-01-23",
 "start": "20:00",
 "end": null,
 "title": "PAX-ROMANA × PRNCPTL: RITVS CORPORIS II",
@@ -1238,7 +1248,7 @@
 "venue": null
 },
 {
-"date": "2027-02-11",
+"date": "2026-02-11",
 "start": "21:00",
 "end": null,
 "title": "Scientist",
@@ -1252,8 +1262,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "46eef5dfd81ad8a8",
-"t": 1797343876.2183034,
+"h": "bd970b3afa86006b",
+"t": 1797348235.921777,
 "e": []
 },
 "https://ekko.nl/agenda/": {

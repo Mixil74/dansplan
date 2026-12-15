@@ -1102,13 +1102,6 @@
   "lon": 5.1684349,
   "q": "Achterdijk 12, Bunnik"
  },
- "funke|gent": {
-  "city": null,
-  "how": "nominatim",
-  "lat": 51.0570503,
-  "lon": 3.7277344,
-  "q": "Funke, Gent"
- },
  "gaasperpark|amsterdam": {
   "address": "Valburgdreef 1000, 1108 AW Amsterdam",
   "city": "Amsterdam",
@@ -2169,13 +2162,6 @@
   "lon": 5.8203306,
   "q": "Ambachtsweg 2, Nijmegen"
  },
- "papillon|amsterdam": {
-  "city": null,
-  "how": "nominatim",
-  "lat": 52.3965617,
-  "lon": 4.9068432,
-  "q": "Papillon, Amsterdam"
- },
  "paradigm|groningen": {
   "address": "Suikerlaan 2, 9743 DA Groningen",
   "city": "Groningen",
@@ -2620,10 +2606,6 @@
   "how": "audit",
   "lat": 51.649987,
   "lon": 5.630534
- },
- "sputnikclimbing|madrid": {
-  "miss": true,
-  "t": 1797347908.3141563
  },
  "stadhuisplein|eindhoven": {
   "city": null,

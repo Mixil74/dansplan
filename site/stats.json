@@ -1,14 +1,14 @@
 {
  "day": "2026-12-15",
- "generated": "2026-12-15T15:18",
- "total": 1035,
- "week": 223,
- "ig_events": 218,
- "sources": 257,
- "sources_live": 99,
+ "generated": "2026-12-15T15:26",
+ "total": 1020,
+ "week": 220,
+ "ig_events": 152,
+ "sources": 258,
+ "sources_live": 78,
  "tonight": 7,
- "amsterdam_week": 144,
- "problems": 28,
- "subject": "Dansplan: 223 feesten deze week, 7 vanavond",
- "text": "Dansplan, 15-12-2026 (scrape van 2026-12-15T15:18, 1447 s)\n\nFeesten op de kaart: 1035\n  vanavond: 7\n  komende 7 dagen: 223, waarvan Amsterdam 144\n\nBronnen: 257, met minstens één feest: 99\n  websites: 31 van 95 leveren iets\n  Instagram: 68 van 162 leveren iets, samen 218 feesten\n  Instagram-posts door het taalmodel: 656 (betaalde key gebruikt)\n  beste Instagram-bronnen: @happyfeelings.official 22, @wavy_nl 8, @sissis.amsterdam 8, @ratherlost_ 8, @raving.charlie 7\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nMeldingen in de log (28):\n  14:56:40 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  14:57:30 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  14:58:20 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  14:59:10 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  15:00:00 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  15:00:50 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  15:01:41 Techno Airlines: https://www.technoairlines.com/events/utrecht/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n  15:02:31 Techno Airlines: https://www.technoairlines.com/events/utrecht/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n\nhttps://mixil74.github.io/dansplan/"
+ "amsterdam_week": 148,
+ "problems": 15,
+ "subject": "Dansplan: 220 feesten deze week, 7 vanavond",
+ "text": "Dansplan, 15-12-2026 (scrape van 2026-12-15T15:26, 410 s)\n\nFeesten op de kaart: 1020\n  vanavond: 7\n  komende 7 dagen: 220, waarvan Amsterdam 148\n\nBronnen: 258, met minstens één feest: 78\n  websites: 36 van 95 leveren iets\n  Instagram: 42 van 163 leveren iets, samen 152 feesten\n  Instagram-posts door het taalmodel: 6 (betaalde key gebruikt)\n  beste Instagram-bronnen: @happyfeelings.official 22, @sissis.amsterdam 8, @raving.charlie 7, @isburningamsterdam 7, @toekomstmuziek.venue 6\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nMeldingen in de log (15):\n  15:20:51 Techno Airlines: detail https://www.technoairlines.com/event/%f0%9d%97%a2%f0%9d%97%a8%f0%9d%97%aa%f0%9d%97%98-%f0%9d%97%a6%f0%9d%97%a7%f0%9d%97%9c%f0%9\n  15:21:19 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/\n  15:23:44 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  15:23:56 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  15:24:39 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  15:25:27 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnecti\n  15:25:30 instagram: @bardancingmultipla: Invalid user id\n  15:25:31 instagram: @br020: Invalid user id\n\nhttps://mixil74.github.io/dansplan/"
 }
