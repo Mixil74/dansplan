@@ -203,6 +203,26 @@
   "is_venue": true
  },
  {
+  "name": "TOFFLER",
+  "ra": "https://ra.co/promoters/36412",
+  "instagram": "tofflerrotterdam",
+  "website": "https://www.toffler.nl",
+  "followers": 22,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 9,
+  "venues": [
+   "Toffler"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "nachbar",
   "ra": "https://ra.co/promoters/147075",
   "instagram": "nachbar_169",
@@ -220,6 +240,26 @@
    "Amsterdam"
   ],
   "next": "2026-12-17",
+  "is_venue": true
+ },
+ {
+  "name": "Shelter Amsterdam",
+  "ra": "https://ra.co/clubs/124413",
+  "instagram": "shelteramsterdam",
+  "website": "https://www.shelteramsterdam.nl",
+  "followers": 456,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 8,
+  "venues": [
+   "Shelter Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-18",
   "is_venue": true
  },
  {
@@ -263,38 +303,18 @@
   "is_venue": true
  },
  {
-  "name": "TOFFLER",
-  "ra": "https://ra.co/promoters/36412",
-  "instagram": "tofflerrotterdam",
-  "website": "https://www.toffler.nl",
-  "followers": 22,
-  "area": "Rotterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 8,
-  "venues": [
-   "Toffler"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-19",
-  "is_venue": true
- },
- {
-  "name": "Shelter Amsterdam",
-  "ra": "https://ra.co/clubs/124413",
-  "instagram": "shelteramsterdam",
-  "website": "https://www.shelteramsterdam.nl",
-  "followers": 456,
+  "name": "BRET",
+  "ra": "https://ra.co/clubs/108549",
+  "instagram": "bret.bar",
+  "website": "https://www.bret.bar",
+  "followers": 147,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
   ],
   "events": 7,
   "venues": [
-   "Shelter Amsterdam"
+   "BRET"
   ],
   "cities": [
    "Amsterdam"
@@ -376,26 +396,6 @@
   "venues": [
    "Basement Amsterdam",
    "Grand Café Heineken Hoek"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "BRET",
-  "ra": "https://ra.co/clubs/108549",
-  "instagram": "bret.bar",
-  "website": "https://www.bret.bar",
-  "followers": 147,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 6,
-  "venues": [
-   "BRET"
   ],
   "cities": [
    "Amsterdam"
@@ -873,6 +873,26 @@
   "is_venue": false
  },
  {
+  "name": "Rotterdamse Rave",
+  "ra": "https://ra.co/promoters/43423",
+  "instagram": "rotterdamrave",
+  "website": "https://www.rotterdamrave.com",
+  "followers": 325,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Maassilo"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2027-02-06",
+  "is_venue": false
+ },
+ {
   "name": "Watt events",
   "ra": "https://ra.co/promoters/84541",
   "instagram": "watt_events",
@@ -1327,7 +1347,7 @@
   "ra": "https://ra.co/promoters/117681",
   "instagram": "wetplayground",
   "website": "https://kittyguide.online",
-  "followers": 674,
+  "followers": 675,
   "area": "Barcelona",
   "sources": [
    "Resident Advisor"
@@ -1347,7 +1367,7 @@
   "ra": "https://ra.co/promoters/102759",
   "instagram": "paxromana.xxi",
   "website": "https://soundcloud.com/paxromana_xxi",
-  "followers": 346,
+  "followers": 347,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -3858,6 +3878,26 @@
   ],
   "cities": [
    "Den Haag"
+  ],
+  "next": "2027-01-30",
+  "is_venue": false
+ },
+ {
+  "name": "Tasture Media",
+  "ra": "https://ra.co/promoters/199539",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "The Hague",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "O.J.V. Koornbeurs"
+  ],
+  "cities": [
+   "Delft"
   ],
   "next": "2027-01-30",
   "is_venue": false
