@@ -20,6 +20,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Stamp asset versions (no stale app.js from the browser cache)
+        run: |
+          v=$(git rev-parse --short HEAD)
+          sed -i -e "s#href=\"app.css\"#href=\"app.css?v=$v\"#" -e "s#s.src = \"app.js\"#s.src = \"app.js?v=$v\"#" -e "s#src=\"cities.js\"#src=\"cities.js?v=$v\"#" site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
