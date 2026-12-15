@@ -87,7 +87,9 @@
   const ROOFS = ["#1c2656", "#222b62", "#1a2a5a", "#262a66", "#1f2d68", "#2a2a5e", "#1b2550"];
   const STREET = ["#ffb347", "#ff9a3c", "#ffd27a", "#ff8550", "#ffc061", "#f7a35c", "#ffe09a"];   // lowest band
   const DUSK = ["#a05a4e", "#8f4f52", "#a8735a", "#8a4a5a", "#a0684e", "#93605c", "#aa7f62"];     // middle band
-  const HX = 3;                                                                                    // height exaggeration
+  const HX = 3;
+  // The moon: upper right of the screen in the default view (bearing 25 + 45), 50 degrees from the zenith.
+  const MOON = { az: 70, polar: 50 };                                                                                    // height exaggeration
   const bhash = (n) => ["%", ["floor", ["+", ["*", ["coalesce", ["get", "render_height"], 6], 37], ["to-number", ["coalesce", ["id"], 0]]]], n];
   const pick = (arr, salt) => ["match", ["%", ["+", bhash(997), salt], arr.length], ...arr.slice(0, -1).flatMap((c, i) => [i, c]), arr[arr.length - 1]];
   const map = new maplibregl.Map({
@@ -150,6 +152,25 @@
       ["dp-buildings-mid", at(0.16), at(0.42), ["case", dark, pick(ROOFS, 3), pick(DUSK, 1)]],
       ["dp-buildings-low", B0, at(0.16), ["case", dark, pick(ROOFS, 5), pick(STREET, 2)]],
     ];
+    // Hard moon shadows. MapLibre can't cast shadows, so each building's footprint is drawn again,
+    // shifted away from the moon by its own shadow length, in a few steps so the copies join into
+    // one solid shadow. Buildings are bucketed by height because a shift can't vary per building.
+    const away = (MOON.az + 180) * Math.PI / 180, slope = Math.tan(MOON.polar * Math.PI / 180);
+    const mpp18 = 78271.517 * Math.cos(52.37 * Math.PI / 180) / 2 ** 18;   // metres per pixel at zoom 18
+    const BUCKETS = [[0, 8, 7], [8, 13, 11], [13, 19, 16], [19, 28, 24], [28, 45, 36], [45, 80, 60], [80, 999, 110]];
+    BUCKETS.forEach(([lo, hi, h], bi) => {
+      [0.34, 0.67, 1].forEach((f, si) => {
+        const px18 = (h * HX * slope * f) / mpp18;
+        const tr = (k) => [Math.sin(away) * px18 * k, -Math.cos(away) * px18 * k];
+        map.addLayer({ id: `dp-moonshadow-${bi}-${si}`, type: "fill", source: vec, "source-layer": "building", minzoom: 14,
+          filter: ["all", [">=", ["coalesce", ["get", "render_height"], 6], lo], ["<", ["coalesce", ["get", "render_height"], 6], hi]],
+          paint: { "fill-color": "#060a1e", "fill-antialias": false,
+            "fill-opacity": ["interpolate", ["linear"], ["zoom"], 14, 0, 14.6, 1],
+            "fill-translate-anchor": "map",
+            "fill-translate": ["interpolate", ["exponential", 2], ["zoom"], 14, ["literal", tr(1 / 16)], 18, ["literal", tr(1)], 20, ["literal", tr(4)]] } },
+          "dp-building-ink");
+      });
+    });
     for (const [id, base, top, color] of bands) {
       map.addLayer({ id, type: "fill-extrusion", source: vec, "source-layer": "building", minzoom: 13,
         paint: { "fill-extrusion-color": color, "fill-extrusion-height": grow(top), "fill-extrusion-base": grow(base),
@@ -206,7 +227,7 @@
     map.on("move", () => { if (moveQueued) return; moveQueued = true; requestAnimationFrame(() => { moveQueued = false; renderClouds(); }); });
     map.on("idle", () => { const n = places.length; refreshPlaces(); if (places.length !== n) renderClouds(); });
     // Moonlight: cool, from the south-west, fixed to the map so it doesn't turn with the view.
-    map.setLight({ anchor: "map", position: [1.5, 215, 55], color: "#bcd0ff", intensity: 0.55 });
+    map.setLight({ anchor: "map", position: [1.5, MOON.az, MOON.polar], color: "#bcd0ff", intensity: 0.6 });
     map.addSource("dp-radius", { type: "geojson", data: empty });
     map.addLayer({ id: "dp-radius-fill", type: "fill", source: "dp-radius", paint: { "fill-color": "#ff4fb4", "fill-opacity": 0.05 } });
     map.addLayer({ id: "dp-radius-line", type: "line", source: "dp-radius", paint: { "line-color": "#ff4fb4", "line-width": 1.5, "line-opacity": 0.7 } });
