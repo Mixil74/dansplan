@@ -80,11 +80,13 @@
   // seen almost isometrically: steep pitch and a very narrow field of view.
   const REDUCED = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const VIEW = { pitch: 38, bearing: 25 }; // fairly top-down, turned a little
-  const C = { land: "#0f1636", water: "#070b22", park: "#101c36", road: "#1d2758", major: "#34407f",
+  // Blue hour over Amsterdam: dark ground, navy water, roads glowing sodium orange,
+  // facades warm from the street up, roofs cool slate catching the last of the sky.
+  const C = { land: "#0c1124", water: "#0a1838", park: "#0e1a2c", road: "#b8662c", major: "#ffc46e",
               rail: "#1a2150", label: "#9aa5d6", halo: "#0b1029", ink: "#04050f" };
   // Night: dark blue roofs and walls, moonlight from a fixed angle, the feet of the buildings lit
   // warm by the street (three hard bands: a graphic gradient), varying in colour and strength per building.
-  const ROOFS = ["#1c2656", "#222b62", "#1a2a5a", "#262a66", "#1f2d68", "#2a2a5e", "#1b2550"];
+  const ROOFS = ["#3b4766", "#455170", "#36425e", "#4a5577", "#3f4b6a", "#505a7c", "#34405c"];
   const STREET = ["#ffb347", "#ff9a3c", "#ffd27a", "#ff8550", "#ffc061", "#f7a35c", "#ffe09a"];   // lowest band
   const DUSK = ["#a05a4e", "#8f4f52", "#a8735a", "#8a4a5a", "#a0684e", "#93605c", "#aa7f62"];     // middle band
   const HX = 3;
@@ -129,6 +131,17 @@
         else { paint(id, "text-color", C.label); paint(id, "text-halo-color", C.halo); paint(id, "text-halo-width", 1.4); }
       }
     }
+    // Street-light glow: a wide blurred line under every road, brightest on the main roads.
+    const firstRoad = style.layers.find((l) => (l["source-layer"] || "") === "transportation" && l.type === "line");
+    map.addLayer({ id: "dp-road-glow", type: "line", source: vec, "source-layer": "transportation", minzoom: 11,
+      filter: ["match", ["get", "class"], ["motorway", "trunk", "primary", "secondary", "tertiary", "minor", "street"], true, false],
+      layout: { "line-cap": "round", "line-join": "round" },
+      paint: {
+        "line-color": ["match", ["get", "class"], ["motorway", "trunk", "primary", "secondary"], "#ffb052", "#ff8a2e"],
+        "line-width": ["interpolate", ["exponential", 1.6], ["zoom"], 11, 3, 14, 14, 17, 60],
+        "line-blur": ["interpolate", ["exponential", 1.6], ["zoom"], 11, 3, 14, 12, 17, 50],
+        "line-opacity": ["match", ["get", "class"], ["motorway", "trunk", "primary", "secondary"], 0.35, 0.2],
+      } }, firstRoad ? firstRoad.id : undefined);
     // Buildings: flat comic colours, no shading, a dark ink line along the foot of every wall.
     map.addLayer({ id: "dp-building-ink", type: "line", source: vec, "source-layer": "building", minzoom: 14,
       paint: { "line-color": C.ink, "line-width": ["interpolate", ["linear"], ["zoom"], 14, 0.6, 18, 2] } });
@@ -149,13 +162,13 @@
     const grow = (v) => ["interpolate", ["linear"], ["zoom"], 13, 0, 14.5, v];
     // Street light up the walls as a smooth gradient: thin bands near the street, fading into the
     // dark roof colour. Each building gets its own warm tint and strength; one in six stays dark.
-    const NB = 9, LIT = 0.6, NIGHT = "#1f2860";
+    const NB = 9, LIT = 0.96, NIGHT = "#2a2140";
     const hex = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
     const mix = (a, b, t) => "#" + hex(a).map((v, i) => Math.round(v + (hex(b)[i] - v) * t).toString(16).padStart(2, "0")).join("");
-    const STRENGTH = [0, 0.45, 0.75, 1, 0.6, 0.9];
+    const STRENGTH = [0.35, 0.6, 0.8, 1, 0.7, 0.9];
     const variant = ["+", ["*", ["%", bhash(991), STRENGTH.length], STREET.length], ["%", bhash(997), STREET.length]];
     const bandColor = (f) => {
-      const fall = Math.pow(1 - f, 1.8);           // strong at the street, gone by the top of the lit part
+      const fall = 0.25 + 0.75 * Math.pow(1 - f, 1.3);   // bright at the street, still warm under the eaves
       const cols = [];
       STRENGTH.forEach((st) => STREET.forEach((c) => cols.push(mix(NIGHT, c, fall * st))));
       return ["match", variant, ...cols.slice(0, -1).flatMap((c, i) => [i, c]), cols[cols.length - 1]];
@@ -190,8 +203,8 @@
         const tr = (k) => [Math.sin(away) * px18 * k, -Math.cos(away) * px18 * k];
         map.addLayer({ id: `dp-moonshadow-${bi}-${si}`, type: "fill", source: vec, "source-layer": "building", minzoom: 14,
           filter: ["all", [">=", ["coalesce", ["get", "render_height"], 6], lo], ["<", ["coalesce", ["get", "render_height"], 6], hi]],
-          paint: { "fill-color": "#060a1e", "fill-antialias": false,
-            "fill-opacity": ["interpolate", ["linear"], ["zoom"], 14, 0, 14.6, 1],
+          paint: { "fill-color": "#04081a", "fill-antialias": false,
+            "fill-opacity": ["interpolate", ["linear"], ["zoom"], 14, 0, 14.6, 0.5],
             "fill-translate-anchor": "map",
             "fill-translate": ["interpolate", ["exponential", 2], ["zoom"], 14, ["literal", tr(1 / 16)], 18, ["literal", tr(1)], 20, ["literal", tr(4)]] } },
           "dp-building-ink");
