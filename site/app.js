@@ -164,6 +164,19 @@
     for (let i = 0; i < NB; i++) {
       bands.push([`dp-buildings-${i}`, i === 0 ? B0 : at(edges[i]), at(edges[i + 1]), bandColor((edges[i] + edges[i + 1]) / 2 / LIT)]);
     }
+    // Prefer the three.js city (real shadows, smooth street light); the MapLibre layers below stay
+    // as the fallback when it can't load.
+    const firstSymbol = (map.getStyle().layers.find((l) => l.type === "symbol") || {}).id;
+    const useCity3D = () => {
+      if (map.getLayer("dp-city3d") || !window.dpCity3D) return;
+      try {
+        window.dpCity3D(map, { source: vec, beforeId: firstSymbol, exaggerate: HX, moon: { az: MOON.az, el: 90 - MOON.polar },
+          onReady: () => map.getStyle().layers.forEach((l) => {
+            if (l.id.startsWith("dp-buildings") || l.id.startsWith("dp-moonshadow")) map.setLayoutProperty(l.id, "visibility", "none");
+          }) });
+      } catch (e) { console.warn("3D city failed", e); }
+    };
+    if (window.dpCity3D) setTimeout(useCity3D, 0); else window.addEventListener("dp-city3d", useCity3D, { once: true });
     // Hard moon shadows. MapLibre can't cast shadows, so each building's footprint is drawn again,
     // shifted away from the moon by its own shadow length, in a few steps so the copies join into
     // one solid shadow. Buildings are bucketed by height because a shift can't vary per building.
