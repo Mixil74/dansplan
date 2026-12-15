@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: "37 2 * * 1"
   workflow_dispatch:
+    inputs:
+      max_ig:
+        description: "Max Instagram accounts to add"
+        default: "15"
 
 permissions:
   contents: write
@@ -18,7 +22,7 @@ concurrency:
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -28,6 +32,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          DISCOVER_MAX_IG: ${{ inputs.max_ig || '15' }}
       - name: Save and refresh
         env:
           GH_TOKEN: ${{ github.token }}

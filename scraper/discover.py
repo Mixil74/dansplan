@@ -10,6 +10,7 @@ to data/discover_report.md.
 """
 import json
 import os
+import re
 import time
 from collections import Counter, defaultdict
 from datetime import date
@@ -24,6 +25,7 @@ from .suggestions import CONFIG, ROOT, ig_facts, judge
 MAX_SITES = int(os.environ.get("DISCOVER_MAX_SITES", 25))
 MAX_IG = int(os.environ.get("DISCOVER_MAX_IG", 15))
 MIN_TAGGED_BY = 2
+HISTORY_DAYS = int(os.environ.get("DISCOVER_HISTORY_DAYS", 182))
 STATE = os.path.join(ROOT, "data", "discover_state.json")
 REPORT = os.path.join(ROOT, "data", "discover_report.md")
 SKIP_HOSTS = ("ra.co", "instagram.com", "facebook.com", "linktr.ee", "soundcloud.com", "eventbrite", "tiktok.com",
@@ -83,6 +85,48 @@ def venue_sites(cfg, events):
     return [info[h] for h, _ in count.most_common()]
 
 
+def ra_history(http, cfg):
+    """Promoters of RA events in our areas over the past half year: the live part of RA's promoter
+    directory (ra.co/promoters/nl/amsterdam), without the collectives that stopped years ago."""
+    from datetime import datetime, timedelta
+    from .sources import ra
+    end = datetime.now()
+    start = end - timedelta(days=HISTORY_DAYS)
+    agg = {}
+    for area in cfg["ra"]["areas"]:
+        slug = area["slug"]
+        area_id = area.get("id") or ra.resolve_area(http, slug, log)
+        if not area_id:
+            continue
+        try:
+            rows = ra._fetch_listings(http, area_id, slug, start, end, ra.LISTING_FIELDS_RICH, log)
+        except Exception as e:  # noqa: BLE001
+            log(f"RA history {slug} failed: {e}")
+            continue
+        log(f"RA history {slug}: {len(rows)} events in {HISTORY_DAYS} days")
+        for row in rows:
+            ev = row.get("event") or {}
+            vname = (ev.get("venue") or {}).get("name") or ""
+            for pr in ev.get("promoters") or []:
+                ig = next((x.get("link") for x in pr.get("socialMediaLinks") or [] if x.get("platform") == "INSTAGRAM"), None)
+                if not pr.get("name"):
+                    continue
+                a = agg.setdefault(pr["id"], {"name": pr["name"], "events": 0, "cities": [], "venues": set(), "instagram": None})
+                a["events"] += 1
+                a["venues"].add(vname)
+                if area.get("city") not in a["cities"]:
+                    a["cities"].append(area.get("city"))
+                if ig:
+                    m = re.search(r"instagram\.com/([A-Za-z0-9_.]+)", ig)
+                    a["instagram"] = m.group(1) if m else ig
+    out = []
+    for a in agg.values():
+        k = norm(a["name"])
+        a["is_venue"] = any(norm(v) and (norm(v) in k or k in norm(v)) for v in a.pop("venues"))
+        out.append(a)
+    return out
+
+
 def ig_candidates(cfg, promoters, mentions):
     have = {a["handle"].lower() for a in (cfg.get("instagram") or {}).get("accounts", [])}
     cands = {}
@@ -119,6 +163,15 @@ def main():
     log(f"{added_sites} venue websites added to the agenda reader")
 
     http = Http(delay=1)
+    hist = ra_history(http, cfg)
+    by = {(p.get("instagram") or "").lower().strip("@/ "): p for p in promoters if p.get("instagram")}
+    for p in hist:
+        h = (p.get("instagram") or "").lower().strip("@/ ")
+        if h and (h not in by or by[h].get("events", 0) < p["events"]):
+            by[h] = p
+    promoters = list(by.values())
+    log(f"{len(hist)} RA promoters active in the last {HISTORY_DAYS} days, "
+        f"{sum(1 for p in hist if p.get('instagram'))} with Instagram")
     judged = added_ig = 0
     for h, c in ig_candidates(cfg, promoters, mentions):
         if added_ig >= MAX_IG or judged >= MAX_IG * 3:
