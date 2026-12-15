@@ -17,11 +17,28 @@
   "lat": 51.55787,
   "lon": 5.09284
  },
+ "a dam toren|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.384226,
+  "lon": 4.901639
+ },
  "a sense of place|": {
   "city": null,
   "how": "source",
   "lat": 52.38,
   "lon": 4.88
+ },
+ "a sense of place|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3808758,
+  "lon": 4.8826176,
+  "q": "a Sense of Place, Amsterdam"
+ },
+ "abu teatro|utrecht": {
+  "miss": true,
+  "t": 1797335382.2526283
  },
  "afas live|amsterdam": {
   "city": "Amsterdam",
@@ -528,6 +545,12 @@
   "how": "source",
   "lat": 52.469667,
   "lon": 4.596584
+ },
+ "club paap|": {
+  "city": null,
+  "how": "source",
+  "lat": 52.16,
+  "lon": 5.39
  },
  "club paard|den haag": {
   "city": "Den Haag",
@@ -1458,12 +1481,20 @@
   "lon": 6.1112203,
   "q": "De Berckt 1, Baarlo"
  },
+ "kelder|amsterdam": {
+  "miss": true,
+  "t": 1797335380.8114154
+ },
  "ketelhuis|eindhoven": {
   "city": null,
   "how": "nominatim",
   "lat": 51.4481263,
   "lon": 5.4573346,
   "q": "Ketelhuis, Eindhoven"
+ },
+ "kleine zaal|amsterdam": {
+  "miss": true,
+  "t": 1797335383.7039073
  },
  "kleine zaal|eindhoven": {
   "miss": true,
@@ -1513,6 +1544,13 @@
   "how": "source",
   "lat": 52.06,
   "lon": 4.32
+ },
+ "lagerwal|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.40591,
+  "lon": 4.8850031,
+  "q": "tt. Melissaweg 57, 1033 SP Amsterdam, Amsterdam"
  },
  "landgoed groeneveld|baarn": {
   "city": null,
@@ -2007,6 +2045,12 @@
   "lon": 6.5391945,
   "q": "Suikerlaan 6, 9743 AD, Groningen, Groningen"
  },
+ "paradiso noord tolhuistuin|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.383339,
+  "lon": 4.903119
+ },
  "paradiso|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -2327,6 +2371,12 @@
   "lat": 52.05256,
   "lon": 4.5208009,
   "q": "Van der Hagenstraat 20, Zoetermeer"
+ },
+ "simplon|groningen": {
+  "city": "Groningen",
+  "how": "source",
+  "lat": 53.22455,
+  "lon": 6.564174
  },
  "sissi s amsterdam|amsterdam": {
   "city": null,

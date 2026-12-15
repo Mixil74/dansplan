@@ -188,8 +188,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "8addf11ee56f945c",
-"t": 1797286423.5456293,
+"h": "27d068a450573911",
+"t": 1797334965.506843,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -621,8 +621,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "617031d753fe9d54",
-"t": 1797286120.237858,
+"h": "ec29c293033c8243",
+"t": 1797334992.0962484,
 "e": [
 {
 "date": "2026-12-19",
@@ -940,16 +940,17 @@
 ]
 },
 "https://skatecafe.weticket.io/": {
-"h": "060f8b70f62d0256",
-"t": 1797286443.9065619,
+"h": "b481a3b1938d1bd9",
+"t": 1797334987.4631138,
 "e": [
 {
 "date": "2026-12-18",
 "start": "22:00",
 "end": null,
-"title": "NACHTWINKEL",
+"title": "NACHTWINKEL W/ AMALIAH B2B RE:NI, DE SCHUURMAN, DJ RTJE, JUSTME, RICHELLE SOIGNI, SHAUN D, STYN, TORUS, VESUVIO VORTEX",
 "artists": [
-"Amaliah B2B Re:ni",
+"Amaliah",
+"Re:ni",
 "De Schuurman",
 "DJ Rtje",
 "Justme",
@@ -967,17 +968,19 @@
 "date": "2026-12-19",
 "start": "22:00",
 "end": null,
-"title": "10 JAAR SKATE",
+"title": "[SOLD OUT] 10 JAAR SKATE W/ BERKAN V8, BRASS RAVE UNIT (LIVE), CRISTEL & SJAAK, DJ 30SECONDS, DJ BA & CO B2B MAX VET, DJ SCHOOLFEEST, DOPPELGANG, EDGAR RAMIRO, EYCEE B2B LIEKE TR, FUNTASTIC 10, JAN KOSTER, KLEINE CRACK (DJ), KUTTECLUB & MORE",
 "artists": [
 "Berkan V8",
 "Brass Rave Unit",
 "Cristel & Sjaak",
 "DJ 30seconds",
-"DJ Ba & Co B2B Max Vet",
+"DJ Ba & Co",
+"Max Vet",
 "DJ Schoolfeest",
 "Doppelgang",
 "Edgar Ramiro",
-"Eycee B2B Lieke Tr",
+"Eycee",
+"Lieke TR",
 "Funtastic 10",
 "Jan Koster",
 "Kleine Crack",
@@ -998,15 +1001,30 @@
 "venue": null
 },
 {
+"date": "2027-01-15",
+"start": "23:00",
+"end": null,
+"title": "MOODY MEHRAN | ALL NIGHT",
+"artists": [
+"Moody Mehran"
+],
+"kind": "club",
+"url": "https://skatecafe.weticket.io/moody-mehran-all-night",
+"venue": null
+},
+{
 "date": "2027-01-29",
 "start": "22:00",
 "end": null,
-"title": "CLUB NIGHT",
+"title": "CLUB NIGHT W/ I-F, BENNINJA B2B DJ PURPUR (DE), FATMUSKA B2B ELLI B (DE), JAMES BF B2B PEP, MALOU",
 "artists": [
 "I-F",
-"Benninja B2B DJ Purpur",
-"Fatmuska B2B Elli B",
-"James Bf B2B Pep",
+"Benninja",
+"DJ Purpur",
+"Fatmuska",
+"Elli B",
+"James BF",
+"Pep",
 "Malou"
 ],
 "kind": "club",
@@ -1021,6 +1039,1597 @@
 "artists": [],
 "kind": "club",
 "url": "https://skatecafe.weticket.io/dick-disko-3",
+"venue": null
+}
+]
+},
+"https://madamamsterdam.nl/madam-by-night/": {
+"h": "430cde956aece99e",
+"t": 1797335000.4447727,
+"e": []
+},
+"https://www.toffler.nl/club/": {
+"h": "a6a667fab556d23d",
+"t": 1797335003.699347,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "TOFFLER Presents Paco Osuna",
+"artists": [
+"Paco Osuna",
+"Rayzir",
+"LUUN"
+],
+"kind": "club",
+"url": "https://shop.paylogic.com/ad2010bc211548eb934c78399bd0ed2f",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "TOFFLER Presents Chris Luno",
+"artists": [
+"Chris Luno",
+"Nina Malay B2B Ben Horton",
+"Bumpr",
+"Thijs Koning"
+],
+"kind": "club",
+"url": "https://shop.paylogic.com/f87c2f894be34e77a417b65be1a8da50",
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": null,
+"end": null,
+"title": "TOFFLER Presents NYE 2027",
+"artists": [
+"Auke B2B Natural Born Chiller",
+"Benny Rodrigues",
+"BRUV B2B Raphaelito",
+"Changi B2B JAYC",
+"Goodlife B2B Labba",
+"Lexi B2B Miles",
+"Michel de Hey"
+],
+"kind": "club",
+"url": "https://shop.paylogic.com/f106b79b512f4cbfbd74877daa9f0f47",
+"venue": null
+},
+{
+"date": "2027-01-08",
+"start": null,
+"end": null,
+"title": "TOFFLER Presents Toffler Talents Techno",
+"artists": [],
+"kind": "club",
+"url": "https://forms.gle/jkZHbyqhq3EUaTfd9",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "TOFFLER Presents Toffler Talents House",
+"artists": [],
+"kind": "club",
+"url": "https://forms.gle/4NyZrc2qqN2V3tGM8",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "TOFFLER Presents D|K|OXY | all night long",
+"artists": [
+"D|K|OXY"
+],
+"kind": "club",
+"url": "https://shop.paylogic.com/e1ea0621c64e4cbca155662a613dc0a1",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "TOFFLER Presents Anderdox and friends",
+"artists": [
+"Anderdox",
+"A.N.D. B2B Angello Morello",
+"Edson Cesar B2B Lozo",
+"G-No b2b Rejacket",
+"Melissa Eliza B2B Youz"
+],
+"kind": "club",
+"url": "https://shop.paylogic.com/891e1d55e3f642999f1cf7d15fd0af01",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "TOFFLER Presents The Tunegirl",
+"artists": [
+"The tunegirl",
+"Flansie",
+"Infinite Pleasure",
+"NADIA"
+],
+"kind": "club",
+"url": "https://shop.paylogic.com/87cfc4c94ed9433b9387ea16eed1ddaa",
+"venue": null
+}
+]
+},
+"https://www.mezz.nl/programma/": {
+"h": "a46bbcae677faf0e",
+"t": 1797335005.5818126,
+"e": []
+},
+"https://www.paradiso.nl/subbrand/club-paradiso/97": {
+"h": "2bf60fe3c9c5b055",
+"t": 1797335009.6382217,
+"e": [
+{
+"date": "2026-12-18",
+"start": "23:59",
+"end": null,
+"title": "House of LIV",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/house-of-liv/2947221",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": "23:59",
+"end": null,
+"title": "Disco Arabesquo",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/disco-arabesquo/2944647",
+"venue": null
+},
+{
+"date": "2026-12-22",
+"start": "20:00",
+"end": null,
+"title": "DIP: Dark Music for Happy People",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/dark-music-for-happy-people/2944593",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": null,
+"title": "WaveCave",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/wavecave/2960363",
+"venue": "Kelder"
+},
+{
+"date": "2027-01-08",
+"start": "23:59",
+"end": null,
+"title": "ICONIC",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/iconic/2924506",
+"venue": null
+},
+{
+"date": "2027-01-14",
+"start": "23:59",
+"end": null,
+"title": "DIP - CLUB KIDS Presents: LUXTURA",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/luxtura/2959868",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": "23:59",
+"end": null,
+"title": "Distant",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/distant/2941885",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": "20:00",
+"end": null,
+"title": "PAX-ROMANA × PRNCPTL: RITVS CORPORIS II",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/pax-romana-x-prncptl-ritvs-corporis-ii/2954974",
+"venue": null
+},
+{
+"date": "2027-02-11",
+"start": "21:00",
+"end": null,
+"title": "Scientist",
+"artists": [
+"Scientist"
+],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/scientist/2938907",
+"venue": "Parallel"
+},
+{
+"date": "2027-02-13",
+"start": "23:30",
+"end": null,
+"title": "FPQXL Valentine Special",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/fpqxl-valentine-special/2918737",
+"venue": null
+}
+]
+},
+"https://clubruis.nl/": {
+"h": "ebc7dde99b04a2cc",
+"t": 1797335013.9458623,
+"e": []
+},
+"https://ekko.nl/agenda/": {
+"h": "abe3df5edad11602",
+"t": 1797335017.0316608,
+"e": [
+{
+"date": "2026-12-17",
+"start": null,
+"end": null,
+"title": "Omroep EKKO: YOSHI",
+"artists": [
+"YOSHI"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-17",
+"start": null,
+"end": null,
+"title": "Bus 12",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Diep In De Groef",
+"artists": [
+"Tune",
+"Vera Siemons"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Musical Rave",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-24",
+"start": null,
+"end": null,
+"title": "karaEKKO: Kersteditie",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-27",
+"start": null,
+"end": null,
+"title": "Diep In De Kroeg",
+"artists": [
+"DJ COR 2"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "Happy New Queer",
+"artists": [
+"Alice Olsthoorn",
+"Queer In Wonderland",
+"XO"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-14",
+"start": null,
+"end": null,
+"title": "Bus 12",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "Diep In De Groef",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-21",
+"start": null,
+"end": null,
+"title": "Bus 12",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "Diep In De Groef",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-28",
+"start": null,
+"end": null,
+"title": "Bus 12",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "Diep In De Groef",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": null,
+"end": null,
+"title": "Diep In De Groef",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+}
+]
+},
+"https://complexmaastricht.nl/agenda": {
+"h": "2f7af9d793b6b12d",
+"t": 1797335021.5945818,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Complex presents Mall Grab (3 Hour Set)",
+"artists": [
+"Mall Grab"
+],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/complex-18-12-26",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Drift Theory presents Cici Daze / Hidde van Wee",
+"artists": [
+"Cici Daze",
+"Hidde van Wee"
+],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/drift-theory-19-12-26",
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": null,
+"end": null,
+"title": "Claydrum presents KUKO (3 Hour Set)",
+"artists": [
+"KUKO"
+],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/claydrum-26-12-26",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "FOUT & NIEUW - Qmusic The Party met 2Unlimited",
+"artists": [
+"2Unlimited"
+],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/complex-nye-2026",
+"venue": null
+},
+{
+"date": "2027-01-08",
+"start": null,
+"end": null,
+"title": "Claydrum presents Redbatun / Xamuel / Freya & more!",
+"artists": [
+"Redbatun",
+"Xamuel",
+"Freya"
+],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/claydrum-08-01-27",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "REAL R&B CLASSICS",
+"artists": [],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/realclassics-09-01-27",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "HOTLINE presents Azzurro / Luca vd Hombergh / Kellar / Keykey",
+"artists": [
+"Azzurro",
+"Luca vd Hombergh",
+"Kellar",
+"Keykey"
+],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/hotline-22-01-27",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "Native Tone presents Kölsch (4 Hour Set)",
+"artists": [
+"Kölsch"
+],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/native-tone-29-01-26",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "PIÑA",
+"artists": [],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/pina-30-01-27",
+"venue": null
+},
+{
+"date": "2027-02-11",
+"start": null,
+"end": null,
+"title": "HeartBeat Presents Moonlight Flashbacks: Single or Taken",
+"artists": [],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/heartbeat-11-02-2027",
+"venue": null
+},
+{
+"date": "2027-02-13",
+"start": null,
+"end": null,
+"title": "RECKLESS with DYEN / D-Fence / Stan Christ & more!",
+"artists": [
+"DYEN",
+"D-Fence",
+"Stan Christ"
+],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/complex-13-02-27",
+"venue": null
+}
+]
+},
+"https://panama.nl/": {
+"h": "bac5826c334f65b3",
+"t": 1797335050.2607794,
+"e": []
+},
+"https://the-other-side.nl/business/": {
+"h": "a7fb8ec50da06c41",
+"t": 1797335053.7097046,
+"e": []
+},
+"https://www.bimhuis.nl/agenda": {
+"h": "81984ce47e8bc69e",
+"t": 1797335056.1436367,
+"e": []
+},
+"https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
+"h": "154f9465623a2176",
+"t": 1797335063.5489867,
+"e": []
+},
+"https://antia.nl/agenda/": {
+"h": "f7a45460014447cb",
+"t": 1797335067.4048126,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "club night",
+"artists": [
+"Tissa",
+"909 Racing Team",
+"Vuile Was"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "hard attack",
+"artists": [
+"Gabbertante",
+"Gysèle",
+"Akemio Grey",
+"Mesmeriza",
+"Verzetsstrijder"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-25",
+"start": "14:00",
+"end": "01:00",
+"title": "kerstmiddag",
+"artists": [
+"A_TEK",
+"db",
+"Leon & Robbie",
+"oglira",
+"Rixle",
+"Sophia d’Rêve"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": null,
+"end": null,
+"title": "club night: second christmas day",
+"artists": [
+"Pine Float",
+"Remco Beekwilder"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": "08:00",
+"title": "new year’s eve",
+"artists": [
+"Deets",
+"MAUDIE",
+"TP.URSID",
+"Vincent Neumann"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "traumburg",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+}
+]
+},
+"https://pipdenhaag.nl/events/": {
+"h": "7e9fa1d0ad8b589e",
+"t": 1797335073.3439443,
+"e": [
+{
+"date": "2026-12-18",
+"start": "23:00",
+"end": "05:00",
+"title": "Latin Diaspora",
+"artists": [
+"DJ BABATR",
+"YUCKY",
+"VALILA b2b CALIXTA"
+],
+"kind": "club",
+"url": "https://pip.stager.co/shop/default/events/111670852",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": "23:59",
+"end": "06:00",
+"title": "TANNING IN DE PLANNING",
+"artists": [
+"INDIGO",
+"SNOWFEST",
+"LORAIN B2B NI-KEY",
+"TEACH",
+"JULIAN ONKI"
+],
+"kind": "club",
+"url": "https://ra.co/events/2540598",
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": "23:59",
+"end": "06:00",
+"title": "PIP presents X-MAS All Night Long w/ Sandrien",
+"artists": [
+"Sandrien"
+],
+"kind": "club",
+"url": "https://ra.co/events/2402466",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": null,
+"title": "PIP presents NYE (@ Inter-City)",
+"artists": [
+"3S Live Drums",
+"Bibi",
+"Camiel Meiresonne",
+"Chuckie & De Schuurman",
+"Dario Goldbach",
+"HyperLili & Cosmox",
+"Indie Gloria",
+"Jeans & Remy Unger",
+"Jire Spiel",
+"Lautje",
+"Lil Sur",
+"Livi & Delfuturo",
+"Makam",
+"Nik-Ey",
+"Richelle Soigni",
+"Rodney",
+"Tom Trago & Steven V. Lummel",
+"Valody",
+"Warme Daan"
+],
+"kind": "club",
+"url": "https://pip.stager.co/shop/default/events/111708781",
+"venue": "Inter-City"
+},
+{
+"date": "2027-01-01",
+"start": "06:00",
+"end": null,
+"title": "THE FINAL AFTER",
+"artists": [],
+"kind": "club",
+"url": "https://ra.co/events/2594921",
+"venue": null
+}
+]
+},
+"https://hemkade48.nl/agenda/": {
+"h": "64b5543a48d7a5bc",
+"t": 1797335078.4024985,
+"e": [
+{
+"date": "2026-12-31",
+"start": "21:00",
+"end": "06:00",
+"title": "Davyboi All Night Long NYE",
+"artists": [
+"Davyboi"
+],
+"kind": "club",
+"url": "https://hemkade48.nl/events/davyboi-all-night-long-nye/",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": "14:00",
+"end": "23:00",
+"title": "MENESIX All Day Long",
+"artists": [
+"MENESIX"
+],
+"kind": "club",
+"url": "https://hemkade48.nl/events/menesix-all-day-long/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": "14:00",
+"end": "00:00",
+"title": "30/1 | Padre Guilherme & more",
+"artists": [
+"Aaron Hibell",
+"Chris Avantgarde",
+"Kevin de Vries",
+"Mees Salomé",
+"Ninsa & Vero",
+"Padre Guilherme"
+],
+"kind": "club",
+"url": "https://hemkade48.nl/events/padre-guilherme-more/",
+"venue": null
+}
+]
+},
+"https://www.zojazzstage.com/agenda/": {
+"h": "bbc31a53e1b54366",
+"t": 1797335083.569019,
+"e": [
+{
+"date": "2026-12-24",
+"start": "18:00",
+"end": "21:30",
+"title": "Beats, Books & Bites • By Georgy Morhea • A Classic Christmas • 2nd Edition",
+"artists": [
+"Georgy Morhea"
+],
+"kind": "club",
+"url": "https://zojazz-stage.weticket.io/beats-books-bites-by-georgy-morhea-2nd-edition",
+"venue": null
+},
+{
+"date": "2027-01-21",
+"start": "20:00",
+"end": "22:00",
+"title": "Bimhuis presents • Diana Sidibé • 2nd Edition",
+"artists": [
+"Diana Sidibé"
+],
+"kind": "club",
+"url": "https://zojazz-stage.weticket.io/bimhuis-presents-diana-sidibe-2nd-edition",
+"venue": null
+}
+]
+},
+"https://luister.club/program/": {
+"h": "8b163bd29751115f",
+"t": 1797335084.5328784,
+"e": []
+},
+"https://leidse-amsterdam.com/events/": {
+"h": "3959865b5a030280",
+"t": 1797335093.685583,
+"e": [
+{
+"date": "2026-12-18",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2026-12-18/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2026-12-19/",
+"venue": null
+},
+{
+"date": "2026-12-25",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2026-12-25/",
+"venue": null
+},
+{
+"date": "2026-12-25",
+"start": "21:00",
+"end": "03:00",
+"title": "ALL I WANT FOR CHRISTMAS IS R&B – RECORD 1 – 25.12.2026",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/25-12-all-i-want-for-christmas-is-rb-record-1/",
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2026-12-26/",
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": "21:00",
+"end": "03:00",
+"title": "ALL I WANT FOR CHRISTMAS IS R&B – RECORD 2 – 26.12.2026",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/all-i-want-for-christmas-is-rb-record-2-26-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-30",
+"start": "21:00",
+"end": "05:00",
+"title": "WEDNESDAY 30.12.2026: THE NIGHT BEFORE – THE PRE-NYE EDITION",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/6429/",
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-01/",
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": "21:00",
+"end": "03:00",
+"title": "THE FIRST WEEKEND – PART 1 – UNLOCK 2027 – 01.01.2027",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/the-first-weekend-part-1-unlock-2027-01-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-02",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-02/",
+"venue": null
+},
+{
+"date": "2027-01-02",
+"start": "21:00",
+"end": "03:00",
+"title": "THE FIRST WEEKEND – PART 2 – UNLOCK 2027 – 02.01.2027",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/the-first-weekend-part-2-unlock-2027-02-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-08",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-08/",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-09/",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-15/",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-16/",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-22/",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-23/",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-29/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-30/",
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-05/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-06/",
+"venue": null
+},
+{
+"date": "2027-02-12",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-12/",
+"venue": null
+},
+{
+"date": "2027-02-13",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-13/",
+"venue": null
+}
+]
+},
+"https://thegreyspace.net/program/": {
+"h": "141bc2e58bbeeb17",
+"t": 1797335096.6515856,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "The Grey Space Invites: Vinidepooh & Friends",
+"artists": [
+"Vinidepooh"
+],
+"kind": "club",
+"url": "https://thegreyspace.net/program/the-grey-space-invites-vinidepooh-friends/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "ØRACULØ x APHØTIC x GWELD (LIVE) x ANIA UTSET",
+"artists": [
+"ØRACULØ",
+"APHØTIC",
+"GWELD",
+"ANIA UTSET"
+],
+"kind": "club",
+"url": "https://thegreyspace.net/program/oraculo-x-aphotic-x-gweld-live-x-ania-utset/",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "ONTSPOORD",
+"artists": [],
+"kind": "club",
+"url": "https://thegreyspace.net/program/ontspoord/",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "SUN//DOWN",
+"artists": [],
+"kind": "club",
+"url": "https://thegreyspace.net/program/sun-down-2/",
+"venue": null
+}
+]
+},
+"https://laak.club/agenda/": {
+"h": "c804713d121fa345",
+"t": 1797335099.5116677,
+"e": []
+},
+"https://www.amsterdam-dance-event.nl/en/tickets/": {
+"h": "ec6652d5057a9d0b",
+"t": 1797335102.209321,
+"e": []
+},
+"https://worm.org/agenda/": {
+"h": "2269e4c6e34a4cb6",
+"t": 1797335105.0911562,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "NoClout 1 Year Anniversary",
+"artists": [
+"Andrea Costanza",
+"GISZA",
+"MBQT",
+"Le-Shay"
+],
+"kind": "club",
+"url": "https://worm.org/production/noclout-1-year-anniversary-w-andrea-costanza-gisza-le-shay/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Nepo Baby #2",
+"artists": [],
+"kind": "club",
+"url": "https://worm.org/production/nepo-baby/",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "Queer Futures: A New Year's Celebration!",
+"artists": [],
+"kind": "club",
+"url": "https://worm.org/production/queer-futures-a-new-years-celebration/",
+"venue": null
+}
+]
+},
+"https://www.tivolivredenburg.nl/agenda": {
+"h": "3d0747af9b9a7904",
+"t": 1797335106.3956015,
+"e": []
+},
+"https://www.wibar.nl/program": {
+"h": "8bb16199a0324098",
+"t": 1797335110.3702333,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Back To Base w/ Fiene All Night Long",
+"artists": [
+"Fiene"
+],
+"kind": "club",
+"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111691076",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Alternatieve LVC Kerstswing",
+"artists": [],
+"kind": "club",
+"url": "https://lvcleiden.stager.co/shop/default/events/111661488?utm_campaign=261219-Alternatieve+LVC+Kerstswing+2026-111661488&utm_source=Jamr&utm_medium=eventpublicity",
+"venue": null
+},
+{
+"date": "2026-12-30",
+"start": null,
+"end": null,
+"title": "Rollende Beats – Eindejaarseditie 2026 w/ Dimitri",
+"artists": [
+"Dimitri"
+],
+"kind": "club",
+"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111612358",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "Wibar NYE",
+"artists": [],
+"kind": "club",
+"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111676424",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "Loket 140",
+"artists": [],
+"kind": "club",
+"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111720965",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "Back To Base w/ Kara Okay All Night Long",
+"artists": [
+"Kara Okay"
+],
+"kind": "club",
+"url": "https://shop.celebratix.io/?c=6yruz&eventId=e_w4c9d",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "Turbine",
+"artists": [],
+"kind": "club",
+"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111685141",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "Discotheef",
+"artists": [],
+"kind": "club",
+"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111671876",
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": null,
+"end": null,
+"title": "De Opkomst w/ Kellar & Luca v/d Hombergh",
+"artists": [
+"Kellar",
+"Luca v/d Hombergh"
+],
+"kind": "club",
+"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111681033",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "Wibar Invites Marie Montexier",
+"artists": [
+"Marie Montexier"
+],
+"kind": "club",
+"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111701589",
+"venue": null
+}
+]
+},
+"https://ijland.nl/agenda/ovrdose-presents-menesix-b2b-all-night-long/": {
+"h": "3b3da5282f2ede49",
+"t": 1797335119.099051,
+"e": [
+{
+"date": "2026-12-20",
+"start": null,
+"end": null,
+"title": "bollywood vibes & flavors",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/bollywood-vibes-flavors/",
+"venue": null
+},
+{
+"date": "2026-12-27",
+"start": null,
+"end": null,
+"title": "BIBI",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/bibi/",
+"venue": null
+},
+{
+"date": "2026-12-27",
+"start": null,
+"end": null,
+"title": "DANCEHALL BRUNCH — XMAS EDITION",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/dancehall-brunch/",
+"venue": null
+},
+{
+"date": "2026-12-28",
+"start": null,
+"end": null,
+"title": "DANCEHALLBRUNCH XMAS",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/dancehallbrunch-xmas/",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "Baila Dembow (NYE)",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/baila-dembow-nye/",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "happy feeling nye special",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/happy-feeling-nye-special/",
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": null,
+"end": null,
+"title": "Rose Ringed [6 hrs]",
+"artists": [
+"Rose Ringed"
+],
+"kind": "club",
+"url": "https://ijland.nl/agenda/rose-ringed-6-hrs/",
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": null,
+"end": null,
+"title": "BAILA DEMBOW",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/baila-dembow-2/",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": null,
+"end": null,
+"title": "UNTITLED",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/untitled/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "Femmazing Winterfestival",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/femmazing-winterfestival-2/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "breakthrough events",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/breakthrough-events/",
+"venue": null
+},
+{
+"date": "2027-01-31",
+"start": null,
+"end": null,
+"title": "SWEETS francks bday bash",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/sweets-francks-bday-bash/",
+"venue": null
+},
+{
+"date": "2027-01-31",
+"start": null,
+"end": null,
+"title": "FEMMAZING winterfestival",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/femmazing-winterfestival/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "SASHA – EXTENDED DAY TIME SET",
+"artists": [
+"Sasha"
+],
+"kind": "club",
+"url": "https://ijland.nl/agenda/sasha-extended-day-time-set/",
+"venue": null
+},
+{
+"date": "2027-02-07",
+"start": null,
+"end": null,
+"title": "Old but Gold Hip Hop Party w/ Horace Brown & MC Stik-E",
+"artists": [
+"Horace Brown",
+"MC Stik-E"
+],
+"kind": "club",
+"url": "https://ijland.nl/agenda/old-but-gold-hip-hop-party-w-horace-brown-mc-stik-e/",
+"venue": null
+},
+{
+"date": "2027-02-13",
+"start": null,
+"end": null,
+"title": "CELESTE",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/celeste/",
+"venue": null
+}
+]
+},
+"https://www.hetsalonateliers.com/event-space": {
+"h": "2a9424969f9dc73b",
+"t": 1797335124.5071242,
+"e": []
+},
+"http://www.asenseofplace.nl/events": {
+"h": "cd07a64df9b823de",
+"t": 1797335125.2813582,
+"e": []
+},
+"https://www.kabulagogo.nl/agenda": {
+"h": "d0024fb48931408c",
+"t": 1797335130.1765218,
+"e": [
+{
+"date": "2026-12-18",
+"start": "20:00",
+"end": "02:00",
+"title": "MUZIEK BINGO XXL KERSTEDITIE + AFTERPARTY",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-18",
+"start": "21:00",
+"end": "05:00",
+"title": "Uphoria x Plaatjes en Maatjes",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "ABU TEATRO"
+}
+]
+},
+"https://www.lourotterdam.nl/": {
+"h": "d61e03b9e50150d1",
+"t": 1797335133.940619,
+"e": []
+},
+"https://inter-city.nl/events": {
+"h": "467ad678b23485e6",
+"t": 1797335140.1623235,
+"e": [
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "06:00",
+"title": "NYE 26/27",
+"artists": [],
+"kind": "club",
+"url": "https://inter-city.nl/events/nye-26-27",
+"venue": null
+}
+]
+},
+"https://www.walhalla-deventer.nl/zelf-een-event-organiseren/": {
+"h": "c26cd0e59db3d4ec",
+"t": 1797335143.3150787,
+"e": []
+},
+"https://www.noorderlichtndsm.nl/nl/pagina/groepen-events": {
+"h": "a200e8bf87f1249c",
+"t": 1797335145.0354476,
+"e": []
+},
+"https://q-factory.com/nl/events/club-q-techno-edition": {
+"h": "c408595aa3e44a8f",
+"t": 1797335174.6326764,
+"e": [
+{
+"date": "2027-01-23",
+"start": "23:00",
+"end": null,
+"title": "CLUB Q : TECHNO EDITION",
+"artists": [
+"Observer",
+"Bermio",
+"Luna Lucci",
+"Hance Marchal"
+],
+"kind": "club",
+"url": "https://www.ticketmaster.nl/event/249759821",
+"venue": "Kleine Zaal"
+}
+]
+},
+"https://maassilo.com/agenda/": {
+"h": "6d9c3e447657666f",
+"t": 1797335178.0217988,
+"e": [
+{
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "Unresolved: Bloodline – Warbound Protocol",
+"artists": [
+"Unresolved"
+],
+"kind": "club",
+"url": "https://maassilo.com/agenda/unresolved-bloodline-warbound-protocol-2/",
+"venue": null
+}
+]
+},
+"https://adamtoren.nl/adam-events/": {
+"h": "7abe798f890148a0",
+"t": 1797335179.7610989,
+"e": []
+},
+"https://gietijzerutrecht.nl/evenementen/dance-events": {
+"h": "7b11e947b8d5ebd2",
+"t": 1797335180.6876183,
+"e": []
+},
+"https://cafekatoen.nl/": {
+"h": "165b8e8237dfbd8e",
+"t": 1797335182.2470305,
+"e": []
+},
+"https://parallel.am/programme/the-gardens-of-babylon-be-svendsen-all-night-long": {
+"h": "216579bf2137bc4d",
+"t": 1797335183.8159752,
+"e": [
+{
+"date": "2027-02-19",
+"start": "23:59",
+"end": "05:00",
+"title": "The Gardens of Babylon: Be Svendsen All Night Long",
+"artists": [
+"Be Svendsen"
+],
+"kind": "club",
+"url": "https://parallel.am/programme/the-gardens-of-babylon-be-svendsen-all-night-long",
 "venue": null
 }
 ]
