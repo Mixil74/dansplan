@@ -1,3 +1,7 @@
+## 2026-12-16: 1 zalen gecontroleerd
+0 verplaatst, 1 klopten al, 0 zonder vast adres
+
+
 ## 2026-12-15: 228 zalen gecontroleerd
 86 verplaatst, 119 klopten al, 23 zonder vast adres
 

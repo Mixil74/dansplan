@@ -1173,6 +1173,15 @@
   "t": 1797342839.5900946,
   "venue": "NYMA"
  },
+ "occii|amsterdam": {
+  "address": "Amstelveenseweg 134, 1075 XL Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1797403203.9579093,
+  "venue": "OCCII"
+ },
  "oldehoofsterkerkhof|leeuwarden": {
   "address": "Oldehoofsterkerkhof, 8911 DH Leeuwarden",
   "city": "Leeuwarden",
