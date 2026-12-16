@@ -97,7 +97,9 @@
   const CITY3D = /[?&]city3d/.test(location.search);   // test: ?city3d draws the buildings in three.js
   // The moon: upper right of the screen in the default view (bearing 25 + 45), 50 degrees from the zenith.
   const MOON = { az: 70, polar: 55 };                                                                                    // height exaggeration
-  const bhash = (n) => ["%", ["floor", ["+", ["*", ["coalesce", ["get", "render_height"], 6], 37], ["to-number", ["coalesce", ["id"], 0]]]], n];
+  // Colour by height only: overlapping building parts of the same height then get the same colour,
+  // so where OSM stacks them on top of each other there is nothing to flicker between.
+  const bhash = (n) => ["%", ["floor", ["+", ["*", ["coalesce", ["get", "render_height"], 6], 37], ["*", ["coalesce", ["get", "render_min_height"], 0], 101]]], n];
   const pick = (arr, salt) => ["match", ["%", ["+", bhash(997), salt], arr.length], ...arr.slice(0, -1).flatMap((c, i) => [i, c]), arr[arr.length - 1]];
   const map = new maplibregl.Map({
     container: "map", style: "https://tiles.openfreemap.org/styles/liberty",
@@ -165,7 +167,7 @@
     const grow = (v) => ["interpolate", ["linear"], ["zoom"], 13, 0, 14.5, v];
     // Street light up the walls as a smooth gradient: thin bands near the street, fading into the
     // dark roof colour. Each building gets its own warm tint and strength; one in six stays dark.
-    const NB = 9, LIT = 0.96, NIGHT = "#2a2140";
+    const NB = 2, LIT = 0.96, NIGHT = "#2a2140";   // two wall tones: street-lit foot, dimmer top
     const hex = (c) => [1, 3, 5].map((i) => parseInt(c.slice(i, i + 2), 16));
     const mix = (a, b, t) => "#" + hex(a).map((v, i) => Math.round(v + (hex(b)[i] - v) * t).toString(16).padStart(2, "0")).join("");
     const STRENGTH = [0.35, 0.6, 0.8, 1, 0.7, 0.9];
@@ -176,7 +178,7 @@
       STRENGTH.forEach((st) => STREET.forEach((c) => cols.push(mix(NIGHT, c, fall * st))));
       return ["match", variant, ...cols.slice(0, -1).flatMap((c, i) => [i, c]), cols[cols.length - 1]];
     };
-    const edges = Array.from({ length: NB + 1 }, (_, i) => LIT * Math.pow(i / NB, 1.6));  // thinner bands low down
+    const edges = [0, 0.3, LIT];
     const bands = [["dp-buildings", at(LIT), H, pick(ROOFS, 0)]];
     for (let i = 0; i < NB; i++) {
       bands.push([`dp-buildings-${i}`, i === 0 ? B0 : at(edges[i]), at(edges[i + 1]), bandColor((edges[i] + edges[i + 1]) / 2 / LIT)]);
