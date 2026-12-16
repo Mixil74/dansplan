@@ -24,6 +24,7 @@ MANUAL = os.path.join(ROOT, "data", "venues_manual.json")
 AUDIT = os.path.join(ROOT, "data", "venue_audit.json")
 REPORT = os.path.join(ROOT, "data", "venue_audit_report.md")
 MAX = int(os.environ.get("AUDIT_MAX", 400))
+ONLY = [norm(x) for x in os.environ.get("AUDIT_ONLY", "").split(",") if x.strip()]   # check these names, whatever their source
 OFF_KM = 0.15
 
 PROMPT = """Find the current street address of this nightlife venue in the Netherlands or Belgium.
@@ -114,9 +115,12 @@ def main():
     for e in events:
         key = f"{norm(e.get('venue'))}|{norm(e.get('city'))}"
         how = (manual.get(key) or cache.get(key) or {}).get("how")
-        if how in ("source", "audit", "manual") or not e.get("venue"):
+        if not e.get("venue"):
             continue
-        if now - audit.get(key, {}).get("t", 0) < 90 * 86400:
+        if ONLY:
+            if not any(o in norm(e["venue"]) for o in ONLY):
+                continue
+        elif how in ("source", "audit", "manual") or now - audit.get(key, {}).get("t", 0) < 90 * 86400:
             continue
         todo.setdefault(key, {"venue": e["venue"], "city": e.get("city") or "", "lat": e["lat"], "lon": e["lon"],
                               "n": 0, "how": how})

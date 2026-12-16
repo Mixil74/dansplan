@@ -6,6 +6,10 @@ on:
   schedule:
     - cron: "47 3 2 * *"
   workflow_dispatch:
+    inputs:
+      only:
+        description: "Only these venues (comma separated), also ones placed by their source"
+        default: ""
 
 permissions:
   contents: write
@@ -28,6 +32,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_SEARCH_KEY: ${{ secrets.GEMINI_SEARCH_KEY }}
+          AUDIT_ONLY: ${{ inputs.only }}
       - name: Save and refresh
         if: always()
         env:
