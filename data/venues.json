@@ -577,6 +577,10 @@
   "lat": 52.16,
   "lon": 5.39
  },
+ "club paap|utrecht": {
+  "miss": true,
+  "t": 1797403955.6041298
+ },
  "club paard|den haag": {
   "city": "Den Haag",
   "how": "source",

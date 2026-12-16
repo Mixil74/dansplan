@@ -625,8 +625,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "40b9dd258a9a9299",
-"t": 1797348214.536977,
+"h": "469d3271a3b5faa5",
+"t": 1797403697.8383212,
 "e": [
 {
 "date": "2026-12-19",
@@ -796,6 +796,18 @@
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/13-feb-l-p-rhythm-5hrs-hou/",
+"venue": null
+},
+{
+"date": "2027-02-14",
+"start": "13:00",
+"end": "23:00",
+"title": "Sam Hofman 5HRS",
+"artists": [
+"Sam Hofman"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/14-feb-thuishaven-w-sam-hofman-5hrs-tra/",
 "venue": null
 }
 ]
@@ -1262,8 +1274,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "bd970b3afa86006b",
-"t": 1797348235.921777,
+"h": "738224283c1591b2",
+"t": 1797403717.2314718,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1584,8 +1596,8 @@
 "e": []
 },
 "https://antia.nl/agenda/": {
-"h": "f7a45460014447cb",
-"t": 1797335067.4048126,
+"h": "91f9192f47e7731d",
+"t": 1797403747.1707466,
 "e": [
 {
 "date": "2026-12-18",
@@ -1653,21 +1665,11 @@
 "end": "08:00",
 "title": "new year’s eve",
 "artists": [
-"Deets",
 "MAUDIE",
 "TP.URSID",
-"Vincent Neumann"
+"Vincent Neumann",
+"Deets"
 ],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2027-02-06",
-"start": null,
-"end": null,
-"title": "traumburg",
-"artists": [],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1763,8 +1765,8 @@
 ]
 },
 "https://hemkade48.nl/agenda/": {
-"h": "64b5543a48d7a5bc",
-"t": 1797335078.4024985,
+"h": "eaf22d2ca2eadbb7",
+"t": 1797403757.0340722,
 "e": [
 {
 "date": "2026-12-31",
@@ -1805,6 +1807,30 @@
 ],
 "kind": "club",
 "url": "https://hemkade48.nl/events/padre-guilherme-more/",
+"venue": null
+},
+{
+"date": "2027-02-20",
+"start": "14:00",
+"end": "23:00",
+"title": "Julian Fijma UK & EU Tour",
+"artists": [
+"Julian Fijma"
+],
+"kind": "club",
+"url": "https://hemkade48.nl/events/julian-fijma-uk-eu-tour/",
+"venue": null
+},
+{
+"date": "2027-02-26",
+"start": "23:00",
+"end": "06:00",
+"title": "WhoMadeWho All Night Long",
+"artists": [
+"WhoMadeWho Hybrid DJ set"
+],
+"kind": "club",
+"url": "https://hemkade48.nl/events/whomadewho-all-night-long/",
 "venue": null
 }
 ]
@@ -2144,14 +2170,14 @@
 "e": []
 },
 "https://worm.org/agenda/": {
-"h": "2269e4c6e34a4cb6",
-"t": 1797335105.0911562,
+"h": "1f80901fa0859e28",
+"t": 1797403856.6115189,
 "e": [
 {
 "date": "2026-12-18",
 "start": null,
 "end": null,
-"title": "NoClout 1 Year Anniversary",
+"title": "NoClout 1 Year Anniversary w/ Andrea Costanza, GISZA, MBQT & Le-Shay",
 "artists": [
 "Andrea Costanza",
 "GISZA",
