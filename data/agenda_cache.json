@@ -31,8 +31,8 @@
 "e": []
 },
 "https://www.clubraum.nl/program": {
-"h": "2c180cd1deaec937",
-"t": 1797286037.0893457,
+"h": "53c28c5582955bf7",
+"t": 1797459631.4299185,
 "e": [
 {
 "date": "2026-12-18",
@@ -179,6 +179,16 @@
 "kind": "club",
 "url": "https://www.clubraum.nl/events/garcon-nera-woody92",
 "venue": null
+},
+{
+"date": "2027-02-12",
+"start": null,
+"end": null,
+"title": "SPIELRAUM 10 YEARS PASSE-PAROUT",
+"artists": [],
+"kind": "club",
+"url": "https://www.clubraum.nl/events/srx-passe-parout",
+"venue": null
 }
 ]
 },
@@ -277,13 +287,13 @@
 "e": []
 },
 "https://oedipus.com/": {
-"h": "e8171a6b5732e44c",
-"t": 1797286070.7174861,
+"h": "283eb11ff9fc9936",
+"t": 1797459639.035596,
 "e": []
 },
 "https://ot301.nl/agenda": {
-"h": "76ae0d4f556a726a",
-"t": 1797424921.568168,
+"h": "4b93cc80f4844e97",
+"t": 1797459640.2665596,
 "e": []
 },
 "https://pllek.nl/agenda/": {
@@ -986,8 +996,8 @@
 ]
 },
 "https://skatecafe.weticket.io/": {
-"h": "7c3cfe8949fe6917",
-"t": 1797435171.4758005,
+"h": "ca7890bfd74f0fc3",
+"t": 1797459657.4034305,
 "e": [
 {
 "date": "2026-12-18",
@@ -1075,15 +1085,13 @@
 "date": "2027-01-30",
 "start": "22:00",
 "end": null,
-"title": "DAM SWINDLE - DJ KICKS W/ DAM SWINDLE (LIVE), DJ POLO (UK), ELEVATE, FENDI, LAMIQUE, MAKÈZ, PVDS, STORM MOLLISON (UK), VALILA",
+"title": "DAM SWINDLE - DJ KICKS W/ DAM SWINDLE (LIVE), DJ POLO (UK), ELEVATE, FENDI, MAKÈZ, STORM MOLLISON (UK), VALILA",
 "artists": [
 "DAM SWINDLE",
 "DJ POLO",
 "ELEVATE",
 "FENDI",
-"LAMIQUE",
 "MAKÈZ",
-"PVDS",
 "STORM MOLLISON",
 "VALILA"
 ],
@@ -1230,8 +1238,8 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "f26141da87b9e2a8",
-"t": 1797424961.8635643,
+"h": "1e78548d2d3619c3",
+"t": 1797459670.909124,
 "e": [
 {
 "date": "2026-12-18",
@@ -1264,36 +1272,6 @@
 "venue": "Kelder"
 },
 {
-"date": "2027-01-08",
-"start": "23:59",
-"end": null,
-"title": "ICONIC",
-"artists": [],
-"kind": "club",
-"url": "https://www.paradiso.nl/programma/iconic/2924506",
-"venue": null
-},
-{
-"date": "2027-01-14",
-"start": "23:59",
-"end": null,
-"title": "DIP - CLUB KIDS Presents:LUXTURA",
-"artists": [],
-"kind": "club",
-"url": "https://www.paradiso.nl/programma/luxtura/2962527",
-"venue": null
-},
-{
-"date": "2027-01-16",
-"start": "23:59",
-"end": null,
-"title": "DAY 16",
-"artists": [],
-"kind": "club",
-"url": "https://www.paradiso.nl/programma/day16/2962528",
-"venue": "Parallel"
-},
-{
 "date": "2027-01-22",
 "start": "23:59",
 "end": null,
@@ -1304,32 +1282,20 @@
 "venue": null
 },
 {
-"date": "2027-01-23",
-"start": "20:00",
+"date": "2027-02-18",
+"start": "22:00",
 "end": null,
-"title": "PAX-ROMANA × PRNCPTL: RITVS CORPORIS II",
+"title": "Confess",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/pax-romana-x-prncptl-ritvs-corporis-ii/2954974",
+"url": "https://www.paradiso.nl/programma/confess/2961169",
 "venue": null
-},
-{
-"date": "2027-02-11",
-"start": "21:00",
-"end": null,
-"title": "Scientist",
-"artists": [
-"Scientist"
-],
-"kind": "club",
-"url": "https://www.paradiso.nl/programma/scientist/2938907",
-"venue": "Parallel"
 }
 ]
 },
 "https://clubruis.nl/": {
-"h": "89d9bb5fb3ec8bd9",
-"t": 1797435192.7441285,
+"h": "8c352ad31fece19e",
+"t": 1797459676.2814505,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1842,8 +1808,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "8b163bd29751115f",
-"t": 1797435247.7451587,
+"h": "1838037d85d7c5a7",
+"t": 1797459711.9828262,
 "e": [
 {
 "date": "2026-12-18",
@@ -2202,8 +2168,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "51e30dfe8cb629f6",
-"t": 1797435260.624025,
+"h": "a5c4dd69a90b9b67",
+"t": 1797459727.992561,
 "e": []
 },
 "https://www.wibar.nl/program": {
@@ -3107,6 +3073,11 @@
 "http://noorderlichtcafe.nl/?p=program": {
 "h": "1d2de761a4a9fa5e",
 "t": 1797343974.4931207,
+"e": []
+},
+"https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2026-12-18/": {
+"h": "7b4cc88b57d82cf1",
+"t": 1797459693.718404,
 "e": []
 }
 }

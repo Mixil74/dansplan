@@ -954,7 +954,7 @@
  },
  "doornroosje rode zaal|nijmegen": {
   "miss": true,
-  "t": 1796228313.3263001
+  "t": 1797459885.7898545
  },
  "doornroosje vide|nijmegen": {
   "miss": true,
@@ -989,7 +989,7 @@
  },
  "dubble|": {
   "miss": true,
-  "t": 1796227815.815111
+  "t": 1797459869.322805
  },
  "dubble|1052nb": {
   "miss": true,
@@ -1474,7 +1474,7 @@
  },
  "ijcatcher|": {
   "miss": true,
-  "t": 1796227821.2409801
+  "t": 1797459881.6784003
  },
  "ijcatcher|1019bs": {
   "miss": true,
@@ -2142,6 +2142,13 @@
   "how": "audit",
   "lat": 51.688734,
   "lon": 5.346136
+ },
+ "openluchttheater amersfoort|amersfoort": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.1570497,
+  "lon": 5.3418875,
+  "q": "Barchman Wuytierslaan 232, Amersfoort"
  },
  "orangerie|den bosch": {
   "city": null,
@@ -2832,7 +2839,7 @@
  },
  "tba announced only to the ticket holders via email 48h before the event|amsterdam": {
   "miss": true,
-  "t": 1796226604.648078
+  "t": 1797459870.872311
  },
  "tba frolic station|": {
   "miss": true,
@@ -2840,7 +2847,7 @@
  },
  "tba iykyk|amsterdam": {
   "miss": true,
-  "t": 1796226600.1897883
+  "t": 1797459872.2815213
  },
  "tba lab03|amsterdam": {
   "miss": true,
@@ -2848,11 +2855,11 @@
  },
  "tba oudegracht|utrecht": {
   "miss": true,
-  "t": 1796226672.1575475
+  "t": 1797459880.3317869
  },
  "tba rotterdam oost|rotterdam": {
   "miss": true,
-  "t": 1796226666.0183115
+  "t": 1797459879.0878408
  },
  "tba vibes eindhoven|eindhoven": {
   "address": "Lardinoisstraat 8, 5611 ZZ Eindhoven",
@@ -2874,7 +2881,7 @@
  },
  "tba|amsterdam": {
   "miss": true,
-  "t": 1796226618.5826447
+  "t": 1797459877.4963605
  },
  "tba|den haag": {
   "miss": true,
@@ -3007,7 +3014,7 @@
  },
  "treehouse ndsm|amsterdam": {
   "miss": true,
-  "t": 1796226615.6571589
+  "t": 1797459876.2214513
  },
  "tuinen van west|amsterdam": {
   "address": "Tom Schreursweg 48, 1067 MC Amsterdam",
@@ -3661,6 +3668,13 @@
   "lat": 51.1952802,
   "lon": 5.0491763,
   "q": "München"
+ },
+ "|munich": {
+  "city": null,
+  "how": "town",
+  "lat": 51.0554063,
+  "lon": 3.7352858,
+  "q": "Munich"
  },
  "|noordersluisweg": {
   "city": null,
