@@ -128,7 +128,6 @@ input[type="range"] { accent-color: var(--stamp); width: 100%; }
 }
 .pin.fest { background: var(--sun); }
 .pin.on { outline: 3px solid var(--ink); outline-offset: 2px; }
-.pinwrap { position: relative; }
 .pintip {
   position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%);
   max-width: 240px; width: max-content; padding: 4px 8px; border: 2px solid #04050f;
