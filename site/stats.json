@@ -1,14 +1,14 @@
 {
  "day": "2026-12-16",
- "generated": "2026-12-16T07:08",
- "total": 955,
- "week": 186,
- "ig_events": 0,
- "sources": 258,
- "sources_live": 35,
- "tonight": 3,
- "amsterdam_week": 114,
- "problems": 6,
- "subject": "Dansplan: 186 feesten deze week, 3 vanavond",
- "text": "Dansplan, 16-12-2026 (scrape van 2026-12-16T07:08, 228 s)\n\nFeesten op de kaart: 955 (-65)\n  vanavond: 3\n  komende 7 dagen: 186 (-34), waarvan Amsterdam 114\n\nBronnen: 258 (+0), met minstens één feest: 35 (-43)\n  websites: 35 van 95 leveren iets\n  Instagram: 0 van 163 leveren iets, samen 0 feesten (-152)\n  Instagram-posts door het taalmodel: 0\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (43): @100_procent_katoen, @amstechnosessions, @barbukowskiamsterdam, @bartheoamsterdam, @bitterzoet, @breakfastclub_amsterdam, @bret.bar, @casa_productions_amsterdam, @cue_amsterdam, @de_nieuwe_anita, @debinnenstad, @doka_amsterdam, @garagenoord, @happyfeelings.official, @hush.netherlands …\n\nMeldingen in de log (6):\n  07:06:08 Techno Airlines: detail https://www.technoairlines.com/event/%f0%9d%97%a2%f0%9d%97%a8%f0%9d%97%aa%f0%9d%97%98-%f0%9d%97%a6%f0%9d%97%a7%f0%9d%97%9c%f0%9\n  07:06:23 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/\n  07:06:56 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  07:07:05 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  07:07:44 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  07:08:12 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnecti\n\nhttps://mixil74.github.io/dansplan/"
+ "generated": "2026-12-16T08:05",
+ "total": 1059,
+ "week": 223,
+ "ig_events": 214,
+ "sources": 259,
+ "sources_live": 98,
+ "tonight": 9,
+ "amsterdam_week": 145,
+ "problems": 26,
+ "subject": "Dansplan: 223 feesten deze week, 9 vanavond",
+ "text": "Dansplan, 16-12-2026 (scrape van 2026-12-16T08:05, 946 s)\n\nFeesten op de kaart: 1059 (+39)\n  vanavond: 9\n  komende 7 dagen: 223 (+3), waarvan Amsterdam 145\n\nBronnen: 259 (+1), met minstens één feest: 98 (+20)\n  websites: 32 van 95 leveren iets\n  Instagram: 66 van 164 leveren iets, samen 214 feesten (+62)\n  Instagram-posts door het taalmodel: 8 (betaalde key gebruikt)\n  beste Instagram-bronnen: @happyfeelings.official 22, @sissis.amsterdam 9, @wavy_nl 8, @raving.charlie 7, @ratherlost_ 7\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (4): @techno.tuesday.amsterdam, ANTIA, PIP Den Haag, Techno Airlines\n\nMeldingen in de log (26):\n  07:51:53 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  07:52:43 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  07:53:33 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  07:54:23 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  07:55:13 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  07:56:03 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  07:56:53 Techno Airlines: https://www.technoairlines.com/events/utrecht/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n  07:57:44 Techno Airlines: https://www.technoairlines.com/events/utrecht/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n\nhttps://mixil74.github.io/dansplan/"
 }
