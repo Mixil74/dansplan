@@ -60,7 +60,7 @@
 <script type="module">
   import * as maplibregl from "./vendor/maplibre/maplibre-gl.mjs";
   window.maplibregl = maplibregl;
-  if (false) import("./city3d.js").then((m) => { window.dpCity3D = m.addCity3D; window.dispatchEvent(new Event("dp-city3d")); })
+  import("./city3d.js").then((m) => { window.dpCity3D = m.addCity3D; window.dispatchEvent(new Event("dp-city3d")); })
     .catch((e) => console.warn("3D city unavailable, using MapLibre buildings", e));
   const s = document.createElement("script");
   s.src = "app.js";

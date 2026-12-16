@@ -12,7 +12,10 @@ function hash(n) {
   return (n >>> 0) / 4294967296;
 }
 
-export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 70, el: 40 }, onReady } = {}) {
+// shadowOnly: draw nothing but the moon's shadows, on top of MapLibre's own extruded buildings (same
+// footprints and heights), so the map keeps its look and gains real cast shadows on roofs and walls.
+export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 70, el: 40 }, onReady, shadowOnly = false,
+                                 shadowColor = "#03061a", shadowOpacity = 0.65, minZoom = 13.5 } = {}) {
   let renderer, scene, camera, ground, sun, mesh = null, lines = null, origin = null, built = "";
   const tmp = new THREE.Matrix4();
 
@@ -27,7 +30,7 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
   }
 
   function build() {
-    if (map.getZoom() < 13.5) {
+    if (map.getZoom() < minZoom) {
       if (mesh) mesh.visible = false;
       return;
     }
@@ -93,12 +96,16 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
     geo.setAttribute("aLit", new THREE.Float32BufferAttribute(lit, 4));
     const lg = new THREE.BufferGeometry();
     lg.setAttribute("position", new THREE.Float32BufferAttribute(ink, 3));
-    if (lines) { lines.geometry.dispose(); lines.geometry = lg; }
+    if (shadowOnly) { /* no ink lines: MapLibre draws the buildings */ }
+    else if (lines) { lines.geometry.dispose(); lines.geometry = lg; }
     else { lines = new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: "#05061a", transparent: true, opacity: 0.85 })); scene.add(lines); }
     if (mesh) { mesh.geometry.dispose(); mesh.geometry = geo; mesh.visible = true; }
     else {
-      const mat = new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide });
-      mat.onBeforeCompile = (sh) => {
+      const mat = shadowOnly
+        ? new THREE.ShadowMaterial({ color: shadowColor, opacity: shadowOpacity, side: THREE.DoubleSide,
+            polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -4 })   // sit just in front of MapLibre's walls
+        : new THREE.MeshLambertMaterial({ vertexColors: true, side: THREE.DoubleSide });
+      if (!shadowOnly) mat.onBeforeCompile = (sh) => {
         sh.vertexShader = sh.vertexShader
           .replace("#include <common>", "#include <common>\nattribute vec4 aLit;\nvarying vec4 vLit;\nvarying float vZ;")
           .replace("#include <begin_vertex>", "#include <begin_vertex>\nvLit = aLit; vZ = position.z;");
@@ -125,11 +132,11 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
       sun = new THREE.DirectionalLight("#d4e0ff", 4.5);
       sun.castShadow = true;
       sun.shadow.mapSize.set(4096, 4096);
-      sun.shadow.bias = -0.0008;
-      sun.shadow.normalBias = 0.6;
+      sun.shadow.bias = -0.0025;
+      sun.shadow.normalBias = 1.5;
       scene.add(sun, sun.target);
       ground = new THREE.Mesh(new THREE.PlaneGeometry(20000, 20000),
-        new THREE.ShadowMaterial({ color: "#02040f", opacity: 0.45 }));
+        new THREE.ShadowMaterial({ color: shadowColor, opacity: shadowOpacity }));
       ground.receiveShadow = true;
       scene.add(ground);
       renderer = new THREE.WebGLRenderer({ canvas: m.getCanvas(), context: gl, antialias: true });
