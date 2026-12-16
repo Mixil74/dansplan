@@ -93,7 +93,7 @@
   const DUSK = ["#a05a4e", "#8f4f52", "#a8735a", "#8a4a5a", "#a0684e", "#93605c", "#aa7f62"];     // middle band
   const HX = 2.25;
   const CLOUDS = false;
-  const CITY3D = false;  // three.js shadows parked (darkened roofs, clipping errors)
+  const CITY3D = /[?&]city3d/.test(location.search);   // test: ?city3d draws the buildings in three.js
   // The moon: upper right of the screen in the default view (bearing 25 + 45), 50 degrees from the zenith.
   const MOON = { az: 70, polar: 55 };                                                                                    // height exaggeration
   const bhash = (n) => ["%", ["floor", ["+", ["*", ["coalesce", ["get", "render_height"], 6], 37], ["to-number", ["coalesce", ["id"], 0]]]], n];
@@ -186,10 +186,11 @@
     const useCity3D = () => {
       if (map.getLayer("dp-city3d") || !window.dpCity3D) return;
       try {
-        window.dpCity3D(map, { source: vec, exaggerate: HX, moon: { az: MOON.az, el: 90 - MOON.polar },
-          shadowOnly: true, minZoom: 14.5,
+        window.dpCity3D(map, { source: vec, exaggerate: HX, moon: { az: MOON.az, el: 90 - MOON.polar }, shade: 0.6,
+          roofs: ROOFS, street: STREET, strength: [0.35, 0.6, 0.8, 1, 0.7, 0.9], night: "#2a2140", minZoom: 13,
+          // three.js draws the buildings now: MapLibre keeps only the flat map.
           onReady: () => map.getStyle().layers.forEach((l) => {
-            if (l.id.startsWith("dp-moonshadow")) map.setLayoutProperty(l.id, "visibility", "none");
+            if (/^dp-(buildings|moonshadow|building-ink)/.test(l.id)) map.setLayoutProperty(l.id, "visibility", "none");
           }) });
       } catch (e) { console.warn("3D city failed", e); }
     };
