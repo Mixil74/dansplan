@@ -1102,6 +1102,13 @@
   "lon": 5.1684349,
   "q": "Achterdijk 12, Bunnik"
  },
+ "funke|gent": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.0570503,
+  "lon": 3.7277344,
+  "q": "Funke, Gent"
+ },
  "gaasperpark|amsterdam": {
   "address": "Valburgdreef 1000, 1108 AW Amsterdam",
   "city": "Amsterdam",
@@ -1603,6 +1610,10 @@
   "lat": 51.5605692,
   "lon": 5.0920308,
   "q": "NS-Plein, Tilburg"
+ },
+ "koma|amsterdam": {
+  "miss": true,
+  "t": 1797383066.4895456
  },
  "kralingse bos|rotterdam": {
   "city": null,
@@ -2162,6 +2173,13 @@
   "lon": 5.8203306,
   "q": "Ambachtsweg 2, Nijmegen"
  },
+ "papillon|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3965617,
+  "lon": 4.9068432,
+  "q": "Papillon, Amsterdam"
+ },
  "paradigm|groningen": {
   "address": "Suikerlaan 2, 9743 DA Groningen",
   "city": "Groningen",
@@ -2607,6 +2625,14 @@
   "lat": 51.649987,
   "lon": 5.630534
  },
+ "sputnikclimbing madrid|madrid": {
+  "miss": true,
+  "t": 1797383058.1962564
+ },
+ "sputnikclimbing|madrid": {
+  "miss": true,
+  "t": 1797383061.365533
+ },
  "stadhuisplein|eindhoven": {
   "city": null,
   "how": "nominatim",
@@ -2781,6 +2807,10 @@
   "miss": true,
   "t": 1796226690.5674362
  },
+ "teatro|utrecht": {
+  "miss": true,
+  "t": 1797383057.0096016
+ },
  "tha dogg house a snoop dogg store|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -2796,6 +2826,14 @@
   "how": "source",
   "lat": 51.45,
   "lon": 5.46
+ },
+ "the cinema|amsterdam": {
+  "miss": true,
+  "t": 1797383062.6740248
+ },
+ "the dogghouse ams|amsterdam": {
+  "miss": true,
+  "t": 1797383059.8268726
  },
  "the grey space in the middle|den haag": {
   "city": "Den Haag",
@@ -3168,6 +3206,10 @@
   "how": "audit",
   "lat": 52.314079,
   "lon": 4.939934
+ },
+ "zohal|utrecht": {
+  "miss": true,
+  "t": 1797383055.7640686
  },
  "zojazz stage|amsterdam": {
   "city": "Amsterdam",
