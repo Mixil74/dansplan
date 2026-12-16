@@ -91,7 +91,7 @@
                  "#3a3f78", "#5b6688", "#2f4a6c", "#4b4f86", "#64739e"];
   const STREET = ["#ffb347", "#ff9a3c", "#ffd27a", "#ff8550", "#ffc061", "#f7a35c", "#ffe09a"];   // lowest band
   const DUSK = ["#a05a4e", "#8f4f52", "#a8735a", "#8a4a5a", "#a0684e", "#93605c", "#aa7f62"];     // middle band
-  const HX = 3;
+  const HX = 2.25;
   const CLOUDS = false;
   const CITY3D = false;  // three.js buildings (city3d.js) parked: MapLibre's own extrusions look better for now   // weather clouds switched off; the code stays for a later attempt
   // The moon: upper right of the screen in the default view (bearing 25 + 45), 50 degrees from the zenith.
