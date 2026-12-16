@@ -46,7 +46,8 @@
   #suggest label { color: var(--ink); font-size: 15px; white-space: nowrap; }
   #suggest button { grid-column: 2; }
   #suggest .thanks { grid-column: 1 / -1; margin: 0; }
-  #thanks { font: 600 26px/1.2 var(--display); color: var(--stamp); margin-top: 40px; }
+  #box { margin: 24px 0 36px; }
+  #thanks { font: 600 26px/1.2 var(--display); color: var(--stamp); margin: 24px 0 36px; }
   .thanks { color: var(--ink); font-size: 16px; }
   .thanks.err { color: var(--sun); }
   @media (max-width: 600px) { form, #suggest { grid-template-columns: 1fr; } #suggest button { grid-column: 1; } td.hide, th.hide { display: none; } }
@@ -56,19 +57,6 @@
 <div class="wrap">
   <h1>Scrape sources</h1>
   <p class="nav"><a href="./" id="back">Back to the map</a></p>
-  <p id="meta">Loading…</p>
-
-  <div class="scope" role="group" aria-label="Which sources">
-    <button type="button" id="scopeNear" aria-pressed="true">Within the radius</button>
-    <button type="button" id="scopeAll" aria-pressed="false">All sources</button>
-    <span id="scopeText"></span>
-  </div>
-
-  <table>
-    <thead><tr><th>Source</th><th>Status</th><th class="n" id="countHead">Parties</th></tr></thead>
-    <tbody id="rows"></tbody>
-  </table>
-
   <section id="box">
     <h2>Suggestion box</h2>
     <form id="suggest">
@@ -82,6 +70,19 @@
     </form>
   </section>
   <p id="thanks" class="thanks" hidden>Our agents are investigating, thanks for your help.</p>
+  <p id="meta">Loading…</p>
+
+  <div class="scope" role="group" aria-label="Which sources">
+    <button type="button" id="scopeNear" aria-pressed="true">Within the radius</button>
+    <button type="button" id="scopeAll" aria-pressed="false">All sources</button>
+    <span id="scopeText"></span>
+  </div>
+
+  <table>
+    <thead><tr><th>Source</th><th>Status</th><th class="n" id="countHead">Parties</th></tr></thead>
+    <tbody id="rows"></tbody>
+  </table>
+
 </div>
 <script src="settings.js"></script>
 <script src="cities.js"></script>
