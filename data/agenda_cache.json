@@ -283,7 +283,7 @@
 },
 "https://ot301.nl/agenda": {
 "h": "76ae0d4f556a726a",
-"t": 1797424416.8085086,
+"t": 1797424921.568168,
 "e": []
 },
 "https://pllek.nl/agenda/": {
@@ -643,7 +643,7 @@
 },
 "https://thuishaven.nl/#agenda": {
 "h": "3b59b628fe86b29c",
-"t": 1797424443.8111541,
+"t": 1797424944.291956,
 "e": [
 {
 "date": "2026-12-19",
@@ -708,11 +708,11 @@
 "end": "23:00",
 "title": "De Nieuwjaarsdans w/ Tjade & Friends",
 "artists": [
+"De Nieuwjaarsdans w/ Tjade & Friends",
 "Tjade",
 "Cromby",
 "Merel Helderman",
 "Kinetiks",
-"Loods",
 "DJ Frank B2B Jenny Cara",
 "Kara Okay",
 "LYLO",
@@ -729,7 +729,7 @@
 "end": "23:00",
 "title": "IOSIO 10HRS",
 "artists": [
-"IOSIO"
+"IOSIO 10HRS"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/16-jan-thuishaven-w-iosio-10hrs-tra/",
@@ -741,7 +741,7 @@
 "end": "23:00",
 "title": "DIØN b2b Alignment 5HRS",
 "artists": [
-"DIØN B2B Alignment",
+"DIØN B2B Alignment 5HRS",
 "Alex Farell",
 "N00M1",
 "OLI’S"
@@ -756,7 +756,7 @@
 "end": "23:00",
 "title": "Enzo Siragusa 10HRS",
 "artists": [
-"Enzo Siragusa"
+"Enzo Siragusa 10HRS"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/30-jan-enzo-siragusa-10hrs-hou/",
@@ -768,7 +768,7 @@
 "end": "23:00",
 "title": "Morgan Seatree 5HRS",
 "artists": [
-"Morgan Seatree"
+"Morgan Seatree 5HRS"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/31-jan-thuishaven-w-morgan-seatree-5hrs-tra/",
@@ -798,7 +798,7 @@
 "end": "23:00",
 "title": "DART B2B Kyle Starkey 5HRS",
 "artists": [
-"DART B2B Kyle Starkey"
+"DART B2B Kyle Starkey 5HRS"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/07-feb-thuishaven-w-dart-b2b-kyle-starkey-5hrs-tra/",
@@ -810,7 +810,7 @@
 "end": "23:00",
 "title": "L.P. Rhythm 5HRS",
 "artists": [
-"L.P. Rhythm"
+"L.P. Rhythm 5HRS"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/13-feb-l-p-rhythm-5hrs-hou/",
@@ -822,7 +822,7 @@
 "end": "23:00",
 "title": "Sam Hofman 5HRS",
 "artists": [
-"Sam Hofman"
+"Sam Hofman 5HRS"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/14-feb-thuishaven-w-sam-hofman-5hrs-tra/",
@@ -1205,7 +1205,7 @@
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
 "h": "f26141da87b9e2a8",
-"t": 1797424458.254623,
+"t": 1797424961.8635643,
 "e": [
 {
 "date": "2026-12-18",
@@ -1238,13 +1238,23 @@
 "venue": "Kelder"
 },
 {
+"date": "2027-01-08",
+"start": "23:59",
+"end": null,
+"title": "ICONIC",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/iconic/2924506",
+"venue": null
+},
+{
 "date": "2027-01-14",
 "start": "23:59",
 "end": null,
 "title": "DIP - CLUB KIDS Presents:LUXTURA",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/dip-club-kids-presents-luxtura/2964197",
+"url": "https://www.paradiso.nl/programma/luxtura/2962527",
 "venue": null
 },
 {
@@ -1292,13 +1302,13 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "2de19e9893a6161a",
-"t": 1797424462.4932265,
+"h": "12bcf710787c2c52",
+"t": 1797424972.6874552,
 "e": []
 },
 "https://ekko.nl/agenda/": {
 "h": "568cf7087a2fc46d",
-"t": 1797424469.1331413,
+"t": 1797425047.7439406,
 "e": [
 {
 "date": "2026-12-17",
@@ -1806,9 +1816,56 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "8b163bd29751115f",
-"t": 1797335084.5328784,
-"e": []
+"h": "1838037d85d7c5a7",
+"t": 1797425083.215551,
+"e": [
+{
+"date": "2026-12-18",
+"start": "18:00",
+"end": "22:00",
+"title": "Zenith X Koda w/ airflo (live), achetray & sign.nah",
+"artists": [
+"airflo",
+"achetray",
+"sign.nah"
+],
+"kind": "club",
+"url": "https://luister.club/event/zenith-x-koda-w-airflo-achetray-sign-nah/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": "20:00",
+"end": "22:00",
+"title": "Koda X IFFR: Ambient Trip Commander (2022)",
+"artists": [
+"Legowelt"
+],
+"kind": "club",
+"url": "https://luister.club/event/koda-x-iffr-legowelt-ambient-trip-commander/",
+"venue": null
+},
+{
+"date": "2026-12-20",
+"start": "14:00",
+"end": "20:00",
+"title": "Bar Fluister",
+"artists": [],
+"kind": "club",
+"url": "https://luister.club/event/bar-fluister/",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": "18:00",
+"end": "22:00",
+"title": "Bange Nerds",
+"artists": [],
+"kind": "club",
+"url": "https://luister.club/event/bange-nerds-3/",
+"venue": null
+}
+]
 },
 "https://leidse-amsterdam.com/events/": {
 "h": "3959865b5a030280",
@@ -2152,7 +2209,7 @@
 },
 "https://www.tivolivredenburg.nl/agenda": {
 "h": "0df76b9b0861a0b5",
-"t": 1797424521.1971676,
+"t": 1797425094.0678477,
 "e": []
 },
 "https://www.wibar.nl/program": {
@@ -2286,7 +2343,7 @@
 },
 "https://ijland.nl/agenda/ovrdose-presents-menesix-b2b-all-night-long/": {
 "h": "c0d46375e4410180",
-"t": 1797424532.1444664,
+"t": 1797425100.8211138,
 "e": [
 {
 "date": "2026-12-27",
@@ -2493,8 +2550,19 @@
 },
 "https://inter-city.nl/events": {
 "h": "7b02cc2d2daf2cae",
-"t": 1797424552.1824968,
-"e": []
+"t": 1797425111.6285534,
+"e": [
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "06:00",
+"title": "NYE 26/27",
+"artists": [],
+"kind": "club",
+"url": "https://inter-city.nl/events/nye-26-27",
+"venue": null
+}
+]
 },
 "https://www.walhalla-deventer.nl/zelf-een-event-organiseren/": {
 "h": "c26cd0e59db3d4ec",
