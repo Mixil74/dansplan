@@ -40,6 +40,7 @@ Regels:
 - Een avond die na middernacht doorloopt, hoort bij de datum waarop hij begint.
 - Zaal: als het onderschrift een andere plek noemt dan het account, gebruik die plek. Anders leeg laten.
 - title: de naam van de avond (bijv. "Bigger Fish To 2 Fry"), of de artiesten als er geen naam is. Kort.
+- Kondigt de post één artiest aan voor een feest (line-up per artiest gepost, "Caim at Colorfloor", "next up: Bambi"), dan is title de naam van het feest en staat de artiest alleen in artists. Is de naam van het feest onbekend, gebruik dan de naam van het account of de serie, niet de artiest.
 - artists: DJ's/artiesten als losse namen, zonder @ (gebruik de naam, niet de handle, als beide er staan).
 - kind: "club" voor clubnachten en bar-avonden, "festival" voor festivals.
 - bar_night: true voor een gewone baravond zonder line-up ("Barnight", "open bar with DJ").

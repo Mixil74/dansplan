@@ -50,8 +50,25 @@ def same_event(a, b):
     title_sim = _sim(a["title"], b["title"])
     if same_place and (title_sim >= 0.5 or shared_artists >= 2):
         return True
+    if same_place and (_artist_post(a, b) or _artist_post(b, a)):
+        return True
     same_city = norm(a.get("city")) and norm(a.get("city")) == norm(b.get("city"))
     return bool(same_city and title_sim >= 0.88)
+
+
+def _artist_post(big, small):
+    """`small` is one artist announced for the party `big` ("Caim at Colorfloor", "Bambi"):
+    collectives often post each act of a lineup separately."""
+    import re
+    clean = lambda x: norm(re.sub(r"\([^)]*\)", "", x))   # "Bambi (FR)" is Bambi  # noqa: E731
+    lineup = {clean(x) for x in big["artists"] if len(clean(x)) >= 3}
+    if len(lineup) < 2:
+        return False
+    mine = {clean(x) for x in small["artists"] if clean(x)}
+    if mine and mine <= lineup:
+        return True
+    t = clean(small["title"])
+    return any(t == x or t.startswith(x + " ") for x in lineup)
 
 
 def _rank(ev):
