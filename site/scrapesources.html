@@ -42,6 +42,9 @@
   .scope button { background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 6px 14px; font: inherit; cursor: pointer; }
   .scope button[aria-pressed="true"] { background: var(--stamp); border-color: var(--stamp); color: var(--night); }
   .ig { color: var(--mute); font-size: 13px; margin-left: 6px; }
+  th button { background: none; border: 0; padding: 0; color: inherit; font: inherit; cursor: pointer; text-decoration: underline dotted; text-underline-offset: 3px; }
+  th[aria-sort="ascending"] button::after { content: " ▲"; font-size: 0.75em; }
+  th[aria-sort="descending"] button::after { content: " ▼"; font-size: 0.75em; }
   #emptyBox { margin-top: 18px; }
   #emptyBox summary { cursor: pointer; color: var(--mute); font-size: 15px; padding: 8px 0; }
   #emptyBox summary:hover { color: var(--ink); }
@@ -83,7 +86,8 @@
   </div>
 
   <table>
-    <thead><tr><th>Source</th><th>Status</th><th class="n" id="countHead">Parties</th></tr></thead>
+    <thead><tr><th id="thName" aria-sort="ascending"><button type="button" id="sortName">Source</button></th><th>Status</th>
+      <th class="n" id="thCount" aria-sort="none"><button type="button" id="sortCount"><span id="countHead">Parties scraped</span></button></th></tr></thead>
     <tbody id="rows"></tbody>
   </table>
 
@@ -116,7 +120,7 @@ const llp = (hp.get("ll") || "").match(/^(-?\d+\.\d+),(-?\d+\.\d+)$/);
 if (llp) ll = [+llp[1], +llp[2]];
 if (hp.get("p")) $("back").href = `./#p=${encodeURIComponent(hp.get("p"))}&r=${radius}`;
 
-let STATUS = null, EVENTS = [], near = true;
+let STATUS = null, EVENTS = [], near = true, sortBy = "name";
 
 function render() {
   if (!STATUS) return;
@@ -131,8 +135,11 @@ function render() {
   $("scopeNear").setAttribute("aria-pressed", String(near));
   $("scopeAll").setAttribute("aria-pressed", String(!near));
   $("scopeText").textContent = near && ll ? `${list.length} sources with parties within ${radius} km of ${placeName}` : `${list.length} sources in total`;
-  $("countHead").textContent = near && ll ? `Parties within ${radius} km` : "Parties on the map";
+  $("countHead").textContent = near && ll ? `Parties scraped within ${radius} km` : "Parties scraped";
+  $("thName").setAttribute("aria-sort", sortBy === "name" ? "ascending" : "none");
+  $("thCount").setAttribute("aria-sort", sortBy === "count" ? "descending" : "none");
   const n = (x) => near && ll ? count.get(x.name) || 0 : x.listed;
+  if (sortBy === "count") list = list.slice().sort((a, b) => n(b) - n(a) || a.name.localeCompare(b.name, "en"));
   const full = list.filter((x) => x.enabled && n(x) > 0), empty = list.filter((x) => !(x.enabled && n(x) > 0));
   $("emptyBox").hidden = !empty.length;
   $("emptyHead").textContent = `No parties right now (${empty.length})`;
@@ -151,6 +158,8 @@ function rows(list, count) {
   }).join("");
 }
 $("scopeNear").onclick = () => { near = true; render(); };
+$("sortName").onclick = () => { sortBy = "name"; render(); };
+$("sortCount").onclick = () => { sortBy = "count"; render(); };
 $("scopeAll").onclick = () => { near = false; render(); };
 
 Promise.all([
