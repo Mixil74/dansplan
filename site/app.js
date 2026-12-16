@@ -639,7 +639,9 @@
       const el = document.createElement("button");
       el.type = "button"; el.className = "pinwrap";
       el.setAttribute("aria-label", evs[0].venue || evs[0].city || "Party");
-      el.innerHTML = `<div class="pin ${fest ? "fest" : ""}" style="width:${size}px;height:${size}px">${evs.length > 1 ? evs.length : ""}</div>`;
+      const tip = evs.length > 1 ? `${evs[0].title} +${evs.length - 1}` : evs[0].title;
+      el.innerHTML = `<div class="pin ${fest ? "fest" : ""}" style="width:${size}px;height:${size}px">${evs.length > 1 ? evs.length : ""}</div>`
+        + `<span class="pintip">${esc(tip || "")}</span>`;
       const venue = evs[0].venue || evs[0].city || "";
       const popup = new maplibregl.Popup({ offset: 16, closeButton: false })
         .setHTML(`<b>${esc(venue)}</b><ul>${evs.map((e) => `<li>${esc(e.title)}</li>`).join("")}</ul>`);
@@ -666,6 +668,9 @@
     if (fromMap) {
       const li = document.querySelector(`.ev[data-v="${k}"]`);
       li?.scrollIntoView({ block: "nearest", behavior: REDUCED ? "auto" : "smooth" });
+      // Clicked on the map: glide in, the same way hovering a name in the list does.
+      map.flyTo({ center: m.getLngLat(), zoom: Math.max(map.getZoom(), zoomFor(500, m.getLngLat().lat)), ...VIEW,
+        duration: REDUCED ? 0 : 1600, curve: 1.3 });
     } else {
       // Fly in close enough for the buildings to rise around the venue.
       map.flyTo({ center: m.getLngLat(), zoom: zoomFor(500, m.getLngLat().lat), ...VIEW, duration: REDUCED ? 0 : 1400 });

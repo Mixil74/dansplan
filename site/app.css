@@ -128,6 +128,17 @@ input[type="range"] { accent-color: var(--stamp); width: 100%; }
 }
 .pin.fest { background: var(--sun); }
 .pin.on { outline: 3px solid var(--ink); outline-offset: 2px; }
+.pinwrap { position: relative; }
+.pintip {
+  position: absolute; bottom: calc(100% + 6px); left: 50%; transform: translateX(-50%);
+  max-width: 240px; width: max-content; padding: 4px 8px; border: 2px solid #04050f;
+  background: #ffe09a; color: #0c1124; font: 600 13px/1.25 var(--body); text-align: left;
+  box-shadow: 3px 3px 0 #04050f; pointer-events: none; opacity: 0; transition: opacity .12s;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.pinwrap:hover .pintip, .pinwrap:focus-visible .pintip { opacity: 1; }
+.pinwrap:hover { z-index: 5; }
+@media (hover: none) { .pintip { display: none; } }
 .you { width: 16px; height: 16px; border-radius: 50%; background: var(--ink); border: 3px solid #07081a; box-shadow: 2px 2px 0 #07081a; }
 .maplibregl-popup-content { background: var(--panel); color: var(--ink); border: 2px solid #07081a; border-radius: 6px; box-shadow: 4px 4px 0 #07081a; padding: 10px 14px; }
 .maplibregl-popup-anchor-bottom .maplibregl-popup-tip { border-top-color: #07081a; }
