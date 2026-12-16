@@ -42,6 +42,10 @@
   .scope button { background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 6px 14px; font: inherit; cursor: pointer; }
   .scope button[aria-pressed="true"] { background: var(--stamp); border-color: var(--stamp); color: var(--night); }
   .ig { color: var(--mute); font-size: 13px; margin-left: 6px; }
+  #emptyBox { margin-top: 18px; }
+  #emptyBox summary { cursor: pointer; color: var(--mute); font-size: 15px; padding: 8px 0; }
+  #emptyBox summary:hover { color: var(--ink); }
+  #emptyBox table { margin-top: 6px; }
   #suggest { grid-template-columns: auto minmax(0, 1fr); align-items: center; gap: 10px 14px; }
   #suggest label { color: var(--ink); font-size: 15px; white-space: nowrap; }
   #suggest button { grid-column: 2; }
@@ -83,6 +87,11 @@
     <tbody id="rows"></tbody>
   </table>
 
+  <details id="emptyBox" hidden>
+    <summary id="emptyHead"></summary>
+    <table><tbody id="rowsEmpty"></tbody></table>
+  </details>
+
 </div>
 <script src="settings.js"></script>
 <script src="cities.js"></script>
@@ -123,10 +132,18 @@ function render() {
   $("scopeAll").setAttribute("aria-pressed", String(!near));
   $("scopeText").textContent = near && ll ? `${list.length} sources with parties within ${radius} km of ${placeName}` : `${list.length} sources in total`;
   $("countHead").textContent = near && ll ? `Parties within ${radius} km` : "Parties on the map";
-  $("rows").innerHTML = list.map((x) => {
+  const n = (x) => near && ll ? count.get(x.name) || 0 : x.listed;
+  const full = list.filter((x) => x.enabled && n(x) > 0), empty = list.filter((x) => !(x.enabled && n(x) > 0));
+  $("emptyBox").hidden = !empty.length;
+  $("emptyHead").textContent = `No parties right now (${empty.length})`;
+  $("rowsEmpty").innerHTML = rows(empty, n);
+  $("rows").innerHTML = rows(full, n);
+}
+function rows(list, count) {
+  return list.map((x) => {
     const dot = !x.enabled ? "" : x.raw > 0 ? "ok" : "zero";
     const state = !x.enabled ? "Off" : x.raw > 0 ? "Working" : "Nothing found in the last run";
-    const n = near && ll ? count.get(x.name) || 0 : x.listed;
+    const n = count(x);
     return `<tr class="${x.enabled ? "" : "off"}">
       <td><a href="${esc(x.site)}" target="_blank" rel="noopener">${esc(x.name)}</a>${x.instagram && x.note ? `<span class="ig">${esc(x.note)}</span>` : ""}</td>
       <td class="state"><span class="dot ${dot}"></span>${state}${!x.instagram && x.note ? `<small>${esc(x.note)}</small>` : ""}</td>
