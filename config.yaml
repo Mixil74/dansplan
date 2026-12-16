@@ -243,6 +243,46 @@ jsonld_sources:
     always_follow: true
     max_details: 100
 
+  - name: "Poppodium De Kade"
+    site: https://dekadezaandam.nl
+    kind: club
+    city: "Zaandam"
+    listing_urls:
+      - https://dekadezaandam.nl
+    follow: 'dekadezaandam\.nl/evenementen/[^/?#]+/?$'
+    always_follow: true
+    max_details: 100
+
+  - name: "Lentekabinet"
+    site: https://lentekabinet.com
+    kind: festival
+    city: "Oostzaan"
+    listing_urls:
+      - https://lentekabinet.com
+
+  - name: "Franky Rizardo presents More To Life"
+    site: https://joyxflowfestival.nl
+    kind: festival
+    city: "Amsterdam"
+    listing_urls:
+      - https://joyxflowfestival.nl
+
+  - name: "UNDISCLOSED"
+    site: https://undisclosedevents.com
+    kind: club
+    venue_url: https://undisclosedevents.com
+    city: "Alkmaar"
+    listing_urls:
+      - https://undisclosedevents.com
+
+  - name: "Radio Dwars"
+    site: https://radiodwars.nl
+    kind: club
+    venue_url: https://radiodwars.nl
+    city: "Volendam"
+    listing_urls:
+      - https://radiodwars.nl
+
 # Venue websites without event data in the page: a language model reads the agenda page.
 # Found from the homepage unless 'agenda:' is given. Re-read only when the page changes.
 agenda_max_reads: 60     # language-model reads per run
@@ -1184,4 +1224,80 @@ instagram:
       name: "Club REX"
       venue: "Club REX"
       city: "Hilversum"
+      note: "suggested 2026-12-16"
+    - handle: podiumdeflux
+      name: "Podium De Flux"
+      venue: "De Kade"
+      city: "Zaandam"
+      note: "suggested 2026-12-16"
+    - handle: evezaandam
+      name: "Café Bonte Hen"
+      venue: "Café Bonte Hen"
+      city: "Zaandam"
+      note: "suggested 2026-12-16"
+    - handle: dockyardfestival
+      name: "Dockyard Festival"
+      venue: "Havenpark"
+      city: "Amsterdam"
+      note: "suggested 2026-12-16"
+    - handle: secretprojectfestival
+      name: "Secret Project"
+      city: "Zaandam"
+      note: "suggested 2026-12-16"
+    - handle: noartmusic
+      name: "No Art"
+      city: "Amsterdam"
+      note: "suggested 2026-12-16"
+    - handle: omnibus.collective
+      name: "Omnibus Collective"
+      city: "Zaandam"
+      note: "suggested 2026-12-16"
+    - handle: freeyourmindfestival
+      name: "Free Your Mind Festival"
+      venue: "Stadsblokken"
+      city: "Arnhem"
+      note: "suggested 2026-12-16"
+    - handle: podiumvictorie
+      name: "Victorie"
+      venue: "Podium Victorie"
+      city: "Alkmaar"
+      note: "suggested 2026-12-16"
+    - handle: ruis.alkmaar
+      name: "RUIS Alkmaar"
+      venue: "De Telefooncentrale"
+      city: "Alkmaar"
+      note: "suggested 2026-12-16"
+    - handle: lofed.events
+      name: "LOFED"
+      venue: "Podium Victorie"
+      city: "Alkmaar"
+      note: "suggested 2026-12-16"
+    - handle: frannce.presents
+      name: "FRANNCÉ presents"
+      venue: "Ten Westen (Gasfabriek)"
+      city: "Alkmaar"
+      note: "suggested 2026-12-16"
+    - handle: thenexcastricum
+      name: "The Nex"
+      venue: "The Nex"
+      city: "Castricum"
+      note: "suggested 2026-12-16"
+    - handle: clubzand
+      name: "Club Zand"
+      venue: "Club Zand"
+      city: "Castricum"
+      note: "suggested 2026-12-16"
+    - handle: mixtream
+      name: "Mixtream Festival"
+      venue: "Rosariumpark"
+      city: "Heerhugowaard"
+      note: "suggested 2026-12-16"
+    - handle: lunabeachfestival
+      name: "Luna Beach Festival"
+      venue: "Strand van Luna"
+      city: "Heerhugowaard"
+      note: "suggested 2026-12-16"
+    - handle: liquicity
+      name: "Liquicity Festival"
+      city: "Langedijk"
       note: "suggested 2026-12-16"
