@@ -16,7 +16,7 @@ function hash(n) {
 // footprints and heights), so the map keeps its look and gains real cast shadows on roofs and walls.
 export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 70, el: 40 }, onReady, shadowOnly = false,
                                  shadowColor = "#03061a", shadowOpacity = 0.65, minZoom = 13.5 } = {}) {
-  let renderer, scene, camera, ground, sun, mesh = null, lines = null, origin = null, built = "";
+  let renderer, scene, camera, ground, sun, mesh = null, lines = null, walls = null, origin = null, built = "";
   const tmp = new THREE.Matrix4();
 
   // Local frame around `origin`: x east, y north, z up, in metres.
@@ -42,7 +42,7 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
     built = sig;
     origin = frame(c.lng, c.lat);
 
-    const pos = [], nrm = [], col = [], lit = [], ink = [];
+    const pos = [], nrm = [], col = [], lit = [], ink = [], wallPos = [];
     const seen = new Set();
     const maxR = 4500;
     for (const f of feats) {
@@ -76,8 +76,12 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
             ink.push(x1, y1, h + 0.05, x2, y2, h + 0.05, x1, y1, b, x1, y1, h);
             const dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy) || 1;
             const nx = dy / len, ny = -dx / len;
-            push(x1, y1, b, nx, ny, 0); push(x2, y2, b, nx, ny, 0); push(x2, y2, h, nx, ny, 0);
-            push(x1, y1, b, nx, ny, 0); push(x2, y2, h, nx, ny, 0); push(x1, y1, h, nx, ny, 0);
+            if (shadowOnly) {   // walls only cast: the street light on them beats the moon shadow
+              wallPos.push(x1, y1, b, x2, y2, b, x2, y2, h, x1, y1, b, x2, y2, h, x1, y1, h);
+            } else {
+              push(x1, y1, b, nx, ny, 0); push(x2, y2, b, nx, ny, 0); push(x2, y2, h, nx, ny, 0);
+              push(x1, y1, b, nx, ny, 0); push(x2, y2, h, nx, ny, 0); push(x1, y1, h, nx, ny, 0);
+            }
           }
         }
         // Roof
@@ -99,6 +103,16 @@ export function addCity3D(map, { source, beforeId, exaggerate = 3, moon = { az: 
     if (shadowOnly) { /* no ink lines: MapLibre draws the buildings */ }
     else if (lines) { lines.geometry.dispose(); lines.geometry = lg; }
     else { lines = new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: "#05061a", transparent: true, opacity: 0.85 })); scene.add(lines); }
+    if (shadowOnly) {
+      const wg = new THREE.BufferGeometry();
+      wg.setAttribute("position", new THREE.Float32BufferAttribute(wallPos, 3));
+      if (walls) { walls.geometry.dispose(); walls.geometry = wg; }
+      else {
+        walls = new THREE.Mesh(wg, new THREE.MeshBasicMaterial({ colorWrite: false, depthWrite: false, side: THREE.DoubleSide }));
+        walls.castShadow = true; walls.receiveShadow = false;
+        scene.add(walls);
+      }
+    }
     if (mesh) { mesh.geometry.dispose(); mesh.geometry = geo; mesh.visible = true; }
     else {
       const mat = shadowOnly
