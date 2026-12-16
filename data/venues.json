@@ -197,6 +197,12 @@
   "lat": 51.92,
   "lon": 4.48
  },
+ "bar blij|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.370036,
+  "lon": 4.85419
+ },
  "bar bukowski|amsterdam": {
   "city": null,
   "how": "nominatim",
@@ -333,6 +339,13 @@
   "how": "source",
   "lat": 52.378152,
   "lon": 4.912829
+ },
+ "bird|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3745604,
+  "lon": 4.9007431,
+  "q": "BIRD, Amsterdam"
  },
  "bird|rotterdam": {
   "city": "Rotterdam",
@@ -639,6 +652,10 @@
   "lat": 52.382177,
   "lon": 4.636363
  },
+ "club the nex|castricum": {
+  "miss": true,
+  "t": 1797435462.0971246
+ },
  "club up|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -698,6 +715,12 @@
   "lat": 52.36443,
   "lon": 4.897927
  },
+ "cult us|rotterdam": {
+  "city": "Rotterdam",
+  "how": "source",
+  "lat": 51.91,
+  "lon": 4.43
+ },
  "db s studio|utrecht": {
   "city": "Utrecht",
   "how": "source",
@@ -745,6 +768,13 @@
   "how": "source",
   "lat": 52.076832,
   "lon": 5.121748
+ },
+ "de kade|zaandam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.4394747,
+  "lon": 4.8244764,
+  "q": "Dam 8, Zaandam"
  },
  "de markt delft|delft": {
   "city": null,
@@ -831,6 +861,13 @@
   "how": "source",
   "lat": 51.498279,
   "lon": 3.60856
+ },
+ "de telefooncentrale|alkmaar": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.6175006,
+  "lon": 4.7669129,
+  "q": "De Telefooncentrale, Alkmaar"
  },
  "de thomaskerk|amsterdam": {
   "miss": true,
@@ -2119,6 +2156,10 @@
   "lat": 52.36,
   "lon": 4.92
  },
+ "ot301 2nd floor|amsterdam": {
+  "miss": true,
+  "t": 1797435454.9842024
+ },
  "ot301|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -2310,6 +2351,13 @@
   "how": "source",
   "lat": 52.399007,
   "lon": 4.893369
+ },
+ "podium victorie|alkmaar": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.6376634,
+  "lon": 4.7485666,
+  "q": "Podium Victorie, Alkmaar"
  },
  "pong amsterdam|amsterdam": {
   "city": "Amsterdam",
@@ -2883,6 +2931,10 @@
   "how": "source",
   "lat": 52.38378,
   "lon": 4.902237
+ },
+ "the nex|castricum": {
+  "miss": true,
+  "t": 1797435460.6141968
  },
  "the other side|amsterdam": {
   "city": null,

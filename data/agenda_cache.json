@@ -188,8 +188,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "8c39b335e527c16f",
-"t": 1797425346.4169512,
+"h": "76ffc9cfd4281fb2",
+"t": 1797435086.45279,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -642,8 +642,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "3b59b628fe86b29c",
-"t": 1797424944.291956,
+"h": "d0207f9661680f1e",
+"t": 1797435176.5522602,
 "e": [
 {
 "date": "2026-12-19",
@@ -652,11 +652,16 @@
 "title": "Michel de Hey 10HRS",
 "artists": [
 "Michel de Hey",
-"bumpr b2b WNSTN",
-"Kasper b2b Nick James",
-"Miles b2b Mattisou",
-"SBRN b2b Djefferson",
-"Violet b2b Remmert"
+"bumpr",
+"WNSTN",
+"Kasper",
+"Nick James",
+"Miles",
+"Mattisou",
+"SBRN",
+"Djefferson",
+"Violet",
+"Remmert"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/19-dec-michel-de-hey-10hrs-hou/",
@@ -670,11 +675,12 @@
 "artists": [
 "Mall Grab",
 "Milion",
-"Lucky Done Gone B2B Tsepo",
+"Lucky Done Gone",
+"Tsepo",
 "La La",
-"Olivia Lensen B2B Rozie",
+"Olivia Lensen",
+"Rozie",
 "Estrella",
-"Loods",
 "M-High",
 "Suze Ijó",
 "Natalie Robinson",
@@ -692,11 +698,14 @@
 "title": "Prunk / Benny Rodrigues / Boss Priester & more",
 "artists": [
 "Prunk",
-"Benny Rodrigues b2b Boss Priester",
-"Demi Riquísimo b2b Kamma",
+"Benny Rodrigues",
+"Boss Priester",
+"Demi Riquísimo",
+"Kamma",
 "dj sweet6teen",
 "Emvae",
-"Fabio Santos b2b Lizz.e"
+"Fabio Santos",
+"Lizz.e"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/27-dec-prunk-benny-rodrigues-boss-priester-more-hou/",
@@ -708,12 +717,12 @@
 "end": "23:00",
 "title": "De Nieuwjaarsdans w/ Tjade & Friends",
 "artists": [
-"De Nieuwjaarsdans w/ Tjade & Friends",
 "Tjade",
 "Cromby",
 "Merel Helderman",
 "Kinetiks",
-"DJ Frank B2B Jenny Cara",
+"DJ Frank",
+"Jenny Cara",
 "Kara Okay",
 "LYLO",
 "Mathijs Smit",
@@ -729,7 +738,7 @@
 "end": "23:00",
 "title": "IOSIO 10HRS",
 "artists": [
-"IOSIO 10HRS"
+"IOSIO"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/16-jan-thuishaven-w-iosio-10hrs-tra/",
@@ -741,7 +750,8 @@
 "end": "23:00",
 "title": "DIØN b2b Alignment 5HRS",
 "artists": [
-"DIØN B2B Alignment 5HRS",
+"DIØN",
+"Alignment",
 "Alex Farell",
 "N00M1",
 "OLI’S"
@@ -756,7 +766,7 @@
 "end": "23:00",
 "title": "Enzo Siragusa 10HRS",
 "artists": [
-"Enzo Siragusa 10HRS"
+"Enzo Siragusa"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/30-jan-enzo-siragusa-10hrs-hou/",
@@ -768,7 +778,7 @@
 "end": "23:00",
 "title": "Morgan Seatree 5HRS",
 "artists": [
-"Morgan Seatree 5HRS"
+"Morgan Seatree"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/31-jan-thuishaven-w-morgan-seatree-5hrs-tra/",
@@ -783,7 +793,8 @@
 "Burnski",
 "Caleb Laurenson",
 "Dennis Quin",
-"Eliza Rose b2b La La",
+"Eliza Rose",
+"La La",
 "Jesse Maas",
 "Mat Eclair",
 "Stefan Meser"
@@ -798,7 +809,8 @@
 "end": "23:00",
 "title": "DART B2B Kyle Starkey 5HRS",
 "artists": [
-"DART B2B Kyle Starkey 5HRS"
+"DART",
+"Kyle Starkey"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/07-feb-thuishaven-w-dart-b2b-kyle-starkey-5hrs-tra/",
@@ -810,7 +822,7 @@
 "end": "23:00",
 "title": "L.P. Rhythm 5HRS",
 "artists": [
-"L.P. Rhythm 5HRS"
+"L.P. Rhythm"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/13-feb-l-p-rhythm-5hrs-hou/",
@@ -822,7 +834,7 @@
 "end": "23:00",
 "title": "Sam Hofman 5HRS",
 "artists": [
-"Sam Hofman 5HRS"
+"Sam Hofman"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/14-feb-thuishaven-w-sam-hofman-5hrs-tra/",
@@ -974,8 +986,8 @@
 ]
 },
 "https://skatecafe.weticket.io/": {
-"h": "367869a63f30b97b",
-"t": 1797341408.0339563,
+"h": "7c3cfe8949fe6917",
+"t": 1797435171.4758005,
 "e": [
 {
 "date": "2026-12-18",
@@ -983,8 +995,7 @@
 "end": null,
 "title": "NACHTWINKEL W/ AMALIAH B2B RE:NI, DE SCHUURMAN, DJ RTJE, JUSTME, RICHELLE SOIGNI, SHAUN D, STYN, TORUS, VESUVIO VORTEX",
 "artists": [
-"AMALIAH",
-"RE:NI",
+"AMALIAH B2B RE:NI",
 "DE SCHUURMAN",
 "DJ RTJE",
 "JUSTME",
@@ -1008,13 +1019,11 @@
 "BRASS RAVE UNIT",
 "CRISTEL & SJAAK",
 "DJ 30SECONDS",
-"DJ BA & CO",
-"MAX VET",
+"DJ BA & CO B2B MAX VET",
 "DJ SCHOOLFEEST",
 "DOPPELGANG",
 "EDGAR RAMIRO",
-"EYCEE",
-"LIEKE TR",
+"EYCEE B2B LIEKE TR",
 "FUNTASTIC 10",
 "JAN KOSTER",
 "KLEINE CRACK",
@@ -1053,13 +1062,30 @@
 "title": "CLUB NIGHT W/ I-F, BENNINJA B2B DJ PURPUR (DE), FATMUSKA B2B ELLI B (DE), JAMES BF B2B PEP, MALOU",
 "artists": [
 "I-F",
-"BENNINJA",
-"DJ PURPUR",
-"FATMUSKA",
-"ELLI B",
-"JAMES BF",
-"PEP",
+"BENNINJA B2B DJ PURPUR",
+"FATMUSKA B2B ELLI B",
+"JAMES BF B2B PEP",
 "MALOU"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": "22:00",
+"end": null,
+"title": "DAM SWINDLE - DJ KICKS W/ DAM SWINDLE (LIVE), DJ POLO (UK), ELEVATE, FENDI, LAMIQUE, MAKÈZ, PVDS, STORM MOLLISON (UK), VALILA",
+"artists": [
+"DAM SWINDLE",
+"DJ POLO",
+"ELEVATE",
+"FENDI",
+"LAMIQUE",
+"MAKÈZ",
+"PVDS",
+"STORM MOLLISON",
+"VALILA"
 ],
 "kind": "club",
 "url": null,
@@ -1302,8 +1328,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "71174f03e01612f4",
-"t": 1797425391.3841114,
+"h": "89d9bb5fb3ec8bd9",
+"t": 1797435192.7441285,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1816,8 +1842,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "1838037d85d7c5a7",
-"t": 1797425437.9252925,
+"h": "8b163bd29751115f",
+"t": 1797435247.7451587,
 "e": [
 {
 "date": "2026-12-18",
@@ -1831,38 +1857,6 @@
 ],
 "kind": "club",
 "url": "https://luister.club/event/zenith-x-koda-w-airflo-achetray-sign-nah/",
-"venue": null
-},
-{
-"date": "2026-12-19",
-"start": "20:00",
-"end": "22:00",
-"title": "Koda X IFFR: Ambient Trip Commander (2022)",
-"artists": [
-"Legowelt"
-],
-"kind": "club",
-"url": "https://luister.club/event/koda-x-iffr-legowelt-ambient-trip-commander/",
-"venue": null
-},
-{
-"date": "2026-12-20",
-"start": "14:00",
-"end": "20:00",
-"title": "Bar Fluister",
-"artists": [],
-"kind": "club",
-"url": "https://luister.club/event/bar-fluister/",
-"venue": null
-},
-{
-"date": "2027-01-09",
-"start": "18:00",
-"end": "22:00",
-"title": "Bange Nerds",
-"artists": [],
-"kind": "club",
-"url": "https://luister.club/event/bange-nerds-3/",
 "venue": null
 }
 ]
@@ -2208,8 +2202,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "0df76b9b0861a0b5",
-"t": 1797425094.0678477,
+"h": "51e30dfe8cb629f6",
+"t": 1797435260.624025,
 "e": []
 },
 "https://www.wibar.nl/program": {

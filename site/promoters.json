@@ -208,6 +208,27 @@
   "is_venue": true
  },
  {
+  "name": "Radio Radio",
+  "ra": "https://ra.co/promoters/91809",
+  "instagram": "radioradio.radio",
+  "website": "https://radioradio.radio",
+  "followers": 75,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 17,
+  "venues": [
+   "Radio Radio"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-17",
+  "is_venue": true
+ },
+ {
   "name": "nachbar",
   "ra": "https://ra.co/promoters/147075",
   "instagram": "nachbar_169",
@@ -459,27 +480,6 @@
   "is_venue": true
  },
  {
-  "name": "Radio Radio",
-  "ra": "https://ra.co/promoters/91809",
-  "instagram": "radioradio.radio",
-  "website": "https://radioradio.radio",
-  "followers": 75,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 9,
-  "venues": [
-   "Radio Radio"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
-  "is_venue": true
- },
- {
   "name": "Dubble",
   "ra": "https://ra.co/promoters/195436",
   "instagram": "dubble.ams",
@@ -604,6 +604,47 @@
   "is_venue": true
  },
  {
+  "name": "ZOJazz Stage",
+  "ra": "https://ra.co/promoters/197719",
+  "instagram": "zojazzstage",
+  "website": "https://www.zojazzstage.com",
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 7,
+  "venues": [
+   "Zojazz Stage"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-17",
+  "is_venue": true
+ },
+ {
+  "name": "Maassilo",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/maassilo-rotterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 7,
+  "venues": [
+   "Maassilo"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "Techno Tuesday Amsterdam",
   "ra": "https://ra.co/promoters/17960",
   "instagram": "techno.tuesday.amsterdam",
@@ -687,27 +728,6 @@
   "is_venue": true
  },
  {
-  "name": "ZOJazz Stage",
-  "ra": "https://ra.co/promoters/197719",
-  "instagram": "zojazzstage",
-  "website": "https://www.zojazzstage.com",
-  "followers": null,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 6,
-  "venues": [
-   "Zojazz Stage"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
-  "is_venue": true
- },
- {
   "name": "EKKO",
   "ra": null,
   "instagram": null,
@@ -725,26 +745,6 @@
    "Utrecht"
   ],
   "next": "2026-12-17",
-  "is_venue": true
- },
- {
-  "name": "Maassilo",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/maassilo-rotterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 6,
-  "venues": [
-   "Maassilo"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -1097,6 +1097,29 @@
   "is_venue": true
  },
  {
+  "name": "Q-Factory",
+  "ra": "https://ra.co/promoters/198446",
+  "instagram": "qfactory_adam",
+  "website": "https://www.technoairlines.com/event/luminosity-19-years-anniversary-by-day-q-factory-2026-12-19",
+  "followers": 0,
+  "area": null,
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 4,
+  "venues": [
+   "Q Factory",
+   "Q-Factory",
+   "Supperclub"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "Toekomstmuziek",
   "ra": null,
   "instagram": null,
@@ -1395,28 +1418,6 @@
    "Rotterdam"
   ],
   "next": "2026-12-24",
-  "is_venue": true
- },
- {
-  "name": "Q Factory",
-  "ra": "https://ra.co/promoters/198446",
-  "instagram": "qfactory_adam",
-  "website": "https://q-factory.com/nl",
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 3,
-  "venues": [
-   "Q Factory",
-   "Supperclub"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-30",
   "is_venue": true
  },
  {
@@ -1746,6 +1747,26 @@
    "Rotterdam"
   ],
   "next": "2026-12-24",
+  "is_venue": false
+ },
+ {
+  "name": "The Noodle Show",
+  "ra": "https://ra.co/promoters/172278",
+  "instagram": "thenoodleshow1",
+  "website": null,
+  "followers": 1,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "OT301"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-20",
   "is_venue": false
  },
  {
@@ -2175,7 +2196,7 @@
   "ra": "https://ra.co/promoters/117681",
   "instagram": "wetplayground",
   "website": "https://kittyguide.online",
-  "followers": 675,
+  "followers": 676,
   "area": "Barcelona",
   "sources": [
    "Resident Advisor"
@@ -2355,7 +2376,7 @@
   "ra": "https://ra.co/promoters/50894",
   "instagram": "isburningamsterdam",
   "website": "https://www.isburning.com",
-  "followers": 223,
+  "followers": 224,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -3688,26 +3709,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-19",
-  "is_venue": false
- },
- {
-  "name": "The Noodle Show",
-  "ra": "https://ra.co/promoters/172278",
-  "instagram": "thenoodleshow1",
-  "website": null,
-  "followers": 1,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "OT301"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-20",
   "is_venue": false
  },
  {
@@ -5766,6 +5767,26 @@
   ],
   "cities": [
    "Tilburg"
+  ],
+  "next": "2027-01-30",
+  "is_venue": true
+ },
+ {
+  "name": "Gietijzer",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/full-moon-white-moon-gietijzer-2027-01-30",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Gietijzer"
+  ],
+  "cities": [
+   "Utrecht"
   ],
   "next": "2027-01-30",
   "is_venue": true
