@@ -37,7 +37,9 @@
     grid-column: 1 / -1; justify-self: start; background: var(--stamp); color: var(--night); border: 0;
     border-radius: 999px; padding: 10px 20px; font: 700 16px var(--body); cursor: pointer;
   }
-  .nav { display: flex; gap: 20px; font-size: 14px; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  #back { font: 600 22px/1.2 var(--display); color: var(--stamp); text-decoration: none; white-space: nowrap; }
+  #back:hover, #back:focus-visible { text-decoration: underline; text-underline-offset: 4px; }
   .scope { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; font-size: 14px; color: var(--mute); margin: 18px 0 10px; }
   .scope button { background: none; border: 1px solid var(--line); color: var(--ink); border-radius: 999px; padding: 6px 14px; font: inherit; cursor: pointer; }
   .scope button[aria-pressed="true"] { background: var(--stamp); border-color: var(--stamp); color: var(--night); }
@@ -62,8 +64,10 @@
 </head>
 <body>
 <div class="wrap">
-  <h1>Scrape sources</h1>
-  <p class="nav"><a href="./" id="back">Back to the map</a></p>
+  <header class="top">
+    <h1>Scrape sources</h1>
+    <a href="./" id="back">Back to the map</a>
+  </header>
   <section id="box">
     <h2>Suggestion box</h2>
     <form id="suggest">
