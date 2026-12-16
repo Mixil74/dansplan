@@ -2031,6 +2031,26 @@
   "is_venue": true
  },
  {
+  "name": "JOY Events",
+  "ra": null,
+  "instagram": "joy_official_nl",
+  "website": "https://www.joy-events.nl/",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Franky Rizardo presents More To Life"
+  ],
+  "events": 2,
+  "venues": [
+   "Ziggo Dome"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-30",
+  "is_venue": false
+ },
+ {
   "name": "Jimmy Woo",
   "ra": null,
   "instagram": null,
