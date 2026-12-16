@@ -95,7 +95,7 @@
   const CLOUDS = false;
   const CITY3D = false;  // three.js buildings (city3d.js) parked: MapLibre's own extrusions look better for now   // weather clouds switched off; the code stays for a later attempt
   // The moon: upper right of the screen in the default view (bearing 25 + 45), 50 degrees from the zenith.
-  const MOON = { az: 70, polar: 35 };                                                                                    // height exaggeration
+  const MOON = { az: 70, polar: 55 };                                                                                    // height exaggeration
   const bhash = (n) => ["%", ["floor", ["+", ["*", ["coalesce", ["get", "render_height"], 6], 37], ["to-number", ["coalesce", ["id"], 0]]]], n];
   const pick = (arr, salt) => ["match", ["%", ["+", bhash(997), salt], arr.length], ...arr.slice(0, -1).flatMap((c, i) => [i, c]), arr[arr.length - 1]];
   const map = new maplibregl.Map({
@@ -203,10 +203,10 @@
       [0.34, 0.67, 1].forEach((f, si) => {
         const px18 = (h * HX * slope * f) / mpp18;
         const tr = (k) => [Math.sin(away) * px18 * k, -Math.cos(away) * px18 * k];
-        map.addLayer({ id: `dp-moonshadow-${bi}-${si}`, type: "fill", source: vec, "source-layer": "building", minzoom: 14,
+        map.addLayer({ id: `dp-moonshadow-${bi}-${si}`, type: "fill", source: vec, "source-layer": "building", minzoom: 13.5,
           filter: ["all", [">=", ["coalesce", ["get", "render_height"], 6], lo], ["<", ["coalesce", ["get", "render_height"], 6], hi]],
           paint: { "fill-color": "#04081a", "fill-antialias": false,
-            "fill-opacity": ["interpolate", ["linear"], ["zoom"], 14, 0, 14.6, 0.5],
+            "fill-opacity": ["interpolate", ["linear"], ["zoom"], 13.5, 0, 14.2, 0.85],
             "fill-translate-anchor": "map",
             "fill-translate": ["interpolate", ["exponential", 2], ["zoom"], 14, ["literal", tr(1 / 16)], 18, ["literal", tr(1)], 20, ["literal", tr(4)]] } },
           "dp-building-ink");
