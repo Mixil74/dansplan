@@ -626,7 +626,7 @@
 },
 "https://thuishaven.nl/#agenda": {
 "h": "469d3271a3b5faa5",
-"t": 1797403697.8383212,
+"t": 1797404399.3565514,
 "e": [
 {
 "date": "2026-12-19",
@@ -635,11 +635,16 @@
 "title": "Michel de Hey 10HRS",
 "artists": [
 "Michel de Hey",
-"bumpr b2b WNSTN",
-"Kasper b2b Nick James",
-"Miles b2b Mattisou",
-"SBRN b2b Djefferson",
-"Violet b2b Remmert"
+"bumpr",
+"WNSTN",
+"Kasper",
+"Nick James",
+"Miles",
+"Mattisou",
+"SBRN",
+"Djefferson",
+"Violet",
+"Remmert"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/19-dec-michel-de-hey-10hrs-hou/",
@@ -653,11 +658,12 @@
 "artists": [
 "Mall Grab",
 "Milion",
-"Lucky Done Gone B2B Tsepo",
+"Lucky Done Gone",
+"Tsepo",
 "La La",
-"Olivia Lensen B2B Rozie",
+"Olivia Lensen",
+"Rozie",
 "Estrella",
-"Loods",
 "M-High",
 "Suze Ijó",
 "Natalie Robinson",
@@ -675,11 +681,14 @@
 "title": "Prunk / Benny Rodrigues / Boss Priester & more",
 "artists": [
 "Prunk",
-"Benny Rodrigues b2b Boss Priester",
-"Demi Riquísimo b2b Kamma",
+"Benny Rodrigues",
+"Boss Priester",
+"Demi Riquísimo",
+"Kamma",
 "dj sweet6teen",
 "Emvae",
-"Fabio Santos b2b Lizz.e"
+"Fabio Santos",
+"Lizz.e"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/27-dec-prunk-benny-rodrigues-boss-priester-more-hou/",
@@ -695,8 +704,8 @@
 "Cromby",
 "Merel Helderman",
 "Kinetiks",
-"Loods",
-"DJ Frank B2B Jenny Cara",
+"DJ Frank",
+"Jenny Cara",
 "Kara Okay",
 "LYLO",
 "Mathijs Smit",
@@ -724,7 +733,8 @@
 "end": "23:00",
 "title": "DIØN b2b Alignment 5HRS",
 "artists": [
-"DIØN B2B Alignment",
+"DIØN",
+"Alignment",
 "Alex Farell",
 "N00M1",
 "OLI’S"
@@ -765,7 +775,8 @@
 "artists": [
 "Burnski",
 "Caleb Laurenson",
-"Eliza Rose b2b La La",
+"Eliza Rose",
+"La La",
 "Jesse Maas",
 "Mat Eclair",
 "Stefan Meser"
@@ -780,7 +791,8 @@
 "end": "23:00",
 "title": "DART B2B Kyle Starkey 5HRS",
 "artists": [
-"DART B2B Kyle Starkey"
+"DART",
+"Kyle Starkey"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/07-feb-thuishaven-w-dart-b2b-kyle-starkey-5hrs-tra/",
@@ -1274,8 +1286,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "738224283c1591b2",
-"t": 1797403717.2314718,
+"h": "275aa7cccd95d487",
+"t": 1797404421.1425369,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1597,84 +1609,8 @@
 },
 "https://antia.nl/agenda/": {
 "h": "91f9192f47e7731d",
-"t": 1797403747.1707466,
-"e": [
-{
-"date": "2026-12-18",
-"start": null,
-"end": null,
-"title": "club night",
-"artists": [
-"Tissa",
-"909 Racing Team",
-"Vuile Was"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2026-12-19",
-"start": null,
-"end": null,
-"title": "hard attack",
-"artists": [
-"Gabbertante",
-"Gysèle",
-"Akemio Grey",
-"Mesmeriza",
-"Verzetsstrijder"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2026-12-25",
-"start": "14:00",
-"end": "01:00",
-"title": "kerstmiddag",
-"artists": [
-"A_TEK",
-"db",
-"Leon & Robbie",
-"oglira",
-"Rixle",
-"Sophia d’Rêve"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2026-12-26",
-"start": null,
-"end": null,
-"title": "club night: second christmas day",
-"artists": [
-"Pine Float",
-"Remco Beekwilder"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2026-12-31",
-"start": null,
-"end": "08:00",
-"title": "new year’s eve",
-"artists": [
-"MAUDIE",
-"TP.URSID",
-"Vincent Neumann",
-"Deets"
-],
-"kind": "club",
-"url": null,
-"venue": null
-}
-]
+"t": 1797404529.2094622,
+"e": []
 },
 "https://pipdenhaag.nl/events/": {
 "h": "7e9fa1d0ad8b589e",
@@ -1766,7 +1702,7 @@
 },
 "https://hemkade48.nl/agenda/": {
 "h": "eaf22d2ca2eadbb7",
-"t": 1797403757.0340722,
+"t": 1797404538.773415,
 "e": [
 {
 "date": "2026-12-31",
@@ -1819,18 +1755,6 @@
 ],
 "kind": "club",
 "url": "https://hemkade48.nl/events/julian-fijma-uk-eu-tour/",
-"venue": null
-},
-{
-"date": "2027-02-26",
-"start": "23:00",
-"end": "06:00",
-"title": "WhoMadeWho All Night Long",
-"artists": [
-"WhoMadeWho Hybrid DJ set"
-],
-"kind": "club",
-"url": "https://hemkade48.nl/events/whomadewho-all-night-long/",
 "venue": null
 }
 ]
@@ -2171,7 +2095,7 @@
 },
 "https://worm.org/agenda/": {
 "h": "1f80901fa0859e28",
-"t": 1797403856.6115189,
+"t": 1797404560.4608338,
 "e": [
 {
 "date": "2026-12-18",
