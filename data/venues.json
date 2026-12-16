@@ -255,6 +255,13 @@
   "lat": 52.403385,
   "lon": 4.547687
  },
+ "beekse bergen|bergen": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.5184838,
+  "lon": 5.1087149,
+  "q": "Beekse Bergen, Beekse Bergen 1, Bergen"
+ },
  "beekse bergen|hilvarenbeek": {
   "city": null,
   "how": "nominatim",
@@ -474,6 +481,13 @@
   "how": "audit",
   "lat": 50.86237,
   "lon": 5.823885
+ },
+ "centrale markthal|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3787296,
+  "lon": 4.8657936,
+  "q": "Centrale Markthal, Amsterdam"
  },
  "chasseveld|breda": {
   "city": null,
@@ -2163,6 +2177,13 @@
   "lat": 52.374949,
   "lon": 4.9303305,
   "q": "Panama Amsterdam, Amsterdam"
+ },
+ "panama racing club|den haag": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.0735573,
+  "lon": 4.3332564,
+  "q": "Panama Racing Club, Den Haag"
  },
  "panama|amsterdam": {
   "city": "Amsterdam",
