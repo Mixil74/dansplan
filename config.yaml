@@ -28,6 +28,15 @@ ra:
       city: Nijmegen
     - slug: nl/all
 
+# Regions the scout searches for local venues and collectives (scraper/region_scout.py, monthly).
+scout_regions:
+  - name: Zaanstreek
+    towns: [Zaandam, Koog aan de Zaan, Zaandijk, Wormerveer, Krommenie, Assendelft, Westzaan, Wormer, Oostzaan]
+  - name: Alkmaar
+    towns: [Alkmaar, Heiloo, Bergen, Heerhugowaard, Castricum, Langedijk]
+  - name: Purmerend
+    towns: [Purmerend, Edam-Volendam, Monnickendam, Wormerland]
+
 # Sites met schema.org-Event-data (JSON-LD). Per bron:
 #   listing_urls  pagina's met overzichten
 #   follow        regex voor links naar detailpagina's (alleen gevolgd als de

@@ -5,6 +5,21 @@ a typed place name into coordinates without an external lookup.
 """
 
 CITIES = {
+    "Koog aan de Zaan": (52.4618, 4.8057),
+    "Zaandijk": (52.4752, 4.8084),
+    "Wormerveer": (52.4912, 4.7896),
+    "Krommenie": (52.4999, 4.7631),
+    "Westzaan": (52.4628, 4.7731),
+    "Wormer": (52.5007, 4.8263),
+    "Oostzaan": (52.4401, 4.8758),
+    "Heiloo": (52.6011, 4.7039),
+    "Bergen": (52.6694, 4.7056),
+    "Heerhugowaard": (52.6703, 4.8361),
+    "Castricum": (52.5487, 4.6684),
+    "Langedijk": (52.6944, 4.7936),
+    "Edam": (52.513, 5.048),
+    "Volendam": (52.495, 5.071),
+    "Monnickendam": (52.4589, 5.0372),
     "Amsterdam": (52.3730, 4.8924),
     "Rotterdam": (51.9225, 4.4792),
     "Den Haag": (52.0786, 4.2887),
