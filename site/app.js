@@ -93,6 +93,7 @@
   const DUSK = ["#a05a4e", "#8f4f52", "#a8735a", "#8a4a5a", "#a0684e", "#93605c", "#aa7f62"];     // middle band
   const HX = 2.25;
   const CLOUDS = false;
+  const MOON_SHADOWS = false;   // flat street shadows switched off
   const CITY3D = /[?&]city3d/.test(location.search);   // test: ?city3d draws the buildings in three.js
   // The moon: upper right of the screen in the default view (bearing 25 + 45), 50 degrees from the zenith.
   const MOON = { az: 70, polar: 55 };                                                                                    // height exaggeration
@@ -201,7 +202,7 @@
     const away = (MOON.az + 180) * Math.PI / 180, slope = Math.tan(MOON.polar * Math.PI / 180);
     const mpp18 = 78271.517 * Math.cos(52.37 * Math.PI / 180) / 2 ** 18;   // metres per pixel at zoom 18
     const BUCKETS = [[0, 8, 7], [8, 13, 11], [13, 19, 16], [19, 28, 24], [28, 45, 36], [45, 80, 60], [80, 999, 110]];
-    BUCKETS.forEach(([lo, hi, h], bi) => {
+    if (MOON_SHADOWS) BUCKETS.forEach(([lo, hi, h], bi) => {
       [0.34, 0.67, 1].forEach((f, si) => {
         const px18 = (h * HX * slope * f) / mpp18;
         const tr = (k) => [Math.sin(away) * px18 * k, -Math.cos(away) * px18 * k];
