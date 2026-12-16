@@ -25,6 +25,41 @@ export function addCity3D(map, {
     return [(p.x - origin.mc.x) / origin.s, -(p.y - origin.mc.y) / origin.s];
   };
 
+  // Tile bounds in the local frame (x east, y north).
+  function tileRect(x, y, z) {
+    const n = 2 ** z;
+    const lng = (i) => i / n * 360 - 180;
+    const lat = (j) => Math.atan(Math.sinh(Math.PI * (1 - 2 * j / n))) * 180 / Math.PI;
+    const [x0, y0] = toLocal(lng(x), lat(y + 1)), [x1, y1] = toLocal(lng(x + 1), lat(y));
+    return { x0, y0, x1, y1 };
+  }
+  // Sutherland–Hodgman against the tile rectangle: each tile contributes only its own part of a
+  // building, so pieces from neighbouring tiles meet edge to edge instead of overlapping.
+  function clip(ring, r) {
+    let pts = ring.slice(0, -1);
+    const edges = [
+      [(p) => p[0] >= r.x0, (a, b) => [r.x0, a[1] + (b[1] - a[1]) * (r.x0 - a[0]) / (b[0] - a[0])]],
+      [(p) => p[0] <= r.x1, (a, b) => [r.x1, a[1] + (b[1] - a[1]) * (r.x1 - a[0]) / (b[0] - a[0])]],
+      [(p) => p[1] >= r.y0, (a, b) => [a[0] + (b[0] - a[0]) * (r.y0 - a[1]) / (b[1] - a[1]), r.y0]],
+      [(p) => p[1] <= r.y1, (a, b) => [a[0] + (b[0] - a[0]) * (r.y1 - a[1]) / (b[1] - a[1]), r.y1]],
+    ];
+    for (const [inside, cut] of edges) {
+      if (!pts.length) break;
+      const out = [];
+      for (let i = 0; i < pts.length; i++) {
+        const a = pts[i], b = pts[(i + 1) % pts.length];
+        if (inside(b)) { if (!inside(a)) out.push(cut(a, b)); out.push(b); }
+        else if (inside(a)) out.push(cut(a, b));
+      }
+      pts = out;
+    }
+    // drop repeated points, close the ring
+    pts = pts.filter((p, i) => { const q = pts[(i + pts.length - 1) % pts.length]; return Math.abs(p[0] - q[0]) > 0.01 || Math.abs(p[1] - q[1]) > 0.01; });
+    return pts.length >= 3 ? [...pts, pts[0]] : null;
+  }
+  const onEdge = (a, b, r) => (Math.abs(a[0] - b[0]) < 0.01 && (Math.abs(a[0] - r.x0) < 0.01 || Math.abs(a[0] - r.x1) < 0.01))
+    || (Math.abs(a[1] - b[1]) < 0.01 && (Math.abs(a[1] - r.y0) < 0.01 || Math.abs(a[1] - r.y1) < 0.01));
+
   function build() {
     if (map.getZoom() < minZoom) return;
     let feats;
@@ -38,7 +73,14 @@ export function addCity3D(map, {
 
     const pos = [], nrm = [], col = [], warm = [], hb = [];
     const seen = new Set();
+    // Only the most detailed tiles: while tiles load, parents and children overlap.
+    const zmax = Math.max(...feats.map((f) => f._z ?? 0));
+    const rects = new Map();
     for (const f of feats) {
+      if ((f._z ?? 0) !== zmax) continue;
+      const tk = `${f._z}/${f._x}/${f._y}`;
+      if (!rects.has(tk)) rects.set(tk, f._z != null ? tileRect(f._x, f._y, f._z) : null);
+      const rect = rects.get(tk);
       const g = f.geometry;
       const polys = g.type === "Polygon" ? [g.coordinates] : g.type === "MultiPolygon" ? g.coordinates : [];
       const p = f.properties || {};
@@ -49,11 +91,14 @@ export function addCity3D(map, {
       const w = STREET[(key % 997 + 2) % STREET.length];
       const st = strength[Math.floor(hash(key) * strength.length)];
       for (const rings of polys) {
-        const local = rings.map((r) => r.map(([x, y]) => toLocal(x, y)));
+        let local = rings.map((r) => r.map(([x, y]) => toLocal(x, y)));
+        if (rect) local = local.map((r) => clip(r, rect));
+        if (!local[0]) continue;
+        local = [local[0], ...local.slice(1).filter(Boolean)];
         const outer = local[0];
         if (Math.hypot(outer[0][0], outer[0][1]) > 6000) continue;
         const k = outer.map((q) => q[0].toFixed(1) + "," + q[1].toFixed(1)).join(";");
-        if (seen.has(k)) continue;           // the same building arrives from neighbouring tiles
+        if (seen.has(k)) continue;
         seen.add(k);
         const v = (x, y, z, nx, ny, nz) => {
           pos.push(x, y, z); nrm.push(nx, ny, nz); col.push(roof.r, roof.g, roof.b);
@@ -66,6 +111,7 @@ export function addCity3D(map, {
           const ccw = area > 0;
           const out = ring === outer ? ccw : !ccw;   // holes run the other way
           for (let i = 0; i < ring.length - 1; i++) {
+            if (rect && onEdge(ring[i], ring[i + 1], rect)) continue;   // a tile seam, not a real wall
             let [x1, y1] = ring[i], [x2, y2] = ring[i + 1];
             if (!out) [x1, y1, x2, y2] = [x2, y2, x1, y1];
             const dx = x2 - x1, dy = y2 - y1, len = Math.hypot(dx, dy) || 1;
