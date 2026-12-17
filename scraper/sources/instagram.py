@@ -299,12 +299,29 @@ def scrape(http, cfg, log):
         mentions = {}
     events, new_posts = [], 0
     max_new = (cfg.get("instagram") or {}).get("max_new_posts", 60)
+    limited = False
     for acc in accounts:
-        try:
-            posts = fetch_posts(http, ig_user, acc["handle"], token)
-        except Exception as e:  # noqa: BLE001
-            log(f"instagram: @{acc['handle']}: {e}")
-            continue
+        # Remember each account's latest posts: when Meta refuses (rate limit, hiccup), the parties
+        # we already know about stay on the map instead of disappearing for a run.
+        ck = f"acct:{acc['handle'].lower()}"
+        posts = None
+        if not limited:
+            try:
+                posts = fetch_posts(http, ig_user, acc["handle"], token)
+                cache[ck] = {"t": time.time(), "posts": [{k: p.get(k) for k in ("id", "caption", "timestamp", "permalink", "media_type")} for p in posts]}
+            except Exception as e:  # noqa: BLE001
+                log(f"instagram: @{acc['handle']}: {e}")
+                if "request limit" in str(e).lower() or "(#4)" in str(e) or "(#32)" in str(e):
+                    limited = True
+                    log("instagram: Meta-limiet bereikt; de rest uit de cache van de vorige run")
+        if posts is None:
+            old = cache.get(ck)
+            if not old or time.time() - old.get("t", 0) > 7 * 86400:
+                continue
+            posts = old["posts"]
+            stale = True
+        else:
+            stale = False
         try:
             record_mentions(mentions, acc["handle"], posts)
         except Exception as e:  # noqa: BLE001
@@ -315,7 +332,7 @@ def scrape(http, cfg, log):
             pid = post["id"]
             if pid in cache:
                 parsed = cache[pid]["e"]
-            elif new_posts < max_new and (post.get("caption") or acc.get("vision")):
+            elif not stale and new_posts < max_new and (post.get("caption") or acc.get("vision")):
                 parsed = parse_post(acc, post, http, log)
                 if parsed is None:
                     continue  # model failed: try again next run
