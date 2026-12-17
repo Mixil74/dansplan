@@ -1,19 +1,18 @@
 {
- "generated": "2026-12-17T20:23",
- "seconds": 320,
+ "generated": "2026-12-17T20:49",
+ "seconds": 993,
  "raw_per_source": {
-  "Resident Advisor": 598,
+  "Resident Advisor": 911,
   "Follow the Beat": 355,
   "Techno Airlines": 784,
   "Burgerweeshuis": 1,
   "De Helling": 1,
+  "Doornroosje": 4,
   "Effenaar": 1,
   "Paard": 1,
   "Lofi": 16,
   "OCCII": 12,
   "WestWeelde": 6,
-  "Poppodium De Kade": 8,
-  "Franky Rizardo presents More To Life": 2,
   "UNDISCLOSED": 1,
   "Bar Bukowski": 1,
   "Club RAUM": 14,
@@ -34,7 +33,6 @@
   "Hemkade 48": 3,
   "Zojazz Stage": 2,
   "Koda": 1,
-  "Club Leidse": 23,
   "The Grey Space In The Middle": 5,
   "Worm": 3,
   "Wibar": 11,
@@ -42,24 +40,121 @@
   "KABUL à GoGo": 3,
   "Inter-City": 1,
   "Q Factory": 1,
-  "Maassilo": 1
+  "Maassilo": 1,
+  "@bartheoamsterdam": 4,
+  "@pamela.amsterdam": 1,
+  "@barbukowskiamsterdam": 2,
+  "@bitterzoet": 6,
+  "@bret.bar": 1,
+  "@de_nieuwe_anita": 4,
+  "@dkmntl": 1,
+  "@garagenoord": 6,
+  "@intercell_events": 2,
+  "@murmur.ams": 1,
+  "@nachtwinkel020": 5,
+  "@occii_amsterdam": 2,
+  "@ot301adam": 3,
+  "@pllek_amsterdam": 6,
+  "@radioradio.radio": 8,
+  "@sissis.amsterdam": 10,
+  "@skatecafeamsterdam": 3,
+  "@subbacultchaaaa": 3,
+  "@toekomstmuziek.venue": 4,
+  "@tolhuistuin": 7,
+  "@yellowhouse.amsterdam": 4,
+  "@pontoonbookings": 2,
+  "@supper.nl": 2,
+  "@raving.charlie": 6,
+  "@happyfeelings.official": 15,
+  "@amstechnosessions": 3,
+  "@undrgrnd_amsterdam": 6,
+  "@watt_events": 3,
+  "@casa_productions_amsterdam": 2,
+  "@hush.netherlands": 3,
+  "@doka_amsterdam": 4,
+  "@lofi.amsterdam": 1,
+  "@radionamsterdam": 4,
+  "@shelteramsterdam": 4,
+  "@thuishaven": 1,
+  "@100_procent_katoen": 1,
+  "@subcultuur": 4,
+  "@debinnenstad": 1,
+  "@isburningamsterdam": 6,
+  "@slapfunkrecords": 1,
+  "@verkniptevents": 3,
+  "@onda.soundsystem": 1,
+  "@breakfastclub_amsterdam": 2,
+  "@intergalacticfm": 1,
+  "@discosabotage_records": 1,
+  "@toytonics": 1,
+  "@overbruggen_nl": 5,
+  "@paxromana.xxi": 2,
+  "@wavy_nl": 4,
+  "@vybz.events": 6,
+  "@poing_club": 1,
+  "@wetplayground": 3,
+  "@ratherlost_": 6,
+  "@club.record": 1,
+  "@epiphany.records": 1,
+  "@wherever.official": 4,
+  "@sandunga.events": 1,
+  "@homegroundevents_": 1,
+  "@adonis.adonis.adonis": 2,
+  "@stupid.amsterdam": 7,
+  "@thegardensofbabylon": 1,
+  "@seveneight_.78": 4,
+  "@fiberfestival": 1,
+  "@transition_ofc": 2,
+  "@fermi.ams": 1,
+  "@namazucollective": 1,
+  "@libero_records": 2,
+  "@orphicamsterdam": 1,
+  "@papitutmirleid": 2,
+  "@yereyere.nl": 1,
+  "@kurumbuamsterdam": 4,
+  "@pintai_": 1,
+  "@koma_amsterdam": 1,
+  "@omnibus.collective": 1,
+  "@freeyourmindfestival": 1,
+  "@podiumvictorie": 8,
+  "@ruis.alkmaar": 5,
+  "@thenexcastricum": 4,
+  "@liquicity": 4,
+  "@thetimetable": 61
  },
  "listed_per_source": {
   "Follow the Beat": 355,
-  "Resident Advisor": 589,
+  "Resident Advisor": 909,
+  "@de_nieuwe_anita": 4,
+  "@dkmntl": 1,
+  "@bartheoamsterdam": 4,
   "Techno Airlines": 544,
+  "@ot301adam": 3,
+  "@toekomstmuziek.venue": 4,
+  "@100_procent_katoen": 1,
+  "@amstechnosessions": 3,
   "EKKO": 15,
+  "@doka_amsterdam": 4,
   "Wibar": 11,
-  "Poppodium De Kade": 8,
+  "@thetimetable": 60,
+  "@toytonics": 1,
+  "@murmur.ams": 1,
+  "@thenexcastricum": 4,
+  "@bitterzoet": 6,
   "Pllek": 10,
+  "@wherever.official": 4,
   "Volkshotel (Canvas, Doka)": 7,
   "Koda": 1,
+  "@skatecafeamsterdam": 3,
   "Paard": 1,
   "KABUL à GoGo": 3,
-  "Club Leidse": 23,
   "The Grey Space In The Middle": 5,
+  "@pontoonbookings": 2,
   "ANTIA": 5,
   "Skatecafé": 7,
+  "@nachtwinkel020": 5,
+  "@yellowhouse.amsterdam": 4,
+  "@undrgrnd_amsterdam": 6,
   "Lofi": 16,
   "UNDISCLOSED": 1,
   "Complex Maastricht": 11,
@@ -68,26 +163,87 @@
   "PIP Den Haag": 2,
   "Worm": 3,
   "Radion": 14,
+  "@paxromana.xxi": 2,
+  "@sissis.amsterdam": 10,
+  "@shelteramsterdam": 4,
   "Toffler": 8,
+  "@radioradio.radio": 8,
   "Garage Noord": 5,
+  "@garagenoord": 6,
+  "@subbacultchaaaa": 3,
   "Paradiso": 10,
+  "@hush.netherlands": 2,
+  "@supper.nl": 2,
+  "@raving.charlie": 6,
+  "@wetplayground": 3,
+  "@stupid.amsterdam": 7,
+  "@podiumvictorie": 8,
   "WestWeelde": 6,
   "Thuishaven": 12,
+  "@ruis.alkmaar": 5,
+  "@tolhuistuin": 7,
+  "@occii_amsterdam": 2,
+  "@wavy_nl": 4,
   "OCCII": 12,
+  "@bret.bar": 1,
+  "@radionamsterdam": 4,
+  "@club.record": 1,
   "Warehouse Elementenstraat": 2,
+  "@vybz.events": 6,
+  "@breakfastclub_amsterdam": 2,
+  "Doornroosje": 4,
   "Zojazz Stage": 2,
+  "@epiphany.records": 1,
+  "@onda.soundsystem": 1,
+  "@intergalacticfm": 1,
+  "@orphicamsterdam": 1,
+  "@fermi.ams": 1,
   "Ijland": 14,
+  "@liquicity": 4,
+  "@libero_records": 2,
+  "@thegardensofbabylon": 1,
+  "@casa_productions_amsterdam": 2,
+  "@homegroundevents_": 1,
+  "@freeyourmindfestival": 1,
+  "@happyfeelings.official": 15,
+  "@isburningamsterdam": 6,
+  "@overbruggen_nl": 5,
+  "@subcultuur": 4,
+  "@pllek_amsterdam": 6,
+  "@pamela.amsterdam": 1,
+  "@sandunga.events": 1,
+  "@verkniptevents": 3,
   "Hemkade 48": 3,
   "Bar Bukowski": 1,
+  "@barbukowskiamsterdam": 2,
+  "@lofi.amsterdam": 1,
+  "@papitutmirleid": 2,
   "Inter-City": 1,
+  "@kurumbuamsterdam": 4,
+  "@adonis.adonis.adonis": 2,
+  "@thuishaven": 1,
+  "@ratherlost_": 6,
+  "@watt_events": 3,
+  "@fiberfestival": 1,
   "Maassilo": 1,
+  "@namazucollective": 1,
   "Burgerweeshuis": 1,
+  "@transition_ofc": 2,
   "Effenaar": 1,
+  "@seveneight_.78": 4,
   "Q Factory": 1,
   "De Helling": 1,
-  "Franky Rizardo presents More To Life": 2
+  "@poing_club": 1,
+  "@koma_amsterdam": 1,
+  "@pintai_": 1,
+  "@yereyere.nl": 1,
+  "@intercell_events": 2,
+  "@debinnenstad": 1,
+  "@omnibus.collective": 1,
+  "@slapfunkrecords": 1,
+  "@discosabotage_records": 1
  },
- "total": 1047,
+ "total": 1439,
  "sources": [
   {
    "name": "@0danye0",
@@ -104,8 +260,8 @@
    "enabled": true,
    "note": "100% Katoen",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@__rpu__",
@@ -122,8 +278,8 @@
    "enabled": true,
    "note": "ADONIS",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@alexkaje1",
@@ -140,8 +296,8 @@
    "enabled": true,
    "note": "Amsterdam Techno Sessions",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 3,
+   "listed": 3
   },
   {
    "name": "@artistsforpresident",
@@ -167,8 +323,8 @@
    "enabled": true,
    "note": "Bar Bukowski",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@bardancingmultipla",
@@ -185,8 +341,8 @@
    "enabled": true,
    "note": "Bar Theo",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@behaerd",
@@ -212,8 +368,8 @@
    "enabled": true,
    "note": "Bitterzoet",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 6,
+   "listed": 6
   },
   {
    "name": "@bops.ams",
@@ -248,8 +404,8 @@
    "enabled": true,
    "note": "Breakfast Club",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@bret.bar",
@@ -257,8 +413,8 @@
    "enabled": true,
    "note": "BRET",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@bubblingforever",
@@ -311,8 +467,8 @@
    "enabled": true,
    "note": "Casa Productions",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@club.record",
@@ -320,8 +476,8 @@
    "enabled": true,
    "note": "CLUB.RECORD",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@clubjohndoe",
@@ -392,8 +548,8 @@
    "enabled": true,
    "note": "De Nieuwe Anita",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@debinnenstad",
@@ -401,8 +557,8 @@
    "enabled": true,
    "note": "De Binnenstad",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@denadamusicwinefoodbar",
@@ -419,8 +575,8 @@
    "enabled": true,
    "note": "Discosabotage",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@divedeeplabel",
@@ -437,8 +593,8 @@
    "enabled": true,
    "note": "Dekmantel",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@dnbxlevents",
@@ -464,8 +620,8 @@
    "enabled": true,
    "note": "Doka",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@driftomtedansen",
@@ -500,8 +656,8 @@
    "enabled": true,
    "note": "Epiphany Records",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@evezaandam",
@@ -518,8 +674,8 @@
    "enabled": true,
    "note": "FERMI",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@fiberfestival",
@@ -527,8 +683,8 @@
    "enabled": true,
    "note": "FIBER Festival",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@fieldnotes.intl",
@@ -563,8 +719,8 @@
    "enabled": true,
    "note": "Free Your Mind Festival",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@g.a.l.e.j",
@@ -581,8 +737,8 @@
    "enabled": true,
    "note": "Garage Noord",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 6,
+   "listed": 6
   },
   {
    "name": "@guerrillaevents",
@@ -599,8 +755,8 @@
    "enabled": true,
    "note": "Happy Feelings",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 15,
+   "listed": 15
   },
   {
    "name": "@hard.mondays.official",
@@ -653,8 +809,8 @@
    "enabled": true,
    "note": "HOMEGROUND",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@hotbox.events",
@@ -689,8 +845,8 @@
    "enabled": true,
    "note": "Hush",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 3,
+   "listed": 2
   },
   {
    "name": "@indeepndancerecords",
@@ -707,8 +863,8 @@
    "enabled": true,
    "note": "Intercell",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@intergalacticfm",
@@ -716,8 +872,8 @@
    "enabled": true,
    "note": "Intergalactic FM",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@isburningamsterdam",
@@ -725,8 +881,8 @@
    "enabled": true,
    "note": "IsBurning",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 6,
+   "listed": 6
   },
   {
    "name": "@kinetic.nl",
@@ -761,8 +917,8 @@
    "enabled": true,
    "note": "Koma Amsterdam",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@kromantiagency",
@@ -788,8 +944,8 @@
    "enabled": true,
    "note": "Kurumbu",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@lagerwal",
@@ -815,8 +971,8 @@
    "enabled": true,
    "note": "Libero",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@liquicity",
@@ -824,8 +980,8 @@
    "enabled": true,
    "note": "Liquicity Festival",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@lofed.events",
@@ -842,8 +998,8 @@
    "enabled": true,
    "note": "Lofi",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@loop51_ams",
@@ -914,8 +1070,8 @@
    "enabled": true,
    "note": "murmur",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@mysticgardenfestival",
@@ -932,8 +1088,8 @@
    "enabled": true,
    "note": "Nachtwinkel",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 5,
+   "listed": 5
   },
   {
    "name": "@namazucollective",
@@ -941,8 +1097,8 @@
    "enabled": true,
    "note": "NAMAZU",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@noartmusic",
@@ -959,8 +1115,8 @@
    "enabled": true,
    "note": "OCCII",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@oedipusbrewing",
@@ -995,8 +1151,8 @@
    "enabled": true,
    "note": "Omnibus Collective",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@onda.soundsystem",
@@ -1004,8 +1160,8 @@
    "enabled": true,
    "note": "Onda Collective",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@orphicamsterdam",
@@ -1013,8 +1169,8 @@
    "enabled": true,
    "note": "ORPHIC",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@ot301adam",
@@ -1022,8 +1178,8 @@
    "enabled": true,
    "note": "OT301",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 3,
+   "listed": 3
   },
   {
    "name": "@oursociety.eu",
@@ -1040,8 +1196,8 @@
    "enabled": true,
    "note": "Overbruggen",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 5,
+   "listed": 5
   },
   {
    "name": "@pamela.amsterdam",
@@ -1049,8 +1205,8 @@
    "enabled": true,
    "note": "PAMELA",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@papitutmirleid",
@@ -1058,8 +1214,8 @@
    "enabled": true,
    "note": "Papi",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@paxromana.xxi",
@@ -1067,8 +1223,8 @@
    "enabled": true,
    "note": "PAX-ROMANA",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@phase.amsterdam",
@@ -1094,8 +1250,8 @@
    "enabled": true,
    "note": "Pintai",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@piuma.ams",
@@ -1112,8 +1268,8 @@
    "enabled": true,
    "note": "Pllek",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 6,
+   "listed": 6
   },
   {
    "name": "@podiumdeflux",
@@ -1130,8 +1286,8 @@
    "enabled": true,
    "note": "Victorie",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 8,
+   "listed": 8
   },
   {
    "name": "@poing_club",
@@ -1139,8 +1295,8 @@
    "enabled": true,
    "note": "POING",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@poised.collective",
@@ -1157,8 +1313,8 @@
    "enabled": true,
    "note": "Pontoon Bookings",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@pornceptual",
@@ -1193,8 +1349,8 @@
    "enabled": true,
    "note": "Radion",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@radioradio.radio",
@@ -1202,8 +1358,8 @@
    "enabled": true,
    "note": "Radio Radio",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 8,
+   "listed": 8
   },
   {
    "name": "@ratherlost_",
@@ -1211,8 +1367,8 @@
    "enabled": true,
    "note": "Ratherlost",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 6,
+   "listed": 6
   },
   {
    "name": "@raving.charlie",
@@ -1220,8 +1376,8 @@
    "enabled": true,
    "note": "Raving Charlie",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 6,
+   "listed": 6
   },
   {
    "name": "@rdblcknl",
@@ -1265,8 +1421,8 @@
    "enabled": true,
    "note": "RUIS Alkmaar",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 5,
+   "listed": 5
   },
   {
    "name": "@sandunga.events",
@@ -1274,8 +1430,8 @@
    "enabled": true,
    "note": "Sandunga",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@secretprojectfestival",
@@ -1301,8 +1457,8 @@
    "enabled": true,
    "note": "SevenEight",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@sexyland_world",
@@ -1319,8 +1475,8 @@
    "enabled": true,
    "note": "Shelter",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@sissis.amsterdam",
@@ -1328,8 +1484,8 @@
    "enabled": true,
    "note": "SISSI'S",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 10,
+   "listed": 10
   },
   {
    "name": "@skatecafeamsterdam",
@@ -1337,8 +1493,8 @@
    "enabled": true,
    "note": "Skatecafé",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 3,
+   "listed": 3
   },
   {
    "name": "@slapfunkrecords",
@@ -1346,8 +1502,8 @@
    "enabled": true,
    "note": "SlapFunk Records",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@soberclubbing",
@@ -1391,8 +1547,8 @@
    "enabled": true,
    "note": "Stupid Crew",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 7,
+   "listed": 7
   },
   {
    "name": "@subbacultchaaaa",
@@ -1400,8 +1556,8 @@
    "enabled": true,
    "note": "Subbacultcha",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 3,
+   "listed": 3
   },
   {
    "name": "@subcultuur",
@@ -1409,8 +1565,8 @@
    "enabled": true,
    "note": "Subcultuur",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@supper.nl",
@@ -1418,8 +1574,8 @@
    "enabled": true,
    "note": "SUPPER",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@techno.tuesday.amsterdam",
@@ -1454,8 +1610,8 @@
    "enabled": true,
    "note": "The Gardens of Babylon",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@thenexcastricum",
@@ -1463,8 +1619,8 @@
    "enabled": true,
    "note": "The Nex",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@thetimetable",
@@ -1472,8 +1628,8 @@
    "enabled": true,
    "note": "The Timetable",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 61,
+   "listed": 60
   },
   {
    "name": "@thuishaven",
@@ -1481,8 +1637,8 @@
    "enabled": true,
    "note": "Thuishaven",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@tilt.label",
@@ -1499,8 +1655,8 @@
    "enabled": true,
    "note": "Toekomstmuziek",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@tolhuistuin",
@@ -1508,8 +1664,8 @@
    "enabled": true,
    "note": "Tolhuistuin",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 7,
+   "listed": 7
   },
   {
    "name": "@toytonics",
@@ -1517,8 +1673,8 @@
    "enabled": true,
    "note": "Toy Tonics",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@transition_ofc",
@@ -1526,8 +1682,8 @@
    "enabled": true,
    "note": "Transition",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 2,
+   "listed": 2
   },
   {
    "name": "@tropicalnomads.events",
@@ -1544,8 +1700,8 @@
    "enabled": true,
    "note": "UNDRGRND",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 6,
+   "listed": 6
   },
   {
    "name": "@united.identities",
@@ -1580,8 +1736,8 @@
    "enabled": true,
    "note": "Verknipt",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 3,
+   "listed": 3
   },
   {
    "name": "@vertieft_events",
@@ -1625,8 +1781,8 @@
    "enabled": true,
    "note": "VYBZ",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 6,
+   "listed": 6
   },
   {
    "name": "@warehouseelementenstraat",
@@ -1643,8 +1799,8 @@
    "enabled": true,
    "note": "WATT",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 3,
+   "listed": 3
   },
   {
    "name": "@wavy_nl",
@@ -1652,8 +1808,8 @@
    "enabled": true,
    "note": "WAVY",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@wearebackfestival",
@@ -1679,8 +1835,8 @@
    "enabled": true,
    "note": "Wet Playground",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 3,
+   "listed": 3
   },
   {
    "name": "@wherever.official",
@@ -1688,8 +1844,8 @@
    "enabled": true,
    "note": "Wherever",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@yellowhouse.amsterdam",
@@ -1697,8 +1853,8 @@
    "enabled": true,
    "note": "Yellow House",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "@yereyere.nl",
@@ -1706,8 +1862,8 @@
    "enabled": true,
    "note": "YEREYERE",
    "instagram": true,
-   "raw": 0,
-   "listed": 0
+   "raw": 1,
+   "listed": 1
   },
   {
    "name": "@zwart_goud",
@@ -1827,8 +1983,8 @@
    "site": "https://leidse-amsterdam.com/",
    "enabled": true,
    "note": "agenda read by language model",
-   "raw": 23,
-   "listed": 23
+   "raw": 0,
+   "listed": 0
   },
   {
    "name": "Club RAUM",
@@ -1915,8 +2071,8 @@
    "site": "https://www.doornroosje.nl",
    "enabled": true,
    "note": "",
-   "raw": 0,
-   "listed": 0
+   "raw": 4,
+   "listed": 4
   },
   {
    "name": "Effenaar",
@@ -1963,8 +2119,8 @@
    "site": "https://joyxflowfestival.nl",
    "enabled": true,
    "note": "",
-   "raw": 2,
-   "listed": 2
+   "raw": 0,
+   "listed": 0
   },
   {
    "name": "Garage Noord",
@@ -2267,8 +2423,8 @@
    "site": "https://dekadezaandam.nl",
    "enabled": true,
    "note": "",
-   "raw": 8,
-   "listed": 8
+   "raw": 0,
+   "listed": 0
   },
   {
    "name": "Q Factory",
@@ -2306,9 +2462,9 @@
    "name": "Resident Advisor",
    "site": "https://ra.co/events/nl/amsterdam",
    "enabled": true,
-   "note": "7 areas",
-   "raw": 598,
-   "listed": 589
+   "note": "11 areas",
+   "raw": 911,
+   "listed": 909
   },
   {
    "name": "Sexyland",
@@ -2527,240 +2683,424 @@
    "url": "https://ra.co/events/2576524"
   },
   {
-   "title": "OUD & NIEUW / ALKMAARS VERTIER",
-   "venue": "Club Ruis",
-   "city": null,
-   "url": "https://ra.co/events/2608660"
+   "title": "IL3CTRO EVID3NCE",
+   "venue": "B21",
+   "city": "21 1190 Forest",
+   "url": "https://ra.co/events/2607414"
   },
   {
-   "title": "Viezerick Birthday Bash",
-   "venue": "Club Ruis",
-   "city": null,
-   "url": "https://ra.co/events/2608664"
+   "title": "Hush",
+   "venue": "halocpt",
+   "city": "Cape Town",
+   "url": "https://www.instagram.com/reel/DgXqAyrITFz/"
   },
   {
-   "title": "DJ TALENT NIGHT",
-   "venue": "Club Ruis",
+   "title": "Kaleidoscopic By Psychedelic Rave",
+   "venue": "De Fik Garden",
    "city": null,
-   "url": "https://ra.co/events/2608667"
-  },
-  {
-   "title": "Gear Factory Venlo",
-   "venue": "Poppodium Grenswerk",
-   "city": null,
-   "url": "https://ra.co/events/2532408"
-  },
-  {
-   "title": "FUSION",
-   "venue": "Club Ruis",
-   "city": null,
-   "url": "https://ra.co/events/2608671"
-  },
-  {
-   "title": "LET THERE BE HOUSE | CLUB RUIS x THE BEGINNING",
-   "venue": "Club Ruis",
-   "city": null,
-   "url": "https://ra.co/events/2608678"
-  },
-  {
-   "title": "CANDYMEN",
-   "venue": "Club Ruis",
-   "city": null,
-   "url": "https://ra.co/events/2608682"
-  },
-  {
-   "title": "OASIS",
-   "venue": "Club Ruis",
-   "city": null,
-   "url": "https://ra.co/events/2608686"
+   "url": "https://www.instagram.com/p/Dg_CH5IiLMO/"
   }
  ],
  "log": [
-  "20:17:44 RA: nl/amsterdam = area 29",
-  "20:17:57 RA: nl/amsterdam: 402 events",
-  "20:17:58 RA: nl/rotterdam = area 174",
-  "20:18:01 RA: nl/rotterdam: 56 events",
-  "20:18:03 RA: nl/utrecht = area 175",
-  "20:18:06 RA: nl/utrecht: 54 events",
-  "20:18:07 RA: nl/eindhoven = area 177",
-  "20:18:09 RA: nl/eindhoven: 10 events",
-  "20:18:10 RA: nl/thehague = area 178",
-  "20:18:12 RA: nl/thehague: 17 events",
-  "20:18:13 RA: nl/nijmegen = area 672",
-  "20:18:15 RA: nl/nijmegen: 3 events",
-  "20:18:16 RA: nl/all = area 176",
-  "20:18:37 RA: uitgebreide query faalt (504 Server Error: Gateway Timeout for url: https://ra.co/graphql); terug naar minimale query",
-  "20:18:55 RA: nl/all: 56 events",
-  "20:18:56 Follow the Beat: https://followthebeat.nl/provincies/: 0 JSON-LD events, 2 detaillinks tot nu toe",
-  "20:18:57 Follow the Beat: https://followthebeat.nl/provincies/noord-holland/: 0 JSON-LD events, 149 detaillinks tot nu toe",
-  "20:18:58 Follow the Beat: https://followthebeat.nl/provincies/noord-brabant/: 0 JSON-LD events, 263 detaillinks tot nu toe",
-  "20:19:00 Follow the Beat: https://followthebeat.nl/provincies/zuid-holland/: 0 JSON-LD events, 355 detaillinks tot nu toe",
-  "20:19:01 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 402 detaillinks tot nu toe",
-  "20:19:03 Follow the Beat: https://followthebeat.nl/provincies/utrecht-provincie/: 0 JSON-LD events, 436 detaillinks tot nu toe",
-  "20:19:05 Follow the Beat: https://followthebeat.nl/provincies/groningen-provincie/: 0 JSON-LD events, 458 detaillinks tot nu toe",
-  "20:19:06 Follow the Beat: https://followthebeat.nl/provincies/limburg/: 0 JSON-LD events, 478 detaillinks tot nu toe",
-  "20:19:07 Follow the Beat: https://followthebeat.nl/provincies/overijssel/: 0 JSON-LD events, 497 detaillinks tot nu toe",
-  "20:19:09 Follow the Beat: https://followthebeat.nl/provincies/friesland/: 0 JSON-LD events, 515 detaillinks tot nu toe",
-  "20:19:10 Follow the Beat: https://followthebeat.nl/provincies/zeeland/: 0 JSON-LD events, 522 detaillinks tot nu toe",
-  "20:19:12 Follow the Beat: https://followthebeat.nl/provincies/flevoland/: 0 JSON-LD events, 527 detaillinks tot nu toe",
-  "20:19:13 Follow the Beat: https://followthebeat.nl/provincies/drenthe/: 0 JSON-LD events, 531 detaillinks tot nu toe",
-  "20:19:13 Follow the Beat: 531 detaillinks, 0 opgehaald, 531 uit cache",
-  "20:19:13 Follow the Beat: 355 events binnen de periode",
-  "20:19:15 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2026-12: 25 JSON-LD events, 197 detaillinks tot nu toe",
-  "20:19:15 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-01: 25 JSON-LD events, 362 detaillinks tot nu toe",
-  "20:19:17 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-02: 25 JSON-LD events, 459 detaillinks tot nu toe",
-  "20:19:18 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2026-12: 25 JSON-LD events, 494 detaillinks tot nu toe",
-  "20:19:20 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-01: 25 JSON-LD events, 512 detaillinks tot nu toe",
-  "20:19:21 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-02: 25 JSON-LD events, 529 detaillinks tot nu toe",
-  "20:19:23 Techno Airlines: https://www.technoairlines.com/events/utrecht/2026-12: 25 JSON-LD events, 555 detaillinks tot nu toe",
-  "20:19:24 Techno Airlines: https://www.technoairlines.com/events/utrecht/2027-01: 25 JSON-LD events, 580 detaillinks tot nu toe",
-  "20:19:26 Techno Airlines: https://www.technoairlines.com/events/utrecht/2027-02: 22 JSON-LD events, 588 detaillinks tot nu toe",
-  "20:19:27 Techno Airlines: https://www.technoairlines.com/events/eindhoven/2026-12: 12 JSON-LD events, 595 detaillinks tot nu toe",
-  "20:19:29 Techno Airlines: https://www.technoairlines.com/events/eindhoven/2027-01: 9 JSON-LD events, 598 detaillinks tot nu toe",
-  "20:19:30 Techno Airlines: https://www.technoairlines.com/events/eindhoven/2027-02: 7 JSON-LD events, 600 detaillinks tot nu toe",
-  "20:19:32 Techno Airlines: detail https://www.technoairlines.com/event/%f0%9d%97%a2%f0%9d%97%a8%f0%9d%97%aa%f0%9d%97%98-%f0%9d%97%a6%f0%9d%97%a7%f0%9d%97%9c%f0%9d%97%9d%f0%9d%97%9f-%f0%9d%97%9c%f0%9d%97%a6-%f0%9d%97%95%f0%9d%97%a2%f0%9d%97%a7%f0%9d%97%98%f0%9d%9 mislukt: 404 Client Error: Not Found for url: https://www.",
-  "20:19:32 Techno Airlines: 600 detaillinks, 0 opgehaald, 599 uit cache",
-  "20:19:32 Techno Airlines: 784 events binnen de periode",
-  "20:19:33 Burgerweeshuis: https://www.burgerweeshuis.nl: 0 JSON-LD events, 55 detaillinks tot nu toe",
-  "20:19:33 Burgerweeshuis: 55 detaillinks, 0 opgehaald, 55 uit cache",
-  "20:19:33 Burgerweeshuis: 1 events binnen de periode",
-  "20:19:34 De Helling: https://dehelling.nl/agenda: 59 JSON-LD events, 0 detaillinks tot nu toe",
-  "20:19:34 De Helling: 1 events binnen de periode",
-  "20:19:35 Doornroosje: https://www.doornroosje.nl/agenda: 0 JSON-LD events, 0 detaillinks tot nu toe",
-  "20:19:35 Doornroosje: 0 events binnen de periode",
-  "20:19:36 Effenaar: https://www.effenaar.nl/agenda: 0 JSON-LD events, 114 detaillinks tot nu toe",
-  "20:19:36 Effenaar: 114 detaillinks, 0 opgehaald, 114 uit cache",
-  "20:19:36 Effenaar: 1 events binnen de periode",
-  "20:19:38 Fluor: https://fluor033.nl: 0 JSON-LD events, 8 detaillinks tot nu toe",
-  "20:19:38 Fluor: 8 detaillinks, 0 opgehaald, 8 uit cache",
-  "20:19:38 Fluor: 0 events binnen de periode",
-  "20:19:39 Metropool: https://www.metropool.nl/agenda: 0 JSON-LD events, 10 detaillinks tot nu toe",
-  "20:19:39 Metropool: 10 detaillinks, 0 opgehaald, 10 uit cache",
-  "20:19:39 Metropool: 0 events binnen de periode",
-  "20:19:41 Muziekgieterij: https://www.muziekgieterij.nl: 105 JSON-LD events, 0 detaillinks tot nu toe",
-  "20:19:41 Muziekgieterij: 0 events binnen de periode",
-  "20:19:41 Paard: https://www.paard.nl: 0 JSON-LD events, 11 detaillinks tot nu toe",
-  "20:19:41 Paard: 11 detaillinks, 0 opgehaald, 11 uit cache",
-  "20:19:41 Paard: 1 events binnen de periode",
-  "20:19:42 Lofi: https://lofi.amsterdam: 24 JSON-LD events, 0 detaillinks tot nu toe",
-  "20:19:42 Lofi: 16 events binnen de periode",
-  "20:19:43 OCCII: https://occii.org: 0 JSON-LD events, 21 detaillinks tot nu toe",
-  "20:19:43 OCCII: 21 detaillinks, 0 opgehaald, 21 uit cache",
-  "20:19:43 OCCII: 12 events binnen de periode",
-  "20:19:44 WestWeelde: https://westweelde.nl: 0 JSON-LD events, 9 detaillinks tot nu toe",
-  "20:19:44 WestWeelde: 9 detaillinks, 0 opgehaald, 9 uit cache",
-  "20:19:44 WestWeelde: 6 events binnen de periode",
-  "20:19:46 Poppodium De Kade: https://dekadezaandam.nl: 0 JSON-LD events, 9 detaillinks tot nu toe",
-  "20:19:46 Poppodium De Kade: 9 detaillinks, 0 opgehaald, 9 uit cache",
-  "20:19:46 Poppodium De Kade: 8 events binnen de periode",
-  "20:19:47 Lentekabinet: https://lentekabinet.com: 1 JSON-LD events, 0 detaillinks tot nu toe",
-  "20:19:47 Lentekabinet: 0 events binnen de periode",
-  "20:19:48 Franky Rizardo presents More To Life: https://joyxflowfestival.nl: 2 JSON-LD events, 0 detaillinks tot nu toe",
-  "20:19:48 Franky Rizardo presents More To Life: 2 events binnen de periode",
-  "20:19:49 UNDISCLOSED: https://undisclosedevents.com: 1 JSON-LD events, 0 detaillinks tot nu toe",
-  "20:19:49 UNDISCLOSED: 1 events binnen de periode",
-  "20:19:49 Radio Dwars: https://radiodwars.nl: 1 JSON-LD events, 0 detaillinks tot nu toe",
-  "20:19:49 Radio Dwars: 0 events binnen de periode",
-  "20:19:51 agenda: Bar Bukowski: 1 feesten",
-  "20:20:00 agenda: Bar Dancing Multipla: 0 feesten",
-  "20:20:00 agenda: Benelux Bar: pagina bijna leeg (134 tekens), waarschijnlijk JavaScript nodig",
-  "20:20:00 agenda: Benelux Bar: 0 feesten",
-  "20:20:01 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/",
-  "20:20:01 agenda: BRET: 0 feesten",
-  "20:20:01 agenda: Café Brecht: 0 feesten",
-  "20:20:02 agenda: Club John Doe: pagina bijna leeg (13 tekens), waarschijnlijk JavaScript nodig",
-  "20:20:02 agenda: Club John Doe: 0 feesten",
-  "20:20:03 agenda: Club RAUM: 14 feesten",
-  "20:20:04 agenda: CUE: pagina bijna leeg (19 tekens), waarschijnlijk JavaScript nodig",
-  "20:20:04 agenda: CUE: 0 feesten",
-  "20:20:06 agenda: De Nada: 0 feesten",
-  "20:20:09 instagram: taalmodellen gemini-3.5-flash-lite, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash (uit 52)",
-  "20:20:18 agenda: De Nieuwe Anita: 0 feesten (gelezen door taalmodel)",
-  "20:20:19 agenda: Garage Noord: 5 feesten",
-  "20:20:20 agenda: Loop51: 0 feesten",
-  "20:20:21 agenda: Oedipus Craft Space: 0 feesten",
-  "20:20:21 agenda: OT301: 0 feesten",
-  "20:20:33 agenda: Pllek: 10 feesten",
-  "20:20:35 agenda: Radio Radio: pagina bijna leeg (180 tekens), waarschijnlijk JavaScript nodig",
-  "20:20:35 agenda: Radio Radio: 0 feesten",
-  "20:20:36 agenda: Radion: 14 feesten",
-  "20:20:37 agenda: Sexyland: pagina bijna leeg (174 tekens), waarschijnlijk JavaScript nodig",
-  "20:20:37 agenda: Sexyland: 0 feesten",
-  "20:20:38 agenda: SISSI'S: 0 feesten",
-  "20:20:38 agenda: Skatecafé: 7 feesten",
-  "20:20:39 agenda: Supperclub: 11 feesten",
-  "20:20:40 agenda: Thuishaven: 12 feesten",
-  "20:20:41 agenda: Toekomstmuziek: pagina bijna leeg (172 tekens), waarschijnlijk JavaScript nodig",
-  "20:20:41 agenda: Toekomstmuziek: 0 feesten",
-  "20:20:43 agenda: Tolhuistuin: 0 feesten",
-  "20:20:44 agenda: Warehouse Elementenstraat: 2 feesten",
-  "20:20:46 agenda: Yellow House: 0 feesten",
-  "20:20:47 agenda: Volkshotel (Canvas, Doka): 7 feesten",
-  "20:20:48 agenda: nachbar: pagina bijna leeg (17 tekens), waarschijnlijk JavaScript nodig",
-  "20:20:48 agenda: nachbar: 0 feesten",
-  "20:20:49 agenda: Madam: 0 feesten",
-  "20:20:49 agenda: Melkweg: pagina bijna leeg (0 tekens), waarschijnlijk JavaScript nodig",
-  "20:20:49 agenda: Melkweg: 0 feesten",
-  "20:20:50 agenda: Toffler: 8 feesten",
-  "20:20:50 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/",
-  "20:20:52 agenda: Mezz: 0 feesten",
-  "20:20:53 agenda: Paradiso: 10 feesten",
-  "20:21:03 agenda: Club Ruis: 0 feesten (gelezen door taalmodel)",
-  "20:21:03 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/",
-  "20:21:03 agenda: EKKO: 15 feesten",
-  "20:21:06 agenda: Complex Maastricht: 11 feesten",
-  "20:21:10 agenda: export: pagina bijna leeg (134 tekens), waarschijnlijk JavaScript nodig",
-  "20:21:10 agenda: export: 0 feesten",
-  "20:21:12 agenda: Panama: 0 feesten",
-  "20:21:14 agenda: THE OTHER SIDE: 0 feesten",
-  "20:21:16 agenda: Bimhuis: 0 feesten",
-  "20:21:18 agenda: Time is the new space: pagina bijna leeg (218 tekens), waarschijnlijk JavaScript nodig",
-  "20:21:18 agenda: Time is the new space: 0 feesten",
-  "20:21:21 agenda: Mezrab: 0 feesten",
-  "20:21:23 agenda: ANTIA: 5 feesten",
-  "20:21:29 agenda: PIP Den Haag: 5 feesten",
-  "20:21:32 agenda: Hemkade 48: 3 feesten",
-  "20:21:36 agenda: Zojazz Stage: 2 feesten",
-  "20:21:39 agenda: Koda: 1 feesten (gelezen door taalmodel)",
-  "20:21:45 agenda: Club Leidse: 23 feesten",
-  "20:21:46 agenda: The Grey Space In The Middle: 5 feesten",
-  "20:21:47 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='onderhans.com', port=80): Failed to resolve 'onderhans.com' ([Errno -5] No address associated with hostname)\"))",
-  "20:21:48 agenda: Laak: 0 feesten",
-  "20:21:49 agenda: Club Royal: 0 feesten",
-  "20:21:51 agenda: Worm: 3 feesten",
-  "20:21:52 agenda: TivoliVredenburg: 0 feesten",
-  "20:21:53 agenda: Wibar: 11 feesten",
-  "20:21:57 agenda: Ijland: 14 feesten",
-  "20:21:58 agenda: Het Salon: 0 feesten",
-  "20:21:59 agenda: a Sense of Place: 0 feesten",
-  "20:22:00 agenda: KABUL à GoGo: 3 feesten",
-  "20:22:03 agenda: LOU: 0 feesten",
-  "20:22:05 agenda: Now&Wow: 404 Client Error: Not Found for url: https://maassilo.com/now-and-wow-club",
-  "20:22:06 agenda: Inter-City: 1 feesten",
-  "20:22:17 agenda: Walhalla: 0 feesten",
-  "20:22:18 agenda: Noorderlicht Café: 0 feesten",
-  "20:22:20 agenda: Mono: pagina bijna leeg (291 tekens), waarschijnlijk JavaScript nodig",
-  "20:22:20 agenda: Mono: 0 feesten",
-  "20:22:20 agenda: Bambooz: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-  "20:22:21 agenda: Cruise Terminal Rotterdam: pagina bijna leeg (18 tekens), waarschijnlijk JavaScript nodig",
-  "20:22:21 agenda: Cruise Terminal Rotterdam: 0 feesten",
-  "20:22:23 agenda: Q Factory: 1 feesten",
-  "20:22:25 agenda: Whitehouse: 404 Client Error: Not Found for url: https://whitehouse.nl/nl/",
-  "20:22:26 agenda: Maassilo: 1 feesten",
-  "20:22:27 agenda: The Loft Amsterdam: 0 feesten",
-  "20:22:28 agenda: Gietijzer: 0 feesten",
-  "20:22:29 agenda: Café Katoen: 0 feesten",
-  "20:22:29 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='www.voltaamsterdam.nl', port=80): Failed to resolve 'www.voltaamsterdam.nl' ([Errno -2] Name or service not known)\"))",
-  "20:22:30 agenda: Parallel: 0 feesten",
-  "20:22:31 instagram: gekoppeld via pagina Niemand",
-  "20:22:31 instagram: @bartheoamsterdam: (#4) Application request limit reached",
-  "20:22:31 instagram: Meta-limiet bereikt; de rest uit de cache van de vorige run",
-  "20:22:31 instagram: 0 nieuwe posts door het taalmodel; 0 getagde accounts bijgehouden",
-  "20:22:31 Ruw: 1991 events uit {'Resident Advisor': 598, 'Follow the Beat': 355, 'Techno Airlines': 784, 'Burgerweeshuis': 1, 'De Helling': 1, 'Effenaar': 1, 'Paard': 1, 'Lofi': 16, 'OCCII': 12, 'WestWeelde': 6, 'Poppodium De Kade': 8, 'Franky Rizardo presents More To Life': 2, 'UNDISCLOSED': 1, 'Bar Bukowski': 1, 'Club",
-  "20:23:01 geocoder: IJsclub De Magnusrijders (Erp) lag te ver van de plaats; plaatsnaam gebruikt",
-  "20:23:01 geocoder: Beekse Bergen (Bergen) lag te ver van de plaats; plaatsnaam gebruikt",
-  "20:23:01 geocoder: Beekse Bergen (Bergen) lag te ver van de plaats; plaatsnaam gebruikt",
-  "20:23:01 Geocoder: 21 nieuwe opzoekingen",
-  "20:23:03 Na ontdubbelen: 1056; zonder locatie weggelaten: 9"
+  "20:34:55 Burgerweeshuis: https://www.burgerweeshuis.nl: 0 JSON-LD events, 55 detaillinks tot nu toe",
+  "20:34:55 Burgerweeshuis: 55 detaillinks, 0 opgehaald, 55 uit cache",
+  "20:34:55 Burgerweeshuis: 1 events binnen de periode",
+  "20:34:55 De Helling: https://dehelling.nl/agenda: 59 JSON-LD events, 0 detaillinks tot nu toe",
+  "20:34:55 De Helling: 1 events binnen de periode",
+  "20:34:56 Doornroosje: https://www.doornroosje.nl/agenda: 0 JSON-LD events, 183 detaillinks tot nu toe",
+  "20:34:56 Doornroosje: 183 detaillinks, 0 opgehaald, 183 uit cache",
+  "20:34:56 Doornroosje: 4 events binnen de periode",
+  "20:34:58 Effenaar: https://www.effenaar.nl/agenda: 0 JSON-LD events, 114 detaillinks tot nu toe",
+  "20:34:58 Effenaar: 114 detaillinks, 0 opgehaald, 114 uit cache",
+  "20:34:58 Effenaar: 1 events binnen de periode",
+  "20:35:00 Fluor: https://fluor033.nl: 0 JSON-LD events, 8 detaillinks tot nu toe",
+  "20:35:00 Fluor: 8 detaillinks, 0 opgehaald, 8 uit cache",
+  "20:35:00 Fluor: 0 events binnen de periode",
+  "20:35:01 Metropool: https://www.metropool.nl/agenda: 0 JSON-LD events, 10 detaillinks tot nu toe",
+  "20:35:01 Metropool: 10 detaillinks, 0 opgehaald, 10 uit cache",
+  "20:35:01 Metropool: 0 events binnen de periode",
+  "20:35:02 Muziekgieterij: https://www.muziekgieterij.nl: 105 JSON-LD events, 0 detaillinks tot nu toe",
+  "20:35:02 Muziekgieterij: 0 events binnen de periode",
+  "20:35:03 Paard: https://www.paard.nl: 0 JSON-LD events, 11 detaillinks tot nu toe",
+  "20:35:03 Paard: 11 detaillinks, 0 opgehaald, 11 uit cache",
+  "20:35:03 Paard: 1 events binnen de periode",
+  "20:35:04 Lofi: https://lofi.amsterdam: 24 JSON-LD events, 0 detaillinks tot nu toe",
+  "20:35:04 Lofi: 16 events binnen de periode",
+  "20:35:05 OCCII: https://occii.org: 0 JSON-LD events, 21 detaillinks tot nu toe",
+  "20:35:05 OCCII: 21 detaillinks, 0 opgehaald, 21 uit cache",
+  "20:35:05 OCCII: 12 events binnen de periode",
+  "20:35:06 WestWeelde: https://westweelde.nl: 0 JSON-LD events, 9 detaillinks tot nu toe",
+  "20:35:06 WestWeelde: 9 detaillinks, 0 opgehaald, 9 uit cache",
+  "20:35:06 WestWeelde: 6 events binnen de periode",
+  "20:35:31 Poppodium De Kade: https://dekadezaandam.nl mislukt: HTTPSConnectionPool(host='dekadezaandam.nl', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='dekadezaandam.nl', port=443) at 0x78a2e6c8b1d0>, 'Connection to dekadezaandam.nl timed out. (connect timeout=25)'))",
+  "20:35:31 Poppodium De Kade: 0 events binnen de periode",
+  "20:35:31 Lentekabinet: https://lentekabinet.com: 1 JSON-LD events, 0 detaillinks tot nu toe",
+  "20:35:31 Lentekabinet: 0 events binnen de periode",
+  "20:35:56 Franky Rizardo presents More To Life: https://joyxflowfestival.nl mislukt: HTTPSConnectionPool(host='joyxflowfestival.nl', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='joyxflowfestival.nl', port=443): Failed to establish a new connection: [Errno 101] Network ",
+  "20:35:56 Franky Rizardo presents More To Life: 0 events binnen de periode",
+  "20:35:57 UNDISCLOSED: https://undisclosedevents.com: 1 JSON-LD events, 0 detaillinks tot nu toe",
+  "20:35:57 UNDISCLOSED: 1 events binnen de periode",
+  "20:35:57 Radio Dwars: https://radiodwars.nl: 1 JSON-LD events, 0 detaillinks tot nu toe",
+  "20:35:57 Radio Dwars: 0 events binnen de periode",
+  "20:35:59 agenda: Bar Bukowski: 1 feesten",
+  "20:36:01 agenda: Bar Dancing Multipla: 0 feesten",
+  "20:36:01 agenda: Benelux Bar: pagina bijna leeg (134 tekens), waarschijnlijk JavaScript nodig",
+  "20:36:01 agenda: Benelux Bar: 0 feesten",
+  "20:36:02 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/",
+  "20:36:02 agenda: BRET: 0 feesten",
+  "20:36:03 agenda: Café Brecht: 0 feesten",
+  "20:36:03 agenda: Club John Doe: pagina bijna leeg (13 tekens), waarschijnlijk JavaScript nodig",
+  "20:36:03 agenda: Club John Doe: 0 feesten",
+  "20:36:04 agenda: Club RAUM: 14 feesten",
+  "20:36:05 agenda: CUE: pagina bijna leeg (19 tekens), waarschijnlijk JavaScript nodig",
+  "20:36:05 agenda: CUE: 0 feesten",
+  "20:36:06 agenda: De Nada: 0 feesten",
+  "20:36:08 agenda: De Nieuwe Anita: 0 feesten",
+  "20:36:10 agenda: Garage Noord: 5 feesten",
+  "20:36:10 agenda: Loop51: 0 feesten",
+  "20:36:11 agenda: Oedipus Craft Space: 0 feesten",
+  "20:36:12 agenda: OT301: 0 feesten",
+  "20:36:24 agenda: Pllek: 10 feesten",
+  "20:36:26 agenda: Radio Radio: pagina bijna leeg (180 tekens), waarschijnlijk JavaScript nodig",
+  "20:36:26 agenda: Radio Radio: 0 feesten",
+  "20:36:27 agenda: Radion: 14 feesten",
+  "20:36:29 agenda: Sexyland: pagina bijna leeg (174 tekens), waarschijnlijk JavaScript nodig",
+  "20:36:29 agenda: Sexyland: 0 feesten",
+  "20:36:29 agenda: SISSI'S: 0 feesten",
+  "20:36:30 agenda: Skatecafé: 7 feesten",
+  "20:36:30 agenda: Supperclub: 11 feesten",
+  "20:36:31 agenda: Thuishaven: 12 feesten",
+  "20:36:32 agenda: Toekomstmuziek: pagina bijna leeg (172 tekens), waarschijnlijk JavaScript nodig",
+  "20:36:32 agenda: Toekomstmuziek: 0 feesten",
+  "20:36:34 agenda: Tolhuistuin: 0 feesten",
+  "20:36:36 agenda: Warehouse Elementenstraat: 2 feesten",
+  "20:36:37 agenda: Yellow House: 0 feesten",
+  "20:36:38 agenda: Volkshotel (Canvas, Doka): 7 feesten",
+  "20:36:39 agenda: nachbar: pagina bijna leeg (17 tekens), waarschijnlijk JavaScript nodig",
+  "20:36:39 agenda: nachbar: 0 feesten",
+  "20:36:40 agenda: Madam: 0 feesten",
+  "20:36:41 agenda: Melkweg: pagina bijna leeg (0 tekens), waarschijnlijk JavaScript nodig",
+  "20:36:41 agenda: Melkweg: 0 feesten",
+  "20:36:42 agenda: Toffler: 8 feesten",
+  "20:36:42 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/",
+  "20:36:43 agenda: Mezz: 0 feesten",
+  "20:36:44 agenda: Paradiso: 10 feesten",
+  "20:36:48 instagram: taalmodellen gemini-3.5-flash-lite, gemini-3.8-flash, gemini-3.7-flash, gemini-3.6-flash, gemini-3.5-flash (uit 52)",
+  "20:36:53 agenda: Club Ruis: 0 feesten (gelezen door taalmodel)",
+  "20:36:53 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/",
+  "20:36:54 agenda: EKKO: 15 feesten",
+  "20:36:56 agenda: Complex Maastricht: 11 feesten",
+  "20:37:00 agenda: export: pagina bijna leeg (134 tekens), waarschijnlijk JavaScript nodig",
+  "20:37:00 agenda: export: 0 feesten",
+  "20:37:03 agenda: Panama: 0 feesten",
+  "20:37:06 agenda: THE OTHER SIDE: 0 feesten",
+  "20:37:07 agenda: Bimhuis: 0 feesten",
+  "20:37:11 agenda: Time is the new space: pagina bijna leeg (218 tekens), waarschijnlijk JavaScript nodig",
+  "20:37:11 agenda: Time is the new space: 0 feesten",
+  "20:37:16 agenda: Mezrab: 0 feesten",
+  "20:37:19 agenda: ANTIA: 5 feesten",
+  "20:37:26 agenda: PIP Den Haag: 5 feesten",
+  "20:37:30 agenda: Hemkade 48: 3 feesten",
+  "20:37:30 agenda: Zojazz Stage: 2 feesten",
+  "20:37:31 agenda: Koda: 1 feesten",
+  "20:37:56 agenda: Club Leidse: HTTPSConnectionPool(host='leidse-amsterdam.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host='leidse-amsterdam.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))",
+  "20:37:58 agenda: The Grey Space In The Middle: 5 feesten",
+  "20:37:59 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='onderhans.com', port=80): Failed to resolve 'onderhans.com' ([Errno -5] No address associated with hostname)\"))",
+  "20:38:02 agenda: Laak: 0 feesten",
+  "20:38:05 agenda: Club Royal: 0 feesten",
+  "20:38:07 agenda: Worm: 3 feesten",
+  "20:38:08 agenda: TivoliVredenburg: 0 feesten",
+  "20:38:09 agenda: Wibar: 11 feesten",
+  "20:38:11 agenda: Ijland: 14 feesten",
+  "20:38:13 agenda: Het Salon: 0 feesten",
+  "20:38:13 agenda: a Sense of Place: 0 feesten",
+  "20:38:15 agenda: KABUL à GoGo: 3 feesten",
+  "20:38:18 agenda: LOU: 0 feesten",
+  "20:38:26 agenda: Now&Wow: 404 Client Error: Not Found for url: https://maassilo.com/now-and-wow-club",
+  "20:38:26 agenda: Inter-City: 1 feesten",
+  "20:38:29 agenda: Walhalla: 0 feesten",
+  "20:38:30 agenda: Noorderlicht Café: 0 feesten",
+  "20:38:31 agenda: Mono: pagina bijna leeg (291 tekens), waarschijnlijk JavaScript nodig",
+  "20:38:31 agenda: Mono: 0 feesten",
+  "20:38:32 agenda: Bambooz: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+  "20:38:32 agenda: Cruise Terminal Rotterdam: pagina bijna leeg (18 tekens), waarschijnlijk JavaScript nodig",
+  "20:38:32 agenda: Cruise Terminal Rotterdam: 0 feesten",
+  "20:38:35 agenda: Q Factory: 1 feesten",
+  "20:38:37 agenda: Whitehouse: 404 Client Error: Not Found for url: https://whitehouse.nl/nl/",
+  "20:38:38 agenda: Maassilo: 1 feesten",
+  "20:38:40 agenda: The Loft Amsterdam: 0 feesten",
+  "20:38:40 agenda: Gietijzer: 0 feesten",
+  "20:38:41 agenda: Café Katoen: 0 feesten",
+  "20:38:41 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='www.voltaamsterdam.nl', port=80): Failed to resolve 'www.voltaamsterdam.nl' ([Errno -2] Name or service not known)\"))",
+  "20:38:42 agenda: Parallel: 0 feesten",
+  "20:38:42 instagram: gekoppeld via pagina Niemand",
+  "20:38:43 instagram: @bartheoamsterdam: 8 posts, 4 feesten",
+  "20:38:43 instagram: @pamela.amsterdam: 8 posts, 1 feesten",
+  "20:38:43 instagram: @barbukowskiamsterdam: 8 posts, 2 feesten",
+  "20:38:44 instagram: @bardancingmultipla: Invalid user id",
+  "20:38:44 instagram: @benelux.bar: 8 posts, 0 feesten",
+  "20:38:45 instagram: @bitterzoet: 8 posts, 6 feesten",
+  "20:38:45 instagram: @bordelloaparigi: 8 posts, 0 feesten",
+  "20:38:45 instagram: @br020: Invalid user id",
+  "20:38:46 instagram: @bret.bar: 8 posts, 1 feesten",
+  "20:38:46 instagram: @bubblingforever: 1 posts, 0 feesten",
+  "20:38:46 instagram: @cafebrecht: 8 posts, 0 feesten",
+  "20:38:47 instagram: @cue_amsterdam: 8 posts, 0 feesten",
+  "20:38:47 instagram: @denadamusicwinefoodbar: Invalid user id",
+  "20:38:47 instagram: @de_nieuwe_anita: 8 posts, 4 feesten",
+  "20:38:47 instagram: @dkmntl: 8 posts, 1 feesten",
+  "20:38:47 instagram: @east.technocollective: Invalid user id",
+  "20:38:48 instagram: @fornaxcollective: Invalid user id",
+  "20:38:48 instagram: @garagenoord: 8 posts, 6 feesten",
+  "20:38:48 instagram: @intercell_events: 8 posts, 2 feesten",
+  "20:38:48 instagram: @lagerwal: Invalid user id",
+  "20:38:49 instagram: @levenslang.amsterdam: Invalid user id",
+  "20:38:49 instagram: @loop51_ams: 8 posts, 0 feesten",
+  "20:38:49 instagram: @murmur.ams: 8 posts, 1 feesten",
+  "20:38:50 instagram: @nachtwinkel020: 8 posts, 5 feesten",
+  "20:38:50 instagram: @occii_amsterdam: 8 posts, 2 feesten",
+  "20:38:50 instagram: @oedipusbrewing: 8 posts, 0 feesten",
+  "20:38:51 instagram: @ot301adam: 8 posts, 3 feesten",
+  "20:38:51 instagram: @pllek_amsterdam: 8 posts, 6 feesten",
+  "20:38:51 instagram: @radioradio.radio: 8 posts, 8 feesten",
+  "20:38:52 instagram: @sexyland_world: 8 posts, 0 feesten",
+  "20:38:53 instagram: @sissis.amsterdam: 8 posts, 10 feesten",
+  "20:38:53 instagram: @skatecafeamsterdam: 8 posts, 3 feesten",
+  "20:38:58 instagram: @subbacultchaaaa: 8 posts, 3 feesten",
+  "20:38:58 instagram: @toekomstmuziek.venue: 8 posts, 4 feesten",
+  "20:38:58 instagram: @tolhuistuin: 8 posts, 7 feesten",
+  "20:38:59 instagram: @vondelbunker: 8 posts, 0 feesten",
+  "20:38:59 instagram: @warehouseelementenstraat: 8 posts, 0 feesten",
+  "20:38:59 instagram: @westweelde: Invalid user id",
+  "20:39:00 instagram: @yellowhouse.amsterdam: 8 posts, 4 feesten",
+  "20:39:00 instagram: @minor.am: 8 posts, 0 feesten",
+  "20:39:01 instagram: @phase.amsterdam: 8 posts, 0 feesten",
+  "20:39:01 instagram: @pontoonbookings: 8 posts, 2 feesten",
+  "20:39:01 instagram: @supper.nl: 8 posts, 2 feesten",
+  "20:39:02 instagram: @raving.charlie: 8 posts, 6 feesten",
+  "20:39:02 instagram: @techno.tuesday.amsterdam: 8 posts, 0 feesten",
+  "20:39:03 instagram: @indeepndancerecords: 8 posts, 0 feesten",
+  "20:39:03 instagram: @happyfeelings.official: 8 posts, 15 feesten",
+  "20:39:03 instagram: @amstechnosessions: 8 posts, 3 feesten",
+  "20:39:03 instagram: @undrgrnd_amsterdam: 8 posts, 6 feesten",
+  "20:39:04 instagram: @watt_events: 8 posts, 3 feesten",
+  "20:39:05 instagram: @casa_productions_amsterdam: 8 posts, 2 feesten",
+  "20:39:05 instagram: @hush.netherlands: 8 posts, 3 feesten",
+  "20:39:05 instagram: @hard.mondays.official: 8 posts, 0 feesten",
+  "20:39:06 instagram: @volkshotel: 8 posts, 0 feesten",
+  "20:39:06 instagram: @clubjohndoe: 8 posts, 0 feesten",
+  "20:39:06 instagram: @clubraum: Invalid user id",
+  "20:39:06 instagram: @doka_amsterdam: 8 posts, 4 feesten",
+  "20:39:07 instagram: @kromantiagency: 8 posts, 0 feesten",
+  "20:39:07 instagram: @lofi.amsterdam: 8 posts, 1 feesten",
+  "20:39:08 instagram: @radionamsterdam: 8 posts, 4 feesten",
+  "20:39:08 instagram: @shelteramsterdam: 8 posts, 4 feesten",
+  "20:39:09 instagram: @thuishaven: 8 posts, 1 feesten",
+  "20:39:09 instagram: @100_procent_katoen: 8 posts, 1 feesten",
+  "20:39:09 instagram: @subcultuur: 8 posts, 4 feesten",
+  "20:39:10 instagram: @debinnenstad: 8 posts, 1 feesten",
+  "20:39:10 instagram: @driftomtedansen: 8 posts, 0 feesten",
+  "20:39:11 instagram: @isburningamsterdam: 8 posts, 6 feesten",
+  "20:39:11 instagram: @slapfunkrecords: 8 posts, 1 feesten",
+  "20:39:12 instagram: @rotterdamrave: 8 posts, 0 feesten",
+  "20:39:12 instagram: @vbx.nu: 8 posts, 0 feesten",
+  "20:39:13 instagram: @danceatbubblehouse: 8 posts, 0 feesten",
+  "20:39:13 instagram: @verkniptevents: 8 posts, 3 feesten",
+  "20:39:14 instagram: @knit.amsterdam: 8 posts, 0 feesten",
+  "20:39:14 instagram: @onda.soundsystem: 8 posts, 1 feesten",
+  "20:39:14 instagram: @sonic.tonic.collective: 8 posts, 0 feesten",
+  "20:39:15 instagram: @breakfastclub_amsterdam: 8 posts, 2 feesten",
+  "20:39:15 instagram: @progressivehub.ams: 8 posts, 0 feesten",
+  "20:39:15 instagram: @intergalacticfm: 8 posts, 1 feesten",
+  "20:39:16 instagram: @eastcollective_amsterdam: 8 posts, 0 feesten",
+  "20:39:16 instagram: @discosabotage_records: 8 posts, 1 feesten",
+  "20:39:16 instagram: @toytonics: 8 posts, 1 feesten",
+  "20:39:17 instagram: @overbruggen_nl: 8 posts, 5 feesten",
+  "20:39:17 instagram: @paxromana.xxi: 8 posts, 2 feesten",
+  "20:39:17 instagram: @mysticgardenfestival: 8 posts, 0 feesten",
+  "20:39:19 instagram: @kruispunt8: 8 posts, 0 feesten",
+  "20:39:19 instagram: @zwart_goud: 8 posts, 0 feesten",
+  "20:39:19 instagram: @lovelandnl: 8 posts, 0 feesten",
+  "20:39:20 instagram: @canapa_x_official: 8 posts, 0 feesten",
+  "20:39:20 instagram: @audioobscura: 8 posts, 0 feesten",
+  "20:39:21 instagram: @wavy_nl: 8 posts, 4 feesten",
+  "20:39:21 instagram: @vybz.events: 8 posts, 6 feesten",
+  "20:39:21 instagram: @poing_club: 8 posts, 1 feesten",
+  "20:39:22 instagram: @klub.krai: 8 posts, 0 feesten",
+  "20:39:22 instagram: @guerrillaevents: 8 posts, 0 feesten",
+  "20:39:23 instagram: @pilot.amsterdam: 8 posts, 0 feesten",
+  "20:39:23 instagram: @rooftoptapes: 8 posts, 0 feesten",
+  "20:39:24 instagram: @offbeat.house: 8 posts, 0 feesten",
+  "20:39:24 instagram: @herbivoxams: 8 posts, 0 feesten",
+  "20:39:24 instagram: @wetplayground: 8 posts, 3 feesten",
+  "20:39:24 instagram: @ratherlost_: 8 posts, 6 feesten",
+  "20:39:25 instagram: @club.record: 8 posts, 1 feesten",
+  "20:39:25 instagram: @vm_radio: 8 posts, 0 feesten",
+  "20:39:26 instagram: @multigroove: 8 posts, 0 feesten",
+  "20:39:26 instagram: @thegarden_events: 8 posts, 0 feesten",
+  "20:39:27 instagram: @fieldnotes.intl: 8 posts, 0 feesten",
+  "20:39:28 instagram: @ogamsterdam: 8 posts, 0 feesten",
+  "20:39:28 instagram: @hunkeringnl: 8 posts, 0 feesten",
+  "20:39:29 instagram: @highteamusic: 8 posts, 0 feesten",
+  "20:39:29 instagram: @piuma.ams: 8 posts, 0 feesten",
+  "20:39:29 instagram: @epiphany.records: 8 posts, 1 feesten",
+  "20:39:30 instagram: @0danye0: 8 posts, 0 feesten",
+  "20:39:30 instagram: @unmute.nl: 8 posts, 0 feesten",
+  "20:39:31 instagram: @rdblcknl: 8 posts, 0 feesten",
+  "20:39:31 instagram: @bythecreekfestival: 8 posts, 0 feesten",
+  "20:39:31 instagram: @wherever.official: 8 posts, 4 feesten",
+  "20:39:32 instagram: @sandunga.events: 8 posts, 1 feesten",
+  "20:39:32 instagram: @wearebackfestival: 8 posts, 0 feesten",
+  "20:39:33 instagram: @carmela_collective: 8 posts, 0 feesten",
+  "20:39:33 instagram: @homegroundevents_: 8 posts, 1 feesten",
+  "20:39:33 instagram: @psychedelicromance: 8 posts, 0 feesten",
+  "20:39:33 instagram: @hotbox.events: 0 posts, 0 feesten",
+  "20:39:34 instagram: @softfocus.sounds: 8 posts, 0 feesten",
+  "20:39:34 instagram: @adonis.adonis.adonis: 8 posts, 2 feesten",
+  "20:39:34 instagram: @divedeeplabel: 8 posts, 0 feesten",
+  "20:39:35 instagram: @stupid.amsterdam: 8 posts, 7 feesten",
+  "20:39:35 instagram: @micro_trax: 4 posts, 0 feesten",
+  "20:39:35 instagram: @alexkaje1: 8 posts, 0 feesten",
+  "20:39:36 instagram: @united.identities: 8 posts, 0 feesten",
+  "20:39:36 instagram: @thegardensofbabylon: 8 posts, 1 feesten",
+  "20:39:36 instagram: @artistsforpresident: 8 posts, 0 feesten",
+  "20:39:37 instagram: @seveneight_.78: 8 posts, 4 feesten",
+  "20:39:37 instagram: @fiberfestival: 8 posts, 1 feesten",
+  "20:39:37 instagram: @transition_ofc: 8 posts, 2 feesten",
+  "20:39:38 instagram: @steppinintotomorrow: 8 posts, 0 feesten",
+  "20:39:38 instagram: @fermi.ams: 8 posts, 1 feesten",
+  "20:39:39 instagram: @namazucollective: 8 posts, 1 feesten",
+  "20:39:39 instagram: @oursociety.eu: 8 posts, 0 feesten",
+  "20:39:39 instagram: @vertieft_events: 8 posts, 0 feesten",
+  "20:39:40 instagram: @cush.amsterdam: 8 posts, 0 feesten",
+  "20:39:40 instagram: @poised.collective: 8 posts, 0 feesten",
+  "20:39:40 instagram: @pornceptual: 8 posts, 0 feesten",
+  "20:39:41 instagram: @tropicalnomads.events: 8 posts, 0 feesten",
+  "20:39:41 instagram: @libero_records: 8 posts, 2 feesten",
+  "20:39:41 instagram: @dnbxlevents: 8 posts, 0 feesten",
+  "20:39:42 instagram: @seenlasttime: 7 posts, 0 feesten",
+  "20:39:42 instagram: @orphicamsterdam: 8 posts, 1 feesten",
+  "20:39:43 instagram: @papitutmirleid: 8 posts, 2 feesten",
+  "20:39:43 instagram: @__rpu__: 8 posts, 0 feesten",
+  "20:39:43 instagram: @bops.ams: 8 posts, 0 feesten",
+  "20:39:44 instagram: @yereyere.nl: 8 posts, 1 feesten",
+  "20:39:50 instagram: @kurumbuamsterdam: 8 posts, 4 feesten",
+  "20:39:50 instagram: @howlworldwide: 8 posts, 0 feesten",
+  "20:39:51 instagram: @kinetic.nl: 8 posts, 0 feesten",
+  "20:39:51 instagram: @behaerd: 8 posts, 0 feesten",
+  "20:39:52 instagram: @pintai_: 8 posts, 1 feesten",
+  "20:39:52 instagram: @ritmo_amsterdam: 8 posts, 0 feesten",
+  "20:39:53 instagram: @het_concept: 8 posts, 0 feesten",
+  "20:39:53 instagram: @soberclubbing: 8 posts, 0 feesten",
+  "20:39:54 instagram: @tilt.label: 8 posts, 0 feesten",
+  "20:39:54 instagram: @tederevents: 7 posts, 0 feesten",
+  "20:39:55 instagram: @heissgelaufen: 8 posts, 0 feesten",
+  "20:39:55 instagram: @g.a.l.e.j: 8 posts, 0 feesten",
+  "20:39:55 instagram: @koma_amsterdam: 8 posts, 1 feesten",
+  "20:39:56 instagram: @clubrex.hilversum: 8 posts, 0 feesten",
+  "20:39:56 instagram: @podiumdeflux: 8 posts, 0 feesten",
+  "20:39:56 instagram: @evezaandam: 8 posts, 0 feesten",
+  "20:39:56 instagram: @dockyardfestival: 8 posts, 0 feesten",
+  "20:39:57 instagram: @secretprojectfestival: 8 posts, 0 feesten",
+  "20:39:57 instagram: @noartmusic: 8 posts, 0 feesten",
+  "20:39:58 instagram: @omnibus.collective: 8 posts, 1 feesten",
+  "20:39:58 instagram: @freeyourmindfestival: 8 posts, 1 feesten",
+  "20:39:58 instagram: @podiumvictorie: 8 posts, 8 feesten",
+  "20:39:58 instagram: @ruis.alkmaar: 8 posts, 5 feesten",
+  "20:39:59 instagram: @lofed.events: 8 posts, 0 feesten",
+  "20:39:59 instagram: @frannce.presents: 8 posts, 0 feesten",
+  "20:40:03 instagram: @thenexcastricum: 8 posts, 4 feesten",
+  "20:40:04 instagram: @clubzand: 8 posts, 0 feesten",
+  "20:40:05 instagram: @mixtream: 8 posts, 0 feesten",
+  "20:40:05 instagram: @lunabeachfestival: 8 posts, 0 feesten",
+  "20:40:06 instagram: @liquicity: 8 posts, 4 feesten",
+  "20:40:54 instagram: gemini-3.5-flash-lite gaf 503, volgende model",
+  "20:41:54 instagram: gemini-3.8-flash reageert niet (ReadTimeout), volgende model",
+  "20:41:57 instagram: gemini-3.7-flash gaf 503, volgende model",
+  "20:41:58 instagram: gemini-3.6-flash gaf 503, volgende model",
+  "20:42:58 instagram: gemini-3.5-flash reageert niet (ReadTimeout), volgende model",
+  "20:42:58 instagram: gratis key lukt niet, door met de betaalde key",
+  "20:43:11 instagram: @thetimetable: 8 posts, 61 feesten",
+  "20:43:11 instagram: 9 nieuwe posts door het taalmodel; 0 getagde accounts bijgehouden",
+  "20:43:11 Ruw: 2586 events uit {'Resident Advisor': 911, 'Follow the Beat': 355, 'Techno Airlines': 784, 'Burgerweeshuis': 1, 'De Helling': 1, 'Doornroosje': 4, 'Effenaar': 1, 'Paard': 1, 'Lofi': 16, 'OCCII': 12, 'WestWeelde': 6, 'UNDISCLOSED': 1, 'Bar Bukowski': 1, 'Club RAUM': 14, 'Garage Noord': 5, 'Pllek': 10, 'Radi",
+  "20:43:17 geocoder: Bozar (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:43:22 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:43:28 geocoder: La Fabriek (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:43:33 geocoder: Ancienne Belgique (AB) (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:43:53 geocoder: Bonnefooi (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:43:57 geocoder: La Tricoterie (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:44:21 geocoder: Shelter Antwerp (Antwerpen) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:44:25 geocoder: Jalousy (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:44:32 geocoder: Café au Lait (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:44:38 geocoder: Bar Ziek (Belgique) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:44:43 geocoder: BBP Bailli (Belgique) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:44:43 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:44:50 geocoder: Buda BXL (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:45:10 geocoder: Charlatan (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:45:14 geocoder: Bootstraat (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:45:16 geocoder: Jalousy (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:45:40 geocoder: Café au Lait (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:45:44 geocoder: Charlatan (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:45:44 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:45:44 geocoder: La Fabriek (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:45:53 geocoder: Café au Lait (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:45:54 geocoder: Charlatan (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:45:58 geocoder: Ampere (BE) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:05 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:05 geocoder: Ampere (BE) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:05 geocoder: La Fabriek (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:05 geocoder: Jalousy (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:05 geocoder: Buda BXL (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:13 geocoder: Bar Ziek (Belgique) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:20 geocoder: Amigo (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:25 geocoder: Claridge (België) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:33 geocoder: White Cat (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:37 geocoder: Klub9030 (Belgique) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:42 geocoder: Scène Bar (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:56 geocoder: Therapy Bar (Belgique) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:56 geocoder: Shelter Antwerp (Antwerpen) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:56 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:56 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:46:56 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:00 geocoder: Trix (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:00 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:04 geocoder: Bozar (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:04 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:08 geocoder: Botanique (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:13 geocoder: Den Hemel (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:13 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:13 geocoder: Botanique (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:13 geocoder: Charlatan (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:13 geocoder: Botanique (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:26 geocoder: Asgaard Gentbrugge (Belgique) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:26 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:40 geocoder: Trix (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:40 geocoder: Charlatan (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:44 geocoder: Antwerp Expo (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:45 geocoder: Botanique (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:50 geocoder: Forest National - Vorst Nationaal (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:50 geocoder: Trix (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:50 geocoder: Fuse (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:50 geocoder: Antwerp Expo (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:50 geocoder: Antwerp Expo (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:54 geocoder: Studio Citygate (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:54 geocoder: Antwerp Expo (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:47:54 geocoder: Botanique (Belgium) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:06 geocoder: fi (Deutschland) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:10 geocoder: fi (Deutschland) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:23 geocoder: fi (Deutschland) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:29 geocoder: Carlswerk Victoria (51063) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:29 geocoder: fi (Deutschland) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:34 geocoder: fi (Deutschland) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:38 geocoder: OFF Bar (Germany) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:38 geocoder: fi (Deutschland) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:38 geocoder: fi (Deutschland) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:38 geocoder: fi (Deutschland) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:44 geocoder: fi (Deutschland) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:59 geocoder: IJsclub De Magnusrijders (Erp) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:59 geocoder: Beekse Bergen (Bergen) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:48:59 geocoder: Beekse Bergen (Bergen) lag te ver van de plaats; plaatsnaam gebruikt",
+  "20:49:33 Geocoder: 257 nieuwe opzoekingen",
+  "20:49:39 Na ontdubbelen: 1443; zonder locatie weggelaten: 4"
  ]
 }
