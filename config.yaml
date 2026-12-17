@@ -32,7 +32,6 @@ ra:
       city: Keulen
     - slug: de/dusseldorf
       city: Düsseldorf
-    - slug: de/ruhrgebiet
 
 # Regions the scout searches for local venues and collectives (scraper/region_scout.py, monthly).
 scout_regions:
