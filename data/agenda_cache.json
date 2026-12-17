@@ -31,8 +31,8 @@
 "e": []
 },
 "https://www.clubraum.nl/program": {
-"h": "53c28c5582955bf7",
-"t": 1797459631.4299185,
+"h": "edcbfc5bc35087c5",
+"t": 1797505730.0649588,
 "e": [
 {
 "date": "2026-12-18",
@@ -198,8 +198,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "76ffc9cfd4281fb2",
-"t": 1797435086.45279,
+"h": "7d5bfe8972a85ac0",
+"t": 1797505737.3140337,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -287,18 +287,39 @@
 "e": []
 },
 "https://oedipus.com/": {
-"h": "283eb11ff9fc9936",
-"t": 1797459639.035596,
+"h": "e8171a6b5732e44c",
+"t": 1797505740.1167996,
 "e": []
 },
 "https://ot301.nl/agenda": {
-"h": "4b93cc80f4844e97",
-"t": 1797459640.2665596,
-"e": []
+"h": "a3e54de8cb3b6ac7",
+"t": 1797505741.7889516,
+"e": [
+{
+"date": "2026-12-17",
+"start": "19:00",
+"end": "01:00",
+"title": "Sandberg End of Year Party x Orsimanirana Soundsystem",
+"artists": [
+"Afram",
+"Orsimanirana Soundsystem",
+"Future Kids",
+"Matcha",
+"britch",
+"Didi",
+"Oo+34",
+"Dr. Giggle",
+"Giulia Principe & Lana Kosovel"
+],
+"kind": "club",
+"url": "https://ra.co/events/2608317",
+"venue": "Studios"
+}
+]
 },
 "https://pllek.nl/agenda/": {
-"h": "c0fa17dd05b3e4a5",
-"t": 1797286086.951032,
+"h": "9d588f27d6213dd5",
+"t": 1797505751.1009102,
 "e": [
 {
 "date": "2026-12-18",
@@ -322,6 +343,102 @@
 ],
 "kind": "club",
 "url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-cloned-2/",
+"venue": null
+},
+{
+"date": "2027-01-02",
+"start": "16:45",
+"end": "01:00",
+"title": "Dine & DJ | DJ Marcelo Umaña",
+"artists": [
+"DJ Marcelo Umaña"
+],
+"kind": "club",
+"url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-7/",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": "16:45",
+"end": "01:00",
+"title": "Dine & DJ | DJ Marcelo Umaña",
+"artists": [
+"DJ Marcelo Umaña"
+],
+"kind": "club",
+"url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-7/",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": "16:45",
+"end": "01:00",
+"title": "Dine & DJ | DJ Marcelo Umaña",
+"artists": [
+"DJ Marcelo Umaña"
+],
+"kind": "club",
+"url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-7/",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": "16:45",
+"end": "01:00",
+"title": "Dine & DJ | DJ Marcelo Umaña",
+"artists": [
+"DJ Marcelo Umaña"
+],
+"kind": "club",
+"url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-7/",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": "16:45",
+"end": "01:00",
+"title": "Dine & DJ | DJ Marcelo Umaña",
+"artists": [
+"DJ Marcelo Umaña"
+],
+"kind": "club",
+"url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-7/",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": "16:45",
+"end": "01:00",
+"title": "Dine & DJ | DJ Marcelo Umaña",
+"artists": [
+"DJ Marcelo Umaña"
+],
+"kind": "club",
+"url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-7/",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": "16:45",
+"end": "01:00",
+"title": "Dine & DJ | DJ Marcelo Umaña",
+"artists": [
+"DJ Marcelo Umaña"
+],
+"kind": "club",
+"url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-7/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": "16:45",
+"end": "01:00",
+"title": "Dine & DJ | DJ Marcelo Umaña",
+"artists": [
+"DJ Marcelo Umaña"
+],
+"kind": "club",
+"url": "https://pllek.nl/dine-dj/dine-dj-dj-marcelo-umana-7/",
 "venue": null
 }
 ]
@@ -652,8 +769,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "d0207f9661680f1e",
-"t": 1797435176.5522602,
+"h": "73224fe57e9454e8",
+"t": 1797505765.4136345,
 "e": [
 {
 "date": "2026-12-19",
@@ -996,8 +1113,8 @@
 ]
 },
 "https://skatecafe.weticket.io/": {
-"h": "ca7890bfd74f0fc3",
-"t": 1797459657.4034305,
+"h": "a7e7a95193f31554",
+"t": 1797505759.9844563,
 "e": [
 {
 "date": "2026-12-18",
@@ -1063,6 +1180,16 @@
 ],
 "kind": "club",
 "url": "https://skatecafe.weticket.io/moody-mehran-all-night",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": "19:00",
+"end": null,
+"title": "SUPER-SONIC SERIES x SKATECAFE",
+"artists": [],
+"kind": "club",
+"url": "https://skatecafe.weticket.io/super-sonic-jam-x-skatecafe-2",
 "venue": null
 },
 {
@@ -1294,13 +1421,13 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "8c352ad31fece19e",
-"t": 1797459676.2814505,
+"h": "c558868f9b956a9b",
+"t": 1797505785.7368684,
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "568cf7087a2fc46d",
-"t": 1797425047.7439406,
+"h": "091b20d3fe5532a1",
+"t": 1797505789.2119577,
 "e": [
 {
 "date": "2026-12-17",
@@ -1363,7 +1490,7 @@
 "end": null,
 "title": "Diep In De Kroeg",
 "artists": [
-"DJ COR 2"
+"DJ Cor 2"
 ],
 "kind": "club",
 "url": null,
@@ -1389,6 +1516,19 @@
 "end": null,
 "title": "Bus 12",
 "artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "Alice Olsthoorn",
+"artists": [
+"Alice Olsthoorn",
+"AIDAN"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1466,8 +1606,8 @@
 ]
 },
 "https://complexmaastricht.nl/agenda": {
-"h": "2f7af9d793b6b12d",
-"t": 1797335021.5945818,
+"h": "ad42089526124248",
+"t": 1797505793.577423,
 "e": [
 {
 "date": "2026-12-18",
@@ -1616,8 +1756,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "aa131488d988c038",
-"t": 1797382316.0148072,
+"h": "4974b6f4a2628bf2",
+"t": 1797505804.4275954,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -1626,9 +1766,85 @@
 "e": []
 },
 "https://antia.nl/agenda/": {
-"h": "91f9192f47e7731d",
-"t": 1797404529.2094622,
-"e": []
+"h": "eacc6472ba8710be",
+"t": 1797505818.2974567,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "club night",
+"artists": [
+"Tissa",
+"909 Racing Team",
+"Vuile Was"
+],
+"kind": "club",
+"url": "https://antia.nl/agenda/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "hard attack",
+"artists": [
+"Gabbertante",
+"Gysèle",
+"Akemio Grey",
+"Mesmeriza",
+"Verzetsstrijder"
+],
+"kind": "club",
+"url": "https://antia.nl/agenda/",
+"venue": null
+},
+{
+"date": "2026-12-25",
+"start": "14:00",
+"end": "01:00",
+"title": "kerstmiddag",
+"artists": [
+"A_TEK",
+"db",
+"Leon & Robbie",
+"oglira",
+"Rixle",
+"Sophia d’Rêve"
+],
+"kind": "club",
+"url": "https://antia.nl/agenda/",
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": null,
+"end": null,
+"title": "club night: second christmas day",
+"artists": [
+"Pine Float",
+"Remco Beekwilder"
+],
+"kind": "club",
+"url": "https://antia.nl/agenda/",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": "08:00",
+"title": "new year’s eve",
+"artists": [
+"MAUDIE",
+"TP.URSID",
+"Vincent Neumann",
+"Deets"
+],
+"kind": "club",
+"url": "https://antia.nl/agenda/",
+"venue": null
+}
+]
 },
 "https://pipdenhaag.nl/events/": {
 "h": "7e9fa1d0ad8b589e",
@@ -1808,8 +2024,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "1838037d85d7c5a7",
-"t": 1797459711.9828262,
+"h": "8b163bd29751115f",
+"t": 1797505831.7870545,
 "e": [
 {
 "date": "2026-12-18",
@@ -2064,8 +2280,8 @@
 ]
 },
 "https://thegreyspace.net/program/": {
-"h": "cda0c586498d4909",
-"t": 1797382330.9279692,
+"h": "7d766f196c49a388",
+"t": 1797505838.299861,
 "e": [
 {
 "date": "2026-12-18",
@@ -2127,8 +2343,8 @@
 "e": []
 },
 "https://worm.org/agenda/": {
-"h": "1f80901fa0859e28",
-"t": 1797404560.4608338,
+"h": "7cc85eeeabda11ce",
+"t": 1797505844.9081776,
 "e": [
 {
 "date": "2026-12-18",
@@ -2509,8 +2725,8 @@
 "e": []
 },
 "https://inter-city.nl/events": {
-"h": "7b02cc2d2daf2cae",
-"t": 1797425111.6285534,
+"h": "afbfe05dd31f3460",
+"t": 1797505862.3137953,
 "e": [
 {
 "date": "2026-12-31",

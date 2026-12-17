@@ -53,7 +53,7 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 24,
+  "events": 31,
   "venues": [
    "Shelter Amsterdam"
   ],
@@ -291,26 +291,6 @@
   "is_venue": true
  },
  {
-  "name": "Amsterdam Nights",
-  "ra": "https://ra.co/promoters/92735",
-  "instagram": null,
-  "website": "https://www.facebook.com/AmsterdamNights/",
-  "followers": 174,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 13,
-  "venues": [
-   "John Doe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-16",
-  "is_venue": false
- },
- {
   "name": "Paradiso Amsterdam",
   "ra": "https://ra.co/promoters/74343",
   "instagram": "ParadisoAdam",
@@ -337,7 +317,7 @@
   "ra": "https://ra.co/clubs/109027",
   "instagram": "thuishaven",
   "website": "https://www.thuishaven.nl",
-  "followers": 289,
+  "followers": 290,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -353,25 +333,23 @@
   "is_venue": true
  },
  {
-  "name": "RavingCharlie",
-  "ra": "https://ra.co/promoters/131923",
-  "instagram": "raving.charlie",
-  "website": null,
-  "followers": 149,
+  "name": "Amsterdam Nights",
+  "ra": "https://ra.co/promoters/92735",
+  "instagram": null,
+  "website": "https://www.facebook.com/AmsterdamNights/",
+  "followers": 174,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
   ],
   "events": 12,
   "venues": [
-   "nachbar",
-   "Panama",
-   "Melkweg"
+   "John Doe"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-16",
+  "next": "2026-12-23",
   "is_venue": false
  },
  {
@@ -414,6 +392,28 @@
   ],
   "next": "2026-12-19",
   "is_venue": true
+ },
+ {
+  "name": "RavingCharlie",
+  "ra": "https://ra.co/promoters/131923",
+  "instagram": "raving.charlie",
+  "website": null,
+  "followers": 149,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 11,
+  "venues": [
+   "nachbar",
+   "Panama",
+   "Melkweg"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": false
  },
  {
   "name": "Het Sieraad - By Night",
@@ -587,7 +587,7 @@
   "ra": "https://ra.co/promoters/71199",
   "instagram": "complexmaastricht",
   "website": "https://www.complexmaastricht.nl",
-  "followers": 102,
+  "followers": 103,
   "area": "All",
   "sources": [
    "Resident Advisor"
@@ -902,8 +902,7 @@
   ],
   "events": 5,
   "venues": [
-   "Bimhuis",
-   "Muziekgebouw aan t' IJ"
+   "Bimhuis"
   ],
   "cities": [
    "Amsterdam"
@@ -1028,7 +1027,8 @@
   ],
   "events": 4,
   "venues": [
-   "Muziekgebouw aan t' IJ"
+   "Muziekgebouw aan t' IJ",
+   "Bimhuis"
   ],
   "cities": [
    "Amsterdam"
@@ -2137,7 +2137,7 @@
   "ra": "https://ra.co/promoters/1697",
   "instagram": "dkmntl",
   "website": "https://dekmantel.com",
-  "followers": 3056,
+  "followers": 3057,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -2317,7 +2317,7 @@
   "ra": "https://ra.co/promoters/89871",
   "instagram": "thediscoexpress",
   "website": "https://www.thediscoexpress.co.uk/",
-  "followers": 281,
+  "followers": 282,
   "area": "London",
   "sources": [
    "Resident Advisor"
@@ -3433,23 +3433,23 @@
   "is_venue": false
  },
  {
-  "name": "20kHz",
-  "ra": "https://ra.co/promoters/174934",
-  "instagram": "20khz..events",
-  "website": "https://www.instagram.com/20khz.events?igsh=dWhubXlxOHJrcGh5",
+  "name": "NoClout",
+  "ra": "https://ra.co/promoters/175013",
+  "instagram": null,
+  "website": null,
   "followers": 3,
-  "area": "Nijmegen",
+  "area": "Rotterdam",
   "sources": [
    "Resident Advisor"
   ],
   "events": 1,
   "venues": [
-   "John Doe"
+   "Worm"
   ],
   "cities": [
-   "Amsterdam"
+   "Rotterdam"
   ],
-  "next": "2026-12-16",
+  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -3490,26 +3490,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-26",
-  "is_venue": false
- },
- {
-  "name": "NoClout",
-  "ra": "https://ra.co/promoters/175013",
-  "instagram": null,
-  "website": null,
-  "followers": 2,
-  "area": "Rotterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Worm"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -5268,6 +5248,26 @@
   ],
   "cities": [
    "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
+  "name": "Celebratix",
+  "ra": "https://ra.co/promoters/199665",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "All",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "De Loods"
+  ],
+  "cities": [
+   "Groningen"
   ],
   "next": "2026-12-31",
   "is_venue": false

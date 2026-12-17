@@ -437,6 +437,12 @@
   "lat": 51.673714,
   "lon": 4.809723
  },
+ "brokers bar|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.38,
+  "lon": 4.9
+ },
  "brouwersdam|ouddorp": {
   "address": "Ossenhoek 1, 3253 MH Ouddorp",
   "city": "Ouddorp",
@@ -775,6 +781,12 @@
   "lat": 52.4394747,
   "lon": 4.8244764,
   "q": "Dam 8, Zaandam"
+ },
+ "de loods|groningen": {
+  "city": "Groningen",
+  "how": "source",
+  "lat": 53.217053,
+  "lon": 6.536975
  },
  "de markt delft|delft": {
   "city": null,
@@ -1627,6 +1639,12 @@
   "how": "audit",
   "lat": 52.370923,
   "lon": 4.896592
+ },
+ "keriko|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.367573,
+  "lon": 4.904139
  },
  "ketelhuis|eindhoven": {
   "city": null,
@@ -2636,6 +2654,10 @@
   "lon": 4.8425825,
   "q": "SISSI'S, Amsterdam"
  },
+ "sissis|amsterdam": {
+  "miss": true,
+  "t": 1797506014.2609854
+ },
  "skatecafeamsterdam|amsterdam": {
   "miss": true,
   "t": 1797342068.9494357
@@ -2785,6 +2807,13 @@
   "how": "source",
   "lat": 52.365238,
   "lon": 4.936032
+ },
+ "studios|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3699828,
+  "lon": 4.861535,
+  "q": "Studios, Amsterdam"
  },
  "sugarfactory|halfweg": {
   "city": null,
