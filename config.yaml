@@ -1303,4 +1303,5 @@ instagram:
       note: "suggested 2026-12-16"
     - handle: thetimetable
       name: "The Timetable"
+      vision: true
       note: "Weekly club agenda posted as images (read with vision)"
