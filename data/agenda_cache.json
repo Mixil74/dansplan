@@ -1445,8 +1445,8 @@
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "d3557580b9005cb0",
-"t": 1797527344.0232852,
+"h": "63f54028ec33254d",
+"t": 1797543560.8812592,
 "e": [
 {
 "date": "2026-12-17",
@@ -1760,8 +1760,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "4974b6f4a2628bf2",
-"t": 1797505804.4275954,
+"h": "a9a2f0d598378815",
+"t": 1797543571.9687831,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -2834,8 +2834,8 @@
 ]
 },
 "https://www.melkweg.nl/nl/agenda/?profile=Clubnacht": {
-"h": "fb38fbca199b4cba",
-"t": 1797537708.6145964,
+"h": "d70c94c7bccf1161",
+"t": 1797543548.2506905,
 "e": [
 {
 "date": "2026-12-18",
@@ -2851,30 +2851,10 @@
 "date": "2026-12-18",
 "start": null,
 "end": null,
-"title": "Funkshun Nightmarket",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/funkshun-nightmarket-18-12-2026/",
-"venue": null
-},
-{
-"date": "2026-12-18",
-"start": null,
-"end": null,
 "title": "Fiesta Macumba",
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/fiesta-macumba-18-12-2026/",
-"venue": null
-},
-{
-"date": "2026-12-19",
-"start": null,
-"end": null,
-"title": "Emo Night Mainland",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/emo-night-mainland-19-12-2026/",
 "venue": null
 },
 {
@@ -2908,20 +2888,6 @@
 "venue": null
 },
 {
-"date": "2026-12-19",
-"start": null,
-"end": null,
-"title": "Luminosity 19 Year Anniversary",
-"artists": [
-"KEY4050",
-"Mark Sherry",
-"The Thrillseekers"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/luminosity-19-year-anniversary-19-12-2026/",
-"venue": null
-},
-{
 "date": "2026-12-21",
 "start": null,
 "end": null,
@@ -2929,10 +2895,12 @@
 "artists": [
 "Cheeky x Junglism",
 "Bojcot",
-"Multiplex (DJ set)",
-"Majestic b2b Spud",
+"Multiplex",
+"Majestic",
+"Spud",
 "FLF",
-"Default b2b Vita Noctis"
+"Default",
+"Vita Noctis"
 ],
 "kind": "club",
 "url": null,
@@ -2999,7 +2967,8 @@
 "title": "gladde paling presenteert: VISSA",
 "artists": [
 "René le Blanc",
-"gladde paling B2B explorers of the internet",
+"gladde paling",
+"explorers of the internet",
 "Runerave"
 ],
 "kind": "club",
@@ -3064,7 +3033,7 @@
 "date": "2027-01-16",
 "start": null,
 "end": null,
-"title": "Cybersex presents: Amsterdams Finest",
+"title": "Cybersex presents:",
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
@@ -3156,7 +3125,8 @@
 "title": "Blendsworld",
 "artists": [
 "Funky QLA",
-"Henry X b2b Piero Farho",
+"Henry X",
+"Piero Farho",
 "Kitty Amor",
 "Mörda",
 "Ricks",
@@ -3188,25 +3158,11 @@
 "venue": null
 },
 {
-"date": "2027-02-04",
-"start": null,
-"end": null,
-"title": "Satin Jackets LIVE",
-"artists": [
-"Satin Jackets"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/satin-jackets-04-02-2027/",
-"venue": null
-},
-{
 "date": "2027-02-05",
 "start": null,
 "end": null,
 "title": "ALTÉGO",
-"artists": [
-"ALTÉGO"
-],
+"artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/altego-05-02-2027/",
 "venue": null
@@ -3249,8 +3205,10 @@
 "artists": [
 "Ivy Lab",
 "Neffa-T",
-"Madam X b2b Thys",
-"Fryware b2b Minnie"
+"Madam X",
+"Thys",
+"Fryware",
+"Minnie"
 ],
 "kind": "club",
 "url": null,
@@ -3271,9 +3229,7 @@
 "start": null,
 "end": null,
 "title": "ALTÉGO",
-"artists": [
-"ALTÉGO"
-],
+"artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/altego-08-02-2027/",
 "venue": null
