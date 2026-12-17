@@ -763,6 +763,20 @@
   "lat": 51.486605,
   "lon": 4.278318
  },
+ "de ceuvel|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.393151,
+  "lon": 4.9107584,
+  "q": "De Ceuvel, Amsterdam"
+ },
+ "de club|eindhoven": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.4413094,
+  "lon": 5.4823425,
+  "q": "De Club, Eindhoven"
+ },
  "de fik garden|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -1594,6 +1608,13 @@
   "lat": 52.091465,
   "lon": 5.11835
  },
+ "kaap amsterdam|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3697918,
+  "lon": 4.9773284,
+  "q": "Kaap Amsterdam, Amsterdam"
+ },
  "kaap oost|amsterdam": {
   "city": null,
   "how": "nominatim",
@@ -1688,12 +1709,23 @@
   "miss": true,
   "t": 1797383066.4895456
  },
+ "kookay|tulum": {
+  "miss": true,
+  "t": 1797527548.8324502
+ },
  "kralingse bos|rotterdam": {
   "city": null,
   "how": "nominatim",
   "lat": 51.9399659,
   "lon": 4.5261954,
   "q": "Prinses Beatrixlaan 24, Rotterdam"
+ },
+ "kromhouthal|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3833042,
+  "lon": 4.9204881,
+  "q": "Kromhouthal, Amsterdam"
  },
  "kronkel|nijmegen": {
   "city": "Nijmegen",
@@ -2041,6 +2073,20 @@
   "how": "source",
   "lat": 52.399561,
   "lon": 4.896806
+ },
+ "noorderpark|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3945873,
+  "lon": 4.9195035,
+  "q": "Noorderpark, Amsterdam"
+ },
+ "noorderplantsoen|groningen": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 53.2203582,
+  "lon": 6.5558677,
+  "q": "Noorderplantsoen, Noorderplantsoen, Groningen"
  },
  "noordplein|rotterdam": {
   "city": null,
@@ -2956,6 +3002,10 @@
   "lat": 52.371819,
   "lon": 4.887376
  },
+ "the jungle club|amsterdam": {
+  "miss": true,
+  "t": 1797527541.2185283
+ },
  "the loft amsterdam|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -3028,6 +3078,10 @@
   "lat": 51.923439,
   "lon": 4.474325
  },
+ "tolhuistuin zonzij|amsterdam": {
+  "miss": true,
+  "t": 1797527547.2980955
+ },
  "tolhuistuin|amsterdam": {
   "city": null,
   "how": "nominatim",
@@ -3051,6 +3105,13 @@
   "how": "audit",
   "lat": 52.381749,
   "lon": 4.774689
+ },
+ "undercurrent|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.4110984,
+  "lon": 4.8771692,
+  "q": "Undercurrent, Amsterdam"
  },
  "universiteit twente|enschede": {
   "address": "Drienerlolaan 5, 7522 NB Enschede",
@@ -3222,6 +3283,12 @@
   "lat": 52.0876883,
   "lon": 4.2681151,
   "q": "Laan van Poot 7, Den Haag"
+ },
+ "wgw|rotterdam": {
+  "city": "Rotterdam",
+  "how": "source",
+  "lat": 51.928923,
+  "lon": 4.478295
  },
  "whitehouse|den haag": {
   "city": "Den Haag",
@@ -3802,6 +3869,13 @@
   "lat": 52.8357489,
   "lon": 4.7565167,
   "q": "'t Zand, Nederland"
+ },
+ "|tulum": {
+  "city": null,
+  "how": "town",
+  "lat": 52.2527971,
+  "lon": 4.4353543,
+  "q": "Tulum, Nederland"
  },
  "|ulft": {
   "city": null,

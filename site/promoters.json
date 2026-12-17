@@ -21,6 +21,27 @@
   "is_venue": true
  },
  {
+  "name": "Shelter Amsterdam",
+  "ra": "https://ra.co/clubs/124413",
+  "instagram": "shelteramsterdam",
+  "website": "https://www.shelteramsterdam.nl",
+  "followers": 456,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 29,
+  "venues": [
+   "Shelter Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
   "name": "Lofi Amsterdam",
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
@@ -32,30 +53,9 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 32,
+  "events": 27,
   "venues": [
    "Lofi"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "Shelter Amsterdam",
-  "ra": "https://ra.co/clubs/124413",
-  "instagram": "shelteramsterdam",
-  "website": "https://www.shelteramsterdam.nl",
-  "followers": 456,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 31,
-  "venues": [
-   "Shelter Amsterdam"
   ],
   "cities": [
    "Amsterdam"
@@ -74,7 +74,7 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 23,
+  "events": 22,
   "venues": [
    "RADION"
   ],
@@ -82,26 +82,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "Club John Doe",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/john-doe-amsterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 23,
-  "venues": [
-   "John Doe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
   "is_venue": true
  },
  {
@@ -126,45 +106,23 @@
   "is_venue": true
  },
  {
-  "name": "Toffler",
-  "ra": "https://ra.co/promoters/36412",
-  "instagram": "tofflerrotterdam",
-  "website": "https://www.technoairlines.com/club/toffler-rotterdam",
-  "followers": 22,
+  "name": "Club John Doe",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/john-doe-amsterdam",
+  "followers": null,
   "area": null,
   "sources": [
-   "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 22,
+  "events": 20,
   "venues": [
-   "Toffler"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "SISSI'S Amsterdam",
-  "ra": "https://ra.co/promoters/170115",
-  "instagram": null,
-  "website": "https://www.sissisamsterdam.nl/",
-  "followers": 295,
-  "area": "Utrecht",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 18,
-  "venues": [
-   "SISSI'S Amsterdam"
+   "John Doe"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-17",
   "is_venue": true
  },
  {
@@ -209,26 +167,6 @@
   "is_venue": true
  },
  {
-  "name": "Supperclub",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/supperclub-amsterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 18,
-  "venues": [
-   "Supperclub"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
   "name": "Radio Radio",
   "ra": "https://ra.co/promoters/91809",
   "instagram": "radioradio.radio",
@@ -250,6 +188,68 @@
   "is_venue": true
  },
  {
+  "name": "TOFFLER",
+  "ra": "https://ra.co/promoters/36412",
+  "instagram": "tofflerrotterdam",
+  "website": "https://www.technoairlines.com/club/toffler-rotterdam",
+  "followers": 22,
+  "area": null,
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 17,
+  "venues": [
+   "Toffler"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
+  "name": "Supperclub",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/supperclub-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 17,
+  "venues": [
+   "Supperclub"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
+  "name": "Sissi's Amsterdam",
+  "ra": "https://ra.co/promoters/170115",
+  "instagram": null,
+  "website": "https://www.sissisamsterdam.nl/",
+  "followers": 295,
+  "area": "Utrecht",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 16,
+  "venues": [
+   "SISSI'S Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
   "name": "nachbar",
   "ra": "https://ra.co/promoters/147075",
   "instagram": "nachbar_169",
@@ -260,51 +260,9 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 16,
-  "venues": [
-   "nachbar"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
-  "is_venue": true
- },
- {
-  "name": "BASIS",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/basis-utrecht",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
   "events": 14,
   "venues": [
-   "BASIS"
-  ],
-  "cities": [
-   "Utrecht"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "Paradiso Amsterdam",
-  "ra": "https://ra.co/promoters/74343",
-  "instagram": "ParadisoAdam",
-  "website": "https://www.technoairlines.com/event/vitreum-paradiso-2026-12-17",
-  "followers": 103,
-  "area": null,
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 13,
-  "venues": [
-   "Paradiso",
-   "Paradiso Noord / Tolhuistuin"
+   "nachbar"
   ],
   "cities": [
    "Amsterdam"
@@ -320,9 +278,10 @@
   "followers": 290,
   "area": "Amsterdam",
   "sources": [
-   "Resident Advisor"
+   "Resident Advisor",
+   "Techno Airlines"
   ],
-  "events": 12,
+  "events": 13,
   "venues": [
    "Thuishaven"
   ],
@@ -353,6 +312,28 @@
   "is_venue": false
  },
  {
+  "name": "Paradiso Amsterdam",
+  "ra": "https://ra.co/promoters/74343",
+  "instagram": "ParadisoAdam",
+  "website": "https://www.technoairlines.com/event/vitreum-paradiso-2026-12-17",
+  "followers": 103,
+  "area": null,
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 12,
+  "venues": [
+   "Paradiso",
+   "Paradiso Noord / Tolhuistuin"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-17",
+  "is_venue": true
+ },
+ {
   "name": "Club RAUM",
   "ra": "https://ra.co/promoters/141769",
   "instagram": "clubraum",
@@ -370,27 +351,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "Melkweg",
-  "ra": "https://ra.co/clubs/2693",
-  "instagram": "melkwegamsterdam",
-  "website": "https://www.technoairlines.com/club/melkweg-amsterdam",
-  "followers": 88,
-  "area": null,
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 12,
-  "venues": [
-   "Melkweg"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -416,6 +376,27 @@
   "is_venue": false
  },
  {
+  "name": "Melkweg",
+  "ra": "https://ra.co/clubs/2693",
+  "instagram": "melkwegamsterdam",
+  "website": "https://www.technoairlines.com/club/melkweg-amsterdam",
+  "followers": 88,
+  "area": null,
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 11,
+  "venues": [
+   "Melkweg"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "Het Sieraad - By Night",
   "ra": "https://ra.co/promoters/113779",
   "instagram": null,
@@ -436,10 +417,10 @@
   "is_venue": true
  },
  {
-  "name": "Het Sieraad",
+  "name": "BASIS",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/club/het-sieraad-amsterdam",
+  "website": "https://www.technoairlines.com/club/basis-utrecht",
   "followers": null,
   "area": null,
   "sources": [
@@ -447,55 +428,10 @@
   ],
   "events": 10,
   "venues": [
-   "Het Sieraad"
+   "BASIS"
   ],
   "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "export",
-  "ra": "https://ra.co/promoters/146580",
-  "instagram": "export_rotterdam",
-  "website": "https://www.technoairlines.com/club/export-rotterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 10,
-  "venues": [
-   "export"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "The Basement Eindhoven",
-  "ra": "https://ra.co/promoters/180729",
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/marco-melissen-all-night-long-basement-amsterdam-basement-amsterdam-2027-01-30",
-  "followers": 177,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 9,
-  "venues": [
-   "Basement Amsterdam",
-   "The Basement Eindhoven",
-   "Grand Café Heineken Hoek"
-  ],
-  "cities": [
-   "Amsterdam",
-   "Eindhoven"
+   "Utrecht"
   ],
   "next": "2026-12-18",
   "is_venue": true
@@ -518,6 +454,30 @@
    "Amsterdam"
   ],
   "next": "2026-12-17",
+  "is_venue": true
+ },
+ {
+  "name": "The Basement Eindhoven",
+  "ra": "https://ra.co/promoters/180729",
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/e-troit-x-orlando-voorn-the-basement-eindhoven-2027-01-30",
+  "followers": 177,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 8,
+  "venues": [
+   "Basement Amsterdam",
+   "The Basement Eindhoven",
+   "Grand Café Heineken Hoek"
+  ],
+  "cities": [
+   "Amsterdam",
+   "Eindhoven"
+  ],
+  "next": "2026-12-18",
   "is_venue": true
  },
  {
@@ -560,6 +520,26 @@
    "Amsterdam"
   ],
   "next": "2026-12-17",
+  "is_venue": true
+ },
+ {
+  "name": "Het Sieraad",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/het-sieraad-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 8,
+  "venues": [
+   "Het Sieraad"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-18",
   "is_venue": true
  },
  {
@@ -626,23 +606,24 @@
   "is_venue": false
  },
  {
-  "name": "Maassilo",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/maassilo-rotterdam",
-  "followers": null,
+  "name": "Export",
+  "ra": "https://ra.co/promoters/146580",
+  "instagram": "export_rotterdam",
+  "website": "https://www.technoairlines.com/club/export-rotterdam",
+  "followers": 0,
   "area": null,
   "sources": [
+   "Resident Advisor",
    "Techno Airlines"
   ],
   "events": 7,
   "venues": [
-   "Maassilo"
+   "export"
   ],
   "cities": [
    "Rotterdam"
   ],
-  "next": "2026-12-19",
+  "next": "2026-12-18",
   "is_venue": true
  },
  {
@@ -750,26 +731,6 @@
   "is_venue": true
  },
  {
-  "name": "EKKO",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/bus-12-ekko-2026-12-17",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 6,
-  "venues": [
-   "EKKO"
-  ],
-  "cities": [
-   "Utrecht"
-  ],
-  "next": "2026-12-17",
-  "is_venue": true
- },
- {
   "name": "Club Annie",
   "ra": null,
   "instagram": null,
@@ -802,6 +763,27 @@
   "events": 6,
   "venues": [
    "Skatecafe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
+  "name": "Garage Noord",
+  "ra": "https://ra.co/promoters/94474",
+  "instagram": "garagenoord",
+  "website": "https://www.garagenoord.com",
+  "followers": 67,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 5,
+  "venues": [
+   "Garage Noord"
   ],
   "cities": [
    "Amsterdam"
@@ -870,6 +852,26 @@
   "is_venue": true
  },
  {
+  "name": "Maassilo",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/maassilo-rotterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 5,
+  "venues": [
+   "Maassilo"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "THE OTHER SIDE",
   "ra": null,
   "instagram": null,
@@ -887,27 +889,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-19",
-  "is_venue": true
- },
- {
-  "name": "Bimhuis",
-  "ra": "https://ra.co/promoters/86606",
-  "instagram": "bimhuis",
-  "website": "https://www.bimhuis.nl",
-  "followers": null,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 5,
-  "venues": [
-   "Bimhuis"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-21",
   "is_venue": true
  },
  {
@@ -956,26 +937,6 @@
   "is_venue": false
  },
  {
-  "name": "Garage Noord",
-  "ra": "https://ra.co/promoters/94474",
-  "instagram": "garagenoord",
-  "website": "https://www.garagenoord.com",
-  "followers": 67,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 4,
-  "venues": [
-   "Garage Noord"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
   "name": "PIP Den Haag",
   "ra": "https://ra.co/promoters/68932",
   "instagram": "pipdenhaag",
@@ -1015,28 +976,6 @@
   "is_venue": true
  },
  {
-  "name": "Muziekgebouw aan 't IJ",
-  "ra": "https://ra.co/promoters/54538",
-  "instagram": null,
-  "website": "https://www.muziekgebouw.nl",
-  "followers": 1,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 4,
-  "venues": [
-   "Muziekgebouw aan t' IJ",
-   "Bimhuis"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-08",
-  "is_venue": true
- },
- {
   "name": "Mezrab",
   "ra": null,
   "instagram": null,
@@ -1057,10 +996,10 @@
   "is_venue": true
  },
  {
-  "name": "TivoliVredenburg",
+  "name": "EKKO",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/hush-with-traumer-joss-dean-more-tivolivredenburg-2026-12-18",
+  "website": "https://www.technoairlines.com/event/bus-12-ekko-2026-12-17",
   "followers": null,
   "area": null,
   "sources": [
@@ -1068,13 +1007,12 @@
   ],
   "events": 4,
   "venues": [
-   "TivoliVredenburg",
-   "Tivolivredenburg"
+   "EKKO"
   ],
   "cities": [
    "Utrecht"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-17",
   "is_venue": true
  },
  {
@@ -1121,6 +1059,26 @@
   "is_venue": true
  },
  {
+  "name": "Bimhuis",
+  "ra": "https://ra.co/promoters/86606",
+  "instagram": "bimhuis",
+  "website": "https://www.bimhuis.nl",
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 4,
+  "venues": [
+   "Bimhuis"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-21",
+  "is_venue": true
+ },
+ {
   "name": "Toekomstmuziek",
   "ra": null,
   "instagram": null,
@@ -1136,26 +1094,6 @@
   ],
   "cities": [
    "Amsterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "Hemkade 48",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/davyboi-nye-hemkade-presents-hemkade-48-2026-12-31",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 4,
-  "venues": [
-   "Hemkade 48"
-  ],
-  "cities": [
-   "Zaandam"
   ],
   "next": "2026-12-31",
   "is_venue": true
@@ -1199,6 +1137,48 @@
   ],
   "next": "2026-12-18",
   "is_venue": false
+ },
+ {
+  "name": "Parallel",
+  "ra": "https://ra.co/promoters/117210",
+  "instagram": null,
+  "website": "https://parallel.am/",
+  "followers": 17,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 3,
+  "venues": [
+   "Parallel"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
+  "name": "Muziekgebouw aan 't IJ",
+  "ra": "https://ra.co/promoters/54538",
+  "instagram": null,
+  "website": "https://www.muziekgebouw.nl",
+  "followers": 1,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 3,
+  "venues": [
+   "Muziekgebouw aan t' IJ",
+   "Bimhuis"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-08",
+  "is_venue": true
  },
  {
   "name": "FOCUS Luistersessies",
@@ -1321,26 +1301,6 @@
   "is_venue": true
  },
  {
-  "name": "Onder Hans",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/tide-onder-hans-2026-12-18",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 3,
-  "venues": [
-   "Onder Hans"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
   "name": "Club Laak",
   "ra": "https://ra.co/promoters/169937",
   "instagram": null,
@@ -1422,10 +1382,10 @@
   "is_venue": true
  },
  {
-  "name": "Bambooz",
+  "name": "Hemkade 48",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/bambooz-presents-sunnery-james-ryan-marciano-bambooz-2026-12-24",
+  "website": "https://www.technoairlines.com/event/davyboi-nye-hemkade-presents-hemkade-48-2026-12-31",
   "followers": null,
   "area": null,
   "sources": [
@@ -1433,40 +1393,42 @@
   ],
   "events": 3,
   "venues": [
-   "Bambooz"
+   "Hemkade 48"
   ],
   "cities": [
-   "Rotterdam"
+   "Zaandam"
   ],
-  "next": "2026-12-24",
+  "next": "2026-12-31",
   "is_venue": true
  },
  {
-  "name": "Ijland",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/rose-ringed-6hrs-the-new-years-dance-ijland-2027-01-01",
-  "followers": null,
-  "area": null,
+  "name": "Intercell",
+  "ra": "https://ra.co/promoters/56298",
+  "instagram": "intercell_events",
+  "website": "https://intercell.events",
+  "followers": 1126,
+  "area": "Amsterdam",
   "sources": [
-   "Techno Airlines"
+   "Resident Advisor"
   ],
-  "events": 3,
+  "events": 2,
   "venues": [
-   "Ijland"
+   "Klokgebouw",
+   "Bajes Amsterdam"
   ],
   "cities": [
+   "Eindhoven",
    "Amsterdam"
   ],
-  "next": "2027-01-01",
-  "is_venue": true
+  "next": "2027-01-30",
+  "is_venue": false
  },
  {
   "name": "Vault Sessions",
   "ra": "https://ra.co/promoters/50079",
   "instagram": null,
   "website": "https://www.vault-sessions.com",
-  "followers": 808,
+  "followers": 809,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1709,6 +1671,27 @@
   "is_venue": false
  },
  {
+  "name": "Club NYX",
+  "ra": "https://ra.co/promoters/31849",
+  "instagram": "nyxamsterdam",
+  "website": "https://www.technoairlines.com/club/club-nyx-amsterdam",
+  "followers": 5,
+  "area": null,
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 2,
+  "venues": [
+   "Club NYX"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-26",
+  "is_venue": true
+ },
+ {
   "name": "BiBi",
   "ra": "https://ra.co/promoters/147019",
   "instagram": null,
@@ -1892,6 +1875,87 @@
   "is_venue": true
  },
  {
+  "name": "Onder Hans",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/tide-onder-hans-2026-12-18",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 2,
+  "venues": [
+   "Onder Hans"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
+  "name": "Shelter Amsterdam - A’DAM Toren",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/shelter-job-de-jong-b2b-dennis-quin-all-night-shelter-amsterdam-adam-toren-2026-12-18",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 2,
+  "venues": [
+   "Shelter Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
+  "name": "TivoliVredenburg",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/hush-with-traumer-joss-dean-more-tivolivredenburg-2026-12-18",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 2,
+  "venues": [
+   "TivoliVredenburg",
+   "Tivolivredenburg"
+  ],
+  "cities": [
+   "Utrecht"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
+  "name": "Jimmy Woo",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/jimmy-woo-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 2,
+  "venues": [
+   "Jimmy Woo"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "De Perifeer",
   "ra": "https://ra.co/promoters/184717",
   "instagram": "deperifeer",
@@ -1910,26 +1974,6 @@
   ],
   "next": "2026-12-19",
   "is_venue": false
- },
- {
-  "name": "Kadinsky Cafe",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/kadinksy-sessions-088-kadinsky-cafe-2026-12-19",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 2,
-  "venues": [
-   "Kadinsky Cafe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-19",
-  "is_venue": true
  },
  {
   "name": "WestWeelde",
@@ -1972,46 +2016,6 @@
   "is_venue": true
  },
  {
-  "name": "Mono",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/style-society-fashion-show-party-mono-2026-12-19",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 2,
-  "venues": [
-   "Mono"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-19",
-  "is_venue": true
- },
- {
-  "name": "Cruise Terminal Rotterdam",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/metz-celebrates-2026-tweede-kerstdag-cruise-terminal-rotterdam-2026-12-26",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 2,
-  "venues": [
-   "Cruise Terminal Rotterdam"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-26",
-  "is_venue": true
- },
- {
   "name": "Afas Live",
   "ra": null,
   "instagram": null,
@@ -2027,26 +2031,6 @@
   ],
   "cities": [
    "Amsterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "Club Poema",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/poema-utrecht",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 2,
-  "venues": [
-   "Club Poema"
-  ],
-  "cities": [
-   "Drieharingstraat"
   ],
   "next": "2026-12-31",
   "is_venue": true
@@ -2072,10 +2056,10 @@
   "is_venue": true
  },
  {
-  "name": "Shelter Amsterdam - A’DAM Toren",
+  "name": "Ijland",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/elias-mazian-lizz-e-philou-louzolo-more-shelter-amsterdam-adam-toren-2027-01-23",
+  "website": "https://www.technoairlines.com/event/rose-ringed-6hrs-the-new-years-dance-ijland-2027-01-01",
   "followers": null,
   "area": null,
   "sources": [
@@ -2083,14 +2067,35 @@
   ],
   "events": 2,
   "venues": [
-   "Shelter Amsterdam",
-   "Shelter Amsterdam - A’DAM Toren"
+   "Ijland"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2027-01-23",
+  "next": "2027-01-01",
   "is_venue": true
+ },
+ {
+  "name": "Flowers/Ghosts&Echoes",
+  "ra": "https://ra.co/promoters/182956",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "The Hague",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "WGW",
+   "Filth"
+  ],
+  "cities": [
+   "Rotterdam",
+   "Amsterdam"
+  ],
+  "next": "2027-01-13",
+  "is_venue": false
  },
  {
   "name": "JOY Events",
@@ -2111,26 +2116,6 @@
   ],
   "next": "2027-01-30",
   "is_venue": false
- },
- {
-  "name": "Jimmy Woo",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/jimmy-woo-amsterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 2,
-  "venues": [
-   "Jimmy Woo"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-30",
-  "is_venue": true
  },
  {
   "name": "Dekmantel",
@@ -2157,7 +2142,7 @@
   "ra": "https://ra.co/promoters/76682",
   "instagram": "teletechuk",
   "website": "https://www.facebook.com/teletechuk/",
-  "followers": 2379,
+  "followers": 2381,
   "area": "Manchester",
   "sources": [
    "Resident Advisor"
@@ -2193,26 +2178,6 @@
   "is_venue": false
  },
  {
-  "name": "Intercell",
-  "ra": "https://ra.co/promoters/56298",
-  "instagram": "intercell_events",
-  "website": "https://intercell.events",
-  "followers": 1126,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Klokgebouw"
-  ],
-  "cities": [
-   "Eindhoven"
-  ],
-  "next": "2027-01-30",
-  "is_venue": false
- },
- {
   "name": "Cocoon Official",
   "ra": "https://ra.co/promoters/3659",
   "instagram": "cocoon_official",
@@ -2237,7 +2202,7 @@
   "ra": "https://ra.co/promoters/117681",
   "instagram": "wetplayground",
   "website": "https://kittyguide.online",
-  "followers": 677,
+  "followers": 678,
   "area": "Barcelona",
   "sources": [
    "Resident Advisor"
@@ -2793,26 +2758,6 @@
   "is_venue": false
  },
  {
-  "name": "Parallel",
-  "ra": "https://ra.co/promoters/117210",
-  "instagram": null,
-  "website": "https://parallel.am/",
-  "followers": 17,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Parallel"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
   "name": "STRP",
   "ra": "https://ra.co/promoters/23388",
   "instagram": null,
@@ -3313,26 +3258,6 @@
   "is_venue": false
  },
  {
-  "name": "Club NYX",
-  "ra": "https://ra.co/promoters/31849",
-  "instagram": "nyxamsterdam",
-  "website": "https://www.clubnyx.nl",
-  "followers": 5,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Club NYX"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
   "name": "Suburbia Music",
   "ra": "https://ra.co/promoters/119571",
   "instagram": "suburbia__music",
@@ -3395,8 +3320,8 @@
  {
   "name": "Sladda Productions",
   "ra": "https://ra.co/promoters/197020",
-  "instagram": null,
-  "website": null,
+  "instagram": "sladda.events",
+  "website": "https://sladda.nl",
   "followers": 4,
   "area": "Amsterdam",
   "sources": [
@@ -3850,6 +3775,26 @@
    "Amsterdam"
   ],
   "next": "2027-02-05",
+  "is_venue": false
+ },
+ {
+  "name": "Haunted Science",
+  "ra": "https://ra.co/promoters/37786",
+  "instagram": null,
+  "website": "https://www.facebook.com/HauntedScienceInternational",
+  "followers": 1,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Toekomstmuziek"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-02-13",
   "is_venue": false
  },
  {
@@ -4433,6 +4378,26 @@
   "is_venue": true
  },
  {
+  "name": "Kaap Amsterdam",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/nataraj-rave-kaap-amsterdam-2026-12-19",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Kaap Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "TBA - IYKYK",
   "ra": null,
   "instagram": null,
@@ -4445,6 +4410,46 @@
   "events": 1,
   "venues": [
    "TBA - IYKYK"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
+  "name": "Undercurrent",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/encore-du-frenchcore-undercurrent-2026-12-19",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Undercurrent"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
+  "name": "Kadinsky Cafe",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/kadinksy-sessions-088-kadinsky-cafe-2026-12-19",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Kadinsky Cafe"
   ],
   "cities": [
    "Amsterdam"
@@ -4613,6 +4618,26 @@
   "is_venue": true
  },
  {
+  "name": "Mono",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/style-society-fashion-show-party-mono-2026-12-19",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Mono"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "A'DAM Toren",
   "ra": null,
   "instagram": null,
@@ -4693,6 +4718,26 @@
   "is_venue": true
  },
  {
+  "name": "Levenslang Amsterdam",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/redline-x-unwind-x-dark-frequency-levenslang-amsterdam-2026-12-20",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Levenslang Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-20",
+  "is_venue": true
+ },
+ {
   "name": "DEEP TISSUE",
   "ra": "https://ra.co/promoters/184224",
   "instagram": null,
@@ -4753,10 +4798,10 @@
   "is_venue": false
  },
  {
-  "name": "TBA - Rotterdam Oost",
+  "name": "The Jungle Club",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/nachtvorm-tba-rotterdam-oost-2026-12-26",
+  "website": "https://www.technoairlines.com/event/be-free-ecstatic-rave-christmas-new-years-special-the-jungle-club-2026-12-27",
   "followers": null,
   "area": null,
   "sources": [
@@ -4764,12 +4809,12 @@
   ],
   "events": 1,
   "venues": [
-   "TBA - Rotterdam Oost"
+   "The Jungle Club"
   ],
   "cities": [
-   "Rotterdam"
+   "Amsterdam"
   ],
-  "next": "2026-12-26",
+  "next": "2026-12-27",
   "is_venue": true
  },
  {
@@ -4831,6 +4876,26 @@
   ],
   "next": "2026-12-27",
   "is_venue": false
+ },
+ {
+  "name": "De Club",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/nye-26-27-%c2%b7-house-techno-classics-de-club-2026-12-31",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "De Club"
+  ],
+  "cities": [
+   "Eindhoven"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
  },
  {
   "name": "Crowne Plaza Amsterdam South",
@@ -4968,26 +5033,6 @@
   ],
   "cities": [
    "Amsterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "TBA - Oudegracht",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/domm-nye-with-tafkap-devy-floppy-more-tba-oudegracht-2026-12-31",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "TBA - Oudegracht"
-  ],
-  "cities": [
-   "Utrecht"
   ],
   "next": "2026-12-31",
   "is_venue": true
@@ -5173,46 +5218,6 @@
   "is_venue": false
  },
  {
-  "name": "Kaapse Maria",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/the-social-room-new-years-eve-kaapse-maria-2026-12-31",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Kaapse Maria"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "Hal 4 aan de Maas",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/happy-feelings-nye-rotterdam-hal4-w-mr-belt-wezol-hidde-van-wee-hal-4-aan-de-maas-2026-12-31",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Hal 4 aan de Maas"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
   "name": "Canvas",
   "ra": null,
   "instagram": null,
@@ -5253,8 +5258,8 @@
   "is_venue": false
  },
  {
-  "name": "Celebratix",
-  "ra": "https://ra.co/promoters/199665",
+  "name": "Rhythm Society",
+  "ra": "https://ra.co/promoters/199672",
   "instagram": null,
   "website": null,
   "followers": 0,
@@ -5288,6 +5293,26 @@
   ],
   "cities": [
    "Eindhoven"
+  ],
+  "next": "2027-01-01",
+  "is_venue": true
+ },
+ {
+  "name": "NAR - Café der Kunsten",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/happy-new-nar-nuno-dos-santos-foghan-36framez-b2b-evi-cami-b2b-ly-nar-cafe-der-kunsten-2027-01-01",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "NAR - Café der Kunsten"
+  ],
+  "cities": [
+   "Utrecht"
   ],
   "next": "2027-01-01",
   "is_venue": true
@@ -5388,26 +5413,6 @@
   ],
   "cities": [
    "Den Haag"
-  ],
-  "next": "2027-01-15",
-  "is_venue": false
- },
- {
-  "name": "Flowers/Ghosts&Echoes",
-  "ra": "https://ra.co/promoters/182956",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "The Hague",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Filth"
-  ],
-  "cities": [
-   "Amsterdam"
   ],
   "next": "2027-01-15",
   "is_venue": false
@@ -5530,26 +5535,6 @@
    "Amsterdam"
   ],
   "next": "2027-01-19",
-  "is_venue": true
- },
- {
-  "name": "Club Bollee",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/technopeople-2nd-edition-club-bollee-2027-01-23",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Club Bollee"
-  ],
-  "cities": [
-   "Grebbeweg"
-  ],
-  "next": "2027-01-23",
   "is_venue": true
  },
  {
@@ -5893,26 +5878,6 @@
   "is_venue": false
  },
  {
-  "name": "K-Sjot",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/the-sweet-sound-of-house-b2b-avond-k-sjot-2027-01-30",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "K-Sjot"
-  ],
-  "cities": [
-   "Utrecht"
-  ],
-  "next": "2027-01-30",
-  "is_venue": true
- },
- {
   "name": "BACKTOGETHER AME",
   "ra": "https://ra.co/promoters/186214",
   "instagram": "wearebackfestival",
@@ -6053,26 +6018,6 @@
   "is_venue": false
  },
  {
-  "name": "Levenslang Amsterdam",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/polyamor-levenslang-amsterdam-2027-02-06",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Levenslang Amsterdam"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-02-06",
-  "is_venue": true
- },
- {
   "name": "grauzone festival",
   "ra": "https://ra.co/promoters/198168",
   "instagram": null,
@@ -6111,10 +6056,10 @@
   "is_venue": false
  },
  {
-  "name": "Lagerwal",
+  "name": "Bambooz",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/kraft-premium-pounding-techno-13th-of-february-2027-lagerwal-2027-02-13",
+  "website": "https://www.technoairlines.com/event/adam-eve-bambooz-valentines-edition-bambooz-2027-02-13",
   "followers": null,
   "area": null,
   "sources": [
@@ -6122,10 +6067,10 @@
   ],
   "events": 1,
   "venues": [
-   "Lagerwal"
+   "Bambooz"
   ],
   "cities": [
-   "Amsterdam"
+   "Rotterdam"
   ],
   "next": "2027-02-13",
   "is_venue": true
@@ -6149,26 +6094,6 @@
   ],
   "next": "2027-02-13",
   "is_venue": false
- },
- {
-  "name": "Paradiso Noord / Tolhuistuin",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/jigitz-paradiso-noord-tolhuistuin-2027-02-13",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Paradiso Noord / Tolhuistuin"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-02-13",
-  "is_venue": true
  },
  {
   "name": "Strijkplanksessies",

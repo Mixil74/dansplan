@@ -31,8 +31,8 @@
 "e": []
 },
 "https://www.clubraum.nl/program": {
-"h": "edcbfc5bc35087c5",
-"t": 1797505730.0649588,
+"h": "7e47d4be3bd4b4be",
+"t": 1797527287.902268,
 "e": [
 {
 "date": "2026-12-18",
@@ -186,8 +186,18 @@
 "end": null,
 "title": "SPIELRAUM 10 YEARS PASSE-PAROUT",
 "artists": [],
-"kind": "club",
+"kind": "festival",
 "url": "https://www.clubraum.nl/events/srx-passe-parout",
+"venue": null
+},
+{
+"date": "2027-02-12",
+"start": null,
+"end": null,
+"title": "12+13 FEBRUARY SPIELRAUM Weekender",
+"artists": [],
+"kind": "festival",
+"url": "https://www.clubraum.nl/events/12-13-february-spielraum-weekender",
 "venue": null
 }
 ]
@@ -769,8 +779,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "73224fe57e9454e8",
-"t": 1797505765.4136345,
+"h": "840faa4a9ad43e97",
+"t": 1797527322.4051788,
 "e": [
 {
 "date": "2026-12-19",
@@ -779,16 +789,11 @@
 "title": "Michel de Hey 10HRS",
 "artists": [
 "Michel de Hey",
-"bumpr",
-"WNSTN",
-"Kasper",
-"Nick James",
-"Miles",
-"Mattisou",
-"SBRN",
-"Djefferson",
-"Violet",
-"Remmert"
+"bumpr b2b WNSTN",
+"Kasper b2b Nick James",
+"Miles b2b Mattisou",
+"SBRN b2b Djefferson",
+"Violet b2b Remmert"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/19-dec-michel-de-hey-10hrs-hou/",
@@ -802,11 +807,9 @@
 "artists": [
 "Mall Grab",
 "Milion",
-"Lucky Done Gone",
-"Tsepo",
+"Lucky Done Gone B2B Tsepo",
 "La La",
-"Olivia Lensen",
-"Rozie",
+"Olivia Lensen B2B Rozie",
 "Estrella",
 "M-High",
 "Suze Ijó",
@@ -825,14 +828,11 @@
 "title": "Prunk / Benny Rodrigues / Boss Priester & more",
 "artists": [
 "Prunk",
-"Benny Rodrigues",
-"Boss Priester",
-"Demi Riquísimo",
-"Kamma",
+"Benny Rodrigues b2b Boss Priester",
+"Demi Riquísimo b2b Kamma",
 "dj sweet6teen",
 "Emvae",
-"Fabio Santos",
-"Lizz.e"
+"Fabio Santos b2b Lizz.e"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/27-dec-prunk-benny-rodrigues-boss-priester-more-hou/",
@@ -848,8 +848,7 @@
 "Cromby",
 "Merel Helderman",
 "Kinetiks",
-"DJ Frank",
-"Jenny Cara",
+"DJ Frank B2B Jenny Cara",
 "Kara Okay",
 "LYLO",
 "Mathijs Smit",
@@ -920,8 +919,7 @@
 "Burnski",
 "Caleb Laurenson",
 "Dennis Quin",
-"Eliza Rose",
-"La La",
+"Eliza Rose b2b La La",
 "Jesse Maas",
 "Mat Eclair",
 "Stefan Meser"
@@ -1113,8 +1111,8 @@
 ]
 },
 "https://skatecafe.weticket.io/": {
-"h": "a7e7a95193f31554",
-"t": 1797505759.9844563,
+"h": "7dd9a5b4f4e60452",
+"t": 1797527316.9079227,
 "e": [
 {
 "date": "2026-12-18",
@@ -1180,16 +1178,6 @@
 ],
 "kind": "club",
 "url": "https://skatecafe.weticket.io/moody-mehran-all-night",
-"venue": null
-},
-{
-"date": "2027-01-23",
-"start": "19:00",
-"end": null,
-"title": "SUPER-SONIC SERIES x SKATECAFE",
-"artists": [],
-"kind": "club",
-"url": "https://skatecafe.weticket.io/super-sonic-jam-x-skatecafe-2",
 "venue": null
 },
 {
@@ -1365,8 +1353,8 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "1e78548d2d3619c3",
-"t": 1797459670.909124,
+"h": "c094fcbb95d8ccd6",
+"t": 1797527336.7701895,
 "e": [
 {
 "date": "2026-12-18",
@@ -1390,6 +1378,16 @@
 },
 {
 "date": "2026-12-31",
+"start": "21:00",
+"end": null,
+"title": "Het Goede Voornemen",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/het-goede-voornemen/2950706",
+"venue": "Tolhuistuin"
+},
+{
+"date": "2026-12-31",
 "start": "22:00",
 "end": null,
 "title": "WaveCave",
@@ -1397,6 +1395,26 @@
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/wavecave/2960363",
 "venue": "Kelder"
+},
+{
+"date": "2027-01-14",
+"start": "23:59",
+"end": null,
+"title": "DIP - CLUB KIDS Presents:LUXTURA",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/luxtura/2952723",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": "23:59",
+"end": null,
+"title": "DAY 16",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/day16/2962528",
+"venue": "Parallel"
 },
 {
 "date": "2027-01-22",
@@ -1409,38 +1427,48 @@
 "venue": null
 },
 {
-"date": "2027-02-18",
-"start": "22:00",
+"date": "2027-01-23",
+"start": "20:00",
 "end": null,
-"title": "Confess",
+"title": "PAX-ROMANA × PRNCPTL: RITVS CORPORIS II",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/confess/2961169",
+"url": "https://www.paradiso.nl/programma/pax-romana-x-prncptl-ritvs-corporis-ii/2954974",
 "venue": null
+},
+{
+"date": "2027-01-23",
+"start": "23:59",
+"end": null,
+"title": "La Casa del Perreo",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/la-casa-del-perreo/2965022",
+"venue": "Parallel"
+},
+{
+"date": "2027-02-11",
+"start": "21:00",
+"end": null,
+"title": "Scientist",
+"artists": [
+"Scientist"
+],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/scientist/2938907",
+"venue": "Parallel"
 }
 ]
 },
 "https://clubruis.nl/": {
-"h": "c558868f9b956a9b",
-"t": 1797505785.7368684,
+"h": "a1a8dc11bfd0ea3e",
+"t": 1797527341.0265598,
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "091b20d3fe5532a1",
-"t": 1797505789.2119577,
+"h": "d3557580b9005cb0",
+"t": 1797527344.0232852,
 "e": [
-{
-"date": "2026-12-17",
-"start": null,
-"end": null,
-"title": "Omroep EKKO: YOSHI",
-"artists": [
-"YOSHI"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-17",
 "start": null,
@@ -1524,19 +1552,6 @@
 "date": "2027-01-15",
 "start": null,
 "end": null,
-"title": "Alice Olsthoorn",
-"artists": [
-"Alice Olsthoorn",
-"AIDAN"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2027-01-15",
-"start": null,
-"end": null,
 "title": "Diep In De Groef",
 "artists": [],
 "kind": "club",
@@ -1558,6 +1573,16 @@
 "start": null,
 "end": null,
 "title": "Diep In De Groef",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": null,
+"end": null,
+"title": "GET TO IT Soundsystem + Friends",
 "artists": [],
 "kind": "club",
 "url": null,
@@ -1766,8 +1791,8 @@
 "e": []
 },
 "https://antia.nl/agenda/": {
-"h": "eacc6472ba8710be",
-"t": 1797505818.2974567,
+"h": "af54640a206919cf",
+"t": 1797527363.2208629,
 "e": [
 {
 "date": "2026-12-18",
@@ -1780,7 +1805,7 @@
 "Vuile Was"
 ],
 "kind": "club",
-"url": "https://antia.nl/agenda/",
+"url": null,
 "venue": null
 },
 {
@@ -1796,7 +1821,7 @@
 "Verzetsstrijder"
 ],
 "kind": "club",
-"url": "https://antia.nl/agenda/",
+"url": null,
 "venue": null
 },
 {
@@ -1813,7 +1838,7 @@
 "Sophia d’Rêve"
 ],
 "kind": "club",
-"url": "https://antia.nl/agenda/",
+"url": null,
 "venue": null
 },
 {
@@ -1826,7 +1851,7 @@
 "Remco Beekwilder"
 ],
 "kind": "club",
-"url": "https://antia.nl/agenda/",
+"url": null,
 "venue": null
 },
 {
@@ -1841,7 +1866,7 @@
 "Deets"
 ],
 "kind": "club",
-"url": "https://antia.nl/agenda/",
+"url": null,
 "venue": null
 }
 ]
@@ -2024,8 +2049,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "8b163bd29751115f",
-"t": 1797505831.7870545,
+"h": "1838037d85d7c5a7",
+"t": 1797527373.24417,
 "e": [
 {
 "date": "2026-12-18",
@@ -2280,8 +2305,8 @@
 ]
 },
 "https://thegreyspace.net/program/": {
-"h": "7d766f196c49a388",
-"t": 1797505838.299861,
+"h": "4943806d092e8666",
+"t": 1797527379.6114624,
 "e": [
 {
 "date": "2026-12-18",
@@ -2308,6 +2333,16 @@
 ],
 "kind": "club",
 "url": "https://thegreyspace.net/program/oraculo-x-aphotic-x-gweld-live-x-ania-utset/",
+"venue": null
+},
+{
+"date": "2027-01-08",
+"start": null,
+"end": null,
+"title": "HIGHLY SKILLED MIGRANTS",
+"artists": [],
+"kind": "club",
+"url": "https://thegreyspace.net/program/highly-skilled-migrants-2/",
 "venue": null
 },
 {
@@ -2384,8 +2419,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "a5c4dd69a90b9b67",
-"t": 1797459727.992561,
+"h": "25bfe5cb8255e983",
+"t": 1797527387.6454341,
 "e": []
 },
 "https://www.wibar.nl/program": {
@@ -2681,8 +2716,8 @@
 "e": []
 },
 "https://www.kabulagogo.nl/agenda": {
-"h": "2776f5b957daafa7",
-"t": 1797382351.524509,
+"h": "d920cd8d5fe803cd",
+"t": 1797527395.6066134,
 "e": [
 {
 "date": "2026-12-18",
@@ -2699,10 +2734,7 @@
 "start": "21:00",
 "end": "05:00",
 "title": "Uphoria x Plaatjes en Maatjes",
-"artists": [
-"Uphoria",
-"Plaatjes en Maatjes"
-],
+"artists": [],
 "kind": "club",
 "url": null,
 "venue": "TEATRO"
@@ -2711,7 +2743,7 @@
 "date": "2027-01-01",
 "start": "07:00",
 "end": "15:00",
-"title": "?",
+"title": "Smurky × Teatro NYE Afterhours",
 "artists": [],
 "kind": "club",
 "url": null,
@@ -2751,12 +2783,12 @@
 "e": []
 },
 "https://q-factory.com/nl/events/club-q-techno-edition": {
-"h": "c408595aa3e44a8f",
-"t": 1797335174.6326764,
+"h": "3520cd0a5c4b4007",
+"t": 1797527430.4893677,
 "e": [
 {
 "date": "2027-01-23",
-"start": "23:00",
+"start": "00:00",
 "end": null,
 "title": "CLUB Q : TECHNO EDITION",
 "artists": [
