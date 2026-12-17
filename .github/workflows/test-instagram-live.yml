@@ -6,6 +6,10 @@ on:
         description: "Instagram-accounts, gescheiden door spaties"
         required: false
         default: "bartheoamsterdam nachtwinkel020"
+      vision:
+        description: "Also read the images (1 = yes)"
+        required: false
+        default: "0"
   push:
     paths: [".github/workflows/test-instagram-live.yml", "scraper/test_instagram_live.py"]
 jobs:
@@ -21,3 +25,5 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_SEARCH_KEY: ${{ secrets.GEMINI_SEARCH_KEY }}
+          IG_VISION: ${{ github.event.inputs.vision || '0' }}

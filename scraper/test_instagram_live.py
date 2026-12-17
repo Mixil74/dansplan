@@ -36,13 +36,13 @@ if __name__ == "__main__":
             continue
         print(f"@{h}: {len(posts)} posts")
         v = VENUES.get(h)
-        acc = {"handle": h, "name": v[0] if v else h}
+        acc = {"handle": h, "name": v[0] if v else h, "vision": os.environ.get("IG_VISION") == "1"}
         if v:
             acc.update(venue=v[0], city=v[1], open_days=v[2])
         for p in posts:
             cap = (p.get("caption") or "").replace("\n", " ")
             print(f"--- {p['timestamp']} {p.get('media_type')} {p.get('permalink')}\n    {cap[:220]}")
-            parsed = ig.parse_post(acc, p, http, log) if p.get("caption") else []
+            parsed = ig.parse_post(acc, p, http, log) if (p.get("caption") or acc["vision"]) else []
             for e in ig.to_events(acc, p, parsed or [], {"days_ahead": 60}):
                 print(f"    EVENT {e['date']} {e.get('start') or ''} | {e['title']} | {e.get('venue')} | {', '.join(e.get('artists') or [])}")
             if parsed and not ig.to_events(acc, p, parsed, {"days_ahead": 60}):

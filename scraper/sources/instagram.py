@@ -102,7 +102,7 @@ def _gemini_candidates(http, key, log):
     return _gemini_model
 
 
-def ask_model(prompt, http, log):
+def ask_model(prompt, http, log, images=None):
     """Send one prompt to Gemini (native endpoint; new AQ. keys don't work on the OpenAI one); return JSON or None.
     Busy model (503/timeout) -> try the next one; the one that answers moves to the front."""
     keys = [k for k in (os.environ.get("GEMINI_API_KEY"), os.environ.get("GEMINI_SEARCH_KEY")) if k]
@@ -113,7 +113,7 @@ def ask_model(prompt, http, log):
     if _PAID_ONLY and len(keys) > 1:
         keys = keys[1:]
     for i, key in enumerate(keys):
-        out = _ask_with_key(prompt, http, log, key, paid=(i > 0 or _PAID_ONLY))
+        out = _ask_with_key(prompt, http, log, key, paid=(i > 0 or _PAID_ONLY), images=images)
         if out is not None:
             return out
         if i == 0 and len(keys) > 1:
@@ -125,16 +125,17 @@ def ask_model(prompt, http, log):
 _PAID_ONLY = False
 
 
-def _ask_with_key(prompt, http, log, key, paid=False):
+def _ask_with_key(prompt, http, log, key, paid=False, images=None):
     models = _gemini_candidates(http, key, log)
     if paid:   # paid key: the cheap lite model is plenty, and it isn't overloaded like the free tier
         models = [m for m in models if "lite" in m][:2] or models[:2]
     for model in list(models):
         for attempt in range(2):
             try:
-                r = http.s.post(f"{GEMINI_BASE}/models/{model}:generateContent", timeout=30,
+                parts = [{"text": prompt}] + [{"inline_data": {"mime_type": "image/jpeg", "data": b}} for b in images or []]
+                r = http.s.post(f"{GEMINI_BASE}/models/{model}:generateContent", timeout=60 if images else 30,
                                 headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-                                json={"contents": [{"role": "user", "parts": [{"text": prompt}]}],
+                                json={"contents": [{"role": "user", "parts": parts}],
                                       "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}})
             except Exception as e:  # noqa: BLE001
                 log(f"instagram: {model} reageert niet ({type(e).__name__}), volgende model")
@@ -165,6 +166,25 @@ def _ask_with_key(prompt, http, log, key, paid=False):
     return None
 
 
+def post_images(post, http, log, limit=10):
+    """The post's pictures as base64 JPEG, for accounts that put their agenda in images."""
+    import base64
+    urls = []
+    if post.get("media_type") == "CAROUSEL_ALBUM":
+        urls = [c.get("media_url") for c in (post.get("children") or {}).get("data", []) if c.get("media_type") == "IMAGE"]
+    elif post.get("media_type") == "IMAGE":
+        urls = [post.get("media_url")]
+    out = []
+    for u in [u for u in urls if u][:limit]:
+        try:
+            r = http.s.get(u, timeout=30)
+            if r.status_code == 200 and len(r.content) < 6_000_000:
+                out.append(base64.b64encode(r.content).decode())
+        except Exception as e:  # noqa: BLE001
+            log(f"instagram: afbeelding niet op te halen ({type(e).__name__})")
+    return out
+
+
 def parse_post(acc, post, http, log):
     """One post -> list of raw event dicts from the model (not yet make_event)."""
     posted = parse_dt(post["timestamp"]) or datetime.now()
@@ -172,7 +192,12 @@ def parse_post(acc, post, http, log):
     prompt = PROMPT.format(handle=acc["handle"], name=acc.get("name", acc["handle"]), venue_line=venue_line,
                            posted=posted.strftime("%Y-%m-%d %H:%M"), posted_day=DAYS[posted.weekday()],
                            caption=(post.get("caption") or "")[:3000])
-    res = ask_model(prompt, http, log)
+    images = post_images(post, http, log) if acc.get("vision") else None
+    if images:
+        prompt += ("\n\nDe feesten staan vooral in de bijgevoegde afbeeldingen (agenda's, timetables, flyers). "
+                   "Lees de tekst in elke afbeelding: elke regel met een datum, plaats en naam is een feest. "
+                   "Neem de zaal en de stad over zoals ze in de afbeelding staan.")
+    res = ask_model(prompt, http, log, images=images)
     if res is None:
         return None
     if isinstance(res, list):   # model sometimes answers with the bare list, or [{"events": [...]}]
@@ -221,7 +246,7 @@ def to_events(acc, post, parsed, cfg):
 
 
 def fetch_posts(http, ig_user_id, handle, token, limit=8):
-    fields = f"business_discovery.username({handle}){{username,media.limit({limit}){{id,caption,timestamp,permalink,media_type}}}}"
+    fields = f"business_discovery.username({handle}){{username,media.limit({limit}){{id,caption,timestamp,permalink,media_type,media_url,children{{media_url,media_type}}}}}}"
     r = http.s.get(f"{GRAPH}/{ig_user_id}", params={"fields": fields, "access_token": token}, timeout=30)
     data = r.json()
     if "error" in data:
@@ -290,7 +315,7 @@ def scrape(http, cfg, log):
             pid = post["id"]
             if pid in cache:
                 parsed = cache[pid]["e"]
-            elif new_posts < max_new and post.get("caption"):
+            elif new_posts < max_new and (post.get("caption") or acc.get("vision")):
                 parsed = parse_post(acc, post, http, log)
                 if parsed is None:
                     continue  # model failed: try again next run
