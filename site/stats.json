@@ -1,14 +1,14 @@
 {
  "day": "2026-12-17",
- "generated": "2026-12-17T20:04",
- "total": 1110,
- "week": 231,
- "ig_events": 120,
- "sources": 280,
- "sources_live": 70,
- "tonight": 16,
- "amsterdam_week": 152,
- "problems": 90,
- "subject": "Dansplan: 231 feesten deze week, 16 vanavond",
- "text": "Dansplan, 17-12-2026 (scrape van 2026-12-17T20:04, 745 s)\n\nFeesten op de kaart: 1110 (+7)\n  vanavond: 16\n  komende 7 dagen: 231 (-3), waarvan Amsterdam 152\n\nBronnen: 280 (+0), met minstens één feest: 70 (-46)\n  websites: 42 van 100 leveren iets\n  Instagram: 28 van 180 leveren iets, samen 120 feesten (-106)\n  Instagram-posts door het taalmodel: 0 (betaalde key gebruikt)\n  beste Instagram-bronnen: @happyfeelings.official 15, @sissis.amsterdam 10, @radioradio.radio 8, @tolhuistuin 7, @undrgrnd_amsterdam 6\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (50): @100_procent_katoen, @adonis.adonis.adonis, @breakfastclub_amsterdam, @casa_productions_amsterdam, @cue_amsterdam, @debinnenstad, @discosabotage_records, @doka_amsterdam, @epiphany.records, @fermi.ams, @fiberfestival, @freeyourmindfestival, @homegroundevents_, @hush.netherlands, @intergalacticfm …\n\nMeldingen in de log (90):\n  19:56:20 Techno Airlines: detail https://www.technoairlines.com/event/nye-golden-jungle-royale-elvy-gastrobar-2026-12-31 mislukt: 429 Client Error: Too Many Req\n  19:56:21 Techno Airlines: detail https://www.technoairlines.com/event/the-social-room-new-years-eve-kaapse-maria-2026-12-31 mislukt: 429 Client Error: Too Many \n  19:56:23 Techno Airlines: detail https://www.technoairlines.com/event/tiktak-nye-indoor-festival-maassilo-2026-12-31 mislukt: 429 Client Error: Too Many Request\n  19:56:24 Techno Airlines: detail https://www.technoairlines.com/event/happy-feelings-nye-rotterdam-hal4-w-mr-belt-wezol-hidde-van-wee-hal-4-aan-de-maas-2026-12-\n  19:56:26 Techno Airlines: detail https://www.technoairlines.com/event/standard-error-x-time-is-the-new-space-new-years-eve-time-is-the-new-space-2026-12-31 misl\n  19:56:27 Techno Airlines: detail https://www.technoairlines.com/event/bambooz-x-new-years-eve-bambooz-2026-12-31 mislukt: 429 Client Error: Too Many Requests fo\n  19:56:29 Techno Airlines: detail https://www.technoairlines.com/event/nye-27-club-export-2027-01-01 mislukt: 429 Client Error: Too Many Requests for url: https:\n  19:56:30 Techno Airlines: detail https://www.technoairlines.com/event/toffler-presents-toffler-2027-01-01 mislukt: 429 Client Error: Too Many Requests for url: \n\nhttps://mixil74.github.io/dansplan/"
+ "generated": "2026-12-17T20:15",
+ "total": 1058,
+ "week": 199,
+ "ig_events": 0,
+ "sources": 281,
+ "sources_live": 42,
+ "tonight": 12,
+ "amsterdam_week": 120,
+ "problems": 6,
+ "subject": "Dansplan: 199 feesten deze week, 12 vanavond",
+ "text": "Dansplan, 17-12-2026 (scrape van 2026-12-17T20:15, 589 s)\n\nFeesten op de kaart: 1058 (-45)\n  vanavond: 12\n  komende 7 dagen: 199 (-35), waarvan Amsterdam 120\n\nBronnen: 281 (+1), met minstens één feest: 42 (-74)\n  websites: 42 van 100 leveren iets\n  Instagram: 0 van 181 leveren iets, samen 0 feesten (-226)\n  Instagram-posts door het taalmodel: 0\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (76): @100_procent_katoen, @adonis.adonis.adonis, @amstechnosessions, @barbukowskiamsterdam, @bartheoamsterdam, @bitterzoet, @breakfastclub_amsterdam, @bret.bar, @casa_productions_amsterdam, @cue_amsterdam, @de_nieuwe_anita, @debinnenstad, @discosabotage_records, @doka_amsterdam, @epiphany.records …\n\nMeldingen in de log (6):\n  20:06:54 Techno Airlines: detail https://www.technoairlines.com/event/%f0%9d%97%a2%f0%9d%97%a8%f0%9d%97%aa%f0%9d%97%98-%f0%9d%97%a6%f0%9d%97%a7%f0%9d%97%9c%f0%9\n  20:12:08 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/\n  20:12:48 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  20:13:01 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  20:13:52 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  20:14:42 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnecti\n\nhttps://mixil74.github.io/dansplan/"
 }

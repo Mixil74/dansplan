@@ -1061,6 +1061,13 @@
   "lat": 52.09755,
   "lon": 5.114475
  },
+ "elvy gastrobar|rotterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.9070078,
+  "lon": 4.4885074,
+  "q": "Elvy Gastrobar, Rotterdam"
+ },
  "engelermeer|den bosch": {
   "address": "Meerheuvelweg 1, 5221 TP 's-Hertogenbosch",
   "city": "'s-Hertogenbosch",
