@@ -208,8 +208,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "7d5bfe8972a85ac0",
-"t": 1797538818.5673237,
+"h": "f1024262e8e15cdf",
+"t": 1797544040.3183405,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -1440,13 +1440,13 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "1382167f19e12b45",
-"t": 1797539813.2825801,
+"h": "b8a2ed84252638fd",
+"t": 1797544080.303518,
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "63f54028ec33254d",
-"t": 1797543560.8812592,
+"h": "d3557580b9005cb0",
+"t": 1797544086.6526425,
 "e": [
 {
 "date": "2026-12-17",
@@ -2398,9 +2398,36 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "25bfe5cb8255e983",
-"t": 1797527387.6454341,
-"e": []
+"h": "07bdc5803a5f4d53",
+"t": 1797544136.2224016,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Kraak & Smaak (LIVE)",
+"artists": [
+"Kraak & Smaak"
+],
+"kind": "club",
+"url": "https://www.tivolivredenburg.nl/agenda/81450526/kraak-smaak-live-18-12-2026",
+"venue": null
+},
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Hush: Traumer, Joss Dean, Dolore",
+"artists": [
+"Traumer",
+"Joss Dean",
+"Dolore"
+],
+"kind": "club",
+"url": "https://www.tivolivredenburg.nl/agenda/87806692/hush-traumer-joss-dean-dolore-18-12-2026",
+"venue": null
+}
+]
 },
 "https://www.wibar.nl/program": {
 "h": "a89a13e8b0d71945",
