@@ -27,6 +27,12 @@ ra:
     - slug: nl/nijmegen
       city: Nijmegen
     - slug: nl/all
+    - slug: be/all
+    - slug: de/cologne
+      city: Keulen
+    - slug: de/dusseldorf
+      city: Düsseldorf
+    - slug: de/ruhrgebiet
 
 # Regions the scout searches for local venues and collectives (scraper/region_scout.py, monthly).
 scout_regions:
@@ -34,6 +40,10 @@ scout_regions:
     towns: [Zaandam, Koog aan de Zaan, Zaandijk, Wormerveer, Krommenie, Assendelft, Westzaan, Wormer, Oostzaan]
   - name: Alkmaar
     towns: [Alkmaar, Heiloo, Bergen, Heerhugowaard, Castricum, Langedijk]
+  - name: Belgian border
+    towns: [Antwerpen, Turnhout, Lommel, Hasselt, Genk, Gent, Brugge]
+  - name: German border
+    towns: [Aachen, Mönchengladbach, Krefeld, Kleve, Emmerich, Gronau, Nordhorn, Münster, Osnabrück]
   - name: Purmerend
     towns: [Purmerend, Edam-Volendam, Monnickendam, Wormerland]
 

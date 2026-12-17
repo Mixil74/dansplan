@@ -10,7 +10,7 @@ from .common import norm
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 MISS = {"miss": True}
 # Rough bounding box for NL + Flemish border region, to reject wrong matches.
-BBOX = (50.65, 3.2, 53.7, 7.3)
+BBOX = (49.45, 2.5, 53.7, 8.2)   # NL, all of Belgium, and Germany up to the Ruhr, Münster and Osnabrück
 
 
 def km(a_lat, a_lon, b_lat, b_lon):
@@ -54,7 +54,7 @@ class Geocoder:
         time.sleep(1.1)
         try:
             r = self.http.s.get(NOMINATIM, params={"q": q, "format": "jsonv2", "limit": 1,
-                                                   "countrycodes": "nl,be"},
+                                                   "countrycodes": "nl,be,de"},
                                 headers={"User-Agent": self.ua}, timeout=20)
             r.raise_for_status()
             res = r.json()

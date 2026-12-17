@@ -45,7 +45,7 @@
     const exact = cityNames.find((c) => c.toLowerCase() === q) || cityNames.find((c) => c.toLowerCase().startsWith(q));
     if (exact) return { name: exact, ll: window.CITIES[exact] };
     try {
-      const url = `https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=nl,be&q=${encodeURIComponent(text)}`;
+      const url = `https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=nl,be,de&q=${encodeURIComponent(text)}`;
       const res = await fetch(url, { headers: { "Accept-Language": "nl" } });
       const js = await res.json();
       if (js[0]) return { name: text.trim(), ll: [+js[0].lat, +js[0].lon] };
