@@ -1,14 +1,14 @@
 {
  "day": "2026-12-17",
- "generated": "2026-12-17T19:25",
- "total": 1144,
- "week": 239,
- "ig_events": 248,
+ "generated": "2026-12-17T20:04",
+ "total": 1110,
+ "week": 231,
+ "ig_events": 120,
  "sources": 280,
- "sources_live": 116,
- "tonight": 17,
- "amsterdam_week": 151,
- "problems": 28,
- "subject": "Dansplan: 239 feesten deze week, 17 vanavond",
- "text": "Dansplan, 17-12-2026 (scrape van 2026-12-17T19:25, 1005 s)\n\nFeesten op de kaart: 1144 (+41)\n  vanavond: 17\n  komende 7 dagen: 239 (+5), waarvan Amsterdam 151\n\nBronnen: 280 (+0), met minstens één feest: 116 (+0)\n  websites: 37 van 100 leveren iets\n  Instagram: 79 van 180 leveren iets, samen 248 feesten (+22)\n  Instagram-posts door het taalmodel: 7\n  beste Instagram-bronnen: @happyfeelings.official 15, @sissis.amsterdam 10, @radioradio.radio 8, @podiumvictorie 8, @tolhuistuin 7\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (8): @cue_amsterdam, @sexyland_world, @steppinintotomorrow, Doornroosje, Hemkade 48, PIP Den Haag, Techno Airlines, Toffler\n\nMeldingen in de log (28):\n  19:10:38 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  19:11:28 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  19:12:18 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  19:13:08 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  19:13:58 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  19:14:49 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  19:15:39 Techno Airlines: https://www.technoairlines.com/events/utrecht/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n  19:16:29 Techno Airlines: https://www.technoairlines.com/events/utrecht/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n\nhttps://mixil74.github.io/dansplan/"
+ "sources_live": 70,
+ "tonight": 16,
+ "amsterdam_week": 152,
+ "problems": 90,
+ "subject": "Dansplan: 231 feesten deze week, 16 vanavond",
+ "text": "Dansplan, 17-12-2026 (scrape van 2026-12-17T20:04, 745 s)\n\nFeesten op de kaart: 1110 (+7)\n  vanavond: 16\n  komende 7 dagen: 231 (-3), waarvan Amsterdam 152\n\nBronnen: 280 (+0), met minstens één feest: 70 (-46)\n  websites: 42 van 100 leveren iets\n  Instagram: 28 van 180 leveren iets, samen 120 feesten (-106)\n  Instagram-posts door het taalmodel: 0 (betaalde key gebruikt)\n  beste Instagram-bronnen: @happyfeelings.official 15, @sissis.amsterdam 10, @radioradio.radio 8, @tolhuistuin 7, @undrgrnd_amsterdam 6\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (50): @100_procent_katoen, @adonis.adonis.adonis, @breakfastclub_amsterdam, @casa_productions_amsterdam, @cue_amsterdam, @debinnenstad, @discosabotage_records, @doka_amsterdam, @epiphany.records, @fermi.ams, @fiberfestival, @freeyourmindfestival, @homegroundevents_, @hush.netherlands, @intergalacticfm …\n\nMeldingen in de log (90):\n  19:56:20 Techno Airlines: detail https://www.technoairlines.com/event/nye-golden-jungle-royale-elvy-gastrobar-2026-12-31 mislukt: 429 Client Error: Too Many Req\n  19:56:21 Techno Airlines: detail https://www.technoairlines.com/event/the-social-room-new-years-eve-kaapse-maria-2026-12-31 mislukt: 429 Client Error: Too Many \n  19:56:23 Techno Airlines: detail https://www.technoairlines.com/event/tiktak-nye-indoor-festival-maassilo-2026-12-31 mislukt: 429 Client Error: Too Many Request\n  19:56:24 Techno Airlines: detail https://www.technoairlines.com/event/happy-feelings-nye-rotterdam-hal4-w-mr-belt-wezol-hidde-van-wee-hal-4-aan-de-maas-2026-12-\n  19:56:26 Techno Airlines: detail https://www.technoairlines.com/event/standard-error-x-time-is-the-new-space-new-years-eve-time-is-the-new-space-2026-12-31 misl\n  19:56:27 Techno Airlines: detail https://www.technoairlines.com/event/bambooz-x-new-years-eve-bambooz-2026-12-31 mislukt: 429 Client Error: Too Many Requests fo\n  19:56:29 Techno Airlines: detail https://www.technoairlines.com/event/nye-27-club-export-2027-01-01 mislukt: 429 Client Error: Too Many Requests for url: https:\n  19:56:30 Techno Airlines: detail https://www.technoairlines.com/event/toffler-presents-toffler-2027-01-01 mislukt: 429 Client Error: Too Many Requests for url: \n\nhttps://mixil74.github.io/dansplan/"
 }

@@ -1440,8 +1440,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "a1a8dc11bfd0ea3e",
-"t": 1797527341.0265598,
+"h": "bf16100879e829c4",
+"t": 1797537719.0307977,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -2028,8 +2028,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "1838037d85d7c5a7",
-"t": 1797527373.24417,
+"h": "8b163bd29751115f",
+"t": 1797537778.79637,
 "e": [
 {
 "date": "2026-12-18",
@@ -2834,8 +2834,8 @@
 ]
 },
 "https://www.melkweg.nl/nl/agenda/?profile=Clubnacht": {
-"h": "d70c94c7bccf1161",
-"t": 1797535276.7538757,
+"h": "fb38fbca199b4cba",
+"t": 1797537708.6145964,
 "e": [
 {
 "date": "2026-12-18",
@@ -2929,12 +2929,10 @@
 "artists": [
 "Cheeky x Junglism",
 "Bojcot",
-"Multiplex",
-"Majestic",
-"Spud",
+"Multiplex (DJ set)",
+"Majestic b2b Spud",
 "FLF",
-"Default",
-"Vita Noctis"
+"Default b2b Vita Noctis"
 ],
 "kind": "club",
 "url": null,
@@ -3001,8 +2999,7 @@
 "title": "gladde paling presenteert: VISSA",
 "artists": [
 "René le Blanc",
-"gladde paling",
-"explorers of the internet",
+"gladde paling B2B explorers of the internet",
 "Runerave"
 ],
 "kind": "club",
@@ -3067,7 +3064,7 @@
 "date": "2027-01-16",
 "start": null,
 "end": null,
-"title": "Cybersex presents:",
+"title": "Cybersex presents: Amsterdams Finest",
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
@@ -3159,8 +3156,7 @@
 "title": "Blendsworld",
 "artists": [
 "Funky QLA",
-"Henry X",
-"Piero Farho",
+"Henry X b2b Piero Farho",
 "Kitty Amor",
 "Mörda",
 "Ricks",
@@ -3189,6 +3185,18 @@
 ],
 "kind": "club",
 "url": null,
+"venue": null
+},
+{
+"date": "2027-02-04",
+"start": null,
+"end": null,
+"title": "Satin Jackets LIVE",
+"artists": [
+"Satin Jackets"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/satin-jackets-04-02-2027/",
 "venue": null
 },
 {
@@ -3241,10 +3249,8 @@
 "artists": [
 "Ivy Lab",
 "Neffa-T",
-"Madam X",
-"Thys",
-"Fryware",
-"Minnie"
+"Madam X b2b Thys",
+"Fryware b2b Minnie"
 ],
 "kind": "club",
 "url": null,
