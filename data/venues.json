@@ -1,4 +1,11 @@
 {
+ "013 poppodium|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.6955492,
+  "lon": 5.2969271,
+  "q": "013 Poppodium"
+ },
  "013 poppodium|all": {
   "city": "All",
   "how": "source",
@@ -378,6 +385,13 @@
   "lon": 4.6483897,
   "q": "Stijn Streuvelslaan, Etten-Leur"
  },
+ "brasserie polderfabriek|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.1605862,
+  "lon": 4.5606172,
+  "q": "Brasserie Polderfabriek"
+ },
  "brasserie polderfabriek|all": {
   "city": "All",
   "how": "source",
@@ -476,6 +490,13 @@
   "lon": 4.8985161,
   "q": "Café Krom, Amsterdam"
  },
+ "cafe restaurant de krachtcentrale|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3040787,
+  "lon": 5.2402895,
+  "q": "Café Restaurant De Krachtcentrale"
+ },
  "cafe restaurant de krachtcentrale|huizen": {
   "city": "Huizen",
   "how": "source",
@@ -566,6 +587,13 @@
   "lat": 52.365206,
   "lon": 4.885615
  },
+ "club holy moly|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.5888088,
+  "lon": 4.7746901,
+  "q": "Club Holy Moly"
+ },
  "club holy moly|breda": {
   "city": null,
   "how": "nominatim",
@@ -652,6 +680,10 @@
   "lat": 52.37,
   "lon": 4.9
  },
+ "club ruis|": {
+  "miss": true,
+  "t": 1797538968.3886404
+ },
  "club ruis|haarlem": {
   "city": "Haarlem",
   "how": "source",
@@ -733,6 +765,13 @@
   "lat": 52.102177,
   "lon": 5.089701
  },
+ "de avenue|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 50.9582107,
+  "lon": 4.6352984,
+  "q": "De Avenue"
+ },
  "de avenue|all": {
   "city": "All",
   "how": "source",
@@ -795,6 +834,13 @@
   "lat": 52.4394747,
   "lon": 4.8244764,
   "q": "Dam 8, Zaandam"
+ },
+ "de loods|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.35893,
+  "lon": 4.9574205,
+  "q": "De Loods"
  },
  "de loods|groningen": {
   "city": "Groningen",
@@ -1258,6 +1304,13 @@
   "lon": 5.0830509,
   "q": "Gietijzer Utrecht, Utrecht"
  },
+ "gietijzer|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.8219423,
+  "lon": 4.8402542,
+  "q": "Gietijzer"
+ },
  "gietijzer|all": {
   "city": "All",
   "how": "source",
@@ -1283,6 +1336,13 @@
   "lat": 52.0747264,
   "lon": 4.3076571,
   "q": "Prinsegracht 12, Den Haag, NL, Den Haag"
+ },
+ "graanfabriek|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 53.2145146,
+  "lon": 6.5974751,
+  "q": "Graanfabriek"
  },
  "graanfabriek|all": {
   "city": "All",
@@ -1809,6 +1869,13 @@
   "lat": 51.446391,
   "lon": 5.968009
  },
+ "locael centraal|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3884732,
+  "lon": 4.6387171,
+  "q": "Locael Centraal"
+ },
  "locael centraal|haarlem": {
   "city": "Haarlem",
   "how": "source",
@@ -1843,6 +1910,13 @@
   "how": "source",
   "lat": 51.94,
   "lon": 4.48
+ },
+ "luxor live|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.9835992,
+  "lon": 5.9044769,
+  "q": "Luxor Live"
  },
  "luxor live|all": {
   "city": "All",
@@ -1929,6 +2003,13 @@
   "how": "source",
   "lat": 52.375937,
   "lon": 4.927773
+ },
+ "mezz|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.583782,
+  "lon": 4.7787461,
+  "q": "Mezz"
  },
  "mezz|all": {
   "city": "All",
@@ -2129,6 +2210,13 @@
   "lat": 51.855566,
   "lon": 5.840488
  },
+ "o j v koornbeurs|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.0117484,
+  "lon": 4.3578201,
+  "q": "O.J.V. Koornbeurs"
+ },
  "o j v koornbeurs|all": {
   "city": "All",
   "how": "source",
@@ -2324,6 +2412,13 @@
   "lon": 4.9068432,
   "q": "Papillon, Amsterdam"
  },
+ "paradigm|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 50.8460585,
+  "lon": 4.3696392,
+  "q": "Paradigm"
+ },
  "paradigm|groningen": {
   "address": "Suikerlaan 2, 9743 DA Groningen",
   "city": "Groningen",
@@ -2362,6 +2457,13 @@
   "lat": 51.4382576,
   "lon": 5.4836742,
   "q": "Tramstraat 37, Eindhoven"
+ },
+ "patronaat|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3829997,
+  "lon": 4.6285464,
+  "q": "Patronaat"
  },
  "patronaat|all": {
   "city": "All",
@@ -2443,6 +2545,13 @@
   "lat": 52.371799,
   "lon": 4.846149
  },
+ "popei|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.4494791,
+  "lon": 5.4572601,
+  "q": "Popei"
+ },
  "popei|all": {
   "city": "All",
   "how": "source",
@@ -2474,6 +2583,10 @@
   "lat": 51.6632358,
   "lon": 5.610296,
   "q": "Kapelstraat 13, Uden"
+ },
+ "poppodium grenswerk|": {
+  "miss": true,
+  "t": 1797538971.078062
  },
  "poppodium grenswerk|all": {
   "city": "All",
@@ -2686,6 +2799,13 @@
   "lat": 52.05256,
   "lon": 4.5208009,
   "q": "Van der Hagenstraat 20, Zoetermeer"
+ },
+ "simplon|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3526191,
+  "lon": 4.7731523,
+  "q": "Simplon"
  },
  "simplon|groningen": {
   "city": "Groningen",
@@ -3218,6 +3338,13 @@
   "lat": 51.885022,
   "lon": 5.439579
  },
+ "walhalla|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3344899,
+  "lon": 4.8509826,
+  "q": "Walhalla"
+ },
  "walhalla|deventer": {
   "city": "Deventer",
   "how": "source",
@@ -3303,6 +3430,13 @@
   "lat": 52.12,
   "lon": 4.29
  },
+ "wibar|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.1603916,
+  "lon": 4.5099593,
+  "q": "Wibar"
+ },
  "wibar|all": {
   "city": "All",
   "how": "source",
@@ -3360,6 +3494,13 @@
   "lat": 52.3963849,
   "lon": 4.8743906,
   "q": "Yellow House, Amsterdam"
+ },
+ "zeefgebouw|": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 53.2103879,
+  "lon": 6.5375171,
+  "q": "Zeefgebouw"
  },
  "zeefgebouw|all": {
   "city": "All",
