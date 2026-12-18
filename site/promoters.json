@@ -68,7 +68,7 @@
   "ra": "https://ra.co/clubs/91202",
   "instagram": "radionamsterdam",
   "website": "https://www.technoairlines.com/club/radion-amsterdam",
-  "followers": 221,
+  "followers": 222,
   "area": null,
   "sources": [
    "Resident Advisor",
@@ -239,14 +239,14 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 17,
+  "events": 16,
   "venues": [
    "Radio Radio"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-17",
+  "next": "2026-12-18",
   "is_venue": true
  },
  {
@@ -260,14 +260,14 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 16,
+  "events": 15,
   "venues": [
    "nachbar"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-17",
+  "next": "2026-12-18",
   "is_venue": true
  },
  {
@@ -667,27 +667,6 @@
   "is_venue": true
  },
  {
-  "name": "ZOJazz Stage",
-  "ra": "https://ra.co/promoters/197719",
-  "instagram": "zojazzstage",
-  "website": "https://www.zojazzstage.com",
-  "followers": null,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 7,
-  "venues": [
-   "Zojazz Stage"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
-  "is_venue": true
- },
- {
   "name": "Maassilo",
   "ra": null,
   "instagram": null,
@@ -832,23 +811,24 @@
   "is_venue": true
  },
  {
-  "name": "NAR",
-  "ra": "https://ra.co/promoters/145258",
-  "instagram": "nar.utrecht",
-  "website": "https://www.nar.nl",
-  "followers": 5,
-  "area": "Utrecht",
+  "name": "ZOJazz Stage",
+  "ra": "https://ra.co/promoters/197719",
+  "instagram": "zojazzstage",
+  "website": "https://www.zojazzstage.com",
+  "followers": null,
+  "area": "Amsterdam",
   "sources": [
-   "Resident Advisor"
+   "Resident Advisor",
+   "Techno Airlines"
   ],
   "events": 6,
   "venues": [
-   "NAR"
+   "Zojazz Stage"
   ],
   "cities": [
-   "Utrecht"
+   "Amsterdam"
   ],
-  "next": "2026-12-17",
+  "next": "2026-12-18",
   "is_venue": true
  },
  {
@@ -933,43 +913,23 @@
   "is_venue": true
  },
  {
-  "name": "We Build Events",
-  "ra": "https://ra.co/promoters/64149",
-  "instagram": null,
-  "website": "https://www.facebook.com/webuildevents/",
-  "followers": 28,
-  "area": "Amsterdam",
+  "name": "NAR",
+  "ra": "https://ra.co/promoters/145258",
+  "instagram": "nar.utrecht",
+  "website": "https://www.nar.nl",
+  "followers": 5,
+  "area": "Utrecht",
   "sources": [
    "Resident Advisor"
   ],
   "events": 5,
   "venues": [
-   "John Doe"
+   "NAR"
   ],
   "cities": [
-   "Amsterdam"
+   "Utrecht"
   ],
-  "next": "2026-12-17",
-  "is_venue": false
- },
- {
-  "name": "Time is the new space",
-  "ra": "https://ra.co/promoters/117215",
-  "instagram": "timeisthenewspace",
-  "website": "https://timeisthenew.space",
-  "followers": 15,
-  "area": "Rotterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 5,
-  "venues": [
-   "Time is the new space"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-17",
+  "next": "2026-12-18",
   "is_venue": true
  },
  {
@@ -1046,7 +1006,8 @@
   ],
   "events": 5,
   "venues": [
-   "Bimhuis"
+   "Bimhuis",
+   "Muziekgebouw aan t' IJ"
   ],
   "cities": [
    "Amsterdam"
@@ -1161,6 +1122,46 @@
   "is_venue": true
  },
  {
+  "name": "We Build Events",
+  "ra": "https://ra.co/promoters/64149",
+  "instagram": null,
+  "website": "https://www.facebook.com/webuildevents/",
+  "followers": 28,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 4,
+  "venues": [
+   "John Doe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": false
+ },
+ {
+  "name": "Time is the new space",
+  "ra": "https://ra.co/promoters/117215",
+  "instagram": "timeisthenewspace",
+  "website": "https://timeisthenew.space",
+  "followers": 15,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 4,
+  "venues": [
+   "Time is the new space"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-18",
+  "is_venue": true
+ },
+ {
   "name": "Ampere-Antwerp",
   "ra": "https://ra.co/promoters/49768",
   "instagram": null,
@@ -1211,8 +1212,7 @@
   ],
   "events": 4,
   "venues": [
-   "Muziekgebouw aan t' IJ",
-   "Bimhuis"
+   "Muziekgebouw aan t' IJ"
   ],
   "cities": [
    "Amsterdam"
@@ -1344,26 +1344,6 @@
    "51063"
   ],
   "next": "2026-12-19",
-  "is_venue": false
- },
- {
-  "name": "Amsterdam Techno Sessions",
-  "ra": "https://ra.co/promoters/88135",
-  "instagram": "amstechnosessions",
-  "website": "https://www.facebook.com/AMSTECHNOSESSIONS",
-  "followers": 134,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 3,
-  "venues": [
-   "John Doe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
   "is_venue": false
  },
  {
@@ -1796,7 +1776,7 @@
   "ra": "https://ra.co/promoters/50079",
   "instagram": null,
   "website": "https://www.vault-sessions.com",
-  "followers": 809,
+  "followers": 810,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1829,6 +1809,26 @@
    "Rotterdam"
   ],
   "next": "2027-02-06",
+  "is_venue": false
+ },
+ {
+  "name": "Amsterdam Techno Sessions",
+  "ra": "https://ra.co/promoters/88135",
+  "instagram": "amstechnosessions",
+  "website": "https://www.facebook.com/AMSTECHNOSESSIONS",
+  "followers": 134,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "John Doe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
   "is_venue": false
  },
  {
@@ -2055,26 +2055,6 @@
   ],
   "next": "2027-01-02",
   "is_venue": false
- },
- {
-  "name": "Bozar",
-  "ra": "https://ra.co/promoters/41352",
-  "instagram": null,
-  "website": "https://www.bozar.be",
-  "followers": 14,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 2,
-  "venues": [
-   "Bozar"
-  ],
-  "cities": [
-   "Belgium"
-  ],
-  "next": "2026-12-17",
-  "is_venue": true
  },
  {
   "name": "Fandom Nights",
@@ -2406,27 +2386,6 @@
    "Deutschland"
   ],
   "next": "2026-12-31",
-  "is_venue": false
- },
- {
-  "name": "Club Kids - Common Culture",
-  "ra": "https://ra.co/promoters/178803",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 2,
-  "venues": [
-   "Paradiso",
-   "Yellow House"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
   "is_venue": false
  },
  {
@@ -3036,7 +2995,7 @@
   "ra": "https://ra.co/promoters/122477",
   "instagram": null,
   "website": null,
-  "followers": 227,
+  "followers": 228,
   "area": "London",
   "sources": [
    "Resident Advisor"
@@ -3096,7 +3055,7 @@
   "ra": "https://ra.co/promoters/156322",
   "instagram": "adonis.adonis.adonis",
   "website": null,
-  "followers": 221,
+  "followers": 222,
   "area": "London",
   "sources": [
    "Resident Advisor"
@@ -3870,6 +3829,26 @@
   ],
   "next": "2027-01-02",
   "is_venue": false
+ },
+ {
+  "name": "Bozar",
+  "ra": "https://ra.co/promoters/41352",
+  "instagram": null,
+  "website": "https://www.bozar.be",
+  "followers": 14,
+  "area": "All",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Bozar"
+  ],
+  "cities": [
+   "Belgium"
+  ],
+  "next": "2027-01-28",
+  "is_venue": true
  },
  {
   "name": "AMEN",
@@ -5430,6 +5409,26 @@
   "is_venue": false
  },
  {
+  "name": "Warehouse Club Germany",
+  "ra": "https://ra.co/promoters/15976",
+  "instagram": null,
+  "website": "https://www.warehouse-club.de",
+  "followers": 1,
+  "area": "Cologne",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Off Location WMS Köln Bickendorf"
+  ],
+  "cities": [
+   "Keulen"
+  ],
+  "next": "2027-02-04",
+  "is_venue": false
+ },
+ {
   "name": "Sooze",
   "ra": "https://ra.co/promoters/141840",
   "instagram": "sooze.events",
@@ -5487,66 +5486,6 @@
    "Brussel"
   ],
   "next": "2027-02-13",
-  "is_venue": false
- },
- {
-  "name": "Party Department",
-  "ra": "https://ra.co/promoters/199464",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "OT301"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
-  "is_venue": false
- },
- {
-  "name": "100% KATOEN",
-  "ra": "https://ra.co/promoters/141492",
-  "instagram": "100_procent_katoen",
-  "website": "https://cafekatoen.nl",
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Café Katoen"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
-  "is_venue": false
- },
- {
-  "name": "Eduardo Hanst",
-  "ra": "https://ra.co/promoters/198130",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Paradiso"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
   "is_venue": false
  },
  {
@@ -7528,6 +7467,26 @@
   ],
   "next": "2027-01-02",
   "is_venue": true
+ },
+ {
+  "name": "Club Kids - Common Culture",
+  "ra": "https://ra.co/promoters/178803",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Yellow House"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-08",
+  "is_venue": false
  },
  {
   "name": "CLUB KOMUNE",

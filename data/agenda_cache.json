@@ -208,8 +208,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "f1024262e8e15cdf",
-"t": 1797544040.3183405,
+"h": "489b98ff97cc234e",
+"t": 1797584005.3141084,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -994,22 +994,9 @@
 "e": []
 },
 "https://www.volkshotel.nl/agenda": {
-"h": "b42b97a36d18d04b",
-"t": 1797286145.3152628,
+"h": "96994a582e642f0c",
+"t": 1797584152.8202693,
 "e": [
-{
-"date": "2026-12-18",
-"start": "23:59",
-"end": "06:00",
-"title": "Doka Studio w/ Stella Zekri | Eileen",
-"artists": [
-"Stella Zekri",
-"Eileen"
-],
-"kind": "club",
-"url": "https://www.volkshotel.nl/agenda/doka/doka-studio-w-stella-zekri-eileen/",
-"venue": "Doka"
-},
 {
 "date": "2026-12-18",
 "start": "18:00",
@@ -1033,6 +1020,19 @@
 "kind": "club",
 "url": "https://www.volkshotel.nl/agenda/canvas/canvas-nights-w-pastimes/",
 "venue": "Canvas"
+},
+{
+"date": "2026-12-18",
+"start": "23:59",
+"end": "06:00",
+"title": "Doka Studio w/ Stella Zekri | Eileen",
+"artists": [
+"Stella Zekri",
+"Eileen"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/doka/doka-studio-w-stella-zekri-eileen/",
+"venue": "Doka"
 },
 {
 "date": "2026-12-19",
@@ -1063,7 +1063,7 @@
 "date": "2026-12-20",
 "start": "17:00",
 "end": "00:00",
-"title": "Ciranda Sundays x Doka Studio w/ Danilo Plessow | Mendel (SOLD OUT)",
+"title": "Ciranda Sundays x Doka Studio w/ Danilo Plessow | Mendel",
 "artists": [
 "Danilo Plessow",
 "Mendel"
@@ -1086,6 +1086,28 @@
 "kind": "club",
 "url": null,
 "venue": "Doka"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "03:30",
+"title": "Werkplaats NYE 2026 | PLAN B Hosted by Jezabel",
+"artists": [
+"Jezabel"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/werkplaats/nye2026-planb/",
+"venue": "Werkplaats"
+},
+{
+"date": "2026-12-31",
+"start": "18:00",
+"end": "04:00",
+"title": "Canvas NYE | 2026",
+"artists": [],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/canvas/canvas-nye-2026/",
+"venue": "Canvas"
 }
 ]
 },
@@ -1332,8 +1354,8 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "c094fcbb95d8ccd6",
-"t": 1797527336.7701895,
+"h": "1e991c2811388c54",
+"t": 1797584158.7832308,
 "e": [
 {
 "date": "2026-12-18",
@@ -1382,7 +1404,7 @@
 "title": "DIP - CLUB KIDS Presents:LUXTURA",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/luxtura/2952723",
+"url": null,
 "venue": null
 },
 {
@@ -1440,24 +1462,14 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "b8a2ed84252638fd",
-"t": 1797544080.303518,
+"h": "952fb6bb31f714e1",
+"t": 1797584162.5753388,
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "d3557580b9005cb0",
-"t": 1797544086.6526425,
+"h": "bebce21d3ebf800d",
+"t": 1797584165.3249283,
 "e": [
-{
-"date": "2026-12-17",
-"start": null,
-"end": null,
-"title": "Bus 12",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-18",
 "start": null,
@@ -1998,11 +2010,11 @@
 ]
 },
 "https://www.zojazzstage.com/agenda/": {
-"h": "bbc31a53e1b54366",
-"t": 1797335083.569019,
+"h": "3e7142d0d5d6d52e",
+"t": 1797584195.3277652,
 "e": [
 {
-"date": "2026-12-24",
+"date": "2024-12-24",
 "start": "18:00",
 "end": "21:30",
 "title": "Beats, Books & Bites • By Georgy Morhea • A Classic Christmas • 2nd Edition",
@@ -2010,7 +2022,7 @@
 "Georgy Morhea"
 ],
 "kind": "club",
-"url": "https://zojazz-stage.weticket.io/beats-books-bites-by-georgy-morhea-2nd-edition",
+"url": "https://zojazz-stage.weticket.io/beats-books-by-georgy-morhea-2nd-edition",
 "venue": null
 },
 {
@@ -2284,67 +2296,9 @@
 ]
 },
 "https://thegreyspace.net/program/": {
-"h": "4943806d092e8666",
-"t": 1797527379.6114624,
-"e": [
-{
-"date": "2026-12-18",
-"start": null,
-"end": null,
-"title": "The Grey Space Invites: Vinidepooh & Friends",
-"artists": [
-"Vinidepooh"
-],
-"kind": "club",
-"url": "https://thegreyspace.net/program/the-grey-space-invites-vinidepooh-friends/",
-"venue": null
-},
-{
-"date": "2026-12-19",
-"start": null,
-"end": null,
-"title": "ØRACULØ x APHØTIC x GWELD (LIVE) x ANIA UTSET",
-"artists": [
-"ØRACULØ",
-"APHØTIC",
-"GWELD",
-"ANIA UTSET"
-],
-"kind": "club",
-"url": "https://thegreyspace.net/program/oraculo-x-aphotic-x-gweld-live-x-ania-utset/",
-"venue": null
-},
-{
-"date": "2027-01-08",
-"start": null,
-"end": null,
-"title": "HIGHLY SKILLED MIGRANTS",
-"artists": [],
-"kind": "club",
-"url": "https://thegreyspace.net/program/highly-skilled-migrants-2/",
-"venue": null
-},
-{
-"date": "2027-01-15",
-"start": null,
-"end": null,
-"title": "ONTSPOORD",
-"artists": [],
-"kind": "club",
-"url": "https://thegreyspace.net/program/ontspoord/",
-"venue": null
-},
-{
-"date": "2027-01-22",
-"start": null,
-"end": null,
-"title": "SUN//DOWN",
-"artists": [],
-"kind": "club",
-"url": "https://thegreyspace.net/program/sun-down-2/",
-"venue": null
-}
-]
+"h": "fd78c48fa0134c7f",
+"t": 1797584201.7252784,
+"e": []
 },
 "https://laak.club/agenda/": {
 "h": "c804713d121fa345",
@@ -2398,8 +2352,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "07bdc5803a5f4d53",
-"t": 1797544136.2224016,
+"h": "9c29b4beaeb73ba1",
+"t": 1797584209.5125241,
 "e": [
 {
 "date": "2026-12-18",
@@ -2411,6 +2365,16 @@
 ],
 "kind": "club",
 "url": "https://www.tivolivredenburg.nl/agenda/81450526/kraak-smaak-live-18-12-2026",
+"venue": null
+},
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Hitjesgolf",
+"artists": [],
+"kind": "club",
+"url": "https://www.tivolivredenburg.nl/agenda/60344497/hitjesgolf-18-12-2026",
 "venue": null
 },
 {
@@ -3282,5 +3246,23 @@
 "h": "7b4cc88b57d82cf1",
 "t": 1797459693.718404,
 "e": []
+},
+"https://timeisthenew.space/titns-event/marsman-all-night-long-dark-edition/": {
+"h": "6e4e9bbd7ada8fe2",
+"t": 1797584178.6715739,
+"e": [
+{
+"date": "2026-12-18",
+"start": "22:00",
+"end": "03:00",
+"title": "Marsman – The Dark Edition (All Night)",
+"artists": [
+"Marsman"
+],
+"kind": "club",
+"url": "https://timeisthenewspace.stager.co/shop/default",
+"venue": null
+}
+]
 }
 }

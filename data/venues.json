@@ -2866,6 +2866,10 @@
   "lon": 6.9384629,
   "q": "OFF Bar, Germany"
  },
+ "off location wms koln bickendorf|keulen": {
+  "miss": true,
+  "t": 1797584385.6192799
+ },
  "oldehoofsterkerkhof|leeuwarden": {
   "city": null,
   "how": "nominatim",
@@ -4244,6 +4248,13 @@
   "lat": 52.3959849,
   "lon": 4.8784789,
   "q": "Danzigerkade 1, 1013 AP Amsterdam, Amsterdam"
+ },
+ "werkplaats|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3537723,
+  "lon": 4.9119,
+  "q": "Werkplaats, Amsterdam"
  },
  "werkspoorkathedraal|utrecht": {
   "city": null,
