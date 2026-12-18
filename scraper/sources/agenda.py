@@ -64,6 +64,29 @@ def _page(http, url):
     return r.url, BeautifulSoup(r.text, "html.parser")
 
 
+_BROWSER = None
+
+
+def _rendered(url, log):
+    """The page after JavaScript has run (headless Chromium), for agendas that load client-side.
+    Returns a soup, or None when no browser is available."""
+    global _BROWSER
+    try:
+        if _BROWSER is None:
+            from playwright.sync_api import sync_playwright
+            _BROWSER = sync_playwright().start().chromium.launch()
+        page = _BROWSER.new_page(user_agent="Mozilla/5.0 (compatible; dansplan-agenda/1.0; +https://mixil74.github.io/dansplan/)")
+        try:
+            page.goto(url, wait_until="networkidle", timeout=30000)
+            page.wait_for_timeout(1500)
+            return page.url, BeautifulSoup(page.content(), "html.parser")
+        finally:
+            page.close()
+    except Exception as e:  # noqa: BLE001
+        log(f"agenda: browser voor {url} mislukt: {type(e).__name__}: {str(e)[:120]}")
+        return None
+
+
 def find_agenda(http, site, log):
     """The homepage link that most looks like the agenda; the homepage itself if none."""
     final, soup = _page(http, site)
@@ -102,8 +125,14 @@ def scrape_site(http, site, cfg, cache, log, budget):
     if soup is None:
         agenda, soup = _page(http, agenda)
     text, links = page_text(soup, agenda)
+    if len(text) < 300 or site.get("render"):
+        r = _rendered(agenda, log)
+        if r:
+            agenda, soup = r
+            text, links = page_text(soup, agenda)
+            log(f"agenda: {name}: met browser geladen ({len(text)} tekens)")
     if len(text) < 300:
-        log(f"agenda: {name}: pagina bijna leeg ({len(text)} tekens), waarschijnlijk JavaScript nodig")
+        log(f"agenda: {name}: pagina bijna leeg ({len(text)} tekens), ook na JavaScript")
         return [], 0
     h = hashlib.sha1(text.encode()).hexdigest()[:16]
     hit = cache.get(agenda)
