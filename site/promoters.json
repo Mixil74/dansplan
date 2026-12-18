@@ -2871,6 +2871,26 @@
   "is_venue": false
  },
  {
+  "name": "JTMusic",
+  "ra": "https://ra.co/promoters/148666",
+  "instagram": null,
+  "website": null,
+  "followers": 294,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "John Doe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-02",
+  "is_venue": false
+ },
+ {
   "name": "PALET",
   "ra": "https://ra.co/promoters/103817",
   "instagram": null,
@@ -3235,7 +3255,7 @@
   "ra": "https://ra.co/promoters/108042",
   "instagram": "vybz.events",
   "website": "https://vybzevents.com",
-  "followers": 52,
+  "followers": 53,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"

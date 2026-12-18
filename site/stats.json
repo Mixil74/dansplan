@@ -1,14 +1,14 @@
 {
  "day": "2026-12-18",
- "generated": "2026-12-18T08:59",
- "total": 1452,
- "week": 335,
- "ig_events": 304,
+ "generated": "2026-12-18T10:47",
+ "total": 1455,
+ "week": 336,
+ "ig_events": 307,
  "sources": 282,
  "sources_live": 122,
- "tonight": 115,
+ "tonight": 116,
  "amsterdam_week": 149,
  "problems": 14,
- "subject": "Dansplan: 335 feesten deze week, 115 vanavond",
- "text": "Dansplan, 18-12-2026 (scrape van 2026-12-18T08:59, 914 s)\n\nFeesten op de kaart: 1452 (-9)\n  vanavond: 115\n  komende 7 dagen: 335 (-2), waarvan Amsterdam 149\n\nBronnen: 282 (+1), met minstens één feest: 122 (+0)\n  websites: 43 van 100 leveren iets\n  Instagram: 79 van 182 leveren iets, samen 304 feesten (-5)\n  Instagram-posts door het taalmodel: 12 (betaalde key gebruikt)\n  beste Instagram-bronnen: @thetimetable 60, @happyfeelings.official 15, @sissis.amsterdam 10, @radioradio.radio 8, @podiumvictorie 8\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (3): @100_procent_katoen, @dkmntl, The Grey Space In The Middle\n\nMeldingen in de log (14):\n  08:53:13 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/\n  08:55:54 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  08:56:02 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  08:56:42 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  08:57:28 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnecti\n  08:57:31 instagram: @bardancingmultipla: Invalid user id\n  08:57:34 instagram: @br020: Invalid user id\n  08:57:36 instagram: @denadamusicwinefoodbar: Invalid user id\n\nhttps://mixil74.github.io/dansplan/"
+ "subject": "Dansplan: 336 feesten deze week, 116 vanavond",
+ "text": "Dansplan, 18-12-2026 (scrape van 2026-12-18T10:47, 488 s)\n\nFeesten op de kaart: 1455 (-6)\n  vanavond: 116\n  komende 7 dagen: 336 (-1), waarvan Amsterdam 149\n\nBronnen: 282 (+1), met minstens één feest: 122 (+0)\n  websites: 43 van 100 leveren iets\n  Instagram: 79 van 182 leveren iets, samen 307 feesten (-2)\n  Instagram-posts door het taalmodel: 5 (betaalde key gebruikt)\n  beste Instagram-bronnen: @thetimetable 60, @happyfeelings.official 15, @sissis.amsterdam 10, @radioradio.radio 8, @podiumvictorie 8\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (3): @100_procent_katoen, @dkmntl, The Grey Space In The Middle\n\nMeldingen in de log (14):\n  10:41:58 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/\n  10:42:34 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  10:42:44 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  10:43:46 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  10:44:29 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnecti\n  10:44:32 instagram: @bardancingmultipla: Invalid user id\n  10:44:33 instagram: @br020: Invalid user id\n  10:44:34 instagram: @denadamusicwinefoodbar: Invalid user id\n\nhttps://mixil74.github.io/dansplan/"
 }
