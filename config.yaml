@@ -294,7 +294,7 @@ jsonld_sources:
 
 # Venue websites without event data in the page: a language model reads the agenda page.
 # Found from the homepage unless 'agenda:' is given. Re-read only when the page changes.
-agenda_max_reads: 60     # language-model reads per run
+agenda_max_reads: 90     # language-model reads per run
 agenda_sites:
   - name: "Bar Bukowski"
     url: https://barbukowski.nl
@@ -531,6 +531,58 @@ agenda_sites:
   - name: "Parallel"
     url: https://parallel.am/
     city: "Amsterdam"
+  - name: "I amsterdam clubbing"
+    url: https://www.iamsterdam.com
+    agenda: https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing
+    city: "Amsterdam"
+  - name: "I amsterdam clubbing p1"
+    url: https://www.iamsterdam.com
+    agenda: https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1
+    city: "Amsterdam"
+  - name: "I amsterdam clubbing p2"
+    url: https://www.iamsterdam.com
+    agenda: https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=2
+    city: "Amsterdam"
+  - name: "Uitagenda Utrecht nightlife"
+    url: https://www.uitagendautrecht.nl
+    agenda: https://www.uitagendautrecht.nl/en/genre/nightlife/
+    city: "Utrecht"
+  - name: "Mood Amsterdam"
+    url: https://events.musicofourdesire.com
+    agenda: https://events.musicofourdesire.com/events/Amsterdam/genre/electronic
+    city: "Amsterdam"
+  - name: "Mood Rotterdam"
+    url: https://events.musicofourdesire.com
+    agenda: https://events.musicofourdesire.com/events/Rotterdam/genre/electronic
+    city: "Rotterdam"
+  - name: "Mood Utrecht"
+    url: https://events.musicofourdesire.com
+    agenda: https://events.musicofourdesire.com/events/Utrecht/genre/electronic
+    city: "Utrecht"
+  - name: "Mood Den Haag"
+    url: https://events.musicofourdesire.com
+    agenda: https://events.musicofourdesire.com/events/The%20Hague/genre/electronic
+    city: "Den Haag"
+  - name: "Mood Eindhoven"
+    url: https://events.musicofourdesire.com
+    agenda: https://events.musicofourdesire.com/events/Eindhoven/genre/electronic
+    city: "Eindhoven"
+  - name: "Mood Groningen"
+    url: https://events.musicofourdesire.com
+    agenda: https://events.musicofourdesire.com/events/Groningen/genre/electronic
+    city: "Groningen"
+  - name: "Mood Antwerpen"
+    url: https://events.musicofourdesire.com
+    agenda: https://events.musicofourdesire.com/events/Antwerp/genre/electronic
+    city: "Antwerpen"
+  - name: "Mood Brussel"
+    url: https://events.musicofourdesire.com
+    agenda: https://events.musicofourdesire.com/events/Brussels/genre/electronic
+    city: "Brussel"
+  - name: "Mood Gent"
+    url: https://events.musicofourdesire.com
+    agenda: https://events.musicofourdesire.com/events/Ghent/genre/electronic
+    city: "Gent"
 
 # Instagram: posts van deze accounts worden met een taalmodel omgezet in feesten.
 # Nodig: secrets IG_TOKEN (Meta) en GEMINI_API_KEY (Google AI Studio).
