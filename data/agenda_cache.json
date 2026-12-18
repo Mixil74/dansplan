@@ -208,8 +208,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "f87b79cd020250e0",
-"t": 1797636646.444014,
+"h": "02aa1eea73485860",
+"t": 1797638065.6744463,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -1516,8 +1516,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "b4bc38486651455f",
-"t": 1797636687.7233555,
+"h": "4975959f05e43760",
+"t": 1797638261.7660565,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -2094,24 +2094,9 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "1838037d85d7c5a7",
-"t": 1797538899.050446,
-"e": [
-{
-"date": "2026-12-18",
-"start": "18:00",
-"end": "22:00",
-"title": "Zenith X Koda w/ airflo (live), achetray & sign.nah",
-"artists": [
-"airflo",
-"achetray",
-"sign.nah"
-],
-"kind": "club",
-"url": "https://luister.club/event/zenith-x-koda-w-airflo-achetray-sign-nah/",
-"venue": null
-}
-]
+"h": "0fb8c6afbee964e7",
+"t": 1797638311.4136107,
+"e": []
 },
 "https://leidse-amsterdam.com/events/": {
 "h": "3959865b5a030280",
@@ -3815,5 +3800,569 @@
 "h": "311b8ddf3b62c250",
 "t": 1797636717.9238052,
 "e": []
+},
+"https://be-ne-lux.bar/": {
+"h": "fcac60587f67a0cc",
+"t": 1797638046.8373337,
+"e": []
+},
+"https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
+"h": "a6078918cac50016",
+"t": 1797638059.9960308,
+"e": []
+},
+"https://radioradio.radio/club": {
+"h": "4b0f1da5667f9716",
+"t": 1797638092.6701853,
+"e": [
+{
+"date": "2026-12-18",
+"start": "23:00",
+"end": "05:00",
+"title": "Tom Trago All Night",
+"artists": [
+"Tom Trago"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/tom-trago-all-night/shop",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": "23:00",
+"end": "05:00",
+"title": "D Stone invites DJ Tennis",
+"artists": [
+"D Stone",
+"DJ Tennis"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/dj-tennis-d-stone/shop",
+"venue": null
+},
+{
+"date": "2026-12-20",
+"start": "22:00",
+"end": "04:00",
+"title": "DOTS",
+"artists": [
+"Midas Field",
+"Julian Wijn"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/dots/shop",
+"venue": null
+},
+{
+"date": "2026-12-22",
+"start": "22:00",
+"end": "04:00",
+"title": "LIMACE",
+"artists": [],
+"kind": "club",
+"url": "https://radioradio.weticket.io/limace/shop",
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": "23:00",
+"end": "05:00",
+"title": "Christmas Christmas: FERMI w/ Intergalactic Gary • Loud-E • Wera",
+"artists": [
+"Intergalactic Gary",
+"Loud-E",
+"Wera"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/christmas-christmas-fermix-radio-radio/shop",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "06:00",
+"title": "NYE: Dam Swindle • Cinnaman & Monty DJ • Kléo & Diggy Doug • Retromigration",
+"artists": [
+"Dam Swindle",
+"Cinnaman",
+"Monty DJ",
+"Kléo",
+"Diggy Doug",
+"Retromigration"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/nye-at-radioradio/shop",
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": "17:00",
+"end": "05:00",
+"title": "NYD: Doppelgang • Elias Mazian • Emvae & Moxes • Laura Meester • Makam",
+"artists": [
+"Doppelgang",
+"Elias Mazian",
+"Emvae",
+"Moxes",
+"Laura Meester",
+"Makam"
+],
+"kind": "club",
+"url": "http://radioradio.weticket.io/nyd/shop",
+"venue": null
+},
+{
+"date": "2027-01-02",
+"start": "23:00",
+"end": "05:00",
+"title": "Detroit In Effect • Serge",
+"artists": [
+"Detroit In Effect",
+"Serge"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/serge-detroit-in-effect/shop",
+"venue": null
+},
+{
+"date": "2027-01-08",
+"start": "23:00",
+"end": "05:00",
+"title": "Angel D'lite ･ ZTO",
+"artists": [
+"Angel D'lite",
+"ZTO"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/angel-dlite-zto/shop",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": "23:00",
+"end": "05:00",
+"title": "De Sluwe Vos invites Rosati",
+"artists": [
+"De Sluwe Vos",
+"Rosati"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/de-sluwe-vos-rosati/shop",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": "23:00",
+"end": "05:00",
+"title": "Ineffekt ･ Andy ･ Jerrau",
+"artists": [
+"Ineffekt",
+"Andy",
+"Jerrau"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/ineffekt-andy-jerrau/shop",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": "23:00",
+"end": "05:00",
+"title": "bae2bae: Cinthie ･ MEAT all night",
+"artists": [
+"Cinthie",
+"MEAT"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/bae2bae-cinthie-meat-all-night/shop",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": "23:00",
+"end": "05:00",
+"title": "PHIA invites Sandrien (House Set)",
+"artists": [
+"PHIA",
+"Sandrien"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/phia-invites-sandrien-house-set/shop",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": "23:00",
+"end": "05:00",
+"title": "Hannecart invites Human Space Machine ･ Hervé",
+"artists": [
+"Hannecart",
+"Human Space Machine",
+"Hervé"
+],
+"kind": "club",
+"url": "https://radioradio.weticket.io/hannecart-human-space-machine-herve/shop",
+"venue": null
+}
+]
+},
+"https://sexyland.world/projects/events/": {
+"h": "94dad72c6ac8daca",
+"t": 1797638101.3465137,
+"e": []
+},
+"https://nachbar.stager.co/shop/nachbar": {
+"h": "8275f64d15fdb53c",
+"t": 1797638120.4889169,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Fabio Santos B2B Mance ALL NIGHT LONG",
+"artists": [
+"Fabio Santos",
+"Mance"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "LOLSNAKE ALL NIGHT LONG.",
+"artists": [
+"LOLSNAKE"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-20",
+"start": null,
+"end": null,
+"title": "Jan Koster All night long",
+"artists": [
+"Jan Koster"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-24",
+"start": null,
+"end": null,
+"title": "Cristel Ball, Get a Grip, Zach from Sales, Cinnaman",
+"artists": [
+"Cristel Ball",
+"Get a Grip",
+"Zach from Sales",
+"Cinnaman"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-25",
+"start": null,
+"end": null,
+"title": "Say Lez All night long",
+"artists": [
+"Say Lez"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": null,
+"end": null,
+"title": "Cybersex All night long",
+"artists": [
+"Cybersex"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-27",
+"start": null,
+"end": null,
+"title": "Espen B2B Netnak All night long",
+"artists": [
+"Espen",
+"Netnak"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "NYE w/ Vuur + Carlos Valdez",
+"artists": [
+"Vuur",
+"Carlos Valdez"
+],
+"kind": "club",
+"url": null,
+"venue": null
+}
+]
+},
+"https://www.melkweg.nl/nl/": {
+"h": "45d33c0a7d047d5c",
+"t": 1797638252.165008,
+"e": [
+{
+"date": "2026-12-18",
+"start": null,
+"end": null,
+"title": "Fiesta Macumba",
+"artists": [
+"Fiesta Macumba"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/fiesta-macumba-18-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Raving Charlie",
+"artists": [
+"Raving Charlie"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/raving-charlie-19-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-28",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: JESSEE!",
+"artists": [
+"JESSEE!"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-jessee-28-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "Encore New Years Eve 2026",
+"artists": [
+"Encore"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/encore-new-years-eve-2026-31-12-2026/",
+"venue": null
+},
+{
+"date": "2027-01-08",
+"start": null,
+"end": null,
+"title": "gladde paling presenteert: VISSA",
+"artists": [
+"gladde paling"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/gladde-paling-presenteert-vissa-08-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "Homohop",
+"artists": [
+"Homohop"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/homohop-09-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-11",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: GRIDLOK!",
+"artists": [
+"GRIDLOK!"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-11-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-12",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-12-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "80's verantwoord",
+"artists": [
+"80's verantwoord"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/80s-verantwoord-15-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "Disco Snolly",
+"artists": [
+"Disco Snolly"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/disco-snolly-16-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-18",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: MRM COLLECTIVE!",
+"artists": [
+"MRM COLLECTIVE!"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-18-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "Italorator",
+"artists": [
+"Italorator"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/italorator-22-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-25",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: ANT TC1!",
+"artists": [
+"ANT TC1!"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-25-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-28",
+"start": null,
+"end": null,
+"title": "DJ Habibeats",
+"artists": [
+"DJ Habibeats"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/dj-habibeats-28-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "TONY JUNIOR PRESENTS",
+"artists": [
+"Tony Junior"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/tony-junior-presents-30-01-2027/",
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": null,
+"end": null,
+"title": "ALTÉGO",
+"artists": [
+"ALTÉGO"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/altego-05-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": null,
+"end": null,
+"title": "JAZZY invites",
+"artists": [
+"JAZZY"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/jazzy-invites-05-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "TDJ",
+"artists": [
+"TDJ"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/tdj-06-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-07",
+"start": null,
+"end": null,
+"title": "Keywest",
+"artists": [
+"Keywest"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/keywest-07-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-17",
+"start": null,
+"end": null,
+"title": "Boombox",
+"artists": [
+"Boombox"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/boombox-17-02-2027/",
+"venue": null
+}
+]
 }
 }
