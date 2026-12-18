@@ -1029,6 +1029,13 @@
   "lon": 4.8747611,
   "q": "George Gershwinlaan 101, 1082 MT Amsterdam, Amsterdam"
  },
+ "crowne plaza amsterdam zuid|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3358672,
+  "lon": 4.87459,
+  "q": "Crowne Plaza Amsterdam Zuid, Amsterdam"
+ },
  "cruise terminal rotterdam|rotterdam": {
   "city": "Rotterdam",
   "how": "source",
