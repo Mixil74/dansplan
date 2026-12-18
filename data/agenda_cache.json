@@ -302,13 +302,30 @@
 "e": []
 },
 "https://ot301.nl/agenda": {
-"h": "6876aefc923f33f5",
-"t": 1797535226.376431,
-"e": []
+"h": "ca3481314ce16101",
+"t": 1797621264.3382595,
+"e": [
+{
+"date": "2026-12-18",
+"start": "22:00",
+"end": "03:00",
+"title": "TWINty-7",
+"artists": [
+"Sens",
+"Levoir",
+"Maysa Chahbari",
+"SAYLESS",
+"Obbe Tibben"
+],
+"kind": "club",
+"url": "https://amsterdamalternative.nl/tickets/23617",
+"venue": "Studios"
+}
+]
 },
 "https://pllek.nl/agenda/": {
-"h": "9d588f27d6213dd5",
-"t": 1797505751.1009102,
+"h": "16f130ebc6b59e95",
+"t": 1797621314.6316454,
 "e": [
 {
 "date": "2026-12-18",
@@ -994,8 +1011,8 @@
 "e": []
 },
 "https://www.volkshotel.nl/agenda": {
-"h": "96994a582e642f0c",
-"t": 1797584152.8202693,
+"h": "c85a3385cc56e35b",
+"t": 1797621334.1584187,
 "e": [
 {
 "date": "2026-12-18",
@@ -1025,13 +1042,13 @@
 "date": "2026-12-18",
 "start": "23:59",
 "end": "06:00",
-"title": "Doka Studio w/ Stella Zekri | Eileen",
+"title": "Doka Studio w/ Stella Zekri | Vasco",
 "artists": [
 "Stella Zekri",
-"Eileen"
+"Vasco"
 ],
 "kind": "club",
-"url": "https://www.volkshotel.nl/agenda/doka/doka-studio-w-stella-zekri-eileen/",
+"url": "https://www.volkshotel.nl/agenda/doka/doka-studio-w-stella-zekri-vasco/",
 "venue": "Doka"
 },
 {
@@ -1112,8 +1129,8 @@
 ]
 },
 "https://skatecafe.weticket.io/": {
-"h": "7dd9a5b4f4e60452",
-"t": 1797527316.9079227,
+"h": "539b37f54ba6c0d2",
+"t": 1797621324.0193086,
 "e": [
 {
 "date": "2026-12-18",
@@ -1139,7 +1156,7 @@
 "date": "2026-12-19",
 "start": "22:00",
 "end": null,
-"title": "[SOLD OUT] 10 JAAR SKATE W/ BERKAN V8, BRASS RAVE UNIT (LIVE), CRISTEL & SJAAK, DJ 30SECONDS, DJ BA & CO B2B MAX VET, DJ SCHOOLFEEST, DOPPELGANG, EDGAR RAMIRO, EYCEE B2B LIEKE TR, FUNTASTIC 10, JAN KOSTER, KLEINE CRACK (DJ), KUTTECLUB & MORE",
+"title": "10 JAAR SKATE W/ BERKAN V8, BRASS RAVE UNIT (LIVE), CRISTEL & SJAAK, DJ 30SECONDS, DJ BA & CO B2B MAX VET, DJ SCHOOLFEEST, DOPPELGANG, EDGAR RAMIRO, EYCEE B2B LIEKE TR, FUNTASTIC 10, JAN KOSTER, KLEINE CRACK (DJ), KUTTECLUB & MORE",
 "artists": [
 "BERKAN V8",
 "BRASS RAVE UNIT",
@@ -1163,7 +1180,7 @@
 "date": "2027-01-01",
 "start": "07:00",
 "end": null,
-"title": "Skatecafe ...IsBurning - New Year's Marathon",
+"title": "...IsBurning - New Year's Marathon",
 "artists": [],
 "kind": "club",
 "url": "https://skatecafe.weticket.io/skatecafe-isburning-new-year-s-marathon",
@@ -1179,6 +1196,28 @@
 ],
 "kind": "club",
 "url": "https://skatecafe.weticket.io/moody-mehran-all-night",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": "22:00",
+"end": null,
+"title": "IDENTIFIED PATIENT | ALL NIGHT LONG",
+"artists": [
+"IDENTIFIED PATIENT"
+],
+"kind": "club",
+"url": "https://skatecafe.weticket.io/identified-patient-all-night-long",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": "19:00",
+"end": null,
+"title": "SUPER-SONIC SERIES x SKATECAFE",
+"artists": [],
+"kind": "club",
+"url": "https://skatecafe.weticket.io/super-sonic-jam-x-skatecafe-2",
 "venue": null
 },
 {
@@ -1354,8 +1393,8 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "1e991c2811388c54",
-"t": 1797584158.7832308,
+"h": "008dfc6d648bf7ad",
+"t": 1797621342.9567547,
 "e": [
 {
 "date": "2026-12-18",
@@ -1375,6 +1414,16 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/disco-arabesquo/2944647",
+"venue": null
+},
+{
+"date": "2026-12-22",
+"start": "20:00",
+"end": null,
+"title": "DIP: Dark Music for Happy People",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/dark-music-for-happy-people/2944593",
 "venue": null
 },
 {
@@ -1398,10 +1447,20 @@
 "venue": "Kelder"
 },
 {
+"date": "2027-01-08",
+"start": "23:59",
+"end": null,
+"title": "ICONIC",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/iconic/2924506",
+"venue": null
+},
+{
 "date": "2027-01-14",
 "start": "23:59",
 "end": null,
-"title": "DIP - CLUB KIDS Presents:LUXTURA",
+"title": "DIP - CLUB KIDS Presents: LUXTURA",
 "artists": [],
 "kind": "club",
 "url": null,
@@ -1462,8 +1521,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "92e3bc118142427c",
-"t": 1797590564.5028715,
+"h": "9e089166b23cbee6",
+"t": 1797621345.1335173,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -2352,8 +2411,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "38c4494114199ee0",
-"t": 1797590634.1458745,
+"h": "fda2bb9e8ecf0c8a",
+"t": 1797621419.2711172,
 "e": [
 {
 "date": "2026-12-18",
@@ -2389,6 +2448,26 @@
 ],
 "kind": "club",
 "url": "https://www.tivolivredenburg.nl/agenda/87806692/hush-traumer-joss-dean-dolore-18-12-2026",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "Afrolounge",
+"artists": [],
+"kind": "club",
+"url": "https://www.tivolivredenburg.nl/agenda/30249155/afrolounge-19-12-2026",
+"venue": null
+},
+{
+"date": "2026-12-19",
+"start": null,
+"end": null,
+"title": "WinterPANN",
+"artists": [],
+"kind": "club",
+"url": "https://www.tivolivredenburg.nl/agenda/39029205/winterpann-19-12-2026",
 "venue": null
 }
 ]

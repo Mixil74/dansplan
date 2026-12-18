@@ -710,6 +710,13 @@
   "lat": 51.216464,
   "lon": 4.414758
  },
+ "central studios|utrecht": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.1029389,
+  "lon": 5.0830509,
+  "q": "Gietijzerstraat 3-5, Utrecht"
+ },
  "centrale markthal|amsterdam": {
   "city": null,
   "how": "nominatim",
@@ -967,6 +974,13 @@
   "lat": 50.942272,
   "lon": 6.935116
  },
+ "club zand|castricum": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.5562973,
+  "lon": 4.6061958,
+  "q": "Club Zand, Castricum"
+ },
  "club zimmermanns|germany": {
   "miss": true,
   "t": 1797540479.4133832
@@ -1157,6 +1171,12 @@
   "lat": 52.374158,
   "lon": 4.8726931,
   "q": "De Nieuwe Anita, Amsterdam"
+ },
+ "de onderbroek|nijmegen": {
+  "city": "Nijmegen",
+  "how": "source",
+  "lat": 51.844024,
+  "lon": 5.865954
  },
  "de oude meerdijk|emmen": {
   "city": null,
@@ -2217,6 +2237,10 @@
   "miss": true,
   "t": 1797347893.0127776
  },
+ "kino sendlinger tor|munich": {
+  "miss": true,
+  "t": 1797621611.5064912
+ },
  "kleine zaal|amsterdam": {
   "miss": true,
   "t": 1797335383.7039073
@@ -2370,6 +2394,13 @@
   "lat": 50.8369582,
   "lon": 4.3487215,
   "q": "Le Petit Lion, Rue Haute 232, 1000 Bruxelles, Brussel"
+ },
+ "leeghwaterpark|purmerend": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.5024062,
+  "lon": 4.9725734,
+  "q": "Leeghwaterpark, Purmerend"
  },
  "leidseplein|amsterdam": {
   "city": null,
@@ -3447,6 +3478,12 @@
   "lon": 4.7668959,
   "q": "Koelmalaan 350, Alkmaar"
  },
+ "ruishuis|eindhoven": {
+  "city": "Eindhoven",
+  "how": "source",
+  "lat": 51.452359,
+  "lon": 5.461161
+ },
  "salon des amateurs|dusseldorf": {
   "city": "Düsseldorf",
   "how": "source",
@@ -3918,6 +3955,10 @@
   "miss": true,
   "t": 1797383059.8268726
  },
+ "the dream machine|den haag": {
+  "miss": true,
+  "t": 1797621609.853342
+ },
  "the grey space in the middle|den haag": {
   "city": "Den Haag",
   "how": "source",
@@ -3971,6 +4012,13 @@
   "how": "audit",
   "lat": 52.080698,
   "lon": 4.308949
+ },
+ "the tequila club amsterdam|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3651045,
+  "lon": 4.8820583,
+  "q": "Korte Leidsedwarsstraat 28, 1017 RC Amsterdam, Amsterdam"
  },
  "therapy bar|belgique": {
   "city": null,
@@ -4360,6 +4408,12 @@
   "how": "audit",
   "lat": 52.223341,
   "lon": 6.89563
+ },
+ "wintercircus arena|gent": {
+  "city": "Gent",
+  "how": "source",
+  "lat": 51.04811,
+  "lon": 3.728003
  },
  "worm|rotterdam": {
   "city": "Rotterdam",
