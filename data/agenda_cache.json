@@ -2781,7 +2781,7 @@
 },
 "https://www.melkweg.nl/nl/agenda/?profile=Clubnacht": {
 "h": "809e61a6f1563a3d",
-"t": 1797672464.2624588,
+"t": 1797673715.2655663,
 "e": [
 {
 "date": "2026-12-19",
@@ -3180,7 +3180,7 @@
 "Ivy Lab",
 "Neffa-T",
 "Madam X b2b Thys",
-"Fryware b2b Minnie"
+"Fryware b2b Minnie (Live PA)"
 ],
 "kind": "club",
 "url": null,
@@ -3244,16 +3244,6 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/liever-lesbies-20-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-26",
-"start": null,
-"end": null,
-"title": "Raving Charlie",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/raving-charlie-26-02-2027/",
 "venue": null
 }
 ]
