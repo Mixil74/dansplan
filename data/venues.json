@@ -717,6 +717,13 @@
   "lat": 51.216464,
   "lon": 4.414758
  },
+ "central station antwerp|antwerpen": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.217459,
+  "lon": 4.4208434,
+  "q": "Central Station Antwerp, Antwerpen"
+ },
  "central studios|utrecht": {
   "city": null,
   "how": "nominatim",
@@ -737,6 +744,13 @@
   "lat": 51.055988,
   "lon": 3.7284488,
   "q": "Charlatan, Belgium"
+ },
+ "charlatan|gent": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.055988,
+  "lon": 3.7284488,
+  "q": "Vlasmarkt  6, Gent"
  },
  "chasseveld|breda": {
   "city": null,

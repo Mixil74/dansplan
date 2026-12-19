@@ -208,8 +208,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "02aa1eea73485860",
-"t": 1797661768.120558,
+"h": "bb4bfcf7eb28fc3c",
+"t": 1797672068.6105926,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -2780,29 +2780,9 @@
 ]
 },
 "https://www.melkweg.nl/nl/agenda/?profile=Clubnacht": {
-"h": "4643048bee096eab",
-"t": 1797636161.9593349,
+"h": "809e61a6f1563a3d",
+"t": 1797672464.2624588,
 "e": [
-{
-"date": "2026-12-18",
-"start": null,
-"end": null,
-"title": "90's NOW",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/90s-now-18-12-2026/",
-"venue": null
-},
-{
-"date": "2026-12-18",
-"start": null,
-"end": null,
-"title": "Fiesta Macumba",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/fiesta-macumba-18-12-2026/",
-"venue": null
-},
 {
 "date": "2026-12-19",
 "start": null,
@@ -2841,7 +2821,7 @@
 "artists": [
 "Cheeky x Junglism",
 "Bojcot",
-"Multiplex (DJ set)",
+"Multiplex",
 "Majestic b2b Spud",
 "FLF",
 "Default b2b Vita Noctis"
@@ -2939,6 +2919,22 @@
 "venue": null
 },
 {
+"date": "2027-01-11",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: GRIDLOK!",
+"artists": [
+"Gridlok",
+"48Past",
+"Adi-J",
+"Lirios",
+"A-Kid"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-11-01-2027/",
+"venue": null
+},
+{
 "date": "2027-01-12",
 "start": null,
 "end": null,
@@ -2976,10 +2972,32 @@
 "date": "2027-01-16",
 "start": null,
 "end": null,
-"title": "Cybersex presents: Amsterdams Finest",
+"title": "Cybersex presents:",
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-18",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: MRM COLLECTIVE!",
+"artists": [
+"MRM Collective",
+"Sændo",
+"Chaz T",
+"Neo",
+"Noya",
+"Silver",
+"PJK",
+"Fabski",
+"Odyssey",
+"WLLM",
+"A-Kid"
+],
+"kind": "club",
+"url": null,
 "venue": null
 },
 {
@@ -3026,6 +3044,22 @@
 "venue": null
 },
 {
+"date": "2027-01-25",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: ANT TC1!",
+"artists": [
+"Ant TC1",
+"Ter3nce",
+"Serpnt",
+"Tamza",
+"A-kid"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-25-01-2027/",
+"venue": null
+},
+{
 "date": "2027-01-26",
 "start": null,
 "end": null,
@@ -3044,9 +3078,7 @@
 "start": null,
 "end": null,
 "title": "DJ Habibeats",
-"artists": [
-"DJ Habibeats"
-],
+"artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/dj-habibeats-28-01-2027/",
 "venue": null
@@ -3185,13 +3217,43 @@
 "venue": null
 },
 {
-"date": "2027-02-16",
+"date": "2027-02-19",
 "start": null,
 "end": null,
-"title": "Jakov Jozinović",
+"title": "Rinzen",
 "artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/jakov-jozinovic-16-02-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/rinzen-19-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-19",
+"start": null,
+"end": null,
+"title": "Zer00's Heroes",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/zer00s-heroes-19-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-20",
+"start": null,
+"end": null,
+"title": "Liever Lesbies",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/liever-lesbies-20-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-26",
+"start": null,
+"end": null,
+"title": "Raving Charlie",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/raving-charlie-26-02-2027/",
 "venue": null
 }
 ]

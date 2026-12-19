@@ -1,14 +1,14 @@
 {
  "day": "2026-12-19",
- "generated": "2026-12-19T08:42",
- "total": 1395,
- "week": 251,
+ "generated": "2026-12-19T09:31",
+ "total": 1372,
+ "week": 245,
  "ig_events": 262,
- "sources": 288,
- "sources_live": 124,
- "tonight": 156,
- "amsterdam_week": 118,
- "problems": 15,
- "subject": "Dansplan: 251 feesten deze week, 156 vanavond",
- "text": "Dansplan, 19-12-2026 (scrape van 2026-12-19T08:42, 479 s)\n\nFeesten op de kaart: 1395 (-107)\n  vanavond: 156\n  komende 7 dagen: 251 (-98), waarvan Amsterdam 118\n\nBronnen: 288 (+2), met minstens één feest: 124 (-3)\n  websites: 49 van 104 leveren iets\n  Instagram: 75 van 184 leveren iets, samen 262 feesten (-68)\n  Instagram-posts door het taalmodel: 16 (alles op de gratis key)\n  beste Instagram-bronnen: @thetimetable 33, @happyfeelings.official 16, @podiumvictorie 9, @sissis.amsterdam 8, @tolhuistuin 7\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (5): @hush.netherlands, @murmur.ams, @nachtwinkel020, @toytonics, @undrgrnd_amsterdam\n\nMeldingen in de log (15):\n  08:36:03 Techno Airlines: detail https://www.technoairlines.com/event/%f0%9d%97%a2%f0%9d%97%a8%f0%9d%97%aa%f0%9d%97%98-%f0%9d%97%a6%f0%9d%97%a7%f0%9d%97%9c%f0%9\n  08:37:28 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/\n  08:38:35 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  08:38:39 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  08:39:32 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  08:40:11 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnecti\n  08:40:28 instagram: @bardancingmultipla: Invalid user id\n  08:40:29 instagram: @br020: Invalid user id\n\nhttps://mixil74.github.io/dansplan/"
+ "sources": 307,
+ "sources_live": 116,
+ "tonight": 151,
+ "amsterdam_week": 110,
+ "problems": 16,
+ "subject": "Dansplan: 245 feesten deze week, 151 vanavond",
+ "text": "Dansplan, 19-12-2026 (scrape van 2026-12-19T09:31, 1387 s)\n\nFeesten op de kaart: 1372 (-130)\n  vanavond: 151\n  komende 7 dagen: 245 (-104), waarvan Amsterdam 110\n\nBronnen: 307 (+21), met minstens één feest: 116 (-11)\n  websites: 41 van 107 leveren iets\n  Instagram: 75 van 200 leveren iets, samen 262 feesten (-68)\n  Instagram-posts door het taalmodel: 0 (1 op de betaalde key)\n  beste Instagram-bronnen: @thetimetable 33, @happyfeelings.official 16, @podiumvictorie 9, @sissis.amsterdam 8, @tolhuistuin 7\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (15): @hush.netherlands, @murmur.ams, @nachtwinkel020, @toytonics, @undrgrnd_amsterdam, ANTIA, Doornroosje, Hemkade 48, PIP Den Haag, Pllek, Techno Airlines, Time is the new space, TivoliVredenburg, Toffler, Uitagenda Utrecht nightlife\n\nMeldingen in de log (16):\n  09:20:59 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/\n  09:21:12 agenda: Pllek: HTTPSConnectionPool(host='www.pllek.nl', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSConnection(host\n  09:22:26 agenda: Madam: HTTPConnectionPool(host='madamamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConnection(ho\n  09:27:47 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  09:27:51 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  09:28:29 agenda: THE OTHER SIDE: HTTPConnectionPool(host='www.the-other-side.nl', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTP\n  09:28:53 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  09:30:20 agenda: The Loft Amsterdam: HTTPConnectionPool(host='adamtoren.nl', port=80): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPConne\n\nhttps://mixil74.github.io/dansplan/"
 }
