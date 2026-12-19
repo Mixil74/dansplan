@@ -319,6 +319,26 @@ jsonld_sources:
     listing_urls:
       - https://www.rampageopenair.eu
 
+  - name: "Musikbunker Aachen"
+    site: https://mubu.ac
+    kind: club
+    city: "Aachen"
+    listing_urls:
+      - https://mubu.ac
+    follow: 'mubu\.ac/event/[^/?#]+/?$'
+    always_follow: true
+    max_details: 100
+
+  - name: "Projekt 42"
+    site: https://projekt42.info
+    kind: club
+    city: "Mönchengladbach"
+    listing_urls:
+      - https://projekt42.info
+    follow: 'projekt42\.info/event2/[^/?#]+/?$'
+    always_follow: true
+    max_details: 100
+
 # Venue websites without event data in the page: a language model reads the agenda page.
 # Found from the homepage unless 'agenda:' is given. Re-read only when the page changes.
 agenda_max_reads: 90     # language-model reads per run
@@ -1447,4 +1467,53 @@ instagram:
       name: "Jeugdhuis Wollewei"
       venue: "Jeugdhuis Wollewei"
       city: "Turnhout"
+      note: "suggested 2026-12-19"
+    - handle: nox_aachen
+      name: "NOX Aachen"
+      venue: "NOX Aachen"
+      city: "Aachen"
+      note: "suggested 2026-12-19"
+    - handle: graefenmg
+      name: "Graefen"
+      venue: "Graefen"
+      city: "Mönchengladbach"
+      note: "suggested 2026-12-19"
+    - handle: mikroport.club_krefeld
+      name: "Mikroport"
+      venue: "mikroport.club & gleis 18"
+      city: "Krefeld"
+      note: "suggested 2026-12-19"
+    - handle: radhauskleve
+      name: "Radhaus Kleve"
+      venue: "Radhaus Kleve"
+      city: "Kleve"
+      note: "suggested 2026-12-19"
+    - handle: fusion_muenster
+      name: "Fusion Club"
+      venue: "Fusion Club"
+      city: "Münster"
+      note: "suggested 2026-12-19"
+    - handle: conny_muenster
+      name: "Conny"
+      venue: "Conny"
+      city: "Münster"
+      note: "suggested 2026-12-19"
+    - handle: docklandsfestival
+      name: "Docklands Festival"
+      city: "Münster"
+      note: "suggested 2026-12-19"
+    - handle: kleine_freiheit
+      name: "Kleine Freiheit"
+      venue: "Kleine Freiheit"
+      city: "Osnabrück"
+      note: "suggested 2026-12-19"
+    - handle: sonnendeck_os
+      name: "Sonnendeck"
+      venue: "Sonnendeck"
+      city: "Osnabrück"
+      note: "suggested 2026-12-19"
+    - handle: gleistechno
+      name: "GLEIS"
+      venue: "Kleine Freiheit"
+      city: "Osnabrück"
       note: "suggested 2026-12-19"

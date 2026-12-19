@@ -1,4 +1,19 @@
 ## 2026-12-19
+- German border: 25 gevonden, 12 toegevoegd
+  - Musikbunker Aachen: Website: Musikbunker Aachen is a recognized venue hosting electronic music club nights and techno events within the allowed German border region.
+  - NOX Aachen: Agenda not readable, added Instagram @nox_aachen instead.
+  - Projekt 42: Website: Projekt 42 is a club in Mönchengladbach hosting regular electronic music events like techno, trance, and house.
+  - Graefen Club: Agenda not readable, added Instagram @graefenmg instead.
+  - Mikroport Club: Agenda not readable, added Instagram @mikroport.club_krefeld instead.
+  - Radhaus Kleve: Agenda not readable, added Instagram @radhauskleve instead.
+  - Fusion Club: Agenda not readable, added Instagram @fusion_muenster instead.
+  - CONNY: Agenda not readable, added Instagram @conny_muenster instead.
+  - Docklands Festival: Agenda not readable, added Instagram @docklandsfestival instead.
+  - Kleine Freiheit: Agenda not readable, added Instagram @kleine_freiheit instead.
+  - Sonnendeck Osnabrück: Agenda not readable, added Instagram @sonnendeck_os instead.
+  - GLEIS-TECHNO: Instagram @gleistechno: GLEIS is an active electronic music collective organizing techno events in Osnabrück.
+
+## 2026-12-19
 - Belgian border: 24 gevonden, 19 toegevoegd
   - Club Vaag: Website: Well-known underground electronic music nightclub located in Antwerp.
   - Ampere: Agenda not readable, added Instagram @ampere_antwerp instead.
