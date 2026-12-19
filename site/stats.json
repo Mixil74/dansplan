@@ -1,14 +1,14 @@
 {
  "day": "2026-12-19",
- "generated": "2026-12-19T01:54",
- "total": 1395,
- "week": 248,
+ "generated": "2026-12-19T06:34",
+ "total": 1376,
+ "week": 244,
  "ig_events": 257,
  "sources": 286,
- "sources_live": 122,
- "tonight": 153,
- "amsterdam_week": 115,
- "problems": 15,
- "subject": "Dansplan: 248 feesten deze week, 153 vanavond",
- "text": "Dansplan, 19-12-2026 (scrape van 2026-12-19T01:54, 828 s)\n\nFeesten op de kaart: 1395 (-107)\n  vanavond: 153\n  komende 7 dagen: 248 (-101), waarvan Amsterdam 115\n\nBronnen: 286 (+0), met minstens één feest: 122 (-5)\n  websites: 48 van 104 leveren iets\n  Instagram: 74 van 182 leveren iets, samen 257 feesten (-73)\n  Instagram-posts door het taalmodel: 0\n  beste Instagram-bronnen: @thetimetable 33, @happyfeelings.official 16, @podiumvictorie 9, @sissis.amsterdam 8, @tolhuistuin 7\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (6): @hush.netherlands, @murmur.ams, @nachtwinkel020, @toytonics, @undrgrnd_amsterdam, Time is the new space\n\nMeldingen in de log (15):\n  01:48:12 Techno Airlines: detail https://www.technoairlines.com/event/%f0%9d%97%a2%f0%9d%97%a8%f0%9d%97%aa%f0%9d%97%98-%f0%9d%97%a6%f0%9d%97%a7%f0%9d%97%9c%f0%9\n  01:48:58 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/\n  01:50:09 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  01:50:15 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  01:51:07 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  01:51:48 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnecti\n  01:52:04 instagram: @bardancingmultipla: Invalid user id\n  01:52:07 instagram: @br020: Invalid user id\n\nhttps://mixil74.github.io/dansplan/"
+ "sources_live": 120,
+ "tonight": 152,
+ "amsterdam_week": 114,
+ "problems": 17,
+ "subject": "Dansplan: 244 feesten deze week, 152 vanavond",
+ "text": "Dansplan, 19-12-2026 (scrape van 2026-12-19T06:34, 474 s)\n\nFeesten op de kaart: 1376 (-126)\n  vanavond: 152\n  komende 7 dagen: 244 (-105), waarvan Amsterdam 114\n\nBronnen: 286 (+0), met minstens één feest: 120 (-7)\n  websites: 46 van 104 leveren iets\n  Instagram: 74 van 182 leveren iets, samen 257 feesten (-73)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  beste Instagram-bronnen: @thetimetable 33, @happyfeelings.official 16, @podiumvictorie 9, @sissis.amsterdam 8, @tolhuistuin 7\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (8): @hush.netherlands, @murmur.ams, @nachtwinkel020, @toytonics, @undrgrnd_amsterdam, Doornroosje, Melkweg, Poppodium De Kade\n\nMeldingen in de log (17):\n  06:27:58 Techno Airlines: detail https://www.technoairlines.com/event/%f0%9d%97%a2%f0%9d%97%a8%f0%9d%97%aa%f0%9d%97%98-%f0%9d%97%a6%f0%9d%97%a7%f0%9d%97%9c%f0%9\n  06:28:35 Poppodium De Kade: https://dekadezaandam.nl mislukt: HTTPSConnectionPool(host='dekadezaandam.nl', port=443): Max retries exceeded with url: / (Caused b\n  06:29:12 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/\n  06:30:47 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  06:30:48 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  06:30:56 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  06:31:57 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  06:32:49 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnecti\n\nhttps://mixil74.github.io/dansplan/"
 }

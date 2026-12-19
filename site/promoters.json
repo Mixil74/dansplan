@@ -832,6 +832,26 @@
   "is_venue": true
  },
  {
+  "name": "THE OTHER SIDE",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/the-other-side-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 5,
+  "venues": [
+   "THE OTHER SIDE"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "Skatecafe",
   "ra": null,
   "instagram": null,
@@ -864,26 +884,6 @@
   "events": 5,
   "venues": [
    "Club Annie"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-19",
-  "is_venue": true
- },
- {
-  "name": "THE OTHER SIDE",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/the-other-side-amsterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 5,
-  "venues": [
-   "THE OTHER SIDE"
   ],
   "cities": [
    "Amsterdam"
@@ -4790,26 +4790,6 @@
   "is_venue": false
  },
  {
-  "name": "NADOE",
-  "ra": "https://ra.co/promoters/198067",
-  "instagram": "nadoe.eu",
-  "website": "https://nadoe.eu/",
-  "followers": 1,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Hexagon Brussels"
-  ],
-  "cities": [
-   "Brussel"
-  ],
-  "next": "2026-12-19",
-  "is_venue": false
- },
- {
   "name": "theothersideams",
   "ra": "https://ra.co/promoters/112339",
   "instagram": null,
@@ -4825,6 +4805,26 @@
   ],
   "cities": [
    "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": false
+ },
+ {
+  "name": "NADOE",
+  "ra": "https://ra.co/promoters/198067",
+  "instagram": "nadoe.eu",
+  "website": "https://nadoe.eu/",
+  "followers": 1,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Hexagon Brussels"
+  ],
+  "cities": [
+   "Brussel"
   ],
   "next": "2026-12-19",
   "is_venue": false
