@@ -24,23 +24,22 @@
   "name": "Lofi Amsterdam",
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
-  "website": "https://lofi.amsterdam",
+  "website": "https://www.lofi.amsterdam",
   "followers": 391,
-  "area": null,
+  "area": "Amsterdam",
   "sources": [
    "Lofi",
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 31,
+  "events": 30,
   "venues": [
-   "Lofi",
-   "Lofi Amsterdam"
+   "Lofi"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {

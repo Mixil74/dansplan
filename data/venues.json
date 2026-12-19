@@ -278,6 +278,13 @@
   "lat": 51.056566,
   "lon": 3.728624
  },
+ "bar san francisco|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3752067,
+  "lon": 4.9009395,
+  "q": "Bar San Francisco, Amsterdam"
+ },
  "bar theo|amsterdam": {
   "city": null,
   "how": "nominatim",
