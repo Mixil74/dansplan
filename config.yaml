@@ -1334,3 +1334,13 @@ instagram:
       name: "FSTM"
       city: "Amsterdam"
       note: "suggested 2026-12-18"
+    - handle: barstrangelove
+      name: "Bar Strangelove"
+      venue: "LAB111"
+      city: "Amsterdam"
+      note: "suggested 2026-12-19"
+    - handle: sfamsterdam
+      name: "Bar San Francisco"
+      venue: "Bar San Francisco"
+      city: "Amsterdam"
+      note: "suggested 2026-12-19"
