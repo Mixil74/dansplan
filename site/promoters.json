@@ -10,23 +10,23 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 38,
+  "events": 37,
   "venues": [
    "Madam"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
   "name": "Lofi Amsterdam",
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
-  "website": "https://www.lofi.amsterdam",
+  "website": "https://lofi.amsterdam",
   "followers": 391,
-  "area": "Amsterdam",
+  "area": null,
   "sources": [
    "Lofi",
    "Resident Advisor",
@@ -34,7 +34,8 @@
   ],
   "events": 31,
   "venues": [
-   "Lofi"
+   "Lofi",
+   "Lofi Amsterdam"
   ],
   "cities": [
    "Amsterdam"
@@ -53,14 +54,14 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 29,
+  "events": 28,
   "venues": [
    "Shelter Amsterdam"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -94,7 +95,7 @@
   "sources": [
    "Techno Airlines"
   ],
-  "events": 22,
+  "events": 23,
   "venues": [
    "John Doe"
   ],
@@ -102,27 +103,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-19",
-  "is_venue": true
- },
- {
-  "name": "Doka Amsterdam",
-  "ra": "https://ra.co/promoters/92729",
-  "instagram": "doka_amsterdam",
-  "website": "https://volkshotel.nl/doka",
-  "followers": 106,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 21,
-  "venues": [
-   "Doka"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
   "is_venue": true
  },
  {
@@ -147,6 +127,27 @@
   "is_venue": true
  },
  {
+  "name": "Doka Amsterdam",
+  "ra": "https://ra.co/promoters/92729",
+  "instagram": "doka_amsterdam",
+  "website": "https://volkshotel.nl/doka",
+  "followers": 106,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 20,
+  "venues": [
+   "Doka"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "Marijn",
   "ra": "https://ra.co/promoters/181710",
   "instagram": "supper.nl",
@@ -156,7 +157,7 @@
   "sources": [
    "Resident Advisor"
   ],
-  "events": 18,
+  "events": 17,
   "venues": [
    "Supperclub"
   ],
@@ -165,27 +166,6 @@
   ],
   "next": "2026-12-13",
   "is_venue": false
- },
- {
-  "name": "SISSI'S Amsterdam",
-  "ra": "https://ra.co/promoters/170115",
-  "instagram": null,
-  "website": "https://www.sissisamsterdam.nl/",
-  "followers": 295,
-  "area": "Utrecht",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 17,
-  "venues": [
-   "SISSI'S Amsterdam"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
  },
  {
   "name": "Supperclub",
@@ -208,24 +188,24 @@
   "is_venue": true
  },
  {
-  "name": "Radio Radio",
-  "ra": "https://ra.co/promoters/91809",
-  "instagram": "radioradio.radio",
-  "website": "https://radioradio.radio",
-  "followers": 75,
-  "area": "Amsterdam",
+  "name": "SISSI'S Amsterdam",
+  "ra": "https://ra.co/promoters/170115",
+  "instagram": null,
+  "website": "https://www.sissisamsterdam.nl/",
+  "followers": 295,
+  "area": "Utrecht",
   "sources": [
    "Resident Advisor",
    "Techno Airlines"
   ],
   "events": 16,
   "venues": [
-   "Radio Radio"
+   "SISSI'S Amsterdam"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -242,6 +222,27 @@
   "venues": [
    "Panama",
    "Skatecafe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
+  "name": "Radio Radio",
+  "ra": "https://ra.co/promoters/91809",
+  "instagram": "radioradio.radio",
+  "website": "https://www.technoairlines.com/club/radio-radio-amsterdam",
+  "followers": 75,
+  "area": null,
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 15,
+  "venues": [
+   "Radio Radio"
   ],
   "cities": [
    "Amsterdam"
@@ -267,7 +268,7 @@
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -312,6 +313,48 @@
   "is_venue": true
  },
  {
+  "name": "Amsterdam Nights",
+  "ra": "https://ra.co/promoters/92735",
+  "instagram": null,
+  "website": "https://www.facebook.com/AmsterdamNights/",
+  "followers": 174,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 13,
+  "venues": [
+   "John Doe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-23",
+  "is_venue": false
+ },
+ {
+  "name": "RavingCharlie",
+  "ra": "https://ra.co/promoters/131923",
+  "instagram": "raving.charlie",
+  "website": null,
+  "followers": 149,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 12,
+  "venues": [
+   "nachbar",
+   "Panama",
+   "Melkweg"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": false
+ },
+ {
   "name": "Paradiso Amsterdam",
   "ra": "https://ra.co/promoters/74343",
   "instagram": "ParadisoAdam",
@@ -322,7 +365,7 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 13,
+  "events": 12,
   "venues": [
    "Paradiso",
    "Paradiso Noord / Tolhuistuin"
@@ -330,7 +373,7 @@
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -343,55 +386,15 @@
   "sources": [
    "Resident Advisor"
   ],
-  "events": 13,
+  "events": 12,
   "venues": [
    "CLUB RAUM"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
- },
- {
-  "name": "Fuse Brussels",
-  "ra": "https://ra.co/promoters/3285",
-  "instagram": "fusebrussels",
-  "website": "https://www.fuse.be",
-  "followers": 644,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 12,
-  "venues": [
-   "Fuse"
-  ],
-  "cities": [
-   "Belgium"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "Amsterdam Nights",
-  "ra": "https://ra.co/promoters/92735",
-  "instagram": null,
-  "website": "https://www.facebook.com/AmsterdamNights/",
-  "followers": 174,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 12,
-  "venues": [
-   "John Doe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-23",
-  "is_venue": false
  },
  {
   "name": "Melkweg",
@@ -415,26 +418,24 @@
   "is_venue": true
  },
  {
-  "name": "RavingCharlie",
-  "ra": "https://ra.co/promoters/131923",
-  "instagram": "raving.charlie",
-  "website": null,
-  "followers": 149,
-  "area": "Amsterdam",
+  "name": "Fuse Brussels",
+  "ra": "https://ra.co/promoters/3285",
+  "instagram": "fusebrussels",
+  "website": "https://www.fuse.be",
+  "followers": 644,
+  "area": "All",
   "sources": [
    "Resident Advisor"
   ],
   "events": 11,
   "venues": [
-   "nachbar",
-   "Panama",
-   "Melkweg"
+   "Fuse"
   ],
   "cities": [
-   "Amsterdam"
+   "Belgium"
   ],
   "next": "2026-12-19",
-  "is_venue": false
+  "is_venue": true
  },
  {
   "name": "Club Vaag",
@@ -467,14 +468,14 @@
   "sources": [
    "Resident Advisor"
   ],
-  "events": 10,
+  "events": 9,
   "venues": [
    "Het Sieraad"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -549,7 +550,7 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 8,
+  "events": 7,
   "venues": [
    "Basement Amsterdam",
    "The Basement Eindhoven",
@@ -559,47 +560,7 @@
    "Amsterdam",
    "Eindhoven"
   ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "BRET",
-  "ra": "https://ra.co/clubs/108549",
-  "instagram": "bret.bar",
-  "website": "https://www.bret.bar",
-  "followers": 147,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 7,
-  "venues": [
-   "BRET"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "Complex Maastricht",
-  "ra": "https://ra.co/promoters/71199",
-  "instagram": "complexmaastricht",
-  "website": "https://www.complexmaastricht.nl",
-  "followers": 103,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 7,
-  "venues": [
-   "Complex Maastricht"
-  ],
-  "cities": [
-   "Maastricht"
-  ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -624,27 +585,6 @@
   ],
   "next": "2026-12-31",
   "is_venue": false
- },
- {
-  "name": "Dubble",
-  "ra": "https://ra.co/promoters/195436",
-  "instagram": "dubble.ams",
-  "website": "https://www.technoairlines.com/event/afternoon-interlude-2tongues-dubble-2026-12-19",
-  "followers": null,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 7,
-  "venues": [
-   "dubble"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-17",
-  "is_venue": true
  },
  {
   "name": "Maassilo",
@@ -687,6 +627,26 @@
   "is_venue": true
  },
  {
+  "name": "BRET",
+  "ra": "https://ra.co/clubs/108549",
+  "instagram": "bret.bar",
+  "website": "https://www.bret.bar",
+  "followers": 147,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 6,
+  "venues": [
+   "BRET"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "C-12",
   "ra": "https://ra.co/promoters/92547",
   "instagram": "c12_bxl",
@@ -705,6 +665,26 @@
   ],
   "next": "2026-12-19",
   "is_venue": false
+ },
+ {
+  "name": "Complex Maastricht",
+  "ra": "https://ra.co/promoters/71199",
+  "instagram": "complexmaastricht",
+  "website": "https://www.complexmaastricht.nl",
+  "followers": 103,
+  "area": "All",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 6,
+  "venues": [
+   "Complex Maastricht"
+  ],
+  "cities": [
+   "Maastricht"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
  },
  {
   "name": "Techno Tuesday Amsterdam",
@@ -770,23 +750,24 @@
   "is_venue": false
  },
  {
-  "name": "Traum",
-  "ra": "https://ra.co/promoters/154136",
-  "instagram": null,
-  "website": null,
-  "followers": 7,
-  "area": "Antwerp",
+  "name": "Dubble",
+  "ra": "https://ra.co/promoters/195436",
+  "instagram": "dubble.ams",
+  "website": "https://www.technoairlines.com/event/afternoon-interlude-2tongues-dubble-2026-12-19",
+  "followers": null,
+  "area": "Amsterdam",
   "sources": [
-   "Resident Advisor"
+   "Resident Advisor",
+   "Techno Airlines"
   ],
   "events": 6,
   "venues": [
-   "TRAUM"
+   "dubble"
   ],
   "cities": [
-   "Antwerpen"
+   "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -811,27 +792,6 @@
   "is_venue": true
  },
  {
-  "name": "Garage Noord",
-  "ra": "https://ra.co/promoters/94474",
-  "instagram": "garagenoord",
-  "website": "https://www.garagenoord.com",
-  "followers": 67,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 5,
-  "venues": [
-   "Garage Noord"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
   "name": "WAS.",
   "ra": "https://ra.co/promoters/72804",
   "instagram": null,
@@ -852,44 +812,23 @@
   "is_venue": true
  },
  {
-  "name": "NAR",
-  "ra": "https://ra.co/promoters/145258",
-  "instagram": "nar.utrecht",
-  "website": "https://www.nar.nl",
-  "followers": 5,
-  "area": "Utrecht",
+  "name": "Traum",
+  "ra": "https://ra.co/promoters/154136",
+  "instagram": null,
+  "website": null,
+  "followers": 7,
+  "area": "Antwerp",
   "sources": [
    "Resident Advisor"
   ],
   "events": 5,
   "venues": [
-   "NAR"
+   "TRAUM"
   ],
   "cities": [
-   "Utrecht"
+   "Antwerpen"
   ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "ZOJazz Stage",
-  "ra": "https://ra.co/promoters/197719",
-  "instagram": "zojazzstage",
-  "website": "https://www.zojazzstage.com",
-  "followers": null,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 5,
-  "venues": [
-   "Zojazz Stage"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -1017,26 +956,6 @@
   "is_venue": false
  },
  {
-  "name": "Kompass Klub",
-  "ra": "https://ra.co/promoters/61642",
-  "instagram": "kompassklub",
-  "website": "https://kompassklub.com",
-  "followers": 194,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 4,
-  "venues": [
-   "Kompass Klub"
-  ],
-  "cities": [
-   "9000 Gent - Belgium"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
   "name": "Soenda",
   "ra": "https://ra.co/promoters/50710",
   "instagram": null,
@@ -1058,6 +977,27 @@
   ],
   "next": "2026-12-19",
   "is_venue": false
+ },
+ {
+  "name": "Garage Noord",
+  "ra": "https://ra.co/promoters/94474",
+  "instagram": "garagenoord",
+  "website": "https://www.garagenoord.com",
+  "followers": 67,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 4,
+  "venues": [
+   "Garage Noord"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
  },
  {
   "name": "PIP Den Haag",
@@ -1101,26 +1041,6 @@
   "is_venue": false
  },
  {
-  "name": "Time is the new space",
-  "ra": "https://ra.co/promoters/117215",
-  "instagram": "timeisthenewspace",
-  "website": "https://timeisthenew.space",
-  "followers": 15,
-  "area": "Rotterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 4,
-  "venues": [
-   "Time is the new space"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
   "name": "Ampere-Antwerp",
   "ra": "https://ra.co/promoters/49768",
   "instagram": null,
@@ -1141,21 +1061,23 @@
   "is_venue": true
  },
  {
-  "name": "ANTIA",
-  "ra": "https://ra.co/promoters/182087",
-  "instagram": "antia.club",
-  "website": "https://www.antia.nl",
-  "followers": 2,
-  "area": "All",
+  "name": "NAR",
+  "ra": "https://ra.co/promoters/145258",
+  "instagram": "nar.utrecht",
+  "website": "https://www.nar.nl",
+  "followers": 5,
+  "area": "Utrecht",
   "sources": [
    "Resident Advisor"
   ],
   "events": 4,
   "venues": [
-   "ANTIA"
+   "NAR"
   ],
-  "cities": [],
-  "next": "2026-12-18",
+  "cities": [
+   "Utrecht"
+  ],
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -1220,6 +1142,27 @@
    "Amsterdam"
   ],
   "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
+  "name": "ZOJazz Stage",
+  "ra": "https://ra.co/promoters/197719",
+  "instagram": "zojazzstage",
+  "website": "https://www.zojazzstage.com",
+  "followers": null,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 4,
+  "venues": [
+   "Zojazz Stage"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-20",
   "is_venue": true
  },
  {
@@ -1306,24 +1249,24 @@
   "is_venue": false
  },
  {
-  "name": "UNDRGRND Amsterdam",
-  "ra": "https://ra.co/promoters/35463",
-  "instagram": "undrgrnd_amsterdam",
-  "website": "https://undrgrndamsterdam.com",
-  "followers": 66,
-  "area": "Amsterdam",
+  "name": "Kompass Klub",
+  "ra": "https://ra.co/promoters/61642",
+  "instagram": "kompassklub",
+  "website": "https://kompassklub.com",
+  "followers": 194,
+  "area": "All",
   "sources": [
    "Resident Advisor"
   ],
   "events": 3,
   "venues": [
-   "John Doe"
+   "Kompass Klub"
   ],
   "cities": [
-   "Amsterdam"
+   "9000 Gent - Belgium"
   ],
-  "next": "2026-12-18",
-  "is_venue": false
+  "next": "2027-01-29",
+  "is_venue": true
  },
  {
   "name": "Le Botanique",
@@ -1346,123 +1289,41 @@
   "is_venue": true
  },
  {
-  "name": "Parallel",
-  "ra": "https://ra.co/promoters/117210",
-  "instagram": null,
-  "website": "https://parallel.am/",
-  "followers": 17,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 3,
-  "venues": [
-   "Parallel"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
-  "name": "FOCUS Luistersessies",
-  "ra": "https://ra.co/promoters/117178",
-  "instagram": "focus_luistersessies",
-  "website": null,
-  "followers": 0,
+  "name": "Time is the new space",
+  "ra": "https://ra.co/promoters/117215",
+  "instagram": "timeisthenewspace",
+  "website": "https://timeisthenew.space",
+  "followers": 15,
   "area": "Rotterdam",
   "sources": [
    "Resident Advisor"
   ],
   "events": 3,
   "venues": [
-   "Koda"
+   "Time is the new space"
   ],
   "cities": [
    "Rotterdam"
   ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Sexy Events",
-  "ra": "https://ra.co/promoters/161833",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 3,
-  "venues": [
-   "Club Leidse"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Het Leienpaleis",
-  "ra": "https://ra.co/promoters/198908",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Antwerp",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 3,
-  "venues": [
-   "Maria-Henriëttalei 1, 2018 Antwerpen"
-  ],
-  "cities": [
-   "Antwerpen"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Club Laak",
-  "ra": "https://ra.co/promoters/169937",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "The Hague",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 3,
-  "venues": [
-   "Laak"
-  ],
-  "cities": [
-   "Den Haag"
-  ],
-  "next": "2026-12-18",
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
-  "name": "Jalousy",
-  "ra": "https://ra.co/promoters/181075",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Brussels",
+  "name": "ANTIA",
+  "ra": "https://ra.co/promoters/182087",
+  "instagram": "antia.club",
+  "website": "https://www.antia.nl",
+  "followers": 2,
+  "area": "All",
   "sources": [
    "Resident Advisor"
   ],
   "events": 3,
   "venues": [
-   "Jalousy"
+   "ANTIA"
   ],
-  "cities": [
-   "Belgium"
-  ],
-  "next": "2026-12-18",
+  "cities": [],
+  "next": "2026-12-19",
   "is_venue": true
  },
  {
@@ -1691,6 +1552,26 @@
   "is_venue": false
  },
  {
+  "name": "UNDRGRND Amsterdam",
+  "ra": "https://ra.co/promoters/35463",
+  "instagram": "undrgrnd_amsterdam",
+  "website": "https://undrgrndamsterdam.com",
+  "followers": 66,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "John Doe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-20",
+  "is_venue": false
+ },
+ {
   "name": "Los Ninos",
   "ra": "https://ra.co/promoters/29577",
   "instagram": "losninosparty",
@@ -1750,26 +1631,6 @@
   ],
   "next": "2026-12-19",
   "is_venue": true
- },
- {
-  "name": "Tale of Bus",
-  "ra": "https://ra.co/promoters/120262",
-  "instagram": "taleofbus",
-  "website": null,
-  "followers": 41,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 2,
-  "venues": [
-   "Het Salon"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
  },
  {
   "name": "PhonoVision",
@@ -1896,6 +1757,26 @@
   "is_venue": false
  },
  {
+  "name": "Parallel",
+  "ra": "https://ra.co/promoters/117210",
+  "instagram": null,
+  "website": "https://parallel.am/",
+  "followers": 17,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Parallel"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-23",
+  "is_venue": true
+ },
+ {
   "name": "Fandom Nights",
   "ra": "https://ra.co/promoters/148206",
   "instagram": null,
@@ -1936,28 +1817,6 @@
    "Keulen"
   ],
   "next": "2027-01-16",
-  "is_venue": false
- },
- {
-  "name": "hush.",
-  "ra": "https://ra.co/promoters/116125",
-  "instagram": "hush.netherlands",
-  "website": "https://linktr.ee/hush.netherlands",
-  "followers": 9,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 2,
-  "venues": [
-   "TivoliVredenburg",
-   "Shelter Amsterdam"
-  ],
-  "cities": [
-   "Utrecht",
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -2288,6 +2147,26 @@
   "is_venue": true
  },
  {
+  "name": "FOCUS Luistersessies",
+  "ra": "https://ra.co/promoters/117178",
+  "instagram": "focus_luistersessies",
+  "website": null,
+  "followers": 0,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Koda"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": false
+ },
+ {
   "name": "Koda",
   "ra": null,
   "instagram": null,
@@ -2306,6 +2185,26 @@
   ],
   "next": "2026-12-19",
   "is_venue": true
+ },
+ {
+  "name": "Sexy Events",
+  "ra": "https://ra.co/promoters/161833",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Club Leidse"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-19",
+  "is_venue": false
  },
  {
   "name": "Club Leidse",
@@ -2428,6 +2327,26 @@
   "is_venue": true
  },
  {
+  "name": "Jalousy",
+  "ra": "https://ra.co/promoters/181075",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Jalousy"
+  ],
+  "cities": [
+   "Belgium"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "a Sense of Place",
   "ra": null,
   "instagram": null,
@@ -2503,6 +2422,46 @@
   ],
   "cities": [
    "Rotterdam"
+  ],
+  "next": "2026-12-26",
+  "is_venue": true
+ },
+ {
+  "name": "Het Leienpaleis",
+  "ra": "https://ra.co/promoters/198908",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Antwerp",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Maria-Henriëttalei 1, 2018 Antwerpen"
+  ],
+  "cities": [
+   "Antwerpen"
+  ],
+  "next": "2026-12-26",
+  "is_venue": false
+ },
+ {
+  "name": "Club Laak",
+  "ra": "https://ra.co/promoters/169937",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "The Hague",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Laak"
+  ],
+  "cities": [
+   "Den Haag"
   ],
   "next": "2026-12-26",
   "is_venue": true
@@ -2673,26 +2632,6 @@
   "is_venue": false
  },
  {
-  "name": "Dekmantel",
-  "ra": "https://ra.co/promoters/1697",
-  "instagram": "dkmntl",
-  "website": "https://dekmantel.com",
-  "followers": 3057,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "export"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
   "name": "Teletech",
   "ra": "https://ra.co/promoters/76682",
   "instagram": "teletechuk",
@@ -2770,26 +2709,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-19",
-  "is_venue": false
- },
- {
-  "name": "PAX-ROMANA",
-  "ra": "https://ra.co/promoters/102759",
-  "instagram": "paxromana.xxi",
-  "website": "https://soundcloud.com/paxromana_xxi",
-  "followers": 350,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "RADION"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -2893,26 +2812,6 @@
   "is_venue": false
  },
  {
-  "name": "Joachim Willemse",
-  "ra": "https://ra.co/promoters/188768",
-  "instagram": "joasemusic",
-  "website": null,
-  "followers": 251,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Now&Wow"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
   "name": "Ratherlost",
   "ra": "https://ra.co/promoters/113390",
   "instagram": "ratherlost_",
@@ -2950,26 +2849,6 @@
    "Amsterdam"
   ],
   "next": "2027-01-23",
-  "is_venue": false
- },
- {
-  "name": "TRAMA",
-  "ra": "https://ra.co/promoters/122477",
-  "instagram": null,
-  "website": null,
-  "followers": 228,
-  "area": "London",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "La Fabriek"
-  ],
-  "cities": [
-   "Belgium"
-  ],
-  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -3017,7 +2896,7 @@
   "ra": "https://ra.co/promoters/156322",
   "instagram": "adonis.adonis.adonis",
   "website": null,
-  "followers": 222,
+  "followers": 223,
   "area": "London",
   "sources": [
    "Resident Advisor"
@@ -3273,26 +3152,6 @@
   "is_venue": false
  },
  {
-  "name": "Techno Agency",
-  "ra": "https://ra.co/promoters/96726",
-  "instagram": "techno_agency",
-  "website": "https://www.technoagency.vip",
-  "followers": 45,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Panama"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
   "name": "BRUTALISM CGN",
   "ra": "https://ra.co/promoters/115606",
   "instagram": null,
@@ -3353,23 +3212,23 @@
   "is_venue": false
  },
  {
-  "name": "PRSPCT",
-  "ra": "https://ra.co/promoters/81939",
-  "instagram": "prspctrecordings",
-  "website": "https://www.prspct.nl",
-  "followers": 40,
-  "area": "Rotterdam",
+  "name": "Tale of Bus",
+  "ra": "https://ra.co/promoters/120262",
+  "instagram": "taleofbus",
+  "website": null,
+  "followers": 41,
+  "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
   ],
   "events": 1,
   "venues": [
-   "Poppodium Baroeg"
+   "Het Salon"
   ],
   "cities": [
-   "Rotterdam"
+   "Amsterdam"
   ],
-  "next": "2026-12-18",
+  "next": "2027-01-01",
   "is_venue": false
  },
  {
@@ -3513,26 +3372,6 @@
   "is_venue": false
  },
  {
-  "name": "Mentality",
-  "ra": "https://ra.co/promoters/58441",
-  "instagram": "mentality.bxl",
-  "website": "https://www.mntl.be",
-  "followers": 21,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Lavallée"
-  ],
-  "cities": [
-   "1080 Molenbeek-Saint-Jean"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
   "name": "Festifest",
   "ra": "https://ra.co/promoters/78058",
   "instagram": "fest_ruined_my_life",
@@ -3590,26 +3429,6 @@
    "Rotterdam"
   ],
   "next": "2026-12-31",
-  "is_venue": false
- },
- {
-  "name": "STRP",
-  "ra": "https://ra.co/promoters/23388",
-  "instagram": null,
-  "website": "https://www.strp.nl",
-  "followers": 17,
-  "area": "Eindhoven",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Pixl Club"
-  ],
-  "cities": [
-   "Eindhoven"
-  ],
-  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -3833,26 +3652,6 @@
   "is_venue": true
  },
  {
-  "name": "AMEN",
-  "ra": "https://ra.co/promoters/107442",
-  "instagram": "amenlisboa",
-  "website": "https://amenlx.com",
-  "followers": 13,
-  "area": "Lisbon",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Lavallée"
-  ],
-  "cities": [
-   "1080 Molenbeek-Saint-Jean"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
   "name": "Paradigm050",
   "ra": "https://ra.co/promoters/46029",
   "instagram": "paradigm050",
@@ -3971,6 +3770,26 @@
   "is_venue": false
  },
  {
+  "name": "hush.",
+  "ra": "https://ra.co/promoters/116125",
+  "instagram": "hush.netherlands",
+  "website": "https://linktr.ee/hush.netherlands",
+  "followers": 9,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Shelter Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
   "name": "Groove Theory",
   "ra": "https://ra.co/promoters/124834",
   "instagram": "groove.theory.be",
@@ -4008,26 +3827,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-20",
-  "is_venue": false
- },
- {
-  "name": "Early TIcket",
-  "ra": "https://ra.co/promoters/146360",
-  "instagram": "o.s.m.w.s.t.a",
-  "website": "https://linktr.ee/osmwsta",
-  "followers": 7,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Panama"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -4251,26 +4050,6 @@
   "is_venue": false
  },
  {
-  "name": "Wherever",
-  "ra": "https://ra.co/promoters/162017",
-  "instagram": "wherever.official",
-  "website": null,
-  "followers": 5,
-  "area": "Madrid",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Tha Dogg House, a Snoop Dogg Store"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
   "name": "CLUB.RECORD",
   "ra": "https://ra.co/promoters/100332",
   "instagram": "Club.record",
@@ -4431,26 +4210,6 @@
   "is_venue": false
  },
  {
-  "name": "GISELLE",
-  "ra": "https://ra.co/promoters/162711",
-  "instagram": "giselle.dus",
-  "website": "https://instagram.com/giselle.dus",
-  "followers": 4,
-  "area": "Düsseldorf",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Giselle"
-  ],
-  "cities": [
-   "Düsseldorf"
-  ],
-  "next": "2026-12-18",
-  "is_venue": true
- },
- {
   "name": "Hidden Garden Festival",
   "ra": "https://ra.co/promoters/70585",
   "instagram": null,
@@ -4528,26 +4287,6 @@
    "Rotterdam"
   ],
   "next": "2027-01-30",
-  "is_venue": false
- },
- {
-  "name": "NoClout",
-  "ra": "https://ra.co/promoters/175013",
-  "instagram": null,
-  "website": null,
-  "followers": 3,
-  "area": "Rotterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Worm"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -4668,26 +4407,6 @@
    "Belgium"
   ],
   "next": "2027-02-12",
-  "is_venue": false
- },
- {
-  "name": "AB at Night",
-  "ra": "https://ra.co/promoters/166337",
-  "instagram": "ab.atnight",
-  "website": "https://www.abconcerts.be/en/agenda",
-  "followers": 2,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Ancienne Belgique (AB)"
-  ],
-  "cities": [
-   "Belgium"
-  ],
-  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -5028,46 +4747,6 @@
    "Brussel"
   ],
   "next": "2027-02-13",
-  "is_venue": false
- },
- {
-  "name": "Dansbenen",
-  "ra": "https://ra.co/promoters/199048",
-  "instagram": null,
-  "website": null,
-  "followers": 1,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Cafe V.I.P"
-  ],
-  "cities": [
-   "1210 Sint-Joost-ten-Node"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Jasper Seynaeve",
-  "ra": "https://ra.co/promoters/198959",
-  "instagram": null,
-  "website": null,
-  "followers": 1,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Barrio Cafe"
-  ],
-  "cities": [
-   "Belgium"
-  ],
-  "next": "2026-12-18",
   "is_venue": false
  },
  {
@@ -5508,246 +5187,6 @@
    "Brussel"
   ],
   "next": "2027-02-13",
-  "is_venue": false
- },
- {
-  "name": "Echobox Radio",
-  "ra": "https://ra.co/promoters/154215",
-  "instagram": "echoboxradio",
-  "website": "https://echobox.radio",
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Oedipus Brewery"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Mea Culpa Records",
-  "ra": "https://ra.co/promoters/94667",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Madam"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Epifania",
-  "ra": "https://ra.co/promoters/198604",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "The Hague",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "The Grey Space In The Middle"
-  ],
-  "cities": [
-   "Den Haag"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Uphoria",
-  "ra": "https://ra.co/promoters/187036",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Utrecht",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "KABUL à GoGo"
-  ],
-  "cities": [
-   "Utrecht"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "lulupromo",
-  "ra": "https://ra.co/promoters/199128",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Cologne",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Luxor"
-  ],
-  "cities": [
-   "Keulen"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Mente Carson",
-  "ra": "https://ra.co/promoters/191926",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Akhnaton"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Cassette Events",
-  "ra": "https://ra.co/promoters/197609",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "De Fik Garden"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Ario",
-  "ra": "https://ra.co/promoters/173177",
-  "instagram": null,
-  "website": "https://www.ArioRecods.com",
-  "followers": 0,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Escape DeLux CLUB"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "timtjomme",
-  "ra": "https://ra.co/promoters/199025",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Onder Hans"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Dale Events",
-  "ra": "https://ra.co/promoters/198940",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Club Royal"
-  ],
-  "cities": [
-   "Rembrandtplein"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Kluengel Klubnacht",
-  "ra": "https://ra.co/promoters/145741",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Cologne",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Artheater"
-  ],
-  "cities": [
-   "Keulen"
-  ],
-  "next": "2026-12-18",
-  "is_venue": false
- },
- {
-  "name": "Latin Diaspora",
-  "ra": "https://ra.co/promoters/199394",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "PIP Den Haag"
-  ],
-  "cities": [
-   "Den Haag"
-  ],
-  "next": "2026-12-18",
   "is_venue": false
  },
  {

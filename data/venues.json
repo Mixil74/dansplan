@@ -1523,6 +1523,13 @@
   "lon": 5.7861296,
   "q": "Hollandiastraat 118, Scharsterbrug"
  },
+ "festivalterrein de schans|lievelde": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.0012081,
+  "lon": 6.6000751,
+  "q": "Eikendijk 9, Lievelde"
+ },
  "festivalterrein jera on air|ysselsteyn": {
   "address": "Zeilbergseweg, 5813 AK Ysselsteyn",
   "city": "Ysselsteyn",
@@ -4974,6 +4981,13 @@
   "lat": 51.5179298,
   "lon": 5.5953771,
   "q": "Lieshout, Nederland"
+ },
+ "|lievelde": {
+  "city": null,
+  "how": "town",
+  "lat": 52.0110244,
+  "lon": 6.5938105,
+  "q": "Lievelde, Nederland"
  },
  "|london": {
   "city": null,
