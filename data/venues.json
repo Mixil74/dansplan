@@ -89,6 +89,13 @@
   "lon": 3.7337809,
   "q": "Amigo, Belgium"
  },
+ "ampere|antwerpen": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.1217534,
+  "lon": 4.3149329,
+  "q": "Ampere, Antwerpen"
+ },
  "ampere|be": {
   "city": null,
   "how": "nominatim",
@@ -635,6 +642,20 @@
   "lon": 4.355844,
   "q": "116 rue Marché aux Herbes 1000 Brussels, Brussel"
  },
+ "cactus cafe|brugge": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.1966358,
+  "lon": 3.2262173,
+  "q": "Cactus Café, Brugge"
+ },
+ "cactus club|brugge": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.196576,
+  "lon": 3.2257425,
+  "q": "Cactus Club, Brugge"
+ },
  "cafe au lait|belgium": {
   "city": null,
   "how": "nominatim",
@@ -648,6 +669,13 @@
   "lat": 51.2211706,
   "lon": 4.4016629,
   "q": "Café Cabron, Antwerpen"
+ },
+ "cafe cafe|hasselt": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 50.9311561,
+  "lon": 5.3424025,
+  "q": "Café Café, Hasselt"
  },
  "cafe de kram|eindhoven": {
   "city": "Eindhoven",
@@ -810,6 +838,10 @@
  "clear|nijmegen": {
   "miss": true,
   "t": 1797540570.2184563
+ },
+ "club 1900|amsterdam": {
+  "miss": true,
+  "t": 1797707325.618775
  },
  "club annie|amsterdam": {
   "city": null,
@@ -1035,6 +1067,13 @@
   "lat": 52.2545464,
   "lon": 6.1555813,
   "q": "Bagijnenstraat 9, Deventer"
+ },
+ "conny|munster": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.9442742,
+  "lon": 7.6392199,
+  "q": "CONNY, Münster"
  },
  "cotton cube|gent": {
   "city": null,
@@ -1666,6 +1705,14 @@
   "lon": 4.3447628,
   "q": "Fuse, Belgium"
  },
+ "fusion club munster|munster": {
+  "miss": true,
+  "t": 1797707344.3079526
+ },
+ "fusion club|munster": {
+  "miss": true,
+  "t": 1797707343.0997374
+ },
  "gaasperpark|amsterdam": {
   "address": "Valburgdreef 1000, 1108 AW Amsterdam",
   "city": "Amsterdam",
@@ -1814,6 +1861,13 @@
   "lat": 53.214261,
   "lon": 6.597548
  },
+ "graefen|monchengladbach": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.1949768,
+  "lon": 6.4310453,
+  "q": "Graefen, Mönchengladbach"
+ },
  "grand cafe heineken hoek|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -1928,6 +1982,13 @@
   "lat": 52.3811001,
   "lon": 4.9128268,
   "q": "Noordwal 1, 1021 PX Amsterdam, Netherlands, Amsterdam"
+ },
+ "het entrepot|brugge": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.2261077,
+  "lon": 3.2257925,
+  "q": "Het Entrepot, Brugge"
  },
  "het rutbeek|enschede": {
   "city": null,
@@ -2272,6 +2333,13 @@
   "lon": 5.4573346,
   "q": "Ketelhuis, Eindhoven"
  },
+ "kinky star|gent": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.0558889,
+  "lon": 3.7284978,
+  "q": "Kinky Star, Gent"
+ },
  "kino sendlinger tor|munchen": {
   "miss": true,
   "t": 1797347893.0127776
@@ -2279,6 +2347,13 @@
  "kino sendlinger tor|munich": {
   "miss": true,
   "t": 1797621611.5064912
+ },
+ "kleine freiheit|osnabruck": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.2679423,
+  "lon": 8.0587698,
+  "q": "Kleine Freiheit, Osnabrück"
  },
  "kleine zaal|amsterdam": {
   "miss": true,
@@ -2324,6 +2399,13 @@
   "lat": 51.0681519,
   "lon": 3.7226254,
   "q": "Kompass Klub, 9000 Gent - Belgium"
+ },
+ "kompass klub|gent": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.0681519,
+  "lon": 3.7226254,
+  "q": "Kompass Klub, Gent"
  },
  "kookay|tulum": {
   "miss": true,
@@ -2613,6 +2695,13 @@
   "miss": true,
   "t": 1797342980.9906836
  },
+ "melkweg amsterdam|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3647777,
+  "lon": 4.8810734,
+  "q": "Melkweg Amsterdam, Amsterdam"
+ },
  "melkweg max hall|amsterdam": {
   "miss": true,
   "t": 1797342982.301283
@@ -2668,6 +2757,13 @@
   "how": "audit",
   "lat": 51.983219,
   "lon": 5.062794
+ },
+ "mikroport club|krefeld": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.3301709,
+  "lon": 6.5791342,
+  "q": "Mikroport.club, Krefeld"
  },
  "minus one|gent": {
   "city": "Gent",
@@ -3693,6 +3789,13 @@
   "lon": 5.0788412,
   "q": "SOIA, Kanaalweg 199, Utrecht"
  },
+ "sonnendeck|osnabruck": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.2793693,
+  "lon": 8.0420145,
+  "q": "Sonnendeck, Osnabrück"
+ },
  "spaarnwoude|velsen zuid": {
   "address": "Genieweg 46, 1981 LN Velsen-Zuid",
   "city": "Velsen-Zuid",
@@ -4247,6 +4350,13 @@
   "lat": 51.047758,
   "lon": 3.72734
  },
+ "villa bota|brugge": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.2070698,
+  "lon": 3.2306437,
+  "q": "Villa Bota, Brugge"
+ },
  "vliegbasis twenthe|enschede": {
   "address": "Vliegveldweg 345, 7524 PT Enschede",
   "city": "Enschede",
@@ -4464,6 +4574,13 @@
   "how": "source",
   "lat": 51.04811,
   "lon": 3.728003
+ },
+ "wintercircus|gent": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.048406,
+  "lon": 3.7280276,
+  "q": "Wintercircus, Gent"
  },
  "worm|rotterdam": {
   "city": "Rotterdam",

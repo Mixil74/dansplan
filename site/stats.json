@@ -1,14 +1,14 @@
 {
  "day": "2026-12-19",
- "generated": "2026-12-19T10:16",
- "total": 1418,
- "week": 260,
- "ig_events": 262,
+ "generated": "2026-12-19T19:09",
+ "total": 1443,
+ "week": 275,
+ "ig_events": 307,
  "sources": 319,
- "sources_live": 127,
- "tonight": 159,
- "amsterdam_week": 118,
+ "sources_live": 147,
+ "tonight": 172,
+ "amsterdam_week": 119,
  "problems": 15,
- "subject": "Dansplan: 260 feesten deze week, 159 vanavond",
- "text": "Dansplan, 19-12-2026 (scrape van 2026-12-19T10:16, 382 s)\n\nFeesten op de kaart: 1418 (-84)\n  vanavond: 159\n  komende 7 dagen: 260 (-89), waarvan Amsterdam 118\n\nBronnen: 319 (+33), met minstens één feest: 127 (+0)\n  websites: 52 van 109 leveren iets\n  Instagram: 75 van 210 leveren iets, samen 262 feesten (-68)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  beste Instagram-bronnen: @thetimetable 33, @happyfeelings.official 16, @podiumvictorie 9, @sissis.amsterdam 8, @tolhuistuin 7\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (6): @hush.netherlands, @murmur.ams, @nachtwinkel020, @toytonics, @undrgrnd_amsterdam, Melkweg\n\nMeldingen in de log (15):\n  10:12:44 agenda: Bitterzoet: 403 Client Error: Forbidden for url: https://www.bitterzoet.com/\n  10:14:10 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  10:14:11 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  10:14:18 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  10:15:04 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  10:15:48 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnecti\n  10:15:57 instagram: @bardancingmultipla: Invalid user id\n  10:15:58 instagram: @br020: Invalid user id\n\nhttps://mixil74.github.io/dansplan/"
+ "subject": "Dansplan: 275 feesten deze week, 172 vanavond",
+ "text": "Dansplan, 19-12-2026 (scrape van 2026-12-19T19:09, 1878 s)\n\nFeesten op de kaart: 1443 (-59)\n  vanavond: 172\n  komende 7 dagen: 275 (-74), waarvan Amsterdam 119\n\nBronnen: 319 (+33), met minstens één feest: 147 (+20)\n  websites: 53 van 109 leveren iets\n  Instagram: 94 van 210 leveren iets, samen 307 feesten (-23)\n  Instagram-posts door het taalmodel: 218 (alles op de gratis key)\n  beste Instagram-bronnen: @thetimetable 33, @happyfeelings.official 12, @sissis.amsterdam 8, @tolhuistuin 7, @stupid.amsterdam 7\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (4): @murmur.ams, @nachtwinkel020, @toytonics, Ijland\n\nMeldingen in de log (15):\n  18:43:14 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  18:43:21 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  18:44:17 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  18:45:37 agenda: Volta: HTTPConnectionPool(host='www.voltaamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnecti\n  18:45:46 instagram: @bardancingmultipla: Invalid user id\n  18:45:48 instagram: @br020: Invalid user id\n  18:45:50 instagram: @denadamusicwinefoodbar: Invalid user id\n  18:45:51 instagram: @east.technocollective: Invalid user id\n\nhttps://mixil74.github.io/dansplan/"
 }

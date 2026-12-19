@@ -213,25 +213,9 @@
 "e": []
 },
 "https://garagenoord.com/club": {
-"h": "47e420f20c352318",
-"t": 1797348101.9803667,
+"h": "6d9d1d525f11d2fb",
+"t": 1797705732.7211432,
 "e": [
-{
-"date": "2026-12-18",
-"start": null,
-"end": null,
-"title": "GN x South of North w/ pebblle, Magic Pony Productions, Vladimir Ivkovic, Fry Ry & Marathon Man + bar40 hosted by SUBURBIA",
-"artists": [
-"pebblle",
-"Magic Pony Productions",
-"Vladimir Ivkovic",
-"Fry Ry",
-"Marathon Man"
-],
-"kind": "club",
-"url": "https://garagenoord.com/club/gn-x-south-of-north-w-pebblle-magic-pony-productions-vladimir-ivkovic-fry-ry-marathon-man-bar40-hosted-by-suburbia",
-"venue": null
-},
 {
 "date": "2026-12-19",
 "start": null,
@@ -302,9 +286,26 @@
 "e": []
 },
 "https://ot301.nl/agenda": {
-"h": "157e2c2cb907a35a",
-"t": 1797636109.815927,
-"e": []
+"h": "8aab1341c1c6df49",
+"t": 1797705735.981655,
+"e": [
+{
+"date": "2026-12-19",
+"start": "21:00",
+"end": "03:00",
+"title": "Massief",
+"artists": [
+"Tamen",
+"Son of Sesh",
+"Rikipicchi b2b dj Lis",
+"Kizzero b2b Gimmeamfbreakbeat",
+"Déandrah"
+],
+"kind": "club",
+"url": "https://amsterdamalternative.nl/tickets/23215",
+"venue": "Studios"
+}
+]
 },
 "https://pllek.nl/agenda/": {
 "h": "284bc3403a61095f",
@@ -421,34 +422,9 @@
 ]
 },
 "https://radion.amsterdam/program/": {
-"h": "846d81c2e8da7a19",
-"t": 1797286098.3488657,
+"h": "1dd799315a8e7461",
+"t": 1797705758.2152865,
 "e": [
-{
-"date": "2026-12-18",
-"start": null,
-"end": null,
-"title": "PAX-ROMANA: Saturnalia III",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2026-12-19",
-"start": null,
-"end": null,
-"title": "RADION Invites SPANDAU20",
-"artists": [
-"Elli Acula",
-"FJAAK",
-"I-RO",
-"STERAC"
-],
-"kind": "club",
-"url": "https://radion.amsterdam/program/radion-invites-spandau20/",
-"venue": null
-},
 {
 "date": "2026-12-26",
 "start": null,
@@ -1456,8 +1432,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "7c612396676b4df7",
-"t": 1797675258.3872232,
+"h": "7cb8233a56903c2f",
+"t": 1797705801.4534075,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1765,39 +1741,9 @@
 "e": []
 },
 "https://antia.nl/agenda/": {
-"h": "af54640a206919cf",
-"t": 1797527363.2208629,
+"h": "e0ef1506d8bc0911",
+"t": 1797705835.5954502,
 "e": [
-{
-"date": "2026-12-18",
-"start": null,
-"end": null,
-"title": "club night",
-"artists": [
-"Tissa",
-"909 Racing Team",
-"Vuile Was"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2026-12-19",
-"start": null,
-"end": null,
-"title": "hard attack",
-"artists": [
-"Gabbertante",
-"Gysèle",
-"Akemio Grey",
-"Mesmeriza",
-"Verzetsstrijder"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-25",
 "start": "14:00",
@@ -1834,10 +1780,10 @@
 "end": "08:00",
 "title": "new year’s eve",
 "artists": [
+"Deets",
 "MAUDIE",
 "TP.URSID",
-"Vincent Neumann",
-"Deets"
+"Vincent Neumann"
 ],
 "kind": "club",
 "url": null,
@@ -2351,8 +2297,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "aa6fd5bcdc4eb1c6",
-"t": 1797661927.01274,
+"h": "c2225b3bdc9cc26e",
+"t": 1797705866.159042,
 "e": [
 {
 "date": "2026-12-19",
@@ -2371,9 +2317,7 @@
 "start": null,
 "end": null,
 "title": "WinterPANN",
-"artists": [
-"PANN"
-],
+"artists": [],
 "kind": "club",
 "url": "https://www.tivolivredenburg.nl/agenda/39029205/winterpann-19-12-2026",
 "venue": null
@@ -4053,51 +3997,20 @@
 ]
 },
 "https://www.melkweg.nl/nl/": {
-"h": "1e8da5ee3728da4b",
-"t": 1797669514.5296612,
+"h": "8d1f075874ef3df2",
+"t": 1797705793.378949,
 "e": [
-{
-"date": "2026-12-19",
-"start": null,
-"end": null,
-"title": "Only Fire",
-"artists": [
-"Only Fire"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/only-fire-19-12-2026/",
-"venue": null
-},
-{
-"date": "2026-12-19",
-"start": null,
-"end": null,
-"title": "Luminosity 19 Year Anniversary",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/luminosity-19-year-anniversary-19-12-2026/",
-"venue": null
-},
 {
 "date": "2026-12-21",
 "start": null,
 "end": null,
 "title": "Cheeky Monday: CHEEKY x JUNGLISM!",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-cheeky-x-junglism-21-12-2026/",
-"venue": null
-},
-{
-"date": "2026-12-22",
-"start": null,
-"end": null,
-"title": "Techno Tuesday: Dexon",
 "artists": [
-"Dexon"
+"Cheeky",
+"Junglism"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-22-12-2026/",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-cheeky-x-junglism-21-12-2026/",
 "venue": null
 },
 {
@@ -4106,7 +4019,7 @@
 "end": null,
 "title": "Cheeky Monday: JESSEE!",
 "artists": [
-"JESSEE!"
+"Jessee"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-jessee-28-12-2026/",
@@ -4147,15 +4060,67 @@
 "venue": null
 },
 {
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "Homohop",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/homohop-09-01-2027/",
+"venue": null
+},
+{
 "date": "2027-01-11",
 "start": null,
 "end": null,
 "title": "Cheeky Monday: GRIDLOK!",
 "artists": [
-"GRIDLOK!"
+"Gridlok"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-11-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-12",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-12-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-12",
+"start": null,
+"end": null,
+"title": "Afterhours",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/afterhours-12-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "Cybersex presents:",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "Disco Snolly",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/disco-snolly-16-01-2027/",
 "venue": null
 },
 {
@@ -4164,10 +4129,33 @@
 "end": null,
 "title": "Cheeky Monday: MRM COLLECTIVE!",
 "artists": [
-"MRM COLLECTIVE!"
+"MRM Collective"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-18-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-19",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Juan Sanchez & Dexon extended sets",
+"artists": [
+"Juan Sanchez",
+"Dexon"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-juan-sanchez-dexon-extended-sets-19-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "Italorator",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/italorator-22-01-2027/",
 "venue": null
 },
 {
@@ -4176,22 +4164,10 @@
 "end": null,
 "title": "Cheeky Monday: ANT TC1!",
 "artists": [
-"ANT TC1!"
+"Ant TC1"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-25-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-28",
-"start": null,
-"end": null,
-"title": "DJ Habibeats",
-"artists": [
-"DJ Habibeats"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/dj-habibeats-28-01-2027/",
 "venue": null
 },
 {
@@ -4202,30 +4178,6 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/blendsworld-30-01-2027/",
-"venue": null
-},
-{
-"date": "2027-02-04",
-"start": null,
-"end": null,
-"title": "Satin Jackets",
-"artists": [
-"Satin Jackets"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/satin-jackets-04-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-05",
-"start": null,
-"end": null,
-"title": "Dusky",
-"artists": [
-"Dusky"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/dusky-05-02-2027/",
 "venue": null
 },
 {
@@ -4244,12 +4196,46 @@
 "date": "2027-02-06",
 "start": null,
 "end": null,
+"title": "Curated by Ivy Lab",
+"artists": [
+"Ivy Lab"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/curated-by-ivy-lab-06-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "VroegZat",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/vroegzat-06-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
 "title": "TDJ",
 "artists": [
 "TDJ"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/tdj-06-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-08",
+"start": null,
+"end": null,
+"title": "ALTÉGO",
+"artists": [
+"ALTÉGO"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/altego-08-02-2027/",
 "venue": null
 }
 ]

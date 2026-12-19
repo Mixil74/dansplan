@@ -462,7 +462,7 @@
   "ra": "https://ra.co/promoters/113779",
   "instagram": null,
   "website": "https://www.het-sieraad.nl/",
-  "followers": 125,
+  "followers": 126,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -567,7 +567,7 @@
   "ra": "https://ra.co/promoters/175173",
   "instagram": null,
   "website": null,
-  "followers": 1,
+  "followers": 2,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1230,7 +1230,7 @@
   "ra": "https://ra.co/promoters/112664",
   "instagram": null,
   "website": null,
-  "followers": 662,
+  "followers": 663,
   "area": "Cologne",
   "sources": [
    "Resident Advisor"
@@ -1964,6 +1964,26 @@
   "is_venue": false
  },
  {
+  "name": "Garage Klub",
+  "ra": "https://ra.co/promoters/141864",
+  "instagram": null,
+  "website": null,
+  "followers": 2,
+  "area": "Antwerp",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Garage Klub"
+  ],
+  "cities": [
+   "Belgium"
+  ],
+  "next": "2026-12-19",
+  "is_venue": true
+ },
+ {
   "name": "Wibar",
   "ra": "https://ra.co/promoters/147756",
   "instagram": null,
@@ -2022,26 +2042,6 @@
   ],
   "next": "2026-12-18",
   "is_venue": false
- },
- {
-  "name": "Garage Klub",
-  "ra": "https://ra.co/promoters/141864",
-  "instagram": null,
-  "website": null,
-  "followers": 1,
-  "area": "Antwerp",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 2,
-  "venues": [
-   "Garage Klub"
-  ],
-  "cities": [
-   "Belgium"
-  ],
-  "next": "2026-12-19",
-  "is_venue": true
  },
  {
   "name": "The Noodle Show",
@@ -2635,7 +2635,7 @@
   "ra": "https://ra.co/promoters/76682",
   "instagram": "teletechuk",
   "website": "https://www.facebook.com/teletechuk/",
-  "followers": 2384,
+  "followers": 2386,
   "area": "Manchester",
   "sources": [
    "Resident Advisor"
@@ -2675,7 +2675,7 @@
   "ra": "https://ra.co/promoters/111202",
   "instagram": null,
   "website": "https://www.instagram.com/heisss.berlin/",
-  "followers": 711,
+  "followers": 712,
   "area": "Berlin",
   "sources": [
    "Resident Advisor"
@@ -3268,6 +3268,26 @@
    "Belgium"
   ],
   "next": "2027-01-30",
+  "is_venue": false
+ },
+ {
+  "name": "N8SCHICHT",
+  "ra": "https://ra.co/promoters/117228",
+  "instagram": "n8schicht_cgn",
+  "website": "https://www.instagram.com/n8schicht_cgn/",
+  "followers": 37,
+  "area": "Cologne",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Artheater"
+  ],
+  "cities": [
+   "Keulen"
+  ],
+  "next": "2027-01-16",
   "is_venue": false
  },
  {
@@ -4829,6 +4849,26 @@
   "is_venue": false
  },
  {
+  "name": "Sluthouse",
+  "ra": "https://ra.co/promoters/198324",
+  "instagram": "sluthouse.cgn",
+  "website": "https://sluthouse.de",
+  "followers": 1,
+  "area": "Cologne",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Bollwerk Cologne"
+  ],
+  "cities": [
+   "Keulen"
+  ],
+  "next": "2026-12-19",
+  "is_venue": false
+ },
+ {
   "name": "Leevon Nguyen",
   "ra": "https://ra.co/promoters/169220",
   "instagram": null,
@@ -5707,26 +5747,6 @@
   ],
   "next": "2026-12-19",
   "is_venue": true
- },
- {
-  "name": "Sluthouse",
-  "ra": "https://ra.co/promoters/198324",
-  "instagram": "sluthouse.cgn",
-  "website": "https://sluthouse.de",
-  "followers": 0,
-  "area": "Cologne",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Bollwerk Cologne"
-  ],
-  "cities": [
-   "Keulen"
-  ],
-  "next": "2026-12-19",
-  "is_venue": false
  },
  {
   "name": "Club Paap",
