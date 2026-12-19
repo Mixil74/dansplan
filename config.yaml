@@ -292,6 +292,33 @@ jsonld_sources:
     listing_urls:
       - https://radiodwars.nl
 
+  - name: "Club Vaag"
+    site: https://www.clubvaag.be
+    kind: club
+    city: "Antwerpen"
+    listing_urls:
+      - https://www.clubvaag.be
+    follow: 'www\.clubvaag\.be/agenda/[^/?#]+/?$'
+    always_follow: true
+    max_details: 100
+
+  - name: "Charlatan"
+    site: https://www.charlatan.be
+    kind: club
+    city: "Gent"
+    listing_urls:
+      - https://www.charlatan.be
+    follow: 'www\.charlatan\.be/agenda/[^/?#]+/?$'
+    always_follow: true
+    max_details: 100
+
+  - name: "Rampage Open Air"
+    site: https://www.rampageopenair.eu
+    kind: festival
+    city: "Lommel"
+    listing_urls:
+      - https://www.rampageopenair.eu
+
 # Venue websites without event data in the page: a language model reads the agenda page.
 # Found from the homepage unless 'agenda:' is given. Re-read only when the page changes.
 agenda_max_reads: 90     # language-model reads per run
@@ -1343,4 +1370,81 @@ instagram:
       name: "Bar San Francisco"
       venue: "Bar San Francisco"
       city: "Amsterdam"
+      note: "suggested 2026-12-19"
+    - handle: ampere_antwerp
+      name: "Ampere"
+      venue: "Ampere"
+      city: "Antwerp"
+      note: "suggested 2026-12-19"
+    - handle: garageklub
+      name: "Garage Klub"
+      venue: "Garage Klub"
+      city: "Antwerp"
+      note: "suggested 2026-12-19"
+    - handle: rampage.international
+      name: "Rampage"
+      city: "Antwerpen"
+      note: "suggested 2026-12-19"
+    - handle: kompassklub
+      name: "Kompass Klub"
+      venue: "Kompass Klub"
+      city: "Gent"
+      note: "suggested 2026-12-19"
+    - handle: chinastraat
+      name: "Chinastraat"
+      venue: "Chinastraat"
+      city: "Gent"
+      note: "suggested 2026-12-19"
+    - handle: funke.fu
+      name: "Funke"
+      venue: "Funke"
+      city: "Gent"
+      note: "suggested 2026-12-19"
+    - handle: clubwintercircus
+      name: "Club Wintercircus"
+      venue: "Wintercircus"
+      city: "Gent"
+      note: "suggested 2026-12-19"
+    - handle: hetentrepot
+      name: "Het Entrepot"
+      venue: "Het Entrepot"
+      city: "Brugge"
+      note: "suggested 2026-12-19"
+    - handle: cactusmuziekcentrum
+      name: "Cactus Muziekcentrum"
+      venue: "Cactus Club / Cactus Cafe"
+      city: "Brugge"
+      note: "suggested 2026-12-19"
+    - handle: villabota
+      name: "Villa Bota"
+      venue: "Het Entrepot"
+      city: "Brugge"
+      note: "suggested 2026-12-19"
+    - handle: clubversuz
+      name: "Versuz"
+      venue: "FRAME"
+      city: "Hasselt"
+      note: "suggested 2026-12-19"
+    - handle: cafecafehasselt
+      name: "Café Café"
+      venue: "Café Café"
+      city: "Hasselt"
+      note: "suggested 2026-12-19"
+    - handle: area_v_hasselt
+      name: "Area V"
+      venue: "Area V"
+      city: "Hasselt"
+      note: "suggested 2026-12-19"
+    - handle: hetekolengenk
+      name: "Hete Kolen"
+      city: "Genk"
+      note: "suggested 2026-12-19"
+    - handle: monkeybusinesssound
+      name: "Monkey Business Soundsystem"
+      city: "Genk"
+      note: "suggested 2026-12-19"
+    - handle: jhwollewei
+      name: "Jeugdhuis Wollewei"
+      venue: "Jeugdhuis Wollewei"
+      city: "Turnhout"
       note: "suggested 2026-12-19"

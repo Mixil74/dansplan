@@ -1,3 +1,25 @@
+## 2026-12-19
+- Belgian border: 24 gevonden, 19 toegevoegd
+  - Club Vaag: Website: Well-known underground electronic music nightclub located in Antwerp.
+  - Ampere: Agenda not readable, added Instagram @ampere_antwerp instead.
+  - Garage Klub: Instagram @garageklub: It is a club in Antwerp focusing on electronic music events.
+  - Rampage: Agenda not readable, added Instagram @rampage.international instead.
+  - Kompass Klub: Agenda not readable, added Instagram @kompassklub instead.
+  - Chinastraat: Agenda not readable, added Instagram @chinastraat instead.
+  - Funke: Agenda not readable, added Instagram @funke.fu instead.
+  - Club Wintercircus: Instagram @clubwintercircus: Nightlife club venue in Ghent hosting electronic music club nights with local and international DJs.
+  - Charlatan: Website: Charlatan is a well-known club and DJ bar in Ghent hosting regular house, techno, and electronic music nights.
+  - Het Entrepot: Agenda not readable, added Instagram @hetentrepot instead.
+  - Cactus Muziekcentrum: Agenda not readable, added Instagram @cactusmuziekcentrum instead.
+  - Villa Bota: Agenda not readable, added Instagram @villabota instead.
+  - Versuz: Agenda not readable, added Instagram @clubversuz instead.
+  - Café Café: Agenda not readable, added Instagram @cafecafehasselt instead.
+  - Area V: Agenda not readable, added Instagram @area_v_hasselt instead.
+  - Club 26: Instagram @hetekolengenk: Hete Kolen is a youth platform and collective in Genk promoting local events, parties, and nightlife agendas.
+  - Monkey Business Soundsystem: Agenda not readable, added Instagram @monkeybusinesssound instead.
+  - Rampage Open Air: Website: Rampage Open Air is a major multi-day electronic music festival focused on drum and bass and dubstep in Belgium.
+  - Jeugdhuis Wollewei: Agenda not readable, added Instagram @jhwollewei instead.
+
 ## 2026-12-16
 - Zaanstreek: 24 gevonden, 10 toegevoegd
   - Podium De Flux: Instagram @podiumdeflux: Podium De Flux hosts electronic dance events such as house nights and DJ sets in Zaandam.
