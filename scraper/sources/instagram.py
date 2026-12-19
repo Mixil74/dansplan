@@ -104,25 +104,40 @@ def _gemini_candidates(http, key, log):
 
 def ask_model(prompt, http, log, images=None):
     """Send one prompt to Gemini (native endpoint; new AQ. keys don't work on the OpenAI one); return JSON or None.
-    Busy model (503/timeout) -> try the next one; the one that answers moves to the front."""
-    keys = [k for k in (os.environ.get("GEMINI_API_KEY"), os.environ.get("GEMINI_SEARCH_KEY")) if k]
-    if not keys:
+    The free key goes first, every time, with patience: a few rounds of waiting before the paid key is used.
+    The paid key is a safety net with a cap per run (GEMINI_PAID_MAX, default 100 calls), so a bad day
+    on the free tier can't drain the balance. Anything left unread is simply read in the next run."""
+    global _FREE_FAILS, _FREE_SKIP, PAID_CALLS
+    free, paid = os.environ.get("GEMINI_API_KEY"), os.environ.get("GEMINI_SEARCH_KEY")
+    if not free and not paid:
         log("instagram: geen GEMINI_API_KEY voor het taalmodel")
         return None
-    global _PAID_ONLY
-    if _PAID_ONLY and len(keys) > 1:
-        keys = keys[1:]
-    for i, key in enumerate(keys):
-        out = _ask_with_key(prompt, http, log, key, paid=(i > 0 or _PAID_ONLY), images=images)
-        if out is not None:
-            return out
-        if i == 0 and len(keys) > 1:
-            log("instagram: gratis key lukt niet, door met de betaalde key")
-            _PAID_ONLY = True
+    if free and _FREE_SKIP <= 0:
+        for wait in (0, 30, 90):           # the free tier is often only briefly overloaded
+            if wait:
+                log(f"instagram: gratis key bezet, {wait}s wachten")
+                time.sleep(wait)
+            out = _ask_with_key(prompt, http, log, free, images=images)
+            if out is not None:
+                _FREE_FAILS = 0
+                return out
+        _FREE_FAILS += 1
+        if _FREE_FAILS >= 3:                # down for a while: give it a rest for the next 10 prompts
+            _FREE_SKIP, _FREE_FAILS = 10, 0
+            log("instagram: gratis key lijkt even plat, 10 prompts overslaan")
+    elif _FREE_SKIP > 0:
+        _FREE_SKIP -= 1
+    if paid and PAID_CALLS < int(os.environ.get("GEMINI_PAID_MAX", 100)):
+        PAID_CALLS += 1
+        if PAID_CALLS == 1:
+            log("instagram: door met de betaalde key")
+        return _ask_with_key(prompt, http, log, paid, paid=True, images=images)
+    if paid:
+        log("instagram: plafond betaalde key bereikt; de rest volgt bij de volgende run")
     return None
 
 
-_PAID_ONLY = False
+_FREE_FAILS = _FREE_SKIP = PAID_CALLS = 0
 
 
 def _ask_with_key(prompt, http, log, key, paid=False, images=None):

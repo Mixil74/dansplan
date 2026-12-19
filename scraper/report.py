@@ -43,7 +43,7 @@ def build(events, status, out_dir):
     log = status.get("log", [])
     problems = [l for l in log if PROBLEM.search(l)]
     new_posts = next((int(m.group(1)) for l in log for m in [re.search(r"instagram: (\d+) nieuwe posts", l)] if m), 0)
-    paid = any("betaalde key" in l for l in log)
+    paid = next((int(m.group(1)) for l in log for m in [re.search(r"gemini: (\d+) prompts op de betaalde key", l)] if m), 0)
 
     disc = _load("data/discover_state.json", {})
     week_ago = time.time() - 7 * 86400
@@ -73,7 +73,7 @@ def build(events, status, out_dir):
         f"Bronnen: {len(srcs)}{delta('sources')}, met minstens één feest: {now['sources_live']}{delta('sources_live')}",
         f"  websites: {len(web_live)} van {len(web)} leveren iets",
         f"  Instagram: {len(ig_live)} van {len(ig)} leveren iets, samen {ig_events} feesten{delta('ig_events')}",
-        f"  Instagram-posts door het taalmodel: {new_posts}" + (" (betaalde key gebruikt)" if paid else ""),
+        f"  Instagram-posts door het taalmodel: {new_posts}" + (f" ({paid} op de betaalde key)" if paid else " (alles op de gratis key)"),
     ]
     if top_ig:
         lines.append("  beste Instagram-bronnen: " + ", ".join(f"{k} {v}" for v, k in top_ig))
