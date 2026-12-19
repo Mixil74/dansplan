@@ -27,7 +27,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONFIG = os.path.join(ROOT, "config.yaml")
 MAX_PER_RUN = 10
 
-JUDGE = """Je beoordeelt een inzending voor Dansplan, een kaart met dansfeesten in Nederland en België
+JUDGE = """Je beoordeelt een inzending voor Dansplan, een kaart met dansfeesten in Nederland, België en het Duitse grensgebied (tot en met Keulen, Düsseldorf, het Ruhrgebied, Münster en Osnabrück)
 (clubnachten, raves, festivals, DJ-cafés en collectieven met elektronische muziek: techno, house, disco, drum & bass enz.).
 
 Inzending: {input}
@@ -36,7 +36,7 @@ Toelichting van de inzender: {note}
 Wat we over de bron weten:
 {facts}
 
-Beslis of deze bron feesten in NL of BE aankondigt die op Dansplan horen. Concertzalen met vooral bandjes,
+Beslis of deze bron feesten in NL, BE of het Duitse grensgebied aankondigt die op Dansplan horen. Concertzalen met vooral bandjes,
 restaurants, kroegen zonder DJ-avonden, artiesten zelf, boekingskantoren, platenlabels en spam horen er niet op.
 Antwoord alleen met JSON:
 {{"relevant": true/false, "reason": "one short sentence in English",
@@ -175,7 +175,7 @@ def add_ig(handle, verdict, cfg):
     return True
 
 
-LOOKUP = """Iemand stuurde deze tip in voor Dansplan, een kaart met dansfeesten in Nederland en België:
+LOOKUP = """Iemand stuurde deze tip in voor Dansplan, een kaart met dansfeesten in Nederland, België en het Duitse grensgebied (tot en met Keulen, Düsseldorf, het Ruhrgebied, Münster en Osnabrück):
 "{input}"
 Toelichting: {note}
 
