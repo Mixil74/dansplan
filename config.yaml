@@ -521,9 +521,6 @@ agenda_sites:
   - name: "LOU"
     url: https://www.lourotterdam.nl/
     city: "Rotterdam"
-  - name: "Now&Wow"
-    url: https://maassilo.com
-    city: "Rotterdam"
   - name: "Inter-City"
     url: https://inter-city.nl
     city: "Den Haag"
@@ -652,10 +649,6 @@ instagram:
     - handle: lagerwal.noord
       name: "Lagerwal"
       venue: "Lagerwal"
-      city: "Amsterdam"
-    - handle: bajes.amsterdam
-      name: "Levenslang"
-      venue: "Levenslang"
       city: "Amsterdam"
     - handle: loop51_ams
       name: "Loop51"
@@ -1418,11 +1411,6 @@ instagram:
     - handle: cafecafehasselt
       name: "Café Café"
       venue: "Café Café"
-      city: "Hasselt"
-      note: "suggested 2026-12-19"
-    - handle: framebelgium
-      name: "Area V"
-      venue: "Area V"
       city: "Hasselt"
       note: "suggested 2026-12-19"
     - handle: hetekolengenk
