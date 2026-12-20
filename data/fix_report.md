@@ -1,0 +1,17 @@
+- @westweelde (WestWeelde) verwijderd: geen leesbaar account meer gevonden
+- @levenslang.amsterdam → @bajes.amsterdam (Levenslang)
+- @lagerwal → @lagerwal.noord (Lagerwal)
+- @fornaxcollective (Fornax Collective) verwijderd: geen leesbaar account meer gevonden
+- @east.technocollective → @eastcollective_amsterdam (EAST Techno Collective)
+- @denadamusicwinefoodbar → @denada.amsterdam (De Nada)
+- @clubraum → @club.raum (Club RAUM)
+- @br020 (BR020) verwijderd: geen leesbaar account meer gevonden
+- @bardancingmultipla (Bar Dancing Multipla) verwijderd: geen leesbaar account meer gevonden
+- @area_v_hasselt → @framebelgium (Area V)
+- Whitehouse: nieuwe site https://whitehouse.nl
+- Now&Wow: nieuwe site https://maassilo.com
+- Volta verwijderd
+- Onder Hans verwijderd
+- NAR verwijderd
+- Het Sieraad verwijderd
+- Bitterzoet verwijderd

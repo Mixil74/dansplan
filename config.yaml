@@ -352,9 +352,6 @@ agenda_sites:
   - name: "Benelux Bar"
     url: https://be-ne-lux.bar
     city: Amsterdam
-  - name: "Bitterzoet"
-    url: https://www.bitterzoet.com
-    city: Amsterdam
   - name: "BRET"
     url: https://www.bret.bar
     city: Amsterdam
@@ -442,9 +439,6 @@ agenda_sites:
   - name: "Toffler"
     url: https://www.toffler.nl
     city: "Rotterdam"
-  - name: "Het Sieraad"
-    url: http://www.edelamsterdam.nl
-    city: "Amsterdam"
   - name: "Mezz"
     url: http://www.mezz.nl/
     city: "Breda"
@@ -454,9 +448,6 @@ agenda_sites:
   - name: "Club Ruis"
     url: https://www.clubruis.nl
     city: "Haarlem"
-  - name: "NAR"
-    url: http://www.narcafederkunsten.nl/over-nar/
-    city: "Utrecht"
   - name: "EKKO"
     url: http://www.ekko.nl
     city: "Utrecht"
@@ -501,9 +492,6 @@ agenda_sites:
   - name: "The Grey Space In The Middle"
     url: http://thegreyspace.net/
     city: "Den Haag"
-  - name: "Onder Hans"
-    url: http://onderhans.com
-    city: "Amsterdam"
   - name: "Laak"
     url: http://laak.club/club/
     city: "Den Haag"
@@ -534,7 +522,7 @@ agenda_sites:
     url: https://www.lourotterdam.nl/
     city: "Rotterdam"
   - name: "Now&Wow"
-    url: https://nowandwowclub.com
+    url: https://maassilo.com
     city: "Rotterdam"
   - name: "Inter-City"
     url: https://inter-city.nl
@@ -558,7 +546,7 @@ agenda_sites:
     url: https://q-factory.com
     city: "Amsterdam"
   - name: "Whitehouse"
-    url: http://whitehouse.nl/nl/
+    url: https://whitehouse.nl
     city: "Den Haag"
   - name: "Maassilo"
     url: http://www.maassilo.com/
@@ -571,9 +559,6 @@ agenda_sites:
     city: "Utrecht"
   - name: "Café Katoen"
     url: http://cafekatoen.nl/
-    city: "Amsterdam"
-  - name: "Volta"
-    url: http://www.voltaamsterdam.nl
     city: "Amsterdam"
   - name: "Parallel"
     url: https://parallel.am/
@@ -617,10 +602,6 @@ instagram:
       name: "Bar Bukowski"
       venue: "Bar Bukowski"
       city: "Amsterdam"
-    - handle: bardancingmultipla
-      name: "Bar Dancing Multipla"
-      venue: "Bar Dancing Multipla"
-      city: "Amsterdam"
     - handle: benelux.bar
       name: "Benelux Bar"
       venue: "Benelux Bar"
@@ -631,10 +612,6 @@ instagram:
       city: "Amsterdam"
     - handle: bordelloaparigi
       name: "Bordello a Parigi"
-      city: "Amsterdam"
-    - handle: br020
-      name: "BR020"
-      venue: "BR020"
       city: "Amsterdam"
     - handle: bret.bar
       name: "BRET"
@@ -651,7 +628,7 @@ instagram:
       name: "CUE"
       venue: "CUE"
       city: "Amsterdam"
-    - handle: denadamusicwinefoodbar
+    - handle: denada.amsterdam
       name: "De Nada"
       venue: "De Nada"
       city: "Amsterdam"
@@ -662,11 +639,8 @@ instagram:
     - handle: dkmntl
       name: "Dekmantel"
       city: "Amsterdam"
-    - handle: east.technocollective
+    - handle: eastcollective_amsterdam
       name: "EAST Techno Collective"
-      city: "Amsterdam"
-    - handle: fornaxcollective
-      name: "Fornax Collective"
       city: "Amsterdam"
     - handle: garagenoord
       name: "Garage Noord"
@@ -675,11 +649,11 @@ instagram:
     - handle: intercell_events
       name: "Intercell"
       city: "Amsterdam"
-    - handle: lagerwal
+    - handle: lagerwal.noord
       name: "Lagerwal"
       venue: "Lagerwal"
       city: "Amsterdam"
-    - handle: levenslang.amsterdam
+    - handle: bajes.amsterdam
       name: "Levenslang"
       venue: "Levenslang"
       city: "Amsterdam"
@@ -744,10 +718,6 @@ instagram:
     - handle: warehouseelementenstraat
       name: "Warehouse Elementenstraat"
       venue: "Warehouse Elementenstraat"
-      city: "Amsterdam"
-    - handle: westweelde
-      name: "WestWeelde"
-      venue: "WestWeelde"
       city: "Amsterdam"
     - handle: yellowhouse.amsterdam
       name: "Yellow House"
@@ -820,7 +790,7 @@ instagram:
       name: "Club John Doe"
       venue: "Club John Doe"
       city: "Amsterdam"
-    - handle: clubraum
+    - handle: club.raum
       name: "Club RAUM"
       venue: "Club RAUM"
       city: "Amsterdam"
@@ -1450,7 +1420,7 @@ instagram:
       venue: "Café Café"
       city: "Hasselt"
       note: "suggested 2026-12-19"
-    - handle: area_v_hasselt
+    - handle: framebelgium
       name: "Area V"
       venue: "Area V"
       city: "Hasselt"
