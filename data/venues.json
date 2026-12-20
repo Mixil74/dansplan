@@ -490,6 +490,10 @@
   "lon": 5.3523966,
   "q": "Bootstraat, Belgium"
  },
+ "bordello aperitivo|amsterdam": {
+  "miss": true,
+  "t": 1797785367.7189178
+ },
  "botanique|belgium": {
   "city": null,
   "how": "nominatim",
@@ -2126,6 +2130,13 @@
   "how": "audit",
   "lat": 52.787775,
   "lon": 4.815084
+ },
+ "ijzaal|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3830985,
+  "lon": 4.9028295,
+  "q": "IJzaal, Amsterdam"
  },
  "ijzeren man|eindhoven": {
   "city": null,
@@ -3773,8 +3784,11 @@
   "q": "President Allendelaan 3, Amsterdam"
  },
  "sneek centrum|sneek": {
-  "miss": true,
-  "t": 1796565053.5377252
+  "city": null,
+  "how": "nominatim",
+  "lat": 53.0404659,
+  "lon": 5.6635802,
+  "q": "Sneek centrum, Sneek"
  },
  "sociaal centrum onderstroom|den haag": {
   "city": "Den Haag",
