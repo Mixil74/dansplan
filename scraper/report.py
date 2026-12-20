@@ -51,7 +51,9 @@ def build(events, status, out_dir):
 
     hist = _load(HIST, [])
     prev = next((h for h in reversed(hist) if h.get("day") != today.isoformat()), None)
-    now = {"day": today.isoformat(), "generated": status.get("generated"), "total": len(events), "week": week,
+    fm = next((m for l in log for m in [re.search(r"gratis key (\d+) goed, (\d+) mislukt", l)] if m), None)
+    free_ok, free_bad = (int(fm.group(1)), int(fm.group(2))) if fm else (0, 0)
+    now = {"day": today.isoformat(), "generated": status.get("generated"), "free_ok": free_ok, "free_bad": free_bad, "total": len(events), "week": week,
            "ig_events": ig_events, "sources": len(srcs), "sources_live": len(ig_live) + len(web_live),
            "live": sorted(s["name"] for s in srcs if s.get("listed"))}
 
@@ -75,6 +77,8 @@ def build(events, status, out_dir):
         f"  Instagram: {len(ig_live)} van {len(ig)} leveren iets, samen {ig_events} feesten{delta('ig_events')}",
         f"  Instagram-posts door het taalmodel: {new_posts}" + (f" ({paid} op de betaalde key)" if paid else " (alles op de gratis key)"),
     ]
+    if free_ok + free_bad:
+        lines.append(f"  gratis Gemini-key: {free_ok} goed, {free_bad} mislukt ({round(100 * free_bad / (free_ok + free_bad))}% mislukt)")
     if top_ig:
         lines.append("  beste Instagram-bronnen: " + ", ".join(f"{k} {v}" for v, k in top_ig))
     if disc_week:
@@ -87,9 +91,9 @@ def build(events, status, out_dir):
         lines += ["", f"Meldingen in de log ({len(problems)}):"] + ["  " + p[:160] for p in problems[:8]]
     lines += ["", "https://mixil74.github.io/dansplan/"]
 
-    hist = [h for h in hist if h.get("day") != today.isoformat()] + [now]
+    hist = hist + [now]   # one entry per run: lets us see at which hour the free key copes best
     with open(HIST, "w", encoding="utf-8") as f:
-        json.dump(hist[-30:], f, ensure_ascii=False, indent=0)
+        json.dump(hist[-90:], f, ensure_ascii=False, indent=0)
     stats = {k: v for k, v in now.items() if k != "live"}
     stats.update(tonight=tonight, amsterdam_week=ams, problems=len(problems), subject=
                  f"Dansplan: {week} feesten deze week, {tonight} vanavond", text="\n".join(lines))

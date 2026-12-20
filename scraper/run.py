@@ -179,8 +179,9 @@ def main():
     with open(os.path.join(args.out, "status.json"), "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=1)
     from .sources import instagram as _ig
-    log(f"gemini: {_ig.PAID_CALLS} prompts op de betaalde key")
-    status["log"] = status.get("log", []) + [f"gemini: {_ig.PAID_CALLS} prompts op de betaalde key"]
+    line = f"gemini: {_ig.PAID_CALLS} prompts op de betaalde key; gratis key {_ig.FREE_OK} goed, {_ig.FREE_BAD} mislukt"
+    log(line)
+    status["log"] = status.get("log", []) + [line]
     try:
         from .report import build as build_report
         build_report(events, status, args.out)

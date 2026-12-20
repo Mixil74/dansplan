@@ -107,7 +107,7 @@ def ask_model(prompt, http, log, images=None):
     The free key goes first, every time, with patience: a few rounds of waiting before the paid key is used.
     The paid key is a safety net with a cap per run (GEMINI_PAID_MAX, default 100 calls), so a bad day
     on the free tier can't drain the balance. Anything left unread is simply read in the next run."""
-    global _FREE_FAILS, _FREE_SKIP, PAID_CALLS
+    global _FREE_FAILS, _FREE_SKIP, PAID_CALLS, FREE_OK, FREE_BAD
     free, paid = os.environ.get("GEMINI_API_KEY"), os.environ.get("GEMINI_SEARCH_KEY")
     if not free and not paid:
         log("instagram: geen GEMINI_API_KEY voor het taalmodel")
@@ -120,7 +120,9 @@ def ask_model(prompt, http, log, images=None):
             out = _ask_with_key(prompt, http, log, free, images=images)
             if out is not None:
                 _FREE_FAILS = 0
+                FREE_OK += 1
                 return out
+            FREE_BAD += 1
         _FREE_FAILS += 1
         if _FREE_FAILS >= 3:                # down for a while: give it a rest for the next 10 prompts
             _FREE_SKIP, _FREE_FAILS = 10, 0
@@ -137,7 +139,7 @@ def ask_model(prompt, http, log, images=None):
     return None
 
 
-_FREE_FAILS = _FREE_SKIP = PAID_CALLS = 0
+_FREE_FAILS = _FREE_SKIP = PAID_CALLS = FREE_OK = FREE_BAD = 0
 
 
 def _ask_with_key(prompt, http, log, key, paid=False, images=None):

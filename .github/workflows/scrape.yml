@@ -4,6 +4,7 @@ on:
   schedule:
     - cron: "23 4 * * *"    # 05:23 / 06:23 Nederlandse tijd
     - cron: "23 14 * * *"   # 15:23 / 16:23
+    - cron: "23 22 * * *"   # 23:23 / 00:23: a night run, also to see when the free Gemini key copes best
   workflow_dispatch: {}     # handmatig starten via het tabblad Actions
   push:
     paths: ["scraper/**", "config.yaml", "!scraper/debug_fetch.py", "!scraper/candidates.yaml", "!scraper/test_candidates.py", "!scraper/add_source.py", "!scraper/test_instagram_parse.py", "!scraper/sources/instagram.py", "!scraper/sources/agenda.py", "!scraper/find_instagram.py"]
