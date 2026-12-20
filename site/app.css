@@ -150,11 +150,45 @@ input[type="range"] { accent-color: var(--stamp); width: 100%; }
 .maplibregl-ctrl-group button + button { border-top-color: #07081a; }
 .maplibregl-ctrl-group button .maplibregl-ctrl-icon { filter: invert(1); }
 
+.grab, .chip { display: none; }
+
+/* ---- phone: full-screen map with the list in a sheet you pull up ---- */
 @media (max-width: 760px) {
-  .app { display: flex; flex-direction: column; height: auto; padding-bottom: var(--ticker); }
-  #map { order: -1; height: 42vh; position: sticky; top: 0; z-index: 1; }
-  .panel { border-right: 0; }
-  .results { overflow: visible; }
-  .date-big { font-size: 54px; }
+  :root { --ticker: 0px; }
+  html, body { overflow: hidden; overscroll-behavior: none; }
+  .app { display: block; height: 100dvh; }
+  #map { position: fixed; inset: 0; height: auto; }
+  .panel {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10; height: calc(100dvh - 48px);
+    border: 0; border-radius: 16px 16px 0 0; background: var(--night);
+    box-shadow: 0 -6px 24px rgba(0, 0, 0, .45);
+    transform: translateY(var(--sheet-y, 60%)); transition: transform .28s cubic-bezier(.2, .8, .2, 1);
+    will-change: transform;
+  }
+  .panel.dragging { transition: none; }
+  .grab { display: flex; justify-content: center; padding: 10px 0 6px; cursor: grab; touch-action: none; }
+  .grab span { width: 40px; height: 5px; border-radius: 3px; background: var(--line); }
+  .chip {
+    display: block; width: calc(100% - 32px); margin: 0 16px 8px; padding: 10px 14px; text-align: left;
+    background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 999px;
+    font: 600 15px/1.2 var(--body); cursor: pointer; touch-action: none;
+  }
+  .chip::after { content: " ▾"; color: var(--mute); }
+  .chip[aria-expanded="true"]::after { content: " ▴"; }
+  .search { padding: 0 12px 8px; border-bottom: 0; touch-action: none; }
+  .date-big { display: none; }
+  .filters { display: none; padding: 8px 4px 4px; }
+  .filters.open { display: block; }
+  .summary { padding: 6px 16px 8px; }
+  .results { overflow-y: auto; overscroll-behavior: contain; -webkit-overflow-scrolling: touch; padding-bottom: 24px; }
+  /* compact rows; lineup and links appear when a party is opened */
+  .ev { padding: 10px 16px; grid-template-columns: 50px 1fr auto; }
+  .ev .lineup, .ev .links { display: none; }
+  .ev.open .lineup { display: block; }
+  .ev.open .links { display: flex; }
+  .ev h2 a::after { content: ""; }
+  .ticker { position: static; height: 36px; margin-top: auto; }
+  .foot { display: none; }
+}
 }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; } }

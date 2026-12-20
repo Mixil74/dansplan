@@ -13,7 +13,9 @@
 </head>
 <body>
 <div class="app">
-  <aside class="panel">
+  <aside class="panel" id="sheet">
+    <div class="grab" id="grab" aria-hidden="true"><span></span></div>
+    <button type="button" class="chip" id="chip" aria-expanded="false" aria-controls="filters"></button>
     <header class="search">
       <h1 class="date-big" id="dateBig">tonight</h1>
       <div class="daynav">
@@ -21,6 +23,7 @@
         <div class="days" id="days" role="group" aria-label="Pick a day"></div>
         <button type="button" id="nextDays" class="step" aria-label="Next week">›</button>
       </div>
+      <div class="filters" id="filters">
       <label class="date-pick">Other date
         <input type="date" id="dateInput">
       </label>
@@ -40,6 +43,7 @@
       <div class="kinds" role="group" aria-label="Type">
         <label><input type="checkbox" id="kClub" checked> Club nights</label>
         <label><input type="checkbox" id="kFest" checked> Festivals</label>
+      </div>
       </div>
     </header>
 

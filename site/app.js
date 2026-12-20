@@ -385,6 +385,7 @@
     }
     drawMap(list);
     renderTicker();
+    if (typeof updateChip === "function") updateChip();
     updateWeather();
   }
 
@@ -653,7 +654,7 @@
     });
     const xs = poly.geometry.coordinates[0].map((p) => p[0]), ys = poly.geometry.coordinates[0].map((p) => p[1]);
     map.fitBounds([[Math.min(...xs), Math.min(...ys)], [Math.max(...xs), Math.max(...ys)]],
-      { padding: 30, ...VIEW, duration: REDUCED ? 0 : 900 });
+      { ...VIEW, padding: (() => { const p = window.mapPadding ? window.mapPadding() : { top: 0, bottom: 0, left: 0, right: 0 }; return { top: p.top + 30, bottom: p.bottom + 30, left: p.left + 30, right: p.right + 30 }; })(), duration: REDUCED ? 0 : 900 });
   }
 
   // Zoom at which about 500 m fills the shorter side of the map.
@@ -669,13 +670,18 @@
     if (!m) return;
     if (fromMap) {
       const li = document.querySelector(`.ev[data-v="${k}"]`);
+      if (PHONE.matches) {
+        document.querySelectorAll(".ev.open").forEach((x) => x.classList.remove("open"));
+        li?.classList.add("open");
+        if (sheetPos === "peek") setSheet("half");
+      }
       li?.scrollIntoView({ block: "nearest", behavior: REDUCED ? "auto" : "smooth" });
       // Clicked on the map: glide in, the same way hovering a name in the list does.
-      map.flyTo({ center: m.getLngLat(), zoom: Math.max(map.getZoom(), zoomFor(500, m.getLngLat().lat)), ...VIEW,
+      map.flyTo({ center: m.getLngLat(), zoom: Math.max(map.getZoom(), zoomFor(500, m.getLngLat().lat)), ...VIEW, padding: window.mapPadding ? window.mapPadding() : 0,
         duration: REDUCED ? 0 : 1600, curve: 1.3 });
     } else {
       // Fly in close enough for the buildings to rise around the venue.
-      map.flyTo({ center: m.getLngLat(), zoom: zoomFor(500, m.getLngLat().lat), ...VIEW, duration: REDUCED ? 0 : 1400 });
+      map.flyTo({ center: m.getLngLat(), zoom: zoomFor(500, m.getLngLat().lat), ...VIEW, padding: window.mapPadding ? window.mapPadding() : 0, duration: REDUCED ? 0 : 1400 });
       if (!m.getPopup().isOpen()) m.togglePopup();
     }
   }
@@ -707,9 +713,95 @@
   $("results").addEventListener("click", (ev) => {
     const li = ev.target.closest(".ev");
     if (!li) return;
+    if (PHONE.matches) {
+      // Phone: a tap opens the row (lineup, links) and shows the venue on the map above the sheet.
+      if (ev.target.closest("a")) return;
+      const was = li.classList.contains("open");
+      document.querySelectorAll(".ev.open").forEach((x) => x.classList.remove("open"));
+      li.classList.toggle("open", !was);
+      setSheet("half");
+      select(li.dataset.v, false);
+      return;
+    }
     select(li.dataset.v, false);
     if (!ev.target.closest("a")) window.open(li.querySelector("h2 a").href, "_blank", "noopener");
   });
+
+  // ---------- phone: the list lives in a sheet you pull up over the full-screen map ----------
+  const PHONE = matchMedia("(max-width: 760px)");
+  const sheet = $("sheet");
+  let sheetPos = "half";
+  const SNAP = { peek: () => 150, half: () => innerHeight * 0.5, full: () => sheet.offsetHeight };
+  function setSheet(pos) {
+    if (!PHONE.matches) return;
+    sheetPos = pos;
+    sheet.style.setProperty("--sheet-y", `${Math.max(0, sheet.offsetHeight - SNAP[pos]())}px`);
+  }
+  // Space the sheet covers, so the map centres venues in the part you can still see.
+  window.mapPadding = () => PHONE.matches
+    ? { top: 40, left: 20, right: 20, bottom: Math.min(innerHeight * 0.6, sheet.offsetHeight - (parseFloat(getComputedStyle(sheet).getPropertyValue("--sheet-y")) || 0)) }
+    : { top: 0, left: 0, right: 0, bottom: 0 };
+  function updateChip() {
+    const where = state.place.name === "My location" ? "My location" : state.place.name;
+    const day = state.date === iso(partyToday()) ? "tonight" : dayLabel(state.date);
+    $("chip").textContent = `${where} · ${state.radius} km · ${day}`;
+  }
+  $("chip").addEventListener("click", () => {
+    const open = $("filters").classList.toggle("open");
+    $("chip").setAttribute("aria-expanded", open);
+    if (open) setSheet("full");
+  });
+  // Drag by the handle, the chip or the day strip; a flick decides where it lands.
+  let drag = null;
+  const startDrag = (ev) => {
+    if (!PHONE.matches || ev.target.closest("input, select, .filters")) return;
+    drag = { y0: ev.clientY, t0: performance.now(), base: parseFloat(getComputedStyle(sheet).getPropertyValue("--sheet-y")) || 0, moved: false };
+    sheet.classList.add("dragging");
+  };
+  const moveDrag = (ev) => {
+    if (!drag) return;
+    const dy = ev.clientY - drag.y0;
+    if (Math.abs(dy) > 6) drag.moved = true;
+    const y = Math.min(sheet.offsetHeight - SNAP.peek(), Math.max(0, drag.base + dy));
+    sheet.style.setProperty("--sheet-y", `${y}px`);
+  };
+  const endDrag = (ev) => {
+    if (!drag) return;
+    sheet.classList.remove("dragging");
+    const dy = ev.clientY - drag.y0, v = dy / Math.max(1, performance.now() - drag.t0);
+    const moved = drag.moved;
+    drag = null;
+    if (!moved) return;
+    const visible = sheet.offsetHeight - (parseFloat(getComputedStyle(sheet).getPropertyValue("--sheet-y")) || 0);
+    let pos;
+    if (v < -0.5) pos = sheetPos === "peek" ? "half" : "full";
+    else if (v > 0.5) pos = sheetPos === "full" ? "half" : "peek";
+    else pos = ["peek", "half", "full"].reduce((a, b) => Math.abs(SNAP[b]() - visible) < Math.abs(SNAP[a]() - visible) ? b : a);
+    setSheet(pos);
+  };
+  for (const el of [$("grab"), $("chip"), sheet.querySelector(".search"), $("summary")]) el.addEventListener("pointerdown", startDrag);
+  addEventListener("pointermove", moveDrag);
+  addEventListener("pointerup", endDrag);
+  addEventListener("pointercancel", endDrag);
+  $("grab").addEventListener("click", () => setSheet(sheetPos === "full" ? "half" : sheetPos === "half" ? "full" : "half"));
+  // The list pulls the sheet down when you drag it down from the very top.
+  let listTouch = null;
+  $("results").addEventListener("touchstart", (ev) => { listTouch = $("results").scrollTop <= 0 ? ev.touches[0].clientY : null; }, { passive: true });
+  $("results").addEventListener("touchmove", (ev) => {
+    if (listTouch != null && ev.touches[0].clientY - listTouch > 60 && sheetPos !== "peek") {
+      setSheet(sheetPos === "full" ? "half" : "peek"); listTouch = null;
+    }
+  }, { passive: true });
+  // Ticker sits at the bottom of the sheet on a phone.
+  function placeTicker() {
+    const t = document.querySelector(".ticker");
+    if (PHONE.matches && t.parentElement !== sheet) sheet.appendChild(t);
+    else if (!PHONE.matches && t.parentElement === sheet) document.body.insertBefore(t, document.querySelector(".app").nextSibling);
+  }
+  PHONE.addEventListener("change", () => { placeTicker(); setSheet(sheetPos); map.resize(); });
+  addEventListener("resize", () => setSheet(sheetPos));
+  placeTicker();
+  setSheet("half");
   // Hover over an event: glide to it. A short pause first, so sweeping the mouse down the list
   // doesn't send the map back and forth.
   let hoverTimer = null, hoverKey = null;
@@ -723,7 +815,7 @@
       if (!m) return;
       document.querySelectorAll(".ev").forEach((x) => x.classList.toggle("on", x.dataset.v === hoverKey));
       markers.forEach((mm, mk) => mm.getElement().firstElementChild?.classList.toggle("on", mk === hoverKey));
-      map.flyTo({ center: m.getLngLat(), zoom: zoomFor(500, m.getLngLat().lat), ...VIEW,
+      map.flyTo({ center: m.getLngLat(), zoom: zoomFor(500, m.getLngLat().lat), ...VIEW, padding: window.mapPadding ? window.mapPadding() : 0,
         duration: REDUCED ? 0 : 1600, curve: 1.3, essential: false });
     }, 220);
   });
