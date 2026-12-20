@@ -492,7 +492,7 @@
  },
  "bordello aperitivo|amsterdam": {
   "miss": true,
-  "t": 1797785367.7189178
+  "t": 1797785989.3238044
  },
  "botanique|belgium": {
   "city": null,
@@ -1239,6 +1239,13 @@
   "lat": 51.6758557,
   "lon": 5.7815357,
   "q": "Frederiksweg, Mill"
+ },
+ "de nada|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3427441,
+  "lon": 4.9068618,
+  "q": "De Nada, Amsterdam"
  },
  "de nieuwe anita|amsterdam": {
   "city": null,

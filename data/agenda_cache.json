@@ -187,8 +187,8 @@
 "e": []
 },
 "https://garagenoord.com/club": {
-"h": "f302a71ebf50d7bc",
-"t": 1797762159.0900586,
+"h": "56ec86ff91594f59",
+"t": 1797785751.4752035,
 "e": [
 {
 "date": "2026-12-20",
@@ -196,7 +196,8 @@
 "end": null,
 "title": "Kebra Ethiopia Sound System on Covenant Sound",
 "artists": [
-"Kebra Ethiopia Sound System"
+"Kebra Ethiopia Sound System",
+"Covenant Sound"
 ],
 "kind": "club",
 "url": "https://garagenoord.com/club/kebra-ethiopia-sound-system-on-covenant-sound",
@@ -206,7 +207,7 @@
 "date": "2026-12-25",
 "start": null,
 "end": null,
-"title": "Jooon: Yalda x Christmas",
+"title": "Jooon: Yalda x Christmas w/ Francis99, nyimi b2b Gervais, Kekebelfort (live), Nena",
 "artists": [
 "Francis99",
 "nyimi",
@@ -227,6 +228,113 @@
 "kind": "club",
 "url": "https://garagenoord.com/club/pacific-ondergronds-x-kruispunt",
 "venue": null
+},
+{
+"date": "2027-01-08",
+"start": null,
+"end": null,
+"title": "UNOBSTRUCTED: [PLAYGROUND]",
+"artists": [],
+"kind": "club",
+"url": "https://garagenoord.com/club/unobstructed-playground",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "Parrish Smith, CyberFairy777, Diora",
+"artists": [
+"Parrish Smith",
+"CyberFairy777",
+"Diora"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/parrish-smith-cyberfairy777-diora",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "Sub Basics, nthng, Lara Renner",
+"artists": [
+"Sub Basics",
+"nthng",
+"Lara Renner"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/sub-basics-nthng-lara-renner",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "DJ Marcelle (All Night) + Rozaly (All Night Bar40)",
+"artists": [
+"DJ Marcelle",
+"Rozaly"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/dj-marcelle-all-night-rozaly-all-night-bar40",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "333 - 3 YEARS + bar40 hosted by POS",
+"artists": [
+"POS"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/333-3-years",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": null,
+"end": null,
+"title": "Sabla, Timnah, Nelly",
+"artists": [
+"Sabla",
+"Timnah",
+"Nelly"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/sabla-timnah-nelly",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "amz, Shannen SP, awhlkuhn, april222. + bar40 hosted by superstell",
+"artists": [
+"amz",
+"Shannen SP",
+"awhlkuhn",
+"april222.",
+"superstell"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/amz-shannen-sp-awhlkuhn-april222-bar40-hosted-by-supers-tell",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "𝒏𝒆𝒙𝒔̧𝒊̂ 𝒍𝒆𝒓𝒊̂𝒏 w/ DJ Fart in the Club, Anna Kost, Sarkawt Hamad",
+"artists": [
+"DJ Fart in the Club",
+"Anna Kost",
+"Sarkawt Hamad"
+],
+"kind": "club",
+"url": "https://garagenoord.com/club/w-dj-fart-in-the-club-anna-kost-sarkawt-hamad",
+"venue": null
 }
 ]
 },
@@ -242,7 +350,7 @@
 },
 "https://ot301.nl/agenda": {
 "h": "972e8e73362f0152",
-"t": 1797784864.9274337,
+"t": 1797785775.1985252,
 "e": []
 },
 "https://pllek.nl/agenda/": {
@@ -1313,8 +1421,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "7348377db621dcbe",
-"t": 1797762642.7430727,
+"h": "60be9baafe6f18c0",
+"t": 1797785854.7720993,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1575,8 +1683,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "1a60471b97c5204b",
-"t": 1797784982.9639473,
+"h": "8253e965032194b9",
+"t": 1797785874.2877426,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -1585,8 +1693,8 @@
 "e": []
 },
 "https://antia.nl/agenda/": {
-"h": "e0ef1506d8bc0911",
-"t": 1797705835.5954502,
+"h": "20d3b48cfc7128c8",
+"t": 1797785884.9054408,
 "e": [
 {
 "date": "2026-12-25",
@@ -1801,42 +1909,9 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "f54703779e7da8b7",
-"t": 1797762829.7823079,
-"e": [
-{
-"date": "2026-12-20",
-"start": "14:00",
-"end": "20:00",
-"title": "Bar Fluister",
-"artists": [],
-"kind": "club",
-"url": "https://luister.club/event/bar-fluister/",
-"venue": null
-},
-{
-"date": "2027-01-09",
-"start": "18:00",
-"end": "22:00",
-"title": "Bange Nerds",
-"artists": [],
-"kind": "club",
-"url": "https://luister.club/event/bange-nerds-3/",
-"venue": null
-},
-{
-"date": "2027-01-17",
-"start": "13:00",
-"end": "17:00",
-"title": "Daydreaming with Oliv Oliv",
-"artists": [
-"Oliv Oliv"
-],
-"kind": "club",
-"url": "https://luister.club/event/daydreaming-with-oliv-oliv/",
-"venue": null
-}
-]
+"h": "0fb8c6afbee964e7",
+"t": 1797785896.9064837,
+"e": []
 },
 "https://leidse-amsterdam.com/events/": {
 "h": "41ad54ff7a13f19a",
@@ -2129,22 +2204,9 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "3467f34aeb5cc156",
-"t": 1797763111.7310205,
-"e": [
-{
-"date": "2026-12-23",
-"start": null,
-"end": null,
-"title": "Podcast: St. Paul's Boutique",
-"artists": [
-"DJ St. Paul"
-],
-"kind": "club",
-"url": "https://www.tivolivredenburg.nl/agenda/79341900/podcast-st-pauls-boutique-23-12-2026",
-"venue": null
-}
-]
+"h": "21658b655db89b15",
+"t": 1797785909.4082382,
+"e": []
 },
 "https://www.wibar.nl/program": {
 "h": "c0b3e28495b4d88b",
@@ -3871,5 +3933,55 @@
 "h": "04ca517d85dc2a92",
 "t": 1797762758.9557717,
 "e": []
+},
+"https://whitehouse.nl/ticketshop/": {
+"h": "048b533fc48c5c39",
+"t": 1797785939.9095926,
+"e": [
+{
+"date": "2026-12-26",
+"start": null,
+"end": null,
+"title": "Get Menesix x Whitehouse",
+"artists": [
+"Menesix"
+],
+"kind": "club",
+"url": "https://weeztix.shop/vnvd4qyb",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "Happy Feelings New Year’s Eve",
+"artists": [],
+"kind": "club",
+"url": "https://sales.ticketing.cm.com/happyfeelings31decscheveningen/nl-nl/56139e87-7f0c-47bd-855f-d44cf4cbb28d",
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": null,
+"end": null,
+"title": "Bibi",
+"artists": [
+"Bibi"
+],
+"kind": "club",
+"url": "https://sales.ticketing.cm.com/bibi0101whitehouse/",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": null,
+"end": null,
+"title": "Get Funky",
+"artists": [],
+"kind": "club",
+"url": "https://weeztix.shop/e8c3kggw",
+"venue": null
+}
+]
 }
 }

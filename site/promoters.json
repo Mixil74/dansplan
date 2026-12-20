@@ -20,6 +20,152 @@
   "is_venue": true
  },
  {
+  "name": "Lofi Amsterdam",
+  "ra": "https://ra.co/promoters/95256",
+  "instagram": "lofi.amsterdam",
+  "website": "https://www.lofi.amsterdam",
+  "followers": 391,
+  "area": "Amsterdam",
+  "sources": [
+   "Lofi",
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 28,
+  "venues": [
+   "Lofi"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-27",
+  "is_venue": true
+ },
+ {
+  "name": "Shelter Amsterdam",
+  "ra": "https://ra.co/clubs/124413",
+  "instagram": "shelteramsterdam",
+  "website": "https://www.shelteramsterdam.nl",
+  "followers": 457,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 26,
+  "venues": [
+   "Shelter Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-25",
+  "is_venue": true
+ },
+ {
+  "name": "Club John Doe",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/john-doe-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 22,
+  "venues": [
+   "John Doe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-20",
+  "is_venue": true
+ },
+ {
+  "name": "RADION",
+  "ra": "https://ra.co/clubs/91202",
+  "instagram": "radionamsterdam",
+  "website": "https://radion.amsterdam",
+  "followers": 223,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 21,
+  "venues": [
+   "RADION"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-26",
+  "is_venue": true
+ },
+ {
+  "name": "Toffler",
+  "ra": "https://ra.co/promoters/36412",
+  "instagram": "tofflerrotterdam",
+  "website": "https://www.toffler.nl",
+  "followers": 22,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 19,
+  "venues": [
+   "Toffler"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2027-01-01",
+  "is_venue": true
+ },
+ {
+  "name": "Doka Amsterdam",
+  "ra": "https://ra.co/promoters/92729",
+  "instagram": "doka_amsterdam",
+  "website": "https://volkshotel.nl/doka",
+  "followers": 106,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 18,
+  "venues": [
+   "Doka"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-20",
+  "is_venue": true
+ },
+ {
+  "name": "Supperclub Amsterdam",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/supperclub-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 17,
+  "venues": [
+   "Supperclub"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-20",
+  "is_venue": true
+ },
+ {
   "name": "Marijn",
   "ra": "https://ra.co/promoters/181710",
   "instagram": "supper.nl",
@@ -489,6 +635,47 @@
   "is_venue": true
  },
  {
+  "name": "Bimhuis",
+  "ra": "https://ra.co/promoters/86606",
+  "instagram": "bimhuis",
+  "website": "https://www.bimhuis.nl",
+  "followers": null,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 5,
+  "venues": [
+   "Bimhuis"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-21",
+  "is_venue": true
+ },
+ {
+  "name": "Toekomstmuziek",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/toekomstmuziek-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 5,
+  "venues": [
+   "Toekomstmuziek"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
   "name": "Boogie House",
   "ra": "https://ra.co/promoters/120312",
   "instagram": null,
@@ -511,24 +698,24 @@
   "is_venue": false
  },
  {
-  "name": "Paradiso Amsterdam",
-  "ra": "https://ra.co/promoters/74343",
-  "instagram": "ParadisoAdam",
-  "website": "https://www.paradiso.nl",
-  "followers": 103,
+  "name": "Garage Noord",
+  "ra": "https://ra.co/promoters/94474",
+  "instagram": "garagenoord",
+  "website": "https://www.garagenoord.com",
+  "followers": 67,
   "area": "Amsterdam",
   "sources": [
-   "Resident Advisor"
+   "Resident Advisor",
+   "Techno Airlines"
   ],
   "events": 4,
   "venues": [
-   "Paradiso",
-   "Paradiso Noord / Tolhuistuin"
+   "Garage Noord"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2027-01-22",
+  "next": "2026-12-25",
   "is_venue": true
  },
  {
@@ -623,6 +810,7 @@
   ],
   "events": 4,
   "venues": [
+   "Muziekgebouw aan t' IJ",
    "Bimhuis"
   ],
   "cities": [
@@ -652,45 +840,24 @@
   "is_venue": true
  },
  {
-  "name": "Basement Amsterdam",
-  "ra": "https://ra.co/promoters/180729",
-  "instagram": null,
-  "website": null,
-  "followers": 177,
+  "name": "UNDRGRND Amsterdam",
+  "ra": "https://ra.co/promoters/35463",
+  "instagram": "undrgrnd_amsterdam",
+  "website": "https://undrgrndamsterdam.com",
+  "followers": 66,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
   ],
   "events": 3,
   "venues": [
-   "Basement Amsterdam",
-   "Grand Café Heineken Hoek"
+   "John Doe"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "Garage Noord",
-  "ra": "https://ra.co/promoters/94474",
-  "instagram": "garagenoord",
-  "website": "https://www.garagenoord.com",
-  "followers": 67,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 3,
-  "venues": [
-   "Garage Noord"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-25",
-  "is_venue": true
+  "next": "2026-12-20",
+  "is_venue": false
  },
  {
   "name": "UNDRGRND Amsterdam",
@@ -938,26 +1105,6 @@
   ],
   "next": "2027-01-01",
   "is_venue": false
- },
- {
-  "name": "Melkweg",
-  "ra": "https://ra.co/clubs/2693",
-  "instagram": "melkwegamsterdam",
-  "website": "https://www.melkweg.nl",
-  "followers": 88,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 2,
-  "venues": [
-   "Melkweg"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-30",
-  "is_venue": true
  },
  {
   "name": "Los Ninos",
@@ -4388,6 +4535,26 @@
   ],
   "next": "2026-12-31",
   "is_venue": false
+ },
+ {
+  "name": "Amigo",
+  "ra": "https://ra.co/promoters/152627",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Ghent",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Amigo"
+  ],
+  "cities": [
+   "Belgium"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
  },
  {
   "name": "Amigo",
