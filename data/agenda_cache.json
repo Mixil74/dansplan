@@ -182,8 +182,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "9fcb62b273e87255",
-"t": 1797762156.2376263,
+"h": "801a0606e8a4d3f4",
+"t": 1797787522.1005888,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -1421,8 +1421,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "60be9baafe6f18c0",
-"t": 1797785854.7720993,
+"h": "bae8b7a40cd15334",
+"t": 1797787575.966955,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1909,8 +1909,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "0fb8c6afbee964e7",
-"t": 1797785896.9064837,
+"h": "fad7acd5306ba8df",
+"t": 1797787612.223383,
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
@@ -3643,8 +3643,8 @@
 ]
 },
 "https://www.melkweg.nl/nl/": {
-"h": "8d1f075874ef3df2",
-"t": 1797705793.378949,
+"h": "2ac48f6733137483",
+"t": 1797787569.4474056,
 "e": [
 {
 "date": "2026-12-21",
@@ -3652,35 +3652,11 @@
 "end": null,
 "title": "Cheeky Monday: CHEEKY x JUNGLISM!",
 "artists": [
-"Cheeky",
-"Junglism"
+"CHEEKY",
+"JUNGLISM!"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-cheeky-x-junglism-21-12-2026/",
-"venue": null
-},
-{
-"date": "2026-12-28",
-"start": null,
-"end": null,
-"title": "Cheeky Monday: JESSEE!",
-"artists": [
-"Jessee"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-jessee-28-12-2026/",
-"venue": null
-},
-{
-"date": "2026-12-29",
-"start": null,
-"end": null,
-"title": "Techno Tuesday: Inez Akker",
-"artists": [
-"Inez Akker"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-inez-akker-29-12-2026/",
 "venue": null
 },
 {
@@ -3688,7 +3664,9 @@
 "start": null,
 "end": null,
 "title": "Encore New Years Eve 2026",
-"artists": [],
+"artists": [
+"Encore"
+],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/encore-new-years-eve-2026-31-12-2026/",
 "venue": null
@@ -3706,57 +3684,25 @@
 "venue": null
 },
 {
-"date": "2027-01-09",
-"start": null,
-"end": null,
-"title": "Homohop",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/homohop-09-01-2027/",
-"venue": null
-},
-{
 "date": "2027-01-11",
 "start": null,
 "end": null,
 "title": "Cheeky Monday: GRIDLOK!",
 "artists": [
-"Gridlok"
+"GRIDLOK!"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-11-01-2027/",
 "venue": null
 },
 {
-"date": "2027-01-12",
+"date": "2027-01-15",
 "start": null,
 "end": null,
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-12-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-12",
-"start": null,
-"end": null,
-"title": "Afterhours",
+"title": "80's verantwoord",
 "artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/afterhours-12-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-16",
-"start": null,
-"end": null,
-"title": "Cybersex presents:",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/80s-verantwoord-15-01-2027/",
 "venue": null
 },
 {
@@ -3775,7 +3721,7 @@
 "end": null,
 "title": "Cheeky Monday: MRM COLLECTIVE!",
 "artists": [
-"MRM Collective"
+"MRM COLLECTIVE!"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-18-01-2027/",
@@ -3795,69 +3741,51 @@
 "venue": null
 },
 {
-"date": "2027-01-22",
-"start": null,
-"end": null,
-"title": "Italorator",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/italorator-22-01-2027/",
-"venue": null
-},
-{
 "date": "2027-01-25",
 "start": null,
 "end": null,
 "title": "Cheeky Monday: ANT TC1!",
 "artists": [
-"Ant TC1"
+"ANT TC1!"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-25-01-2027/",
 "venue": null
 },
 {
-"date": "2027-01-30",
+"date": "2027-01-26",
 "start": null,
 "end": null,
-"title": "Blendsworld",
-"artists": [],
+"title": "Techno Tuesday: Jayzo",
+"artists": [
+"Jayzo"
+],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/blendsworld-30-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-jayzo-26-01-2027/",
+"venue": null
+},
+{
+"date": "2027-02-04",
+"start": null,
+"end": null,
+"title": "Satin Jackets",
+"artists": [
+"Satin Jackets"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/satin-jackets-04-02-2027/",
 "venue": null
 },
 {
 "date": "2027-02-05",
 "start": null,
 "end": null,
-"title": "ALTÉGO",
+"title": "Dusky",
 "artists": [
-"ALTÉGO"
+"Dusky"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/altego-05-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-06",
-"start": null,
-"end": null,
-"title": "Curated by Ivy Lab",
-"artists": [
-"Ivy Lab"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/curated-by-ivy-lab-06-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-06",
-"start": null,
-"end": null,
-"title": "VroegZat",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/vroegzat-06-02-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/dusky-05-02-2027/",
 "venue": null
 },
 {
@@ -3870,18 +3798,6 @@
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/tdj-06-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-08",
-"start": null,
-"end": null,
-"title": "ALTÉGO",
-"artists": [
-"ALTÉGO"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/altego-08-02-2027/",
 "venue": null
 }
 ]
