@@ -2346,7 +2346,7 @@
   "ra": "https://ra.co/promoters/54965",
   "instagram": "breakfastclub_amsterdam",
   "website": "https://www.breakfastclub.nu",
-  "followers": 259,
+  "followers": 260,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -3046,7 +3046,7 @@
   "ra": "https://ra.co/promoters/169800",
   "instagram": "gelatina_bxl",
   "website": null,
-  "followers": 16,
+  "followers": 17,
   "area": "Brussels",
   "sources": [
    "Resident Advisor"
@@ -3838,6 +3838,26 @@
   ],
   "next": "2027-02-05",
   "is_venue": false
+ },
+ {
+  "name": "GISELLE",
+  "ra": "https://ra.co/promoters/162711",
+  "instagram": "giselle.dus",
+  "website": "https://instagram.com/giselle.dus",
+  "followers": 4,
+  "area": "Düsseldorf",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Giselle"
+  ],
+  "cities": [
+   "Düsseldorf"
+  ],
+  "next": "2026-12-25",
+  "is_venue": true
  },
  {
   "name": "Elevate Zero Music",

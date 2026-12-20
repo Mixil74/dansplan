@@ -1,16 +1,16 @@
 {
  "day": "2026-12-20",
- "generated": "2026-12-20T17:28",
- "free_ok": 4,
+ "generated": "2026-12-20T18:46",
+ "free_ok": 32,
  "free_bad": 0,
- "total": 1307,
- "week": 161,
- "ig_events": 193,
+ "total": 1314,
+ "week": 162,
+ "ig_events": 195,
  "sources": 306,
- "sources_live": 131,
+ "sources_live": 133,
  "tonight": 45,
  "amsterdam_week": 78,
  "problems": 1,
- "subject": "Dansplan: 161 feesten deze week, 45 vanavond",
- "text": "Dansplan, 20-12-2026 (scrape van 2026-12-20T17:28, 646 s)\n\nFeesten op de kaart: 1307 (-136)\n  vanavond: 45\n  komende 7 dagen: 161 (-114), waarvan Amsterdam 78\n\nBronnen: 306 (-13), met minstens één feest: 131 (-16)\n  websites: 51 van 102 leveren iets\n  Instagram: 80 van 204 leveren iets, samen 193 feesten (-114)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 4 goed, 0 mislukt (0% mislukt)\n  beste Instagram-bronnen: @happyfeelings.official 11, @garagenoord 8, @tolhuistuin 6, @ratherlost_ 6, @pllek_amsterdam 6\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (19): @amstechnosessions, @artistsforpresident, @bret.bar, @cactusmuziekcentrum, @cafecafehasselt, @club.record, @clubwintercircus, @hetentrepot, @kompassklub, @sonnendeck_os, @stupid.amsterdam, @supper.nl, @thetimetable, @vybz.events, @wavy_nl …\n\nMeldingen in de log (1):\n  gemini: 0 prompts op de betaalde key; gratis key 4 goed, 0 mislukt\n\nhttps://mixil74.github.io/dansplan/"
+ "subject": "Dansplan: 162 feesten deze week, 45 vanavond",
+ "text": "Dansplan, 20-12-2026 (scrape van 2026-12-20T18:46, 441 s)\n\nFeesten op de kaart: 1314 (-129)\n  vanavond: 45\n  komende 7 dagen: 162 (-113), waarvan Amsterdam 78\n\nBronnen: 306 (-13), met minstens één feest: 133 (-14)\n  websites: 51 van 102 leveren iets\n  Instagram: 82 van 204 leveren iets, samen 195 feesten (-112)\n  Instagram-posts door het taalmodel: 25 (alles op de gratis key)\n  gratis Gemini-key: 32 goed, 0 mislukt (0% mislukt)\n  beste Instagram-bronnen: @happyfeelings.official 11, @garagenoord 8, @ratherlost_ 6, @pllek_amsterdam 6, @tolhuistuin 5\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (18): @amstechnosessions, @artistsforpresident, @bret.bar, @cactusmuziekcentrum, @cafecafehasselt, @club.record, @hetentrepot, @kompassklub, @sonnendeck_os, @stupid.amsterdam, @supper.nl, @thetimetable, @vybz.events, @wavy_nl, I amsterdam clubbing p2 …\n\nMeldingen in de log (1):\n  gemini: 0 prompts op de betaalde key; gratis key 32 goed, 0 mislukt\n\nhttps://mixil74.github.io/dansplan/"
 }

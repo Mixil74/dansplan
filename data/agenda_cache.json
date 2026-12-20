@@ -182,8 +182,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "801a0606e8a4d3f4",
-"t": 1797787522.1005888,
+"h": "9fcb62b273e87255",
+"t": 1797792098.049988,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -344,13 +344,13 @@
 "e": []
 },
 "https://oedipus.com/": {
-"h": "e8171a6b5732e44c",
-"t": 1797505740.1167996,
+"h": "283eb11ff9fc9936",
+"t": 1797792103.4635568,
 "e": []
 },
 "https://ot301.nl/agenda": {
-"h": "972e8e73362f0152",
-"t": 1797785775.1985252,
+"h": "6d14f4dc09302374",
+"t": 1797792104.967143,
 "e": []
 },
 "https://pllek.nl/agenda/": {
@@ -1421,20 +1421,22 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "bae8b7a40cd15334",
-"t": 1797787575.966955,
+"h": "0f4e4df8d8ebdb42",
+"t": 1797792160.6096294,
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "8d2aefd0e7f32e31",
-"t": 1797762647.7131681,
+"h": "1fcdeb0374bf53db",
+"t": 1797792167.5258238,
 "e": [
 {
 "date": "2026-12-24",
 "start": null,
 "end": null,
 "title": "karaEKKO: Kersteditie",
-"artists": [],
+"artists": [
+"DE SLECHTSTE ZANGERS VAN NEDERLAND"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1445,7 +1447,7 @@
 "end": null,
 "title": "Diep In De Kroeg",
 "artists": [
-"DJ Cor 2"
+"DJ COR 2"
 ],
 "kind": "club",
 "url": null,
@@ -1510,7 +1512,9 @@
 "start": null,
 "end": null,
 "title": "GET TO IT Soundsystem + Friends",
-"artists": [],
+"artists": [
+"GET TO IT Soundsystem"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1909,8 +1913,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "fad7acd5306ba8df",
-"t": 1797787612.223383,
+"h": "1838037d85d7c5a7",
+"t": 1797792207.0522094,
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
@@ -3643,18 +3647,15 @@
 ]
 },
 "https://www.melkweg.nl/nl/": {
-"h": "2ac48f6733137483",
-"t": 1797787569.4474056,
+"h": "584a723561e4973a",
+"t": 1797792152.5728183,
 "e": [
 {
 "date": "2026-12-21",
 "start": null,
 "end": null,
 "title": "Cheeky Monday: CHEEKY x JUNGLISM!",
-"artists": [
-"CHEEKY",
-"JUNGLISM!"
-],
+"artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-cheeky-x-junglism-21-12-2026/",
 "venue": null
@@ -3664,23 +3665,9 @@
 "start": null,
 "end": null,
 "title": "Encore New Years Eve 2026",
-"artists": [
-"Encore"
-],
+"artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/encore-new-years-eve-2026-31-12-2026/",
-"venue": null
-},
-{
-"date": "2027-01-08",
-"start": null,
-"end": null,
-"title": "gladde paling presenteert: VISSA",
-"artists": [
-"gladde paling"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/gladde-paling-presenteert-vissa-08-01-2027/",
 "venue": null
 },
 {
@@ -3689,10 +3676,22 @@
 "end": null,
 "title": "Cheeky Monday: GRIDLOK!",
 "artists": [
-"GRIDLOK!"
+"GRIDLOK"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-11-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-12",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-12-01-2027/",
 "venue": null
 },
 {
@@ -3721,7 +3720,7 @@
 "end": null,
 "title": "Cheeky Monday: MRM COLLECTIVE!",
 "artists": [
-"MRM COLLECTIVE!"
+"MRM COLLECTIVE"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-18-01-2027/",
@@ -3741,12 +3740,22 @@
 "venue": null
 },
 {
+"date": "2027-01-23",
+"start": null,
+"end": null,
+"title": "Only 10s",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/only-10s-23-01-2027/",
+"venue": null
+},
+{
 "date": "2027-01-25",
 "start": null,
 "end": null,
 "title": "Cheeky Monday: ANT TC1!",
 "artists": [
-"ANT TC1!"
+"ANT TC1"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-25-01-2027/",
@@ -3765,6 +3774,30 @@
 "venue": null
 },
 {
+"date": "2027-01-28",
+"start": null,
+"end": null,
+"title": "DJ Habibeats",
+"artists": [
+"DJ Habibeats"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/dj-habibeats-28-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "TONY JUNIOR PRESENTS",
+"artists": [
+"Tony Junior"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/tony-junior-presents-30-01-2027/",
+"venue": null
+},
+{
 "date": "2027-02-04",
 "start": null,
 "end": null,
@@ -3780,24 +3813,34 @@
 "date": "2027-02-05",
 "start": null,
 "end": null,
-"title": "Dusky",
+"title": "ALTÉGO",
 "artists": [
-"Dusky"
+"ALTÉGO"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/dusky-05-02-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/altego-05-02-2027/",
 "venue": null
 },
 {
 "date": "2027-02-06",
 "start": null,
 "end": null,
-"title": "TDJ",
+"title": "VroegZat",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/vroegzat-06-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-08",
+"start": null,
+"end": null,
+"title": "ALTÉGO",
 "artists": [
-"TDJ"
+"ALTÉGO"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/tdj-06-02-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/altego-08-02-2027/",
 "venue": null
 }
 ]
