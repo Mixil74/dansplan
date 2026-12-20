@@ -2389,6 +2389,12 @@
   "lon": 5.0920308,
   "q": "NS-Plein, Tilburg"
  },
+ "kolner philharmonie|keulen": {
+  "city": "Keulen",
+  "how": "source",
+  "lat": 50.940552,
+  "lon": 6.961474
+ },
  "koma|amsterdam": {
   "miss": true,
   "t": 1797383066.4895456
