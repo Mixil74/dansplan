@@ -346,9 +346,6 @@ agenda_sites:
   - name: "Bar Bukowski"
     url: https://barbukowski.nl
     city: Amsterdam
-  - name: "Bar Dancing Multipla"
-    url: https://multipla.amsterdam
-    city: Amsterdam
   - name: "Benelux Bar"
     url: https://be-ne-lux.bar
     city: Amsterdam
