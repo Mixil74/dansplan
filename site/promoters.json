@@ -456,6 +456,26 @@
   "is_venue": true
  },
  {
+  "name": "GISELLE",
+  "ra": "https://ra.co/promoters/162711",
+  "instagram": "giselle.dus",
+  "website": "https://instagram.com/giselle.dus",
+  "followers": 4,
+  "area": "Düsseldorf",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 10,
+  "venues": [
+   "Giselle"
+  ],
+  "cities": [
+   "Düsseldorf"
+  ],
+  "next": "2026-12-24",
+  "is_venue": true
+ },
+ {
   "name": "Het Sieraad - By Night",
   "ra": "https://ra.co/promoters/113779",
   "instagram": null,
@@ -707,26 +727,6 @@
   "is_venue": false
  },
  {
-  "name": "GISELLE",
-  "ra": "https://ra.co/promoters/162711",
-  "instagram": "giselle.dus",
-  "website": "https://instagram.com/giselle.dus",
-  "followers": 4,
-  "area": "Düsseldorf",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 5,
-  "venues": [
-   "Giselle"
-  ],
-  "cities": [
-   "Düsseldorf"
-  ],
-  "next": "2026-12-25",
-  "is_venue": true
- },
- {
   "name": "Bimhuis",
   "ra": "https://ra.co/promoters/86606",
   "instagram": "bimhuis",
@@ -895,7 +895,7 @@
   "ra": "https://ra.co/promoters/123868",
   "instagram": null,
   "website": "https://botanique.be",
-  "followers": 24,
+  "followers": 25,
   "area": "Brussels",
   "sources": [
    "Resident Advisor"
@@ -1213,6 +1213,26 @@
    "Amsterdam"
   ],
   "next": "2027-01-23",
+  "is_venue": true
+ },
+ {
+  "name": "Skatecafe Karin & Yvonne",
+  "ra": "https://ra.co/promoters/130731",
+  "instagram": null,
+  "website": null,
+  "followers": 9,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 3,
+  "venues": [
+   "Skatecafe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-01",
   "is_venue": true
  },
  {
@@ -1613,7 +1633,7 @@
   "ra": "https://ra.co/promoters/41352",
   "instagram": null,
   "website": "https://www.bozar.be",
-  "followers": 14,
+  "followers": 15,
   "area": "All",
   "sources": [
    "Resident Advisor"
@@ -1670,26 +1690,6 @@
   ],
   "next": "2027-01-16",
   "is_venue": false
- },
- {
-  "name": "Skatecafe Karin & Yvonne",
-  "ra": "https://ra.co/promoters/130731",
-  "instagram": null,
-  "website": null,
-  "followers": 9,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 2,
-  "venues": [
-   "Skatecafe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-01",
-  "is_venue": true
  },
  {
   "name": "HOUSE OF THE INTERNET",
@@ -2983,6 +2983,26 @@
   "is_venue": false
  },
  {
+  "name": "Club Gelatina",
+  "ra": "https://ra.co/promoters/169800",
+  "instagram": "gelatina_bxl",
+  "website": null,
+  "followers": 18,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Lavallée"
+  ],
+  "cities": [
+   "1080 Molenbeek-Saint-Jean"
+  ],
+  "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
   "name": "E&A Events",
   "ra": "https://ra.co/promoters/35183",
   "instagram": null,
@@ -2998,26 +3018,6 @@
   ],
   "cities": [
    "Rotterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": false
- },
- {
-  "name": "Club Gelatina",
-  "ra": "https://ra.co/promoters/169800",
-  "instagram": "gelatina_bxl",
-  "website": null,
-  "followers": 17,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Lavallée"
-  ],
-  "cities": [
-   "1080 Molenbeek-Saint-Jean"
   ],
   "next": "2026-12-31",
   "is_venue": false
@@ -3901,6 +3901,26 @@
   "is_venue": false
  },
  {
+  "name": "The Swamp Klub",
+  "ra": "https://ra.co/promoters/196474",
+  "instagram": null,
+  "website": null,
+  "followers": 2,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "The Swamp"
+  ],
+  "cities": [
+   "1070 Anderlecht"
+  ],
+  "next": "2026-12-30",
+  "is_venue": true
+ },
+ {
   "name": "Sandunga Events",
   "ra": "https://ra.co/promoters/170466",
   "instagram": "sandunga.events",
@@ -4241,26 +4261,6 @@
   "is_venue": false
  },
  {
-  "name": "The Swamp Klub",
-  "ra": "https://ra.co/promoters/196474",
-  "instagram": null,
-  "website": null,
-  "followers": 1,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "The Swamp"
-  ],
-  "cities": [
-   "1070 Anderlecht"
-  ],
-  "next": "2026-12-30",
-  "is_venue": true
- },
- {
   "name": "Club 89",
   "ra": "https://ra.co/promoters/197624",
   "instagram": "club.eighty.nine",
@@ -4378,6 +4378,26 @@
    "Düsseldorf"
   ],
   "next": "2027-01-16",
+  "is_venue": false
+ },
+ {
+  "name": "Maanstand",
+  "ra": "https://ra.co/promoters/199538",
+  "instagram": null,
+  "website": null,
+  "followers": 1,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "La Perle"
+  ],
+  "cities": [
+   "Brussel"
+  ],
+  "next": "2027-01-23",
   "is_venue": false
  },
  {
@@ -5941,26 +5961,6 @@
   "is_venue": true
  },
  {
-  "name": "Insomnia",
-  "ra": "https://ra.co/promoters/190505",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Chinastraat"
-  ],
-  "cities": [
-   "Gent"
-  ],
-  "next": "2027-01-15",
-  "is_venue": false
- },
- {
   "name": "Namazu Collective",
   "ra": "https://ra.co/promoters/125055",
   "instagram": "namazucollective",
@@ -5976,6 +5976,26 @@
   ],
   "cities": [
    "Amsterdam"
+  ],
+  "next": "2027-01-15",
+  "is_venue": false
+ },
+ {
+  "name": "Insomnia",
+  "ra": "https://ra.co/promoters/190505",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Chinastraat"
+  ],
+  "cities": [
+   "Gent"
   ],
   "next": "2027-01-15",
   "is_venue": false
@@ -6252,26 +6272,6 @@
   ],
   "cities": [
    "Haarlem"
-  ],
-  "next": "2027-01-23",
-  "is_venue": false
- },
- {
-  "name": "Maanstand",
-  "ra": "https://ra.co/promoters/199538",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "La Perle"
-  ],
-  "cities": [
-   "Brussel"
   ],
   "next": "2027-01-23",
   "is_venue": false

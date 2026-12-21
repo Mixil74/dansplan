@@ -1,16 +1,16 @@
 {
  "day": "2026-12-21",
- "generated": "2026-12-21T10:15",
- "free_ok": 25,
- "free_bad": 14,
- "total": 1302,
- "week": 148,
- "ig_events": 176,
+ "generated": "2026-12-21T12:06",
+ "free_ok": 11,
+ "free_bad": 0,
+ "total": 1209,
+ "week": 123,
+ "ig_events": 0,
  "sources": 346,
- "sources_live": 138,
- "tonight": 6,
- "amsterdam_week": 63,
- "problems": 4,
- "subject": "Dansplan: 148 feesten deze week, 6 vanavond",
- "text": "Dansplan, 21-12-2026 (scrape van 2026-12-21T10:15, 1997 s)\n\nFeesten op de kaart: 1302 (-12)\n  vanavond: 6\n  komende 7 dagen: 148 (-14), waarvan Amsterdam 63\n\nBronnen: 346 (+40), met minstens één feest: 138 (+5)\n  websites: 61 van 127 leveren iets\n  Instagram: 77 van 219 leveren iets, samen 176 feesten (-19)\n  Instagram-posts door het taalmodel: 2 (3 op de betaalde key)\n  gratis Gemini-key: 25 goed, 14 mislukt (36% mislukt)\n  beste Instagram-bronnen: @happyfeelings.official 11, @ratherlost_ 6, @pllek_amsterdam 6, @garagenoord 6, @sissis.amsterdam 5\n\nDiscovery-agent, afgelopen week: 126 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (7): @bartheoamsterdam, @denada.amsterdam, @doka_amsterdam, @ot301adam, @undrgrnd_amsterdam, @villabota, Time is the new space\n\nMeldingen in de log (4):\n  09:58:40 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  10:01:39 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  10:02:31 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  gemini: 3 prompts op de betaalde key; gratis key 25 goed, 14 mislukt\n\nhttps://mixil74.github.io/dansplan/"
+ "sources_live": 59,
+ "tonight": 4,
+ "amsterdam_week": 49,
+ "problems": 6,
+ "subject": "Dansplan: 123 feesten deze week, 4 vanavond",
+ "text": "Dansplan, 21-12-2026 (scrape van 2026-12-21T12:06, 386 s)\n\nFeesten op de kaart: 1209 (-105)\n  vanavond: 4\n  komende 7 dagen: 123 (-39), waarvan Amsterdam 49\n\nBronnen: 346 (+40), met minstens één feest: 59 (-74)\n  websites: 59 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (-195)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 11 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 126 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (86): @__fstm__, @adonis.adonis.adonis, @ampere_antwerp, @barbukowskiamsterdam, @bartheoamsterdam, @bitterzoet, @breakfastclub_amsterdam, @casa_productions_amsterdam, @club.raum, @clubwintercircus, @clubzand, @conny_muenster, @de_nieuwe_anita, @debinnenstad, @denada.amsterdam …\n\nMeldingen in de log (6):\n  12:01:41 Techno Airlines: detail https://www.technoairlines.com/event/%f0%9d%97%a2%f0%9d%97%a8%f0%9d%97%aa%f0%9d%97%98-%f0%9d%97%a6%f0%9d%97%a7%f0%9d%97%9c%f0%9\n  12:03:37 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  12:05:52 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  12:06:05 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  12:06:16 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  gemini: 0 prompts op de betaalde key; gratis key 11 goed, 0 mislukt\n\nhttps://mixil74.github.io/dansplan/"
 }
