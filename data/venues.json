@@ -59,6 +59,12 @@
   "lat": 52.312162,
   "lon": 4.944669
  },
+ "ahoy rotterdam|rotterdam": {
+  "city": "Rotterdam",
+  "how": "source",
+  "lat": 51.88315,
+  "lon": 4.488172
+ },
  "ahoy|rotterdam": {
   "city": null,
   "how": "nominatim",
@@ -2558,6 +2564,12 @@
   "lon": 4.8833237,
   "q": "Leidseplein 15, Amsterdam"
  },
+ "les halles de schaerbeek|brussel": {
+  "city": "Brussel",
+  "how": "source",
+  "lat": 50.860145,
+  "lon": 4.369593
+ },
  "levenslang amsterdam|amsterdam": {
   "city": null,
   "how": "nominatim",
@@ -4024,6 +4036,10 @@
  "tba announced only to the ticket holders via email 48h before the event|amsterdam": {
   "miss": true,
   "t": 1797459870.872311
+ },
+ "tba announced via email to the ticket holders 48h before the event|amsterdam": {
+  "miss": true,
+  "t": 1797817066.8768256
  },
  "tba club sauvage ghent|gent": {
   "miss": true,

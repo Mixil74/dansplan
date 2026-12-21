@@ -1,16 +1,16 @@
 {
- "day": "2026-12-20",
- "generated": "2026-12-20T18:46",
- "free_ok": 32,
+ "day": "2026-12-21",
+ "generated": "2026-12-21T01:37",
+ "free_ok": 19,
  "free_bad": 0,
- "total": 1314,
- "week": 162,
- "ig_events": 195,
+ "total": 1280,
+ "week": 143,
+ "ig_events": 175,
  "sources": 306,
- "sources_live": 133,
- "tonight": 45,
- "amsterdam_week": 78,
- "problems": 1,
- "subject": "Dansplan: 162 feesten deze week, 45 vanavond",
- "text": "Dansplan, 20-12-2026 (scrape van 2026-12-20T18:46, 441 s)\n\nFeesten op de kaart: 1314 (-129)\n  vanavond: 45\n  komende 7 dagen: 162 (-113), waarvan Amsterdam 78\n\nBronnen: 306 (-13), met minstens één feest: 133 (-14)\n  websites: 51 van 102 leveren iets\n  Instagram: 82 van 204 leveren iets, samen 195 feesten (-112)\n  Instagram-posts door het taalmodel: 25 (alles op de gratis key)\n  gratis Gemini-key: 32 goed, 0 mislukt (0% mislukt)\n  beste Instagram-bronnen: @happyfeelings.official 11, @garagenoord 8, @ratherlost_ 6, @pllek_amsterdam 6, @tolhuistuin 5\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (18): @amstechnosessions, @artistsforpresident, @bret.bar, @cactusmuziekcentrum, @cafecafehasselt, @club.record, @hetentrepot, @kompassklub, @sonnendeck_os, @stupid.amsterdam, @supper.nl, @thetimetable, @vybz.events, @wavy_nl, I amsterdam clubbing p2 …\n\nMeldingen in de log (1):\n  gemini: 0 prompts op de betaalde key; gratis key 32 goed, 0 mislukt\n\nhttps://mixil74.github.io/dansplan/"
+ "sources_live": 127,
+ "tonight": 7,
+ "amsterdam_week": 62,
+ "problems": 2,
+ "subject": "Dansplan: 143 feesten deze week, 7 vanavond",
+ "text": "Dansplan, 21-12-2026 (scrape van 2026-12-21T01:37, 942 s)\n\nFeesten op de kaart: 1280 (-34)\n  vanavond: 7\n  komende 7 dagen: 143 (-19), waarvan Amsterdam 62\n\nBronnen: 306 (+0), met minstens één feest: 127 (-6)\n  websites: 50 van 102 leveren iets\n  Instagram: 77 van 204 leveren iets, samen 175 feesten (-20)\n  Instagram-posts door het taalmodel: 4 (alles op de gratis key)\n  gratis Gemini-key: 19 goed, 0 mislukt (0% mislukt)\n  beste Instagram-bronnen: @happyfeelings.official 11, @ratherlost_ 6, @pllek_amsterdam 6, @garagenoord 6, @sissis.amsterdam 5\n\nDiscovery-agent, afgelopen week: 111 toegevoegd, 28 afgewezen\n\nStil geworden sinds gisteren (8): @bartheoamsterdam, @denada.amsterdam, @doka_amsterdam, @ot301adam, @undrgrnd_amsterdam, @villabota, Poppodium De Kade, Time is the new space\n\nMeldingen in de log (2):\n  01:31:40 Poppodium De Kade: https://dekadezaandam.nl mislukt: HTTPSConnectionPool(host='dekadezaandam.nl', port=443): Max retries exceeded with url: / (Caused b\n  gemini: 0 prompts op de betaalde key; gratis key 19 goed, 0 mislukt\n\nhttps://mixil74.github.io/dansplan/"
 }

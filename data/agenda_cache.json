@@ -31,23 +31,9 @@
 "e": []
 },
 "https://www.clubraum.nl/program": {
-"h": "da987655e1879452",
-"t": 1797762137.6548915,
+"h": "9cabce4b37d32f83",
+"t": 1797816726.6584363,
 "e": [
-{
-"date": "2026-12-20",
-"start": null,
-"end": null,
-"title": "KI/KI, SPFDJ, TWIENA",
-"artists": [
-"KI/KI",
-"SPFDJ",
-"TWIENA"
-],
-"kind": "club",
-"url": "https://www.clubraum.nl/events/ki-ki-mary-lake-spfdj",
-"venue": null
-},
 {
 "date": "2026-12-26",
 "start": null,
@@ -182,27 +168,14 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "9fcb62b273e87255",
-"t": 1797792098.049988,
+"h": "a85669c5103d971a",
+"t": 1797816737.8470068,
 "e": []
 },
 "https://garagenoord.com/club": {
-"h": "56ec86ff91594f59",
-"t": 1797785751.4752035,
+"h": "32ba5a1c3ac51457",
+"t": 1797816740.598677,
 "e": [
-{
-"date": "2026-12-20",
-"start": null,
-"end": null,
-"title": "Kebra Ethiopia Sound System on Covenant Sound",
-"artists": [
-"Kebra Ethiopia Sound System",
-"Covenant Sound"
-],
-"kind": "club",
-"url": "https://garagenoord.com/club/kebra-ethiopia-sound-system-on-covenant-sound",
-"venue": null
-},
 {
 "date": "2026-12-25",
 "start": null,
@@ -210,8 +183,7 @@
 "title": "Jooon: Yalda x Christmas w/ Francis99, nyimi b2b Gervais, Kekebelfort (live), Nena",
 "artists": [
 "Francis99",
-"nyimi",
-"Gervais",
+"nyimi b2b Gervais",
 "Kekebelfort",
 "Nena"
 ],
@@ -227,16 +199,6 @@
 "artists": [],
 "kind": "club",
 "url": "https://garagenoord.com/club/pacific-ondergronds-x-kruispunt",
-"venue": null
-},
-{
-"date": "2027-01-08",
-"start": null,
-"end": null,
-"title": "UNOBSTRUCTED: [PLAYGROUND]",
-"artists": [],
-"kind": "club",
-"url": "https://garagenoord.com/club/unobstructed-playground",
 "venue": null
 },
 {
@@ -285,9 +247,7 @@
 "start": null,
 "end": null,
 "title": "333 - 3 YEARS + bar40 hosted by POS",
-"artists": [
-"POS"
-],
+"artists": [],
 "kind": "club",
 "url": "https://garagenoord.com/club/333-3-years",
 "venue": null
@@ -315,8 +275,7 @@
 "amz",
 "Shannen SP",
 "awhlkuhn",
-"april222.",
-"superstell"
+"april222."
 ],
 "kind": "club",
 "url": "https://garagenoord.com/club/amz-shannen-sp-awhlkuhn-april222-bar40-hosted-by-supers-tell",
@@ -344,8 +303,8 @@
 "e": []
 },
 "https://oedipus.com/": {
-"h": "283eb11ff9fc9936",
-"t": 1797792103.4635568,
+"h": "e8171a6b5732e44c",
+"t": 1797816742.097126,
 "e": []
 },
 "https://ot301.nl/agenda": {
@@ -354,8 +313,8 @@
 "e": []
 },
 "https://pllek.nl/agenda/": {
-"h": "d2837d635014b563",
-"t": 1797762270.606009,
+"h": "df13485621c81323",
+"t": 1797816753.952862,
 "e": [
 {
 "date": "2027-01-02",
@@ -1421,8 +1380,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "0f4e4df8d8ebdb42",
-"t": 1797792160.6096294,
+"h": "1b6624e6c1197f4f",
+"t": 1797816802.638978,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1687,8 +1646,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "8253e965032194b9",
-"t": 1797785874.2877426,
+"h": "9db8f9a40de07a79",
+"t": 1797816819.8463306,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -1748,39 +1707,9 @@
 ]
 },
 "https://pipdenhaag.nl/events/": {
-"h": "7e9fa1d0ad8b589e",
-"t": 1797335073.3439443,
+"h": "42a90560675ea48b",
+"t": 1797816839.7185695,
 "e": [
-{
-"date": "2026-12-18",
-"start": "23:00",
-"end": "05:00",
-"title": "Latin Diaspora",
-"artists": [
-"DJ BABATR",
-"YUCKY",
-"VALILA b2b CALIXTA"
-],
-"kind": "club",
-"url": "https://pip.stager.co/shop/default/events/111670852",
-"venue": null
-},
-{
-"date": "2026-12-19",
-"start": "23:59",
-"end": "06:00",
-"title": "TANNING IN DE PLANNING",
-"artists": [
-"INDIGO",
-"SNOWFEST",
-"LORAIN B2B NI-KEY",
-"TEACH",
-"JULIAN ONKI"
-],
-"kind": "club",
-"url": "https://ra.co/events/2540598",
-"venue": null
-},
 {
 "date": "2026-12-26",
 "start": "23:59",
@@ -1811,7 +1740,7 @@
 "Lautje",
 "Lil Sur",
 "Livi & Delfuturo",
-"Makam",
+"Makam (10th Anniversary)",
 "Nik-Ey",
 "Richelle Soigni",
 "Rodney",
@@ -1895,8 +1824,8 @@
 ]
 },
 "https://www.zojazzstage.com/agenda/": {
-"h": "628e346d85ae26a2",
-"t": 1797762806.0941346,
+"h": "41d6c9a16ccaa450",
+"t": 1797816850.4979954,
 "e": [
 {
 "date": "2026-12-24",
@@ -1909,12 +1838,24 @@
 "kind": "club",
 "url": "https://zojazz-stage.weticket.io/beats-books-bites-by-georgy-morhea-2nd-edition",
 "venue": null
+},
+{
+"date": "2027-01-21",
+"start": "20:00",
+"end": "22:00",
+"title": "Bimhuis presents • Diana Sidibé • 2nd Edition",
+"artists": [
+"Diana Sidibé"
+],
+"kind": "club",
+"url": "https://zojazz-stage.weticket.io/bimhuis-presents-diana-sidibe-2nd-edition",
+"venue": null
 }
 ]
 },
 "https://luister.club/program/": {
-"h": "1838037d85d7c5a7",
-"t": 1797792207.0522094,
+"h": "fad7acd5306ba8df",
+"t": 1797816851.327907,
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
@@ -2208,13 +2149,13 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "21658b655db89b15",
-"t": 1797785909.4082382,
+"h": "c52b500afde4736b",
+"t": 1797816863.0772307,
 "e": []
 },
 "https://www.wibar.nl/program": {
-"h": "c0b3e28495b4d88b",
-"t": 1797763137.6018305,
+"h": "5a4f57039da9a605",
+"t": 1797816914.7790964,
 "e": [
 {
 "date": "2026-12-30",
@@ -3389,22 +3330,9 @@
 "e": []
 },
 "https://radioradio.radio/club": {
-"h": "847464f32ebc88d9",
-"t": 1797762281.1980467,
+"h": "8a1ae5ce22a97b3f",
+"t": 1797816761.6521337,
 "e": [
-{
-"date": "2026-12-20",
-"start": "22:00",
-"end": "04:00",
-"title": "DOTS | Midas Field • Julian Wijn and more",
-"artists": [
-"Midas Field",
-"Julian Wijn"
-],
-"kind": "club",
-"url": "https://radioradio.weticket.io/dots/shop",
-"venue": null
-},
 {
 "date": "2026-12-22",
 "start": "22:00",
@@ -3564,21 +3492,9 @@
 "e": []
 },
 "https://nachbar.stager.co/shop/nachbar": {
-"h": "cdaa27b8a111f11a",
-"t": 1797762443.0502748,
+"h": "5ad2f610c4383818",
+"t": 1797816783.1471465,
 "e": [
-{
-"date": "2026-12-20",
-"start": null,
-"end": null,
-"title": "Jan Koster All night long",
-"artists": [
-"Jan Koster"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-24",
 "start": null,
@@ -3647,17 +3563,31 @@
 ]
 },
 "https://www.melkweg.nl/nl/": {
-"h": "584a723561e4973a",
-"t": 1797792152.5728183,
+"h": "d01bc8c2cafb8262",
+"t": 1797816793.8934813,
 "e": [
 {
 "date": "2026-12-21",
 "start": null,
 "end": null,
-"title": "Cheeky Monday: CHEEKY x JUNGLISM!",
-"artists": [],
+"title": "Nusantara Beat",
+"artists": [
+"Nusantara Beat"
+],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-cheeky-x-junglism-21-12-2026/",
+"url": "https://www.melkweg.nl/nl/agenda/nusantara-beat-21-12-2026/",
+"venue": null
+},
+{
+"date": "2026-12-28",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: JESSEE!",
+"artists": [
+"JESSEE"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-jessee-28-12-2026/",
 "venue": null
 },
 {
@@ -3668,6 +3598,26 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/encore-new-years-eve-2026-31-12-2026/",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "Homohop",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/homohop-09-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": null,
+"end": null,
+"title": "Hart Verloren",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/hart-verloren-09-01-2027/",
 "venue": null
 },
 {
@@ -3695,23 +3645,23 @@
 "venue": null
 },
 {
-"date": "2027-01-15",
+"date": "2027-01-12",
 "start": null,
 "end": null,
-"title": "80's verantwoord",
+"title": "Afterhours",
 "artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/80s-verantwoord-15-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/afterhours-12-01-2027/",
 "venue": null
 },
 {
 "date": "2027-01-16",
 "start": null,
 "end": null,
-"title": "Disco Snolly",
+"title": "Cybersex presents:",
 "artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/disco-snolly-16-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
 "venue": null
 },
 {
@@ -3727,16 +3677,13 @@
 "venue": null
 },
 {
-"date": "2027-01-19",
+"date": "2027-01-22",
 "start": null,
 "end": null,
-"title": "Techno Tuesday: Juan Sanchez & Dexon extended sets",
-"artists": [
-"Juan Sanchez",
-"Dexon"
-],
+"title": "Italorator",
+"artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-juan-sanchez-dexon-extended-sets-19-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/italorator-22-01-2027/",
 "venue": null
 },
 {
@@ -3759,18 +3706,6 @@
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-25-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-26",
-"start": null,
-"end": null,
-"title": "Techno Tuesday: Jayzo",
-"artists": [
-"Jayzo"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-jayzo-26-01-2027/",
 "venue": null
 },
 {
@@ -3798,6 +3733,16 @@
 "venue": null
 },
 {
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "Striptopia",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/striptopia-30-01-2027/",
+"venue": null
+},
+{
 "date": "2027-02-04",
 "start": null,
 "end": null,
@@ -3807,6 +3752,30 @@
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/satin-jackets-04-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-04",
+"start": null,
+"end": null,
+"title": "DIKKE",
+"artists": [
+"DIKKE"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/dikke-04-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": null,
+"end": null,
+"title": "Dusky",
+"artists": [
+"Dusky"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/dusky-05-02-2027/",
 "venue": null
 },
 {
@@ -3825,10 +3794,24 @@
 "date": "2027-02-06",
 "start": null,
 "end": null,
-"title": "VroegZat",
-"artists": [],
+"title": "TDJ",
+"artists": [
+"TDJ"
+],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/vroegzat-06-02-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/tdj-06-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "Curated by Ivy Lab",
+"artists": [
+"Ivy Lab"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/curated-by-ivy-lab-06-02-2027/",
 "venue": null
 },
 {
