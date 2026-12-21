@@ -768,6 +768,26 @@
   "is_venue": true
  },
  {
+  "name": "Skatecafe",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/skatecafe-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 5,
+  "venues": [
+   "Skatecafe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-01",
+  "is_venue": true
+ },
+ {
   "name": "OT301",
   "ra": null,
   "instagram": null,
@@ -1054,26 +1074,6 @@
   "is_venue": true
  },
  {
-  "name": "Skatecafe",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/skatecafe-amsterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 4,
-  "venues": [
-   "Skatecafe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-01",
-  "is_venue": true
- },
- {
   "name": "Club Annie",
   "ra": null,
   "instagram": null,
@@ -1133,6 +1133,26 @@
   ],
   "next": "2027-01-29",
   "is_venue": true
+ },
+ {
+  "name": "UNDRGRND Amsterdam",
+  "ra": "https://ra.co/promoters/35463",
+  "instagram": "undrgrnd_amsterdam",
+  "website": "https://undrgrndamsterdam.com",
+  "followers": 66,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 3,
+  "venues": [
+   "John Doe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-25",
+  "is_venue": false
  },
  {
   "name": "PIP Den Haag",
@@ -1386,7 +1406,7 @@
   "ra": "https://ra.co/promoters/56298",
   "instagram": "intercell_events",
   "website": "https://intercell.events",
-  "followers": 1126,
+  "followers": 1127,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1446,6 +1466,27 @@
   "is_venue": false
  },
  {
+  "name": "PALET",
+  "ra": "https://ra.co/promoters/103817",
+  "instagram": null,
+  "website": "https://www.paletpaletpalet.nl",
+  "followers": 286,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Lofi",
+   "BRET"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
   "name": "Soenda",
   "ra": "https://ra.co/promoters/50710",
   "instagram": null,
@@ -1483,26 +1524,6 @@
    "Amsterdam"
   ],
   "next": "2027-01-01",
-  "is_venue": false
- },
- {
-  "name": "UNDRGRND Amsterdam",
-  "ra": "https://ra.co/promoters/35463",
-  "instagram": "undrgrnd_amsterdam",
-  "website": "https://undrgrndamsterdam.com",
-  "followers": 66,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 2,
-  "venues": [
-   "John Doe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-27",
   "is_venue": false
  },
  {
@@ -2242,26 +2263,6 @@
   "is_venue": false
  },
  {
-  "name": "PALET",
-  "ra": "https://ra.co/promoters/103817",
-  "instagram": null,
-  "website": "https://www.paletpaletpalet.nl",
-  "followers": 286,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Lofi"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": false
- },
- {
   "name": "The Disco Express",
   "ra": "https://ra.co/promoters/89871",
   "instagram": "thediscoexpress",
@@ -2326,7 +2327,7 @@
   "ra": "https://ra.co/promoters/157459",
   "instagram": "seveneight_.78",
   "website": null,
-  "followers": 236,
+  "followers": 237,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -7052,6 +7053,26 @@
   ],
   "next": "2027-02-12",
   "is_venue": false
+ },
+ {
+  "name": "Fort bij Vechten, Achterdijk 12",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/festival/sneeuwbal-winterfestival-bunnik-netherlands-2027",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Fort bij Vechten, Achterdijk 12"
+  ],
+  "cities": [
+   "Bunnik"
+  ],
+  "next": "2027-02-13",
+  "is_venue": true
  },
  {
   "name": "Lagerwal",

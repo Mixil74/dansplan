@@ -673,6 +673,13 @@
   "lon": 4.4822301,
   "q": "Café au Lait, Belgium"
  },
+ "cafe averechts|utrecht": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.0979188,
+  "lon": 5.1179062,
+  "q": "Café Averechts, Utrecht"
+ },
  "cafe cabron|antwerpen": {
   "city": null,
   "how": "nominatim",
@@ -1700,6 +1707,12 @@
   "lat": 50.8096462,
   "lon": 4.3260748,
   "q": "Forest National - Vorst Nationaal, Belgium"
+ },
+ "fort bij vechten achterdijk 12|bunnik": {
+  "city": "Bunnik",
+  "how": "source",
+  "lat": 52.05859,
+  "lon": 5.16844
  },
  "fort bij vechten|bunnik": {
   "city": null,
@@ -2850,6 +2863,13 @@
   "lon": 4.8827616,
   "q": "Museumplein 11, Amsterdam"
  },
+ "museum|belgium": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.2093041,
+  "lon": 4.393914,
+  "q": "Museum, Belgium"
+ },
  "music mania gent|gent": {
   "city": null,
   "how": "nominatim",
@@ -3740,6 +3760,10 @@
   "lat": 52.3843,
   "lon": 4.9025
  },
+ "shunter|": {
+  "miss": true,
+  "t": 1797848130.8020158
+ },
  "silverdome|zoetermeer": {
   "city": null,
   "how": "nominatim",
@@ -4628,6 +4652,10 @@
   "lat": 51.048406,
   "lon": 3.7280276,
   "q": "Wintercircus, Gent"
+ },
+ "witloof bar|belgium": {
+  "miss": true,
+  "t": 1797848135.7549067
  },
  "worm|rotterdam": {
   "city": "Rotterdam",

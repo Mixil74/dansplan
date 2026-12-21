@@ -715,48 +715,9 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "48d1af93d92160a3",
-"t": 1797669494.9298213,
+"h": "443be7a478d3d494",
+"t": 1797846587.1865997,
 "e": [
-{
-"date": "2026-12-19",
-"start": "13:00",
-"end": "23:00",
-"title": "Michel de Hey 10HRS",
-"artists": [
-"Michel de Hey",
-"bumpr b2b WNSTN",
-"Kasper b2b Nick James",
-"Miles b2b Mattisou",
-"SBRN b2b Djefferson",
-"Violet b2b Remmert"
-],
-"kind": "club",
-"url": "https://thuishaven.nl/19-dec-michel-de-hey-10hrs-hou/",
-"venue": null
-},
-{
-"date": "2026-12-20",
-"start": "13:00",
-"end": "23:00",
-"title": "Mall Grab / Milion / Lucky Done Gone & more",
-"artists": [
-"Mall Grab",
-"Milion",
-"Lucky Done Gone B2B Tsepo",
-"La La",
-"Olivia Lensen B2B Rozie",
-"Estrella",
-"M-High",
-"Suze Ijó",
-"Natalie Robinson",
-"Hervé",
-"benny2"
-],
-"kind": "club",
-"url": "https://thuishaven.nl/20-dec-thuishaven-w-mall-grab-milion-lucky-done-gone-more/",
-"venue": null
-},
 {
 "date": "2026-12-27",
 "start": "13:00",
@@ -784,6 +745,7 @@
 "Cromby",
 "Merel Helderman",
 "Kinetiks",
+"Loods",
 "DJ Frank B2B Jenny Cara",
 "Kara Okay",
 "LYLO",
@@ -900,7 +862,7 @@
 "venue": null
 },
 {
-"date": "2027-02-17",
+"date": "2027-02-18",
 "start": "13:00",
 "end": "23:00",
 "title": "Mees Salomé 5HRS",
@@ -964,8 +926,8 @@
 "e": []
 },
 "https://www.volkshotel.nl/agenda": {
-"h": "575e4706fa253c77",
-"t": 1797762436.6598382,
+"h": "5a7d9e40baf6dd26",
+"t": 1797846599.5133681,
 "e": [
 {
 "date": "2026-12-31",
@@ -1040,6 +1002,20 @@
 ],
 "kind": "club",
 "url": "https://www.volkshotel.nl/agenda/doka/doka-studio-w-malou-david-vunk/",
+"venue": "Doka"
+},
+{
+"date": "2027-01-15",
+"start": "23:00",
+"end": "06:00",
+"title": "Doka Studio x Namazu w/ Cosmo | Rolmar | Nick F",
+"artists": [
+"Cosmo",
+"Rolmar",
+"Nick F"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/doka/doka-studio-x-namazu-w-cosmo-rolmar-nick-f/",
 "venue": "Doka"
 },
 {
@@ -1380,8 +1356,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "1b6624e6c1197f4f",
-"t": 1797816802.638978,
+"h": "f07f58f85e83e9e5",
+"t": 1797846624.960612,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1646,8 +1622,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "9db8f9a40de07a79",
-"t": 1797816819.8463306,
+"h": "fb02ef070bd5108a",
+"t": 1797846649.1376941,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -3275,8 +3251,8 @@
 "e": []
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
-"h": "2ea3f309a99c8064",
-"t": 1797763239.2025635,
+"h": "a2f7f2897324d008",
+"t": 1797847048.2796803,
 "e": [
 {
 "date": "2026-12-27",
@@ -3289,17 +3265,7 @@
 "venue": "TivoliVredenburg"
 },
 {
-"date": "2025-12-31",
-"start": "20:00",
-"end": "04:00",
-"title": "New Year’s Eve at café Averechts",
-"artists": [],
-"kind": "club",
-"url": "https://www.uitagendautrecht.nl/en/event/135312/oud-nieuw-bij-cafe-averechts",
-"venue": "Café Averechts"
-},
-{
-"date": "2025-12-31",
+"date": "2026-12-31",
 "start": "23:59",
 "end": "06:00",
 "title": "BASIS NYE: Azzurro/ Lucky Done Gone/ Olivia Lensen",
@@ -3311,6 +3277,16 @@
 "kind": "club",
 "url": "https://www.uitagendautrecht.nl/en/event/150178/basis-nye-azzurro-lucky-done-gone-olivia-lensen",
 "venue": "Club BASIS"
+},
+{
+"date": "2026-12-31",
+"start": "20:00",
+"end": "04:00",
+"title": "New Year’s Eve at café Averechts",
+"artists": [],
+"kind": "club",
+"url": "https://www.uitagendautrecht.nl/en/event/135312/oud-nieuw-bij-cafe-averechts",
+"venue": "Café Averechts"
 }
 ]
 },
@@ -3325,8 +3301,8 @@
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
-"h": "118281a0486b4af2",
-"t": 1797762148.0893283,
+"h": "0e790821464ad469",
+"t": 1797846342.481838,
 "e": []
 },
 "https://radioradio.radio/club": {
@@ -3492,8 +3468,8 @@
 "e": []
 },
 "https://nachbar.stager.co/shop/nachbar": {
-"h": "5ad2f610c4383818",
-"t": 1797816783.1471465,
+"h": "6b8b9349b6cacd42",
+"t": 1797846606.5283165,
 "e": [
 {
 "date": "2026-12-24",
@@ -3563,31 +3539,19 @@
 ]
 },
 "https://www.melkweg.nl/nl/": {
-"h": "d01bc8c2cafb8262",
-"t": 1797816793.8934813,
+"h": "6c18364109ac50ed",
+"t": 1797846617.5955796,
 "e": [
 {
-"date": "2026-12-21",
+"date": "2026-12-22",
 "start": null,
 "end": null,
-"title": "Nusantara Beat",
+"title": "Techno Tuesday: Dexon",
 "artists": [
-"Nusantara Beat"
+"Dexon"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/nusantara-beat-21-12-2026/",
-"venue": null
-},
-{
-"date": "2026-12-28",
-"start": null,
-"end": null,
-"title": "Cheeky Monday: JESSEE!",
-"artists": [
-"JESSEE"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cheeky-monday-jessee-28-12-2026/",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-22-12-2026/",
 "venue": null
 },
 {
@@ -3601,32 +3565,12 @@
 "venue": null
 },
 {
-"date": "2027-01-09",
-"start": null,
-"end": null,
-"title": "Homohop",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/homohop-09-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-09",
-"start": null,
-"end": null,
-"title": "Hart Verloren",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/hart-verloren-09-01-2027/",
-"venue": null
-},
-{
 "date": "2027-01-11",
 "start": null,
 "end": null,
 "title": "Cheeky Monday: GRIDLOK!",
 "artists": [
-"GRIDLOK"
+"GRIDLOK!"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-11-01-2027/",
@@ -3645,13 +3589,23 @@
 "venue": null
 },
 {
-"date": "2027-01-12",
+"date": "2027-01-15",
 "start": null,
 "end": null,
-"title": "Afterhours",
+"title": "80's verantwoord",
 "artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/afterhours-12-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/80s-verantwoord-15-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-16",
+"start": null,
+"end": null,
+"title": "Disco Snolly",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/disco-snolly-16-01-2027/",
 "venue": null
 },
 {
@@ -3670,20 +3624,10 @@
 "end": null,
 "title": "Cheeky Monday: MRM COLLECTIVE!",
 "artists": [
-"MRM COLLECTIVE"
+"MRM COLLECTIVE!"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-18-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-22",
-"start": null,
-"end": null,
-"title": "Italorator",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/italorator-22-01-2027/",
 "venue": null
 },
 {
@@ -3702,7 +3646,7 @@
 "end": null,
 "title": "Cheeky Monday: ANT TC1!",
 "artists": [
-"ANT TC1"
+"ANT TC1!"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-25-01-2027/",
@@ -3733,40 +3677,6 @@
 "venue": null
 },
 {
-"date": "2027-01-30",
-"start": null,
-"end": null,
-"title": "Striptopia",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/striptopia-30-01-2027/",
-"venue": null
-},
-{
-"date": "2027-02-04",
-"start": null,
-"end": null,
-"title": "Satin Jackets",
-"artists": [
-"Satin Jackets"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/satin-jackets-04-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-04",
-"start": null,
-"end": null,
-"title": "DIKKE",
-"artists": [
-"DIKKE"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/dikke-04-02-2027/",
-"venue": null
-},
-{
 "date": "2027-02-05",
 "start": null,
 "end": null,
@@ -3794,12 +3704,10 @@
 "date": "2027-02-06",
 "start": null,
 "end": null,
-"title": "TDJ",
-"artists": [
-"TDJ"
-],
+"title": "VroegZat",
+"artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/tdj-06-02-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/vroegzat-06-02-2027/",
 "venue": null
 },
 {
@@ -3812,18 +3720,6 @@
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/curated-by-ivy-lab-06-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-08",
-"start": null,
-"end": null,
-"title": "ALTÉGO",
-"artists": [
-"ALTÉGO"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/altego-08-02-2027/",
 "venue": null
 }
 ]
@@ -3925,5 +3821,709 @@
 "venue": null
 }
 ]
+},
+"https://gewoelbe.club/": {
+"h": "c60445c0f4fbca0c",
+"t": 1797847118.3263621,
+"e": [
+{
+"date": "2026-12-24",
+"start": "23:00",
+"end": null,
+"title": "Heiligabend",
+"artists": [
+"Shumi"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-25",
+"start": "23:00",
+"end": null,
+"title": "Phonovision",
+"artists": [
+"Bergen",
+"Various Identities",
+"Carluschka",
+"Mathilda",
+"DJ Fucks Himself",
+"HiHat"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": "23:00",
+"end": null,
+"title": "Klubnacht",
+"artists": [
+"DJ Brause",
+"Summe Total",
+"Greta Perola",
+"Medea",
+"Sedaction",
+"Lemsn"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-27",
+"start": "15:00",
+"end": null,
+"title": "Marcel Janovsky & Friends",
+"artists": [
+"Black M1D1",
+"Habben",
+"Isabell",
+"Marcel Janovsky"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": "23:00",
+"end": null,
+"title": "One Last Night",
+"artists": [
+"AMSL",
+"Anatoli",
+"DCHM",
+"Vlizz",
+"Marcus Worgull",
+"Ole B/P"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-01",
+"start": "15:00",
+"end": null,
+"title": "One New Day",
+"artists": [
+"Anna",
+"Denis Stockhausen",
+"Ramón",
+"Josiane",
+"Jørdy"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-02",
+"start": "23:00",
+"end": null,
+"title": "Klubnacht",
+"artists": [
+"Jonathan Kaspar"
+],
+"kind": "club",
+"url": "https://gewoelbe.ticket.io/zlRBEpqq/",
+"venue": null
+},
+{
+"date": "2027-01-08",
+"start": "23:00",
+"end": null,
+"title": "Klubnacht",
+"artists": [
+"EPHIE",
+"Estella Boersma",
+"Krackk"
+],
+"kind": "club",
+"url": "https://gewoelbe.ticket.io/vWChaKYT/",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": "23:00",
+"end": null,
+"title": "Systematic",
+"artists": [
+"Marc Romboy",
+"Karotte"
+],
+"kind": "club",
+"url": "https://gewoelbe.ticket.io/QuwyRKcN/",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": "23:00",
+"end": null,
+"title": "Etage 147",
+"artists": [
+"Clara Luise",
+"Samuel Deep",
+"Offergeld"
+],
+"kind": "club",
+"url": "https://gewoelbe.ticket.io/UPn8YTrc/",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": "23:00",
+"end": null,
+"title": "IPSO",
+"artists": [
+"Kölsch",
+"Tim Engelhardt"
+],
+"kind": "club",
+"url": "https://gewoelbe.ticket.io/Ntk9r2kF/",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": "23:00",
+"end": null,
+"title": "Jack This",
+"artists": [
+"Freddy",
+"Ian Pooley",
+"Sophietje"
+],
+"kind": "club",
+"url": "https://t.rausgegangen.de/tickets/jack-this-w-freddy-ian-pooley-sophietje",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": "23:00",
+"end": null,
+"title": "Brutalism",
+"artists": [
+"Andy Martin",
+"Mariami",
+"Måtyrer"
+],
+"kind": "club",
+"url": "https://rausgegangen.de/events/brutalism-w-andy-martin-mariami-matyrer-0/",
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": "22:00",
+"end": null,
+"title": "Karnevalsfreitag Klubnacht",
+"artists": [
+"Alicia Hahn",
+"Kevin de Vries"
+],
+"kind": "club",
+"url": "https://rausgegangen.de/events/karnevalsfreitag-klubnacht-w-alicia-hahn-kevin-de-vries-0/",
+"venue": null
+}
+]
+},
+"https://www.fuse.be/club-values": {
+"h": "940a3669c3144797",
+"t": 1797847120.7919466,
+"e": []
+},
+"https://botanique.be/nl/calendar": {
+"h": "f5578783e6f5176b",
+"t": 1797847129.7002532,
+"e": [
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "Panteros666 live 100% Eurotrance",
+"artists": [
+"Panteros666"
+],
+"kind": "club",
+"url": "https://botanique.be/nl/concert/panteros666-live-100-eurotrance-2027",
+"venue": "Museum"
+},
+{
+"date": "2027-01-31",
+"start": null,
+"end": null,
+"title": "Baba Stiltz",
+"artists": [
+"Baba Stiltz"
+],
+"kind": "club",
+"url": "https://botanique.be/nl/concert/baba-stiltz-2027",
+"venue": "Witloof Bar"
+}
+]
+},
+"https://traumclub.com/?fbclid=PAZXh0bgNhZW0CMTEAAaZ2VxEWuyHVyxCLnz3iRoqp8FuUbUrWnWHBpv__T4sTe0IX-QjhkJEFxJE_aem_DIrucUZvSC5BQY6H": {
+"h": "751170775efc88a5",
+"t": 1797847171.6190083,
+"e": [
+{
+"date": "2026-12-26",
+"start": null,
+"end": null,
+"title": "Oh Honey Xmas Rave",
+"artists": [
+"Sylvio B",
+"Krietjur",
+"Sweatlana"
+],
+"kind": "club",
+"url": "https://tickets.traumclub.com/773cda09942b4e3fbe91b88d44209181",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "New Year's Eve",
+"artists": [
+"Scuba",
+"Emily Jeanne",
+"Egna",
+"Phemia",
+"Marco Shuttle",
+"Lola Haro",
+"Rick Baguette"
+],
+"kind": "club",
+"url": "https://tickets.traumclub.com/f1caaeb59a5a4d1e8b9e891f66933a52",
+"venue": null
+},
+{
+"date": "2027-01-02",
+"start": null,
+"end": null,
+"title": "Klank: Sam Paganini",
+"artists": [
+"Sam Paganini",
+"Juwlz",
+"Notoir",
+"Bermio"
+],
+"kind": "club",
+"url": "https://tickets.traumclub.com/7a14ed92d14742629e16bcb6ebe5b60f",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": null,
+"end": null,
+"title": "JakoJako",
+"artists": [
+"JakoJako",
+"Trish Van Eynde",
+"Phemia"
+],
+"kind": "club",
+"url": "https://tickets.traumclub.com/752a487e80a346258239d7fce12181c8",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "Love On Top Club",
+"artists": [
+"BAVR",
+"DC Noises"
+],
+"kind": "club",
+"url": "https://tickets.traumclub.com/1fc0e18da8af4aeda713ef5eae7e2b20",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "Hard Romance 001",
+"artists": [
+"SPFDJ",
+"safeboy",
+"FJUSHA",
+"Tinkerhell",
+"Bleach"
+],
+"kind": "club",
+"url": "https://tickets.traumclub.com/99461b43585e48d3aca5036f34906595",
+"venue": null
+},
+{
+"date": "2027-02-13",
+"start": null,
+"end": null,
+"title": "DJ Pierre",
+"artists": [
+"DJ Pierre"
+],
+"kind": "club",
+"url": "https://tickets.traumclub.com/0feebe30ab25477fbd9fce4d0b2988ac",
+"venue": null
+},
+{
+"date": "2027-02-19",
+"start": null,
+"end": null,
+"title": "Djrum",
+"artists": [
+"Djrum",
+"Carrier",
+"Erykah"
+],
+"kind": "club",
+"url": "https://tickets.traumclub.com/83d4dbcedaee405a812a34d917d52f26",
+"venue": null
+}
+]
+},
+"https://www.kinkystar.com/nl/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long": {
+"h": "ff3f4c22bcc1bba7",
+"t": 1797847176.939413,
+"e": [
+{
+"date": "2026-12-31",
+"start": "20:00",
+"end": "05:00",
+"title": "KINKY STAR NYE: Rewilding (BE) + Kinky All Stars All Night Long",
+"artists": [
+"Rewilding",
+"Kinky All Stars"
+],
+"kind": "festival",
+"url": "https://www.kinkystar.com/en/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long",
+"venue": null
+}
+]
+},
+"https://chinastraat.be/#agenda": {
+"h": "4205b7e843da10d7",
+"t": 1797847295.9493127,
+"e": [
+{
+"date": "2026-12-31",
+"start": "23:00",
+"end": "07:00",
+"title": "Chinastraat NYE by Cult Collective, Anonymous Alchemists & Space Safari",
+"artists": [
+"eMel x Ods23",
+"Wonka",
+"Savage Nihilsim",
+"Sifres",
+"Heisa",
+"Gooutonahinote",
+"Alter Fritz",
+"Chuckles",
+"Helloki",
+"Charris"
+],
+"kind": "club",
+"url": "https://my.weezevent.com/chinastraat-nye",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": "23:00",
+"end": "06:00",
+"title": "Insomnia Abyss W/ Exproz",
+"artists": [
+"Exproz",
+"333CXT",
+"5VRGN",
+"Crusherz",
+"Kromatiek"
+],
+"kind": "club",
+"url": "https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.sway.events%2Fevent%2Finsomnia-abyss%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFkRWVscWlOUWFJTGxsTHFkc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHxd4JqQtovjSlo1pb5PiLZ57iQ7ginJAzNS-1claTxuhSe_H3UxesG-FK1hR_aem_QiGj14a_ndpK-xJCC89y8Q&h=AUD9W7dY4M3QbyFXXwLE4FclzONhah2kFnRCH37XeyyDfdG0Fl2CqnQQTSOv3uVpLaVWK6teoHd2Kq8C_JB5bupBKepXEaH8OkQJXgeck09o-suoQ6JMpoVDgFiS4cs0Z5u8ojq8kc_J-lvupUJkTA",
+"venue": null
+}
+]
+},
+"https://www.trixonline.be/nl/programma": {
+"h": "dd394ebdeebf8a5f",
+"t": 1797847298.7256093,
+"e": [
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "Hybrid Minds + Grafix + Idle Days + Maze",
+"artists": [
+"Hybrid Minds",
+"Grafix",
+"Idle Days",
+"Maze"
+],
+"kind": "club",
+"url": "https://www.trixonline.be/nl/event/hybrid-minds",
+"venue": null
+}
+]
+},
+"https://kompassklub.com/event-list/": {
+"h": "3e7e5f3713725cc0",
+"t": 1797847309.3574362,
+"e": []
+},
+"https://www.antwerpexpo.be/kalender/": {
+"h": "ef3a1413a519c1ff",
+"t": 1797847310.9444306,
+"e": []
+},
+"https://cafe-au-lait.be/our-events/": {
+"h": "1031892fb006160a",
+"t": 1797847321.182855,
+"e": []
+},
+"https://zimmermanns.koeln/club-mieten": {
+"h": "577ff5eabc91cf71",
+"t": 1797847334.282946,
+"e": []
+},
+"https://funke.gent/program": {
+"h": "388ec23c2aa4a18d",
+"t": 1797847338.9990542,
+"e": [
+{
+"date": "2026-12-25",
+"start": "23:00",
+"end": null,
+"title": "x-mas club night",
+"artists": [
+"timmerman",
+"dana kuehr",
+"yentl",
+"lo a.m.",
+"ptr"
+],
+"kind": "club",
+"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
+"venue": null
+},
+{
+"date": "2026-12-26",
+"start": "23:00",
+"end": null,
+"title": "29grooves & onda: rare mamba, unsung, phine, josh heywood",
+"artists": [
+"rare mamba",
+"unsung",
+"phine",
+"josh heywood"
+],
+"kind": "club",
+"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "FU.NY27 - INTO 2027 - a 27-hour journey with the funke family",
+"artists": [
+"emily jeanne",
+"marvin",
+"keyser",
+"trillosta",
+"méni",
+"yentl",
+"ampe",
+"charlie shagh",
+"mm_anon",
+"sp1n",
+"erykah",
+"timmerman",
+"uni son",
+"smut",
+"max",
+"arne c"
+],
+"kind": "club",
+"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
+"venue": null
+},
+{
+"date": "2027-01-08",
+"start": "23:00",
+"end": null,
+"title": "red d, méni & thang all night long",
+"artists": [
+"red d",
+"méni",
+"thang"
+],
+"kind": "club",
+"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
+"venue": null
+},
+{
+"date": "2027-01-09",
+"start": "23:00",
+"end": null,
+"title": "drag me to hell",
+"artists": [],
+"kind": "club",
+"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": "23:00",
+"end": null,
+"title": "gifkikker w/ basic chanel, eclettica, leyline",
+"artists": [
+"basic chanel",
+"eclettica",
+"leyline"
+],
+"kind": "club",
+"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": "23:00",
+"end": null,
+"title": "altered circuits w/ legowelt, innershades, thwang",
+"artists": [
+"legowelt",
+"innershades",
+"thwang"
+],
+"kind": "club",
+"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": "23:00",
+"end": null,
+"title": "tremor w/ amber meulenijzer (live), lueke (live), the maybemachine, zarina, mogus",
+"artists": [
+"amber meulenijzer",
+"lueke",
+"the maybemachine",
+"zarina",
+"mogus"
+],
+"kind": "club",
+"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": "23:00",
+"end": null,
+"title": "lab 23 w/ spekki webu, ampe & keyser, riez, samoth",
+"artists": [
+"spekki webu",
+"ampe & keyser",
+"riez",
+"samoth"
+],
+"kind": "club",
+"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
+"venue": null
+}
+]
+},
+"https://ampere-antwerp.com/program/": {
+"h": "6990f52cfa8d7b6c",
+"t": 1797847351.4708714,
+"e": [
+{
+"date": "2026-12-27",
+"start": "16:00",
+"end": null,
+"title": "Sunday Matinée presents: Daniel Bell aka DBX & Ion Ludwig (live) – DAY TIME",
+"artists": [
+"Daniel Bell",
+"Ion Ludwig"
+],
+"kind": "club",
+"url": "https://ampere-antwerp.com/?p=220981",
+"venue": null
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": null,
+"title": "NEW YEARS EVE AMPERE CLOSING – Dave Clarke, Benny Rodrigues, David Vunk, DTM Funk B2B MF Booty, Pirrès & more",
+"artists": [
+"Dave Clarke",
+"Benny Rodrigues",
+"David Vunk",
+"DTM Funk",
+"MF Booty",
+"Pirrès"
+],
+"kind": "club",
+"url": "https://ampere-antwerp.com/?p=220915",
+"venue": null
+}
+]
+},
+"https://defik.nl/events/": {
+"h": "913eff50c004a31e",
+"t": 1797847758.5552304,
+"e": [
+{
+"date": "2027-02-13",
+"start": "13:00",
+"end": "11:00",
+"title": "Hard Attack Winterfest",
+"artists": [
+"TBA"
+],
+"kind": "festival",
+"url": "https://weeztix.shop/44jy9am9",
+"venue": null
+}
+]
+},
+"https://vierdezaal.gent/#agenda": {
+"h": "e83aea42ff89a368",
+"t": 1797847763.3983743,
+"e": []
+},
+"https://www.salondesamateurs.de/": {
+"h": "fa31a57bde11ffc9",
+"t": 1797847877.650059,
+"e": [
+{
+"date": "2026-12-26",
+"start": "22:00",
+"end": null,
+"title": "Family Affair 2026",
+"artists": [
+"Frank D'Arpino",
+"Arne Bunjes",
+"Loma Doom",
+"Philipp Otterbach"
+],
+"kind": "club",
+"url": null,
+"venue": null
+}
+]
+},
+"https://brasseriedelamule.wixsite.com/mule": {
+"h": "38ca631f66883646",
+"t": 1797847880.5673933,
+"e": []
+},
+"https://nachtigall-ehrenfeld.de/club/": {
+"h": "9869a3f2fe650983",
+"t": 1797847885.701992,
+"e": []
 }
 }
