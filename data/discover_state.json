@@ -59,6 +59,11 @@
 "v": "added",
 "why": "Audio Obscura is a prominent electronic music promoter and festival organizer in the Netherlands."
 },
+"beatsbasscologne": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "Beats x Bass Cologne is a local electronic music collective organizing regular club nights in Cologne, Germany."
+},
 "behaerd": {
 "t": 1797320690.74426,
 "v": "added",
@@ -104,6 +109,11 @@
 "v": "added",
 "why": "Casa Productions is an electronic music collective organizing house events in the Netherlands and Belgium."
 },
+"cave_brussels": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "CAVE is an active electronic underground party collective in Brussels organising club nights."
+},
 "closer_milano": {
 "t": 1797320690.74426,
 "v": "rejected",
@@ -113,6 +123,11 @@
 "t": 1797320690.74426,
 "v": "added",
 "why": "CLUB.RECORD is an electronic music collective organizing club events and sunrise gatherings in Amsterdam."
+},
+"core.world": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "CORE is a major electronic music festival and party brand by Tomorrowland that regularly hosts events in Belgium."
 },
 "crunchtapes": {
 "t": 1797320690.74426,
@@ -179,6 +194,11 @@
 "v": "added",
 "why": "Amsterdam-based techno collective hosting regular event nights in Amsterdam."
 },
+"ehrenklub": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "EhrenKlub is an active electronic music collective and promoter organizing club nights and raves in Cologne and Rotterdam."
+},
 "entity.platform": {
 "t": 1797320690.74426,
 "v": "not found",
@@ -229,6 +249,11 @@
 "v": "added",
 "why": "Guerrilla Events is an electronic music collective and promoter hosting house events in Amsterdam."
 },
+"hangarbe": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "Hangar is an electronic music promoter and collective organizing events in Brussels."
+},
 "happyfeelings.official": {
 "t": 1797287382.1548219,
 "v": "added",
@@ -238,6 +263,11 @@
 "t": 1797287382.1548219,
 "v": "added",
 "why": "Hard Mondays is a weekly electronic music event collective hosting hard techno club nights in Amsterdam."
+},
+"hawa.openair": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "Hawā is an open-air event promoter and collective organizing electronic music parties in Düsseldorf."
 },
 "heissgelaufen": {
 "t": 1797320690.74426,
@@ -273,6 +303,11 @@
 "t": 1797320690.74426,
 "v": "rejected",
 "why": "The parties and events hosted by this collective take place in Barcelona, Spain, which is outside the scope of the Netherlands and Belgium."
+},
+"horstartsandmusic": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "Horst is a major electronic music festival in Belgium."
 },
 "hotbox.events": {
 "t": 1797320690.74426,
@@ -334,6 +369,11 @@
 "v": "added",
 "why": "IsBurning is a prominent LGBTQ+ electronic music collective and party organizer hosting club nights and marathons in the Netherlands."
 },
+"jazzclub": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "Jazz Club is an Amsterdam-based electronic music collective organizing club nights and events."
+},
 "kimyon333": {
 "t": 1797320690.74426,
 "v": "rejected",
@@ -358,6 +398,11 @@
 "t": 1797320690.74426,
 "v": "added",
 "why": "KNIT is an Amsterdam-based community-led event collective organizing electronic music and party events."
+},
+"krawall.kollektiv": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "Krawall Kollektiv is an active electronic music collective organizing raves and club nights in Cologne."
 },
 "kruispunt8": {
 "t": 1797320690.74426,
@@ -384,6 +429,16 @@
 "v": "added",
 "why": "Libero is an electronic music collective that organizes events in Amsterdam."
 },
+"lichtblick.events": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "Lichtblick is an active techno event promoter and collective organizing raves in Cologne, which falls within the German border region."
+},
+"listenfestivalbrussels": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "Listen Festival is a major annual electronic music festival in Brussels."
+},
 "lovelandnl": {
 "t": 1797320690.74426,
 "v": "added",
@@ -398,6 +453,11 @@
 "t": 1797320690.74426,
 "v": "added",
 "why": "Micro Trax is an underground electronic music collective organizing parties and events in Amsterdam."
+},
+"modulair.gent": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "Modulair is a collective that organizes electronic music events and festivals in Ghent."
 },
 "multigroove": {
 "t": 1797320690.74426,
@@ -498,6 +558,11 @@
 "t": 1797287382.1548219,
 "v": "not found",
 "why": "account not found, or not a business/creator account"
+},
+"piknik_elektronik_brussels": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "It is an established electronic music open-air festival and event series based in Brussels, Belgium."
 },
 "pilot.amsterdam": {
 "t": 1797320690.74426,
@@ -664,6 +729,11 @@
 "v": "added",
 "why": "It is a long-running techno event series and collective in Amsterdam."
 },
+"technoallianz_official": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "Techno Allianz is an active electronic music collective organizing hard techno and schranz events in Cologne."
+},
 "tederevents": {
 "t": 1797320690.74426,
 "v": "added",
@@ -803,6 +873,11 @@
 "t": 1797320690.74426,
 "v": "added",
 "why": "YEREYERE is an active electronic music collective organizing underground raves and parties in Amsterdam."
+},
+"zeezout_nl": {
+"t": 1797845670.8182423,
+"v": "added",
+"why": "ZeeZout is an established electronic music promoter and collective organizing club nights and festivals in Amsterdam and the Netherlands."
 },
 "zwart_goud": {
 "t": 1797320690.74426,

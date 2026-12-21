@@ -573,6 +573,81 @@ agenda_sites:
     url: https://www.uitagendautrecht.nl
     agenda: https://www.uitagendautrecht.nl/en/genre/nightlife/
     city: "Utrecht"
+  - name: "Gewölbe"
+    url: http://www.gewoelbe.net
+    city: "Keulen"
+  - name: "Fuse"
+    url: http://www.fuse.be
+    city: "Belgium"
+  - name: "Het Sieraad"
+    url: http://www.edelamsterdam.nl
+    city: "Amsterdam"
+  - name: "fi"
+    url: http://www.ursprung-fi.de
+    city: "Deutschland"
+  - name: "Botanique"
+    url: http://www.botanique.be/
+    city: "Belgium"
+  - name: "TRAUM"
+    url: https://traumclub.com/?fbclid=PAZXh0bgNhZW0CMTEAAaZ2VxEWuyHVyxCLnz3iRoqp8FuUbUrWnWHBpv__T4sTe0IX-QjhkJEFxJE_aem_DIrucUZvSC5BQY6H
+    city: "Antwerpen"
+  - name: "Artheater"
+    url: https://www.artheater.info/artheater.html
+    city: "Keulen"
+  - name: "Odonien"
+    url: https://www.odonien.de/odonien.html
+    city: "Keulen"
+  - name: "Muziekcentrum Kinky Star"
+    url: http://www.kinkystar.com
+    city: "Gent"
+  - name: "Chinastraat"
+    url: https://chinastraat.be/
+    city: "Gent"
+  - name: "Trix"
+    url: http://www.trixonline.be/
+    city: "Belgium"
+  - name: "Onder Hans"
+    url: http://onderhans.com
+    city: "Amsterdam"
+  - name: "Kompass Klub"
+    url: http://kompassklub.com
+    city: "9000 Gent - Belgium"
+  - name: "Antwerp Expo"
+    url: http://www.antwerpexpo.be
+    city: "Belgium"
+  - name: "Café au Lait"
+    url: http://www.cafe-au-lait.be/
+    city: "Belgium"
+  - name: "Club Zimmermanns"
+    url: http://zimmermanns.koeln/
+    city: "Germany"
+  - name: "Funke"
+    url: http://funke.gent
+    city: "Gent"
+  - name: "Ampere"
+    url: http://www.ampere-antwerp.be
+    city: "BE"
+  - name: "NAR"
+    url: http://www.narcafederkunsten.nl/over-nar/
+    city: "Utrecht"
+  - name: "De Fik Garden"
+    url: http://defik.nl/
+    city: "Amsterdam"
+  - name: "De Vierde Zaal"
+    url: https://vierdezaal.gent/
+    city: "Gent"
+  - name: "Garage Klub"
+    url: https://garageklub.be/
+    city: "Belgium"
+  - name: "Salon des Amateurs"
+    url: https://www.salondesamateurs.de
+    city: "Düsseldorf"
+  - name: "Brasserie de la Mule"
+    url: https://brasseriedelamule.wixsite.com/mule
+    city: "1030 Schaerbeek"
+  - name: "Nachtigall"
+    url: https://nachtigall-ehrenfeld.de/
+    city: "Germany"
 
 # Instagram: posts van deze accounts worden met een taalmodel omgezet in feesten.
 # Nodig: secrets IG_TOKEN (Meta) en GEMINI_API_KEY (Google AI Studio).
@@ -1472,3 +1547,68 @@ instagram:
       venue: "Kleine Freiheit"
       city: "Osnabrück"
       note: "suggested 2026-12-19"
+    - handle: beatsbasscologne
+      name: "Beats x Bass Cologne"
+      venue: "Garagen Club"
+      city: "Keulen"
+      note: "found 2026-12-21"
+    - handle: modulair.gent
+      name: "MODUL'AIR"
+      city: "Ghent"
+      note: "found 2026-12-21"
+    - handle: ehrenklub
+      name: "EhrenKlub"
+      city: "Köln"
+      note: "found 2026-12-21"
+    - handle: core.world
+      name: "CORE"
+      venue: "De Schorre"
+      city: "Boom"
+      note: "found 2026-12-21"
+    - handle: hangarbe
+      name: "Hangar"
+      city: "Brussels"
+      note: "found 2026-12-21"
+    - handle: zeezout_nl
+      name: "ZeeZout"
+      city: "Amsterdam"
+      note: "found 2026-12-21"
+    - handle: cave_brussels
+      name: "CAVE"
+      venue: "UMI Brussels"
+      city: "Brussels"
+      note: "found 2026-12-21"
+    - handle: jazzclub
+      name: "Jazz Club"
+      city: "Amsterdam"
+      note: "found 2026-12-21"
+    - handle: listenfestivalbrussels
+      name: "Listen Festival"
+      city: "Brussels"
+      note: "found 2026-12-21"
+    - handle: krawall.kollektiv
+      name: "Krawall Kollektiv"
+      venue: "Helios37"
+      city: "Keulen"
+      note: "found 2026-12-21"
+    - handle: hawa.openair
+      name: "Hawā"
+      city: "Düsseldorf"
+      note: "found 2026-12-21"
+    - handle: lichtblick.events
+      name: "Lichtblick"
+      city: "Cologne"
+      note: "found 2026-12-21"
+    - handle: technoallianz_official
+      name: "Techno Allianz"
+      city: "Köln"
+      note: "found 2026-12-21"
+    - handle: piknik_elektronik_brussels
+      name: "Piknik Elektronik Brussels"
+      city: "Brussel"
+      note: "found 2026-12-21"
+    - handle: horstartsandmusic
+      name: "Horst Arts & Music"
+      venue: "Asiat-Site"
+      city: "Vilvoorde"
+      note: "found 2026-12-21"
