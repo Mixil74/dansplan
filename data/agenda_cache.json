@@ -30,8 +30,8 @@
 "e": []
 },
 "https://cafebrecht.nl/agenda": {
-"h": "ea4c08e300cac22f",
-"t": 1797891609.3300984,
+"h": "d4f3d4acfb817008",
+"t": 1797972198.8490667,
 "e": []
 },
 "https://www.clubraum.nl/program": {
@@ -728,8 +728,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "e0fd6562e550dc93",
-"t": 1797941160.8683023,
+"h": "18c788efb985333d",
+"t": 1797972393.9759617,
 "e": [
 {
 "date": "2026-12-27",
@@ -738,16 +738,22 @@
 "title": "Prunk / Benny Rodrigues / Boss Priester & more",
 "artists": [
 "Prunk",
-"Benny Rodrigues b2b Boss Priester",
-"Demi Riquísimo b2b Kamma",
+"Benny Rodrigues",
+"Boss Priester",
+"Demi Riquísimo",
+"Kamma",
 "dj sweet6teen",
 "Emvae",
-"Fabio Santos b2b Lizz.e",
-"Loods",
-"Ammé b2b Luis Ripa",
-"Emmz b2b LI-YU",
-"Jesse Maas b2b Stef Davidse",
-"Moxes b2b Retromigration"
+"Fabio Santos",
+"Lizz.e",
+"Ammé",
+"Luis Ripa",
+"Emmz",
+"LI-YU",
+"Jesse Maas",
+"Stef Davidse",
+"Moxes",
+"Retromigration"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/27-dec-prunk-benny-rodrigues-boss-priester-more-hou/",
@@ -763,11 +769,11 @@
 "Cromby",
 "Merel Helderman",
 "Kinetiks",
-"Loods",
-"DJ Frank B2B Jenny Cara",
+"DJ Frank",
+"Jenny Cara",
 "Kara Okay",
 "LYLO",
-"Mathijs Smit (live)",
+"Mathijs Smit",
 "S3PPA"
 ],
 "kind": "club",
@@ -824,10 +830,10 @@
 "Helena Lauwaert",
 "Jolani Jhones",
 "Megra",
-"Loods",
 "Arman John",
 "Azzurro",
-"DJ IP b2b Hurts",
+"DJ IP",
+"Hurts",
 "HANAA",
 "The Rocketman"
 ],
@@ -1436,53 +1442,28 @@
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "4eaa46243111e4c7",
-"t": 1797892026.424869,
+"h": "05f5168c3f130577",
+"t": 1797972738.7076995,
 "e": [
-{
-"date": "2026-12-24",
-"start": null,
-"end": null,
-"title": "karaEKKO: Kersteditie",
-"artists": [
-"DE SLECHTSTE ZANGERS VAN NEDERLAND"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2026-12-27",
-"start": null,
-"end": null,
-"title": "Diep In De Kroeg",
-"artists": [
-"LAURA HEIJGEN"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "Happy New Queer",
-"artists": [
-"Alice Olsthoorn",
-"Queer In Wonderland",
-"XO"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2027-01-14",
 "start": null,
 "end": null,
 "title": "Bus 12",
 "artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "Alice Olsthoorn",
+"artists": [
+"Alice Olsthoorn",
+"AIDAN"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1522,7 +1503,9 @@
 "start": null,
 "end": null,
 "title": "GET TO IT Soundsystem + Friends",
-"artists": [],
+"artists": [
+"GET TO IT Soundsystem"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1899,8 +1882,8 @@
 ]
 },
 "https://www.zojazzstage.com/agenda/": {
-"h": "cdbb45564f4446a3",
-"t": 1797941442.6668909,
+"h": "d5d8dc5b00daf351",
+"t": 1797972799.6945002,
 "e": [
 {
 "date": "2026-12-24",
@@ -1929,8 +1912,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "0fb8c6afbee964e7",
-"t": 1797941443.547834,
+"h": "8247a7ec1b2a6246",
+"t": 1797972800.4839509,
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
@@ -2269,111 +2252,9 @@
 ]
 },
 "https://www.wibar.nl/program": {
-"h": "5a4f57039da9a605",
-"t": 1797816914.7790964,
-"e": [
-{
-"date": "2026-12-30",
-"start": null,
-"end": null,
-"title": "Rollende Beats – Eindejaarseditie 2026 w/ Dimitri",
-"artists": [
-"Dimitri"
-],
-"kind": "club",
-"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111612358",
-"venue": null
-},
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "Wibar NYE",
-"artists": [],
-"kind": "club",
-"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111676424",
-"venue": null
-},
-{
-"date": "2027-01-15",
-"start": null,
-"end": null,
-"title": "All Night Long w/ JØASE",
-"artists": [
-"JØASE"
-],
-"kind": "club",
-"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111715843",
-"venue": null
-},
-{
-"date": "2027-01-16",
-"start": null,
-"end": null,
-"title": "Loket 140",
-"artists": [],
-"kind": "club",
-"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111720965",
-"venue": null
-},
-{
-"date": "2027-01-22",
-"start": null,
-"end": null,
-"title": "Back To Base w/ Kara Okay All Night Long",
-"artists": [
-"Kara Okay"
-],
-"kind": "club",
-"url": "https://shop.celebratix.io/?c=6yruz&eventId=e_w4c9d",
-"venue": null
-},
-{
-"date": "2027-01-29",
-"start": null,
-"end": null,
-"title": "Turbine",
-"artists": [],
-"kind": "club",
-"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111685141",
-"venue": null
-},
-{
-"date": "2027-01-30",
-"start": null,
-"end": null,
-"title": "Discotheef",
-"artists": [],
-"kind": "club",
-"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111671876",
-"venue": null
-},
-{
-"date": "2027-02-05",
-"start": null,
-"end": null,
-"title": "De Opkomst w/ Kellar & Luca v/d Hombergh",
-"artists": [
-"Kellar",
-"Luca v/d Hombergh"
-],
-"kind": "club",
-"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111681033",
-"venue": null
-},
-{
-"date": "2027-02-06",
-"start": null,
-"end": null,
-"title": "Wibar Invites Marie Montexier",
-"artists": [
-"Marie Montexier"
-],
-"kind": "club",
-"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111701589",
-"venue": null
-}
-]
+"h": "ba5e88af148477c5",
+"t": 1797972837.3298688,
+"e": []
 },
 "https://ijland.nl/agenda/ovrdose-presents-menesix-b2b-all-night-long/": {
 "h": "c0d46375e4410180",
@@ -2658,8 +2539,8 @@
 ]
 },
 "https://www.melkweg.nl/nl/agenda/?profile=Clubnacht": {
-"h": "0375c7a12e4d4046",
-"t": 1797941228.5630708,
+"h": "9e6c390da95b9b13",
+"t": 1797972719.443572,
 "e": [
 {
 "date": "2026-12-22",
@@ -2803,8 +2684,12 @@
 "date": "2027-01-16",
 "start": null,
 "end": null,
-"title": "Cybersex presents: Amsterdams Finest",
-"artists": [],
+"title": "Cybersex presents:",
+"artists": [
+"Cybersex",
+"Twiena",
+"Melis"
+],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
 "venue": null
@@ -2912,6 +2797,24 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/dj-habibeats-28-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "SAWA SAWA – The night belongs to all of us",
+"artists": [
+"Diako",
+"Zol",
+"Mash",
+"Okra",
+"Mo",
+"Sam Southern",
+"Jewe"
+],
+"kind": "club",
+"url": null,
 "venue": null
 },
 {
@@ -3028,6 +2931,16 @@
 "venue": null
 },
 {
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "Olá Brazil! Carnaval",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/ola-brazil-carnaval-06-02-2027/",
+"venue": null
+},
+{
 "date": "2027-02-08",
 "start": null,
 "end": null,
@@ -3055,16 +2968,6 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/east-13-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-19",
-"start": null,
-"end": null,
-"title": "Rinzen",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/rinzen-19-02-2027/",
 "venue": null
 },
 {
@@ -4306,19 +4209,19 @@
 ]
 },
 "https://www.kinkystar.com/nl/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long": {
-"h": "ff3f4c22bcc1bba7",
-"t": 1797847176.939413,
+"h": "547a18e9c73f9673",
+"t": 1797972981.0665486,
 "e": [
 {
 "date": "2026-12-31",
-"start": "20:00",
+"start": "21:00",
 "end": "05:00",
 "title": "KINKY STAR NYE: Rewilding (BE) + Kinky All Stars All Night Long",
 "artists": [
 "Rewilding",
 "Kinky All Stars"
 ],
-"kind": "festival",
+"kind": "club",
 "url": "https://www.kinkystar.com/en/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long",
 "venue": null
 }
@@ -4394,8 +4297,8 @@
 "e": []
 },
 "https://www.antwerpexpo.be/kalender/": {
-"h": "c9eacee9eef451a3",
-"t": 1797910815.9120436,
+"h": "ef3a1413a519c1ff",
+"t": 1797973015.2251394,
 "e": []
 },
 "https://cafe-au-lait.be/our-events/": {

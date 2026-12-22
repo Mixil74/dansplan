@@ -24,7 +24,7 @@
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
   "website": "https://www.lofi.amsterdam",
-  "followers": 391,
+  "followers": 392,
   "area": "Amsterdam",
   "sources": [
    "Lofi",
@@ -85,7 +85,7 @@
   "ra": "https://ra.co/promoters/92735",
   "instagram": null,
   "website": "https://www.facebook.com/AmsterdamNights/",
-  "followers": 174,
+  "followers": 175,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -449,6 +449,26 @@
   "is_venue": false
  },
  {
+  "name": "C-12",
+  "ra": "https://ra.co/promoters/92547",
+  "instagram": "c12_bxl",
+  "website": "https://www.c12space.com",
+  "followers": 111,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 6,
+  "venues": [
+   "C12"
+  ],
+  "cities": [
+   "Brussel"
+  ],
+  "next": "2027-01-01",
+  "is_venue": false
+ },
+ {
   "name": "Techno Tuesday Amsterdam",
   "ra": "https://ra.co/promoters/17960",
   "instagram": "techno.tuesday.amsterdam",
@@ -510,24 +530,24 @@
   "is_venue": false
  },
  {
-  "name": "C-12",
-  "ra": "https://ra.co/promoters/92547",
-  "instagram": "c12_bxl",
-  "website": "https://www.c12space.com",
-  "followers": 110,
-  "area": "Brussels",
+  "name": "BRET",
+  "ra": "https://ra.co/clubs/108549",
+  "instagram": "bret.bar",
+  "website": "https://www.bret.bar",
+  "followers": 147,
+  "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
   ],
   "events": 5,
   "venues": [
-   "C12"
+   "BRET"
   ],
   "cities": [
-   "Brussel"
+   "Amsterdam"
   ],
-  "next": "2027-01-01",
-  "is_venue": false
+  "next": "2026-12-27",
+  "is_venue": true
  },
  {
   "name": "nachbar",
@@ -547,6 +567,46 @@
    "Amsterdam"
   ],
   "next": "2026-12-24",
+  "is_venue": true
+ },
+ {
+  "name": "Sexy Events",
+  "ra": "https://ra.co/promoters/161833",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 5,
+  "venues": [
+   "Club Leidse"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-25",
+  "is_venue": false
+ },
+ {
+  "name": "Export",
+  "ra": "https://ra.co/promoters/146580",
+  "instagram": "export_rotterdam",
+  "website": "https://exportrotterdam.nl",
+  "followers": 0,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 5,
+  "venues": [
+   "export"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-26",
   "is_venue": true
  },
  {
@@ -570,26 +630,6 @@
   ],
   "next": "2026-12-25",
   "is_venue": false
- },
- {
-  "name": "BRET",
-  "ra": "https://ra.co/clubs/108549",
-  "instagram": "bret.bar",
-  "website": "https://www.bret.bar",
-  "followers": 147,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 4,
-  "venues": [
-   "BRET"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-27",
-  "is_venue": true
  },
  {
   "name": "Paradiso Amsterdam",
@@ -730,26 +770,6 @@
    "Antwerpen"
   ],
   "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "Export",
-  "ra": "https://ra.co/promoters/146580",
-  "instagram": "export_rotterdam",
-  "website": "https://exportrotterdam.nl",
-  "followers": 0,
-  "area": "Rotterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 4,
-  "venues": [
-   "export"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-26",
   "is_venue": true
  },
  {
@@ -963,7 +983,7 @@
   "ra": "https://ra.co/promoters/50079",
   "instagram": null,
   "website": "https://www.vault-sessions.com",
-  "followers": 811,
+  "followers": 813,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -983,7 +1003,7 @@
   "ra": "https://ra.co/promoters/112664",
   "instagram": null,
   "website": null,
-  "followers": 663,
+  "followers": 662,
   "area": "Cologne",
   "sources": [
    "Resident Advisor"
@@ -1582,7 +1602,7 @@
   "ra": "https://ra.co/promoters/39167",
   "instagram": null,
   "website": "https://www.awakenings.nl/?",
-  "followers": 2514,
+  "followers": 2515,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1622,7 +1642,7 @@
   "ra": "https://ra.co/promoters/103150",
   "instagram": null,
   "website": "https://linktr.ee/lasterclub/",
-  "followers": 976,
+  "followers": 979,
   "area": "Madrid",
   "sources": [
    "Resident Advisor"
@@ -1662,7 +1682,7 @@
   "ra": "https://ra.co/promoters/111202",
   "instagram": null,
   "website": "https://www.instagram.com/heisss.berlin/",
-  "followers": 718,
+  "followers": 719,
   "area": "Berlin",
   "sources": [
    "Resident Advisor"
@@ -1762,7 +1782,7 @@
   "ra": "https://ra.co/promoters/113390",
   "instagram": "ratherlost_",
   "website": "https://www.instagram.com/ratherlost_/",
-  "followers": 246,
+  "followers": 247,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1936,6 +1956,26 @@
   ],
   "next": "2027-01-08",
   "is_venue": false
+ },
+ {
+  "name": "Yellow House",
+  "ra": "https://ra.co/promoters/113272",
+  "instagram": "yellowhouse.amsterdam",
+  "website": "https://www.yellowhouse.amsterdam/",
+  "followers": 80,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Yellow House"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-02",
+  "is_venue": true
  },
  {
   "name": "mattermind_events",
@@ -2262,7 +2302,7 @@
   "ra": "https://ra.co/promoters/95858",
   "instagram": "orphicamsterdam",
   "website": "https://www.orphicamsterdam.com",
-  "followers": 28,
+  "followers": 29,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -2378,6 +2418,26 @@
   "is_venue": false
  },
  {
+  "name": "Club Gelatina",
+  "ra": "https://ra.co/promoters/169800",
+  "instagram": "gelatina_bxl",
+  "website": null,
+  "followers": 20,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Lavallée"
+  ],
+  "cities": [
+   "1080 Molenbeek-Saint-Jean"
+  ],
+  "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
   "name": "blur.brussels",
   "ra": "https://ra.co/promoters/174951",
   "instagram": null,
@@ -2453,26 +2513,6 @@
   ],
   "cities": [
    "Haarlem"
-  ],
-  "next": "2026-12-31",
-  "is_venue": false
- },
- {
-  "name": "Club Gelatina",
-  "ra": "https://ra.co/promoters/169800",
-  "instagram": "gelatina_bxl",
-  "website": null,
-  "followers": 19,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Lavallée"
-  ],
-  "cities": [
-   "1080 Molenbeek-Saint-Jean"
   ],
   "next": "2026-12-31",
   "is_venue": false
@@ -2793,6 +2833,26 @@
    "Brussel"
   ],
   "next": "2027-01-22",
+  "is_venue": false
+ },
+ {
+  "name": "BREAXXX",
+  "ra": "https://ra.co/promoters/144722",
+  "instagram": "breaxx.bxl",
+  "website": null,
+  "followers": 10,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "C12"
+  ],
+  "cities": [
+   "Brussel"
+  ],
+  "next": "2027-01-30",
   "is_venue": false
  },
  {
@@ -4216,26 +4276,6 @@
   "is_venue": false
  },
  {
-  "name": "Sexy Events",
-  "ra": "https://ra.co/promoters/161833",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Club Leidse"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-30",
-  "is_venue": false
- },
- {
   "name": "Dubble",
   "ra": "https://ra.co/promoters/195436",
   "instagram": "dubble.ams",
@@ -4646,6 +4686,26 @@
   "events": 1,
   "venues": [
    "Yellow House"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-09",
+  "is_venue": false
+ },
+ {
+  "name": "Connection art event",
+  "ra": "https://ra.co/promoters/190818",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "SISSI'S Amsterdam"
   ],
   "cities": [
    "Amsterdam"
