@@ -1,16 +1,16 @@
 {
  "day": "2026-12-22",
- "generated": "2026-12-22T03:41",
- "free_ok": 12,
- "free_bad": 1,
- "total": 1289,
- "week": 132,
+ "generated": "2026-12-22T12:18",
+ "free_ok": 21,
+ "free_bad": 3,
+ "total": 1256,
+ "week": 123,
  "ig_events": 0,
  "sources": 346,
- "sources_live": 62,
+ "sources_live": 47,
  "tonight": 6,
- "amsterdam_week": 51,
- "problems": 6,
- "subject": "Dansplan: 132 feesten deze week, 6 vanavond",
- "text": "Dansplan, 22-12-2026 (scrape van 2026-12-22T03:41, 923 s)\n\nFeesten op de kaart: 1289 (+32)\n  vanavond: 6\n  komende 7 dagen: 132 (+2), waarvan Amsterdam 51\n\nBronnen: 346 (+0), met minstens één feest: 62 (+0)\n  websites: 62 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 12 goed, 1 mislukt (8% mislukt)\n\nDiscovery-agent, afgelopen week: 115 toegevoegd, 26 afgewezen\n\nStil geworden sinds gisteren (1): Chinastraat\n\nMeldingen in de log (6):\n  03:33:19 Techno Airlines: detail https://www.technoairlines.com/event/%f0%9d%97%a2%f0%9d%97%a8%f0%9d%97%aa%f0%9d%97%98-%f0%9d%97%a6%f0%9d%97%a7%f0%9d%97%9c%f0%9\n  03:35:45 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  03:39:46 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  03:40:12 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  03:40:29 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  gemini: 0 prompts op de betaalde key; gratis key 12 goed, 1 mislukt\n\nhttps://mixil74.github.io/dansplan/"
+ "amsterdam_week": 46,
+ "problems": 22,
+ "subject": "Dansplan: 123 feesten deze week, 6 vanavond",
+ "text": "Dansplan, 22-12-2026 (scrape van 2026-12-22T12:18, 1778 s)\n\nFeesten op de kaart: 1256 (-1)\n  vanavond: 6\n  komende 7 dagen: 123 (-7), waarvan Amsterdam 46\n\nBronnen: 346 (+0), met minstens één feest: 47 (-15)\n  websites: 47 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 21 goed, 3 mislukt (12% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (17): ANTIA, Ampere, Botanique, Chinastraat, De Fik Garden, Garage Noord, Hemkade 48, I amsterdam clubbing, Inter-City, PIP Den Haag, Pllek, TRAUM, Techno Airlines, TivoliVredenburg, Toffler …\n\nMeldingen in de log (22):\n  11:50:46 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  11:51:36 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  11:52:27 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  11:53:17 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  11:54:07 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  11:54:57 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  11:55:47 Techno Airlines: https://www.technoairlines.com/events/utrecht/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n  11:56:37 Techno Airlines: https://www.technoairlines.com/events/utrecht/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n\nhttps://mixil74.github.io/dansplan/"
 }

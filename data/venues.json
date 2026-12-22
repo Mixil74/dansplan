@@ -1451,6 +1451,12 @@
   "lon": 6.1590807,
   "q": "Korte Bisschopstraat, Deventer"
  },
+ "die kunstbar|keulen": {
+  "city": "Keulen",
+  "how": "source",
+  "lat": 50.938644,
+  "lon": 6.953885
+ },
  "doka studio|": {
   "miss": true,
   "t": 1797540546.5241044

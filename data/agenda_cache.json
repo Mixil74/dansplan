@@ -172,8 +172,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "69776364d4e6c3ee",
-"t": 1797910453.9015486,
+"h": "c949e87722682de9",
+"t": 1797941132.0186799,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -728,8 +728,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "c4346963a8bd1716",
-"t": 1797910499.2376952,
+"h": "e0fd6562e550dc93",
+"t": 1797941160.8683023,
 "e": [
 {
 "date": "2026-12-27",
@@ -792,7 +792,8 @@
 "end": "23:00",
 "title": "DIØN b2b Alignment 5HRS",
 "artists": [
-"DIØN B2B Alignment",
+"DIØN",
+"Alignment",
 "Alex Farell",
 "N00M1",
 "OLI’S"
@@ -819,7 +820,16 @@
 "end": "23:00",
 "title": "Morgan Seatree 5HRS",
 "artists": [
-"Morgan Seatree"
+"Morgan Seatree",
+"Helena Lauwaert",
+"Jolani Jhones",
+"Megra",
+"Loods",
+"Arman John",
+"Azzurro",
+"DJ IP b2b Hurts",
+"HANAA",
+"The Rocketman"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/31-jan-thuishaven-w-morgan-seatree-5hrs-tra/",
@@ -834,7 +844,8 @@
 "Burnski",
 "Caleb Laurenson",
 "Dennis Quin",
-"Eliza Rose b2b La La",
+"Eliza Rose",
+"La La",
 "Jesse Maas",
 "Mat Eclair",
 "Stefan Meser"
@@ -849,7 +860,8 @@
 "end": "23:00",
 "title": "DART B2B Kyle Starkey 5HRS",
 "artists": [
-"DART B2B Kyle Starkey"
+"DART",
+"Kyle Starkey"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/07-feb-thuishaven-w-dart-b2b-kyle-starkey-5hrs-tra/",
@@ -1049,8 +1061,8 @@
 ]
 },
 "https://skatecafe.weticket.io/": {
-"h": "6cb980289abd6da6",
-"t": 1797891824.2828174,
+"h": "eb992382527ff81a",
+"t": 1797941152.8375337,
 "e": [
 {
 "date": "2027-01-01",
@@ -1071,7 +1083,7 @@
 "Moody Mehran"
 ],
 "kind": "club",
-"url": "https://skatecafe.weticket.io/moody-mehran-all-ninja",
+"url": "https://skatecafe.weticket.io/moody-mehran-all-night",
 "venue": null
 },
 {
@@ -1107,7 +1119,7 @@
 "DJ Purpur",
 "Fatmuska",
 "Elli B",
-"James Bf",
+"James BF",
 "Pep",
 "Malou"
 ],
@@ -1128,6 +1140,25 @@
 "Makèz",
 "Storm Mollison",
 "Valila"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-02-05",
+"start": "22:00",
+"end": null,
+"title": "TOURIST TRAP W/ BONNE REIJN, CALLIE REIFF (LIVE, US), HELMOND LANG, IGOR (LIVE), NOT A FAN, NOYS SOUNDSYSTEM, THE TEENAGERS (LIVE, FR), TOURIST TRAP SOUNDSYSTEM",
+"artists": [
+"Bonne Reijn",
+"Callie Reiff",
+"Helmond Lang",
+"Igor",
+"Not A Fan",
+"Noys Soundsystem",
+"The Teenagers",
+"Tourist Trap Soundsystem"
 ],
 "kind": "club",
 "url": null,
@@ -1286,12 +1317,12 @@
 },
 "https://www.mezz.nl/programma/": {
 "h": "a46bbcae677faf0e",
-"t": 1797335005.5818126,
+"t": 1797941238.3096993,
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "00b68a6055000a29",
-"t": 1797762636.6964462,
+"h": "9ea406165bb507b5",
+"t": 1797941366.612412,
 "e": [
 {
 "date": "2026-12-31",
@@ -1354,14 +1385,48 @@
 "venue": "Parallel"
 },
 {
+"date": "2027-02-11",
+"start": "21:00",
+"end": null,
+"title": "Scientist",
+"artists": [
+"Scientist"
+],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/scientist/2938907",
+"venue": "Parallel"
+},
+{
 "date": "2027-02-18",
 "start": "22:00",
 "end": null,
-"title": "Confess",
+"title": "CONFESS",
 "artists": [],
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/confess/2961169",
 "venue": null
+},
+{
+"date": "2027-02-19",
+"start": "23:59",
+"end": null,
+"title": "The Gardens of Babylon: Be Svendsen All Night Long",
+"artists": [
+"Be Svendsen"
+],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/the-gardens-of-babylon-be-svendsen-all-night-long/2957765",
+"venue": "Parallel"
+},
+{
+"date": "2027-02-20",
+"start": "23:59",
+"end": null,
+"title": "TWOFACED",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/twofaced/2950243",
+"venue": "Parallel"
 }
 ]
 },
@@ -1507,8 +1572,8 @@
 ]
 },
 "https://complexmaastricht.nl/agenda": {
-"h": "f80aa4fda92fb6eb",
-"t": 1797762654.3199944,
+"h": "0cd3e0ebb5df6e75",
+"t": 1797941376.372122,
 "e": [
 {
 "date": "2026-12-26",
@@ -1617,6 +1682,30 @@
 ],
 "kind": "club",
 "url": "https://complexmaastricht.nl/agenda/complex-13-02-27",
+"venue": null
+},
+{
+"date": "2027-02-19",
+"start": null,
+"end": null,
+"title": "HOTLINE presents 2HOT2PLAY / NYCO / Coûteux",
+"artists": [
+"2HOT2PLAY",
+"NYCO",
+"Coûteux"
+],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/hotline-19-02-27",
+"venue": null
+},
+{
+"date": "2027-02-20",
+"start": null,
+"end": null,
+"title": "Restricted Moments Tour",
+"artists": [],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/restricted-moments-tour-20-02-27",
 "venue": null
 }
 ]
@@ -1810,8 +1899,8 @@
 ]
 },
 "https://www.zojazzstage.com/agenda/": {
-"h": "41d6c9a16ccaa450",
-"t": 1797816850.4979954,
+"h": "cdbb45564f4446a3",
+"t": 1797941442.6668909,
 "e": [
 {
 "date": "2026-12-24",
@@ -1840,8 +1929,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "8247a7ec1b2a6246",
-"t": 1797910715.5789819,
+"h": "0fb8c6afbee964e7",
+"t": 1797941443.547834,
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
@@ -2061,17 +2150,15 @@
 ]
 },
 "https://thegreyspace.net/program/": {
-"h": "323c186a97f4c1fd",
-"t": 1797892108.9368489,
+"h": "63b049d8bc538687",
+"t": 1797941451.1520534,
 "e": [
 {
 "date": "2027-01-08",
 "start": null,
 "end": null,
 "title": "HIGHLY SKILLED MIGRANTS",
-"artists": [
-"STATE.DPT"
-],
+"artists": [],
 "kind": "club",
 "url": "https://thegreyspace.net/program/highly-skilled-migrants-2/",
 "venue": null
@@ -2111,6 +2198,19 @@
 "kind": "club",
 "url": "https://thegreyspace.net/program/default28-rp-boo-xt-paul-abbott-seymour-wright-inweys/",
 "venue": null
+},
+{
+"date": "2027-02-20",
+"start": null,
+"end": null,
+"title": "Drag Music Bingo The Hague",
+"artists": [
+"Levyn",
+"DJ TSNMI"
+],
+"kind": "club",
+"url": "https://thegreyspace.net/program/drag-music-bingo-the-hague/",
+"venue": null
 }
 ]
 },
@@ -2121,7 +2221,7 @@
 },
 "https://www.amsterdam-dance-event.nl/en/tickets/": {
 "h": "ec6652d5057a9d0b",
-"t": 1797335102.209321,
+"t": 1797941554.2598145,
 "e": []
 },
 "https://worm.org/agenda/": {
@@ -2456,7 +2556,7 @@
 },
 "https://www.lourotterdam.nl/": {
 "h": "d61e03b9e50150d1",
-"t": 1797335133.940619,
+"t": 1797941607.0494635,
 "e": []
 },
 "https://inter-city.nl/events": {
@@ -2477,7 +2577,7 @@
 },
 "https://www.walhalla-deventer.nl/zelf-een-event-organiseren/": {
 "h": "c26cd0e59db3d4ec",
-"t": 1797335143.3150787,
+"t": 1797941622.3107605,
 "e": []
 },
 "https://www.noorderlichtndsm.nl/nl/pagina/groepen-events": {
@@ -2508,7 +2608,7 @@
 },
 "https://maassilo.com/agenda/": {
 "h": "6d9c3e447657666f",
-"t": 1797335178.0217988,
+"t": 1797941655.315129,
 "e": [
 {
 "date": "2027-01-09",
@@ -2531,7 +2631,7 @@
 },
 "https://gietijzerutrecht.nl/evenementen/dance-events": {
 "h": "7b11e947b8d5ebd2",
-"t": 1797335180.6876183,
+"t": 1797941681.6221747,
 "e": []
 },
 "https://cafekatoen.nl/": {
@@ -2541,7 +2641,7 @@
 },
 "https://parallel.am/programme/the-gardens-of-babylon-be-svendsen-all-night-long": {
 "h": "216579bf2137bc4d",
-"t": 1797335183.8159752,
+"t": 1797941776.2842736,
 "e": [
 {
 "date": "2027-02-19",
@@ -2558,56 +2658,9 @@
 ]
 },
 "https://www.melkweg.nl/nl/agenda/?profile=Clubnacht": {
-"h": "809e61a6f1563a3d",
-"t": 1797673715.2655663,
+"h": "0375c7a12e4d4046",
+"t": 1797941228.5630708,
 "e": [
-{
-"date": "2026-12-19",
-"start": null,
-"end": null,
-"title": "Only Fire",
-"artists": [
-"Only Fire",
-"DIORA",
-"GLTTR GDDSS"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/only-fire-19-12-2026/",
-"venue": null
-},
-{
-"date": "2026-12-19",
-"start": null,
-"end": null,
-"title": "Raving Charlie",
-"artists": [
-"SUPRA",
-"BØBUS",
-"UTOPIA",
-"POKEDECKS",
-"HRTLESS ANGL"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/raving-charlie-19-12-2026/",
-"venue": null
-},
-{
-"date": "2026-12-21",
-"start": null,
-"end": null,
-"title": "Cheeky Monday: CHEEKY x JUNGLISM!",
-"artists": [
-"Cheeky x Junglism",
-"Bojcot",
-"Multiplex",
-"Majestic b2b Spud",
-"FLF",
-"Default b2b Vita Noctis"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-22",
 "start": null,
@@ -2750,7 +2803,7 @@
 "date": "2027-01-16",
 "start": null,
 "end": null,
-"title": "Cybersex presents:",
+"title": "Cybersex presents: Amsterdams Finest",
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
@@ -2958,7 +3011,7 @@
 "Ivy Lab",
 "Neffa-T",
 "Madam X b2b Thys",
-"Fryware b2b Minnie (Live PA)"
+"Fryware b2b Minnie"
 ],
 "kind": "club",
 "url": null,
@@ -2982,6 +3035,16 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/altego-08-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-13",
+"start": null,
+"end": null,
+"title": "Carnaval - Baile da Bossa 2027",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/carnaval-13-02-2027/",
 "venue": null
 },
 {
@@ -3055,8 +3118,13 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing": {
-"h": "406eefd59729b527",
-"t": 1797892167.9931653,
+"h": "26ab0256516c51c9",
+"t": 1797941779.671117,
+"e": []
+},
+"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
+"h": "26ab0256516c51c9",
+"t": 1797941787.6973171,
 "e": [
 {
 "date": "2026-12-27",
@@ -3069,24 +3137,32 @@
 "venue": "Panama"
 },
 {
+"date": "2026-12-29",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2026-12-28",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
 "date": "2026-12-22",
 "start": "23:30",
 "end": "23:30",
 "title": "Techno Tuesday: Dexon",
 "artists": [
 "Dexon"
-],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2026-12-29",
-"start": "23:30",
-"end": "23:30",
-"title": "Techno Tuesday: Inez Akker",
-"artists": [
-"Inez Akker"
 ],
 "kind": "club",
 "url": null,
@@ -3103,119 +3179,6 @@
 "venue": "THE OTHER SIDE"
 },
 {
-"date": "2026-12-28",
-"start": "22:00",
-"end": "22:00",
-"title": "Het Amsterdams Ballongezelschap",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
-},
-{
-"date": "2026-12-31",
-"start": "18:00",
-"end": "01:00",
-"title": "NYE Hotel Party at Crowne Plaza",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Crowne Plaza Amsterdam Zuid"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "22:00",
-"title": "WaveCave",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "05:00",
-"title": "NYE Festival at Q-Factory",
-"artists": [],
-"kind": "festival",
-"url": null,
-"venue": "Q-Factory"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "05:00",
-"title": "NYE: Olivier Weiter b2b Miss Melera",
-"artists": [
-"Olivier Weiter",
-"Miss Melera"
-],
-"kind": "club",
-"url": null,
-"venue": "Het Sieraad"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "22:00",
-"title": "Encore New Years Eve 2026",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-02",
-"start": "23:00",
-"end": "23:00",
-"title": "Paradiso's Studentendisco",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
-},
-{
-"date": "2027-01-08",
-"start": "20:00",
-"end": "22:30",
-"title": "Robert Henke presents First Light",
-"artists": [
-"Robert Henke"
-],
-"kind": "club",
-"url": null,
-"venue": "Muziekgebouw aan 't IJ"
-}
-]
-},
-"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
-"h": "406eefd59729b527",
-"t": 1797892171.4625483,
-"e": [
-{
-"date": "2027-02-07",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2026-12-22",
-"start": "23:30",
-"end": "23:30",
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon"
-],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
 "date": "2026-12-29",
 "start": "23:30",
 "end": "23:30",
@@ -3229,26 +3192,6 @@
 },
 {
 "date": "2026-12-31",
-"start": "18:00",
-"end": "01:00",
-"title": "NYE Hotel Party at Crowne Plaza",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Crowne Plaza Amsterdam Zuid"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "22:00",
-"title": "WaveCave",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
-},
-{
-"date": "2026-12-31",
 "start": "22:00",
 "end": "05:00",
 "title": "NYE Festival at Q-Factory",
@@ -3269,26 +3212,6 @@
 "kind": "club",
 "url": null,
 "venue": "Het Sieraad"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "22:00",
-"title": "Encore New Years Eve 2026",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-02",
-"start": "23:00",
-"end": "23:00",
-"title": "Paradiso's Studentendisco",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
 },
 {
 "date": "2027-01-08",
@@ -3305,15 +3228,17 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=2": {
-"h": "b321d832fdee20b5",
-"t": 1797892286.2412286,
+"h": "a093798ff097250e",
+"t": 1797941791.1406925,
 "e": [
 {
 "date": "2027-01-08",
 "start": "22:00",
 "end": "22:00",
 "title": "gladde paling presenteert: VISSA",
-"artists": [],
+"artists": [
+"gladde paling"
+],
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
@@ -3383,16 +3308,6 @@
 "kind": "club",
 "url": null,
 "venue": "Het Sieraad"
-},
-{
-"date": "2027-01-22",
-"start": "23:59",
-"end": "23:59",
-"title": "Distant",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
 }
 ]
 },
@@ -3447,8 +3362,8 @@
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
-"h": "0e790821464ad469",
-"t": 1797846342.481838,
+"h": "f825b562201f8b16",
+"t": 1797941126.644225,
 "e": []
 },
 "https://radioradio.radio/club": {
@@ -4489,8 +4404,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "75c3c1b762d96bee",
-"t": 1797910824.6710212,
+"h": "577ff5eabc91cf71",
+"t": 1797941871.0263364,
 "e": []
 },
 "https://funke.gent/program": {
