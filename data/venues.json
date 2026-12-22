@@ -949,6 +949,13 @@
   "lon": 4.8836136,
   "q": "Kleine-Gartmanplantsoen 11-H 1017 RP Amsterdam, Amsterdam"
  },
+ "club maggy|utrecht": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.0917598,
+  "lon": 5.1183109,
+  "q": "Club Maggy, Oudegracht aan de Werf 154, 3511 AL Utrecht, Netherlands, Utrecht"
+ },
  "club nyx|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -1348,6 +1355,13 @@
  "de thomaskerk|amsterdam": {
   "miss": true,
   "t": 1796226494.172991
+ },
+ "de toekomst groningen|groningen": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 53.1696636,
+  "lon": 6.9904351,
+  "q": "Scheemdermeersterweg 37, 9679 TP Scheemda, Netherlands, Groningen"
  },
  "de ulesprong|doniaga": {
   "address": "Tsjûkemarwei 24, 8521 NA Sint Nicolaasga",
@@ -2930,6 +2944,12 @@
   "lat": 50.857152,
   "lon": 5.690318
  },
+ "n201|aalsmeer": {
+  "city": "Aalsmeer",
+  "how": "source",
+  "lat": 52.259489,
+  "lon": 4.76774
+ },
  "nachbar|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -3697,6 +3717,13 @@
   "lat": 51.452359,
   "lon": 5.461161
  },
+ "sahara|rotterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.9256862,
+  "lon": 4.4762089,
+  "q": "Schiestraat 18, 3013 AH Rotterdam, Rotterdam"
+ },
  "salon des amateurs|dusseldorf": {
   "city": "Düsseldorf",
   "how": "source",
@@ -3860,6 +3887,12 @@
   "lat": 50.84,
   "lon": 4.36
  },
+ "soeverein sportveldenstraat 10|lommel": {
+  "city": "Lommel",
+  "how": "source",
+  "lat": 51.24509,
+  "lon": 5.30533
+ },
  "soia|utrecht": {
   "city": null,
   "how": "nominatim",
@@ -4010,6 +4043,12 @@
   "lon": 4.861535,
   "q": "Studios, Amsterdam"
  },
+ "sugarfactory|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.373,
+  "lon": 4.892
+ },
  "sugarfactory|halfweg": {
   "city": null,
   "how": "nominatim",
@@ -4157,6 +4196,10 @@
  "tba|den haag": {
   "miss": true,
   "t": 1796226690.5674362
+ },
+ "tba|gent": {
+  "miss": true,
+  "t": 1797910858.5296981
  },
  "tba|keulen": {
   "miss": true,
@@ -4446,6 +4489,13 @@
   "lat": 52.263945,
   "lon": 6.897058
  },
+ "volkspark|enschede": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.2210689,
+  "lon": 6.8808723,
+  "q": "Volkspark, Parkweg, Enschede"
+ },
  "volta|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -4538,6 +4588,13 @@
   "lat": 52.3959849,
   "lon": 4.8784789,
   "q": "Danzigerkade 1, 1013 AP Amsterdam, Amsterdam"
+ },
+ "weena|rotterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 51.9226028,
+  "lon": 4.4636816,
+  "q": "Weena, Rotterdam"
  },
  "werkplaats|amsterdam": {
   "city": null,
@@ -4886,6 +4943,13 @@
   "lat": 51.2665522,
   "lon": 3.6866389,
   "q": "9900 Eeklo, Nederland"
+ },
+ "|aalsmeer": {
+  "city": null,
+  "how": "town",
+  "lat": 52.261043,
+  "lon": 4.7592262,
+  "q": "Aalsmeer, Nederland"
  },
  "|america": {
   "city": null,
