@@ -172,8 +172,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "514e252c3d4414c0",
-"t": 1798026204.693861,
+"h": "d27965b5c945d4ce",
+"t": 1798056571.9395182,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -323,8 +323,8 @@
 "e": []
 },
 "https://ot301.nl/agenda": {
-"h": "18a159b7eff35d5a",
-"t": 1798026208.1782684,
+"h": "75e2fa0782659204",
+"t": 1798056575.645923,
 "e": []
 },
 "https://pllek.nl/agenda/": {
@@ -603,8 +603,8 @@
 "e": []
 },
 "https://supper.nl/club/": {
-"h": "7d86e5879bb5d4a8",
-"t": 1797891945.876364,
+"h": "fc4d15e6ef47b8b6",
+"t": 1798056600.0984743,
 "e": [
 {
 "date": "2026-12-24",
@@ -636,7 +636,7 @@
 "JNR.BPM"
 ],
 "kind": "club",
-"url": "https://shop.celebratix.io/?c=39sk4",
+"url": "https://partiful.com/e/cj0ARqn3xYsCSkA1D8Rh",
 "venue": null
 },
 {
@@ -718,7 +718,7 @@
 "FAVELA SOUND SYSTEM"
 ],
 "kind": "club",
-"url": "https://feverup.com/m/650095",
+"url": "https://feverup.com/m/650118",
 "venue": null
 },
 {
@@ -728,7 +728,7 @@
 "title": "source",
 "artists": [],
 "kind": "club",
-"url": "https://feverup.com/m/650118",
+"url": "https://feverup.com/m/650095",
 "venue": null
 },
 {
@@ -738,14 +738,14 @@
 "title": "Suppers house",
 "artists": [],
 "kind": "club",
-"url": "https://feverup.com/m/650095",
+"url": "https://feverup.com/m/650242",
 "venue": null
 }
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "c753089947ab0766",
-"t": 1798026466.0321574,
+"h": "cd7d086bbf60aaf1",
+"t": 1798056604.5168607,
 "e": [
 {
 "date": "2026-12-27",
@@ -1671,8 +1671,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "8f9575e15786ee10",
-"t": 1798026521.787495,
+"h": "aad2639a986d2f28",
+"t": 1798056655.5335453,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1938,8 +1938,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "0f39ea1021a61a71",
-"t": 1798026539.8822625,
+"h": "0720c0383ed2c289",
+"t": 1798056680.1020467,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -1948,26 +1948,9 @@
 "e": []
 },
 "https://antia.nl/agenda/": {
-"h": "2a3ec717d52c2b5c",
-"t": 1798026557.526842,
+"h": "a61326242a28bbb2",
+"t": 1798056693.0316079,
 "e": [
-{
-"date": "2026-12-25",
-"start": "14:00",
-"end": "01:00",
-"title": "kerstmiddag",
-"artists": [
-"A_TEK",
-"db",
-"Leon & Robbie",
-"oglira",
-"Rixle",
-"Sophia d’Rêve"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-26",
 "start": null,
@@ -2057,8 +2040,8 @@
 ]
 },
 "https://hemkade48.nl/agenda/": {
-"h": "26eb9e29824169ef",
-"t": 1797994021.557011,
+"h": "d4abf6d535ca347e",
+"t": 1798056701.6385927,
 "e": [
 {
 "date": "2026-12-31",
@@ -2152,8 +2135,8 @@
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
-"h": "41ad54ff7a13f19a",
-"t": 1797763094.139752,
+"h": "b4ef9bebecd7b67e",
+"t": 1798056720.8092554,
 "e": [
 {
 "date": "2026-12-25",
@@ -2199,8 +2182,11 @@
 "date": "2026-12-30",
 "start": "21:00",
 "end": "05:00",
-"title": "WEDNESDAY 30.12.2026: THE NIGHT BEFORE – THE PRE-NYE EDITION",
-"artists": [],
+"title": "THE NIGHT BEFORE – THE PRE-NYE EDITION",
+"artists": [
+"OSCAR OSORIO",
+"JAY BROOKLYN"
+],
 "kind": "club",
 "url": "https://leidse-amsterdam.com/event/6429/",
 "venue": null
@@ -2364,6 +2350,26 @@
 "kind": "club",
 "url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-13/",
 "venue": null
+},
+{
+"date": "2027-02-19",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-19/",
+"venue": null
+},
+{
+"date": "2027-02-20",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-20/",
+"venue": null
 }
 ]
 },
@@ -2469,32 +2475,9 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "bfe205a56e8b2938",
-"t": 1798026671.6803644,
-"e": [
-{
-"date": "2026-12-23",
-"start": null,
-"end": null,
-"title": "Podcast: St. Paul's Boutique",
-"artists": [
-"DJ St. Paul"
-],
-"kind": "club",
-"url": "https://www.tivolivredenburg.nl/agenda/79341900/podcast-st-pauls-boutique-23-12-2026",
-"venue": null
-},
-{
-"date": "2026-12-27",
-"start": null,
-"end": null,
-"title": "VroegZat",
-"artists": [],
-"kind": "club",
-"url": "https://www.tivolivredenburg.nl/agenda/15743308/vroegzat-27-12-2026",
-"venue": null
-}
-]
+"h": "5c29cdcea83e68e3",
+"t": 1798056729.8756077,
+"e": []
 },
 "https://www.wibar.nl/program": {
 "h": "ba5e88af148477c5",
@@ -2503,7 +2486,7 @@
 },
 "https://ijland.nl/agenda/ovrdose-presents-menesix-b2b-all-night-long/": {
 "h": "c0d46375e4410180",
-"t": 1797425100.8211138,
+"t": 1798056739.0041943,
 "e": [
 {
 "date": "2026-12-27",
@@ -2578,13 +2561,13 @@
 "venue": null
 },
 {
-"date": "2027-01-30",
+"date": "2027-01-23",
 "start": null,
 "end": null,
-"title": "breakthrough events",
+"title": "UNTITLED",
 "artists": [],
 "kind": "club",
-"url": "https://ijland.nl/agenda/breakthrough-events/",
+"url": "https://ijland.nl/agenda/untitled/",
 "venue": null
 },
 {
@@ -2595,6 +2578,16 @@
 "artists": [],
 "kind": "club",
 "url": "https://ijland.nl/agenda/femmazing-winterfestival-2/",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "breakthrough events",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/breakthrough-events/",
 "venue": null
 },
 {
@@ -2651,6 +2644,16 @@
 "kind": "club",
 "url": "https://ijland.nl/agenda/celeste/",
 "venue": null
+},
+{
+"date": "2027-02-21",
+"start": null,
+"end": null,
+"title": "BACK BY DOPE DEMAND",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/back-by-dope-demand-2/",
+"venue": null
 }
 ]
 },
@@ -2686,8 +2689,8 @@
 "e": []
 },
 "https://inter-city.nl/events": {
-"h": "64f3369b754d4757",
-"t": 1797763193.6645617,
+"h": "b1ca8db06908250c",
+"t": 1798056746.6661482,
 "e": [
 {
 "date": "2026-12-31",
@@ -3638,8 +3641,8 @@
 ]
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
-"h": "06a70521a78116d0",
-"t": 1797994099.3152316,
+"h": "c1218335fdf379f6",
+"t": 1798056869.418677,
 "e": [
 {
 "date": "2026-12-27",
@@ -3652,7 +3655,7 @@
 "venue": "TivoliVredenburg"
 },
 {
-"date": "2025-12-31",
+"date": "2026-12-31",
 "start": "23:59",
 "end": "06:00",
 "title": "BASIS NYE: Azzurro/ Lucky Done Gone/ Olivia Lensen",
@@ -3666,7 +3669,7 @@
 "venue": "Club BASIS"
 },
 {
-"date": "2025-12-31",
+"date": "2026-12-31",
 "start": "20:00",
 "end": "04:00",
 "title": "New Year’s Eve at café Averechts",
@@ -3693,8 +3696,8 @@
 "e": []
 },
 "https://radioradio.radio/club": {
-"h": "eab060e2082e1982",
-"t": 1797993885.8674889,
+"h": "8790ca7727339cb0",
+"t": 1798056589.3115227,
 "e": [
 {
 "date": "2026-12-26",
@@ -3704,8 +3707,7 @@
 "artists": [
 "Intergalactic Gary",
 "Loud-E",
-"Wera",
-"FERMI"
+"Wera"
 ],
 "kind": "club",
 "url": "https://radioradio.weticket.io/christmas-christmas-fermix-radio-radio/shop",
@@ -3866,7 +3868,7 @@
 "title": "???",
 "artists": [],
 "kind": "club",
-"url": null,
+"url": "https://radioradio.weticket.io/all-night-long/shop",
 "venue": null
 },
 {
@@ -3874,9 +3876,7 @@
 "start": "22:00",
 "end": "04:00",
 "title": "FERMI",
-"artists": [
-"FERMI"
-],
+"artists": [],
 "kind": "club",
 "url": "https://radioradio.weticket.io/fermi/shop",
 "venue": null
@@ -4483,8 +4483,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "9b68849f33421d28",
-"t": 1797910800.0159688,
+"h": "03da773306cf1540",
+"t": 1798056896.6914837,
 "e": [
 {
 "date": "2027-01-30",
@@ -4496,7 +4496,7 @@
 ],
 "kind": "club",
 "url": "https://botanique.be/nl/concert/panteros666-live-100-eurotrance-2027",
-"venue": "Museum"
+"venue": null
 },
 {
 "date": "2027-01-31",
@@ -4508,7 +4508,7 @@
 ],
 "kind": "club",
 "url": "https://botanique.be/nl/concert/baba-stiltz-2027",
-"venue": "Witloof Bar"
+"venue": null
 }
 ]
 },
@@ -4744,8 +4744,8 @@
 ]
 },
 "https://www.trixonline.be/nl/programma": {
-"h": "3f3bc1a87cd97e75",
-"t": 1797994128.253712,
+"h": "a0bbd0b6153cf5ed",
+"t": 1798056905.8008919,
 "e": [
 {
 "date": "2027-01-22",
@@ -4770,8 +4770,8 @@
 "e": []
 },
 "https://www.antwerpexpo.be/kalender/": {
-"h": "c9eacee9eef451a3",
-"t": 1797994133.4375157,
+"h": "ef3a1413a519c1ff",
+"t": 1798056911.0344963,
 "e": []
 },
 "https://cafe-au-lait.be/our-events/": {

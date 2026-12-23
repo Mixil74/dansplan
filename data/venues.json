@@ -476,6 +476,10 @@
   "miss": true,
   "t": 1797540321.52558
  },
+ "bodies in space|1082 sint agatha berchem": {
+  "miss": true,
+  "t": 1798056939.3721135
+ },
  "bollwerk cologne|keulen": {
   "city": null,
   "how": "nominatim",
@@ -4458,6 +4462,12 @@
   "lat": 52.243207,
   "lon": 6.851593
  },
+ "usquare|brussel": {
+  "city": "Brussel",
+  "how": "source",
+  "lat": 50.82,
+  "lon": 4.39
+ },
  "utrecht centrum|utrecht": {
   "city": null,
   "how": "nominatim",
@@ -4913,6 +4923,13 @@
   "lat": 50.8552316,
   "lon": 4.3184582,
   "q": "1080 Molenbeek-Saint-Jean"
+ },
+ "|1082 sint agatha berchem": {
+  "city": null,
+  "how": "town",
+  "lat": 50.8646615,
+  "lon": 4.2939262,
+  "q": "1082 Sint Agatha Berchem"
  },
  "|1210 sint joost ten node": {
   "city": null,
