@@ -1,16 +1,16 @@
 {
  "day": "2026-12-23",
- "generated": "2026-12-23T02:49",
- "free_ok": 25,
- "free_bad": 1,
- "total": 1304,
+ "generated": "2026-12-23T11:54",
+ "free_ok": 13,
+ "free_bad": 5,
+ "total": 1308,
  "week": 127,
  "ig_events": 0,
  "sources": 346,
- "sources_live": 61,
+ "sources_live": 62,
  "tonight": 7,
  "amsterdam_week": 46,
- "problems": 5,
+ "problems": 7,
  "subject": "Dansplan: 127 feesten deze week, 7 vanavond",
- "text": "Dansplan, 23-12-2026 (scrape van 2026-12-23T02:49, 850 s)\n\nFeesten op de kaart: 1304 (+47)\n  vanavond: 7\n  komende 7 dagen: 127 (+7), waarvan Amsterdam 46\n\nBronnen: 346 (+0), met minstens één feest: 61 (+15)\n  websites: 61 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 25 goed, 1 mislukt (4% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (1): Melkweg\n\nMeldingen in de log (5):\n  02:45:53 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  02:48:23 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  02:48:49 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  02:49:03 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  gemini: 0 prompts op de betaalde key; gratis key 25 goed, 1 mislukt\n\nhttps://mixil74.github.io/dansplan/"
+ "text": "Dansplan, 23-12-2026 (scrape van 2026-12-23T11:54, 957 s)\n\nFeesten op de kaart: 1308 (+51)\n  vanavond: 7\n  komende 7 dagen: 127 (+7), waarvan Amsterdam 46\n\nBronnen: 346 (+0), met minstens één feest: 62 (+16)\n  websites: 62 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 13 goed, 5 mislukt (28% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (1): Melkweg\n\nMeldingen in de log (7):\n  11:41:59 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  11:42:03 Techno Airlines: detail https://www.technoairlines.com/event/echo-xmas-carista-franky-sticks-weena-2026-12-26-echo-xmas-carista-franky-sticks-rotterdam\n  11:48:29 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  11:54:13 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  11:54:24 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  11:54:36 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  gemini: 0 prompts op de betaalde key; gratis key 13 goed, 5 mislukt\n\nhttps://mixil74.github.io/dansplan/"
 }

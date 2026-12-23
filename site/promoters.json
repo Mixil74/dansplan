@@ -73,9 +73,10 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 28,
+  "events": 29,
   "venues": [
-   "Shelter Amsterdam"
+   "Shelter Amsterdam",
+   "Shelter"
   ],
   "cities": [
    "Amsterdam"
@@ -136,7 +137,7 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 21,
+  "events": 20,
   "venues": [
    "RADION"
   ],
@@ -249,27 +250,6 @@
   "is_venue": false
  },
  {
-  "name": "Thuishaven",
-  "ra": "https://ra.co/clubs/109027",
-  "instagram": "thuishaven",
-  "website": "https://www.thuishaven.nl",
-  "followers": 290,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 13,
-  "venues": [
-   "Thuishaven"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-27",
-  "is_venue": true
- },
- {
   "name": "Amsterdam Nights",
   "ra": "https://ra.co/promoters/92735",
   "instagram": null,
@@ -308,6 +288,46 @@
    "Amsterdam"
   ],
   "next": "2026-12-23",
+  "is_venue": true
+ },
+ {
+  "name": "Sexy Events",
+  "ra": "https://ra.co/promoters/161833",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 13,
+  "venues": [
+   "Club Leidse"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-25",
+  "is_venue": false
+ },
+ {
+  "name": "Thuishaven",
+  "ra": "https://ra.co/clubs/109027",
+  "instagram": "thuishaven",
+  "website": "https://www.thuishaven.nl",
+  "followers": 290,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 12,
+  "venues": [
+   "Thuishaven"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-27",
   "is_venue": true
  },
  {
@@ -378,7 +398,7 @@
   "ra": "https://ra.co/promoters/64149",
   "instagram": null,
   "website": "https://www.facebook.com/webuildevents/",
-  "followers": 28,
+  "followers": 29,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -459,7 +479,7 @@
   "ra": "https://ra.co/promoters/141769",
   "instagram": "clubraum",
   "website": "https://clubraum.nl/",
-  "followers": 95,
+  "followers": 96,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -643,32 +663,11 @@
   "is_venue": true
  },
  {
-  "name": "Now&Wow Club",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/now-and-wow-rotterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 7,
-  "venues": [
-   "Now&Wow",
-   "Now&Wow Club"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-26",
-  "is_venue": true
- },
- {
   "name": "Amsterdam Techno Sessions",
   "ra": "https://ra.co/promoters/88135",
   "instagram": "amstechnosessions",
   "website": "https://www.facebook.com/AMSTECHNOSESSIONS",
-  "followers": 134,
+  "followers": 135,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -910,24 +909,44 @@
   "is_venue": false
  },
  {
-  "name": "Sexy Events",
-  "ra": "https://ra.co/promoters/161833",
+  "name": "Now&Wow",
+  "ra": null,
   "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Amsterdam",
+  "website": "https://www.technoairlines.com/club/now-and-wow-rotterdam",
+  "followers": null,
+  "area": null,
   "sources": [
-   "Resident Advisor"
+   "Techno Airlines"
   ],
   "events": 5,
   "venues": [
-   "Club Leidse"
+   "Now&Wow"
   ],
   "cities": [
-   "Amsterdam"
+   "Rotterdam"
   ],
-  "next": "2026-12-25",
-  "is_venue": false
+  "next": "2026-12-26",
+  "is_venue": true
+ },
+ {
+  "name": "Hemkade 48",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/davyboi-nye-hemkade-presents-hemkade-48-2026-12-31",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 5,
+  "venues": [
+   "Hemkade 48"
+  ],
+  "cities": [
+   "Zaandam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
  },
  {
   "name": "Club Annie",
@@ -1212,26 +1231,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "Hemkade 48",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/menesix-all-day-long-hemkade-presents-hemkade-48-2027-01-23",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 4,
-  "venues": [
-   "Hemkade 48"
-  ],
-  "cities": [
-   "Zaandam"
-  ],
-  "next": "2027-01-23",
   "is_venue": true
  },
  {
@@ -2346,7 +2345,7 @@
   "name": "Gietijzer Utrecht",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/full-moon-white-moon-gietijzer-2027-01-30",
+  "website": "https://www.technoairlines.com/event/full-moon-white-moon-gietijzer-2027-01-30-full-moon-white-moon-utrecht-gietijzer-2027-01-3",
   "followers": null,
   "area": null,
   "sources": [
@@ -2429,7 +2428,7 @@
   "ra": "https://ra.co/promoters/103150",
   "instagram": null,
   "website": "https://linktr.ee/lasterclub/",
-  "followers": 979,
+  "followers": 981,
   "area": "Madrid",
   "sources": [
    "Resident Advisor"
@@ -4143,6 +4142,26 @@
   "is_venue": false
  },
  {
+  "name": "Trickpony",
+  "ra": "https://ra.co/promoters/114793",
+  "instagram": "trickpony.eu",
+  "website": "https://trickpony.eu",
+  "followers": 3,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Shelter Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-25",
+  "is_venue": false
+ },
+ {
   "name": "FERMI",
   "ra": "https://ra.co/promoters/149346",
   "instagram": "fermi.ams",
@@ -5026,7 +5045,7 @@
   "name": "Weena",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/echo-xmas-carista-franky-sticks-weena-2026-12-26",
+  "website": "https://www.technoairlines.com/event/echo-xmas-carista-franky-sticks-weena-2026-12-26-echo-xmas-carista-franky-sticks-rotterdam-weena-",
   "followers": null,
   "area": null,
   "sources": [
@@ -5146,7 +5165,7 @@
   "name": "The Jungle Club",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/be-free-ecstatic-rave-christmas-new-years-special-the-jungle-club-2026-12-27",
+  "website": "https://www.technoairlines.com/event/be-free-ecstatic-rave-christmas-new-years-special-the-jungle-club-2026-12-27-be-free-ecstatic-rave-christmas-new-years-specia",
   "followers": null,
   "area": null,
   "sources": [
@@ -5286,7 +5305,7 @@
   "name": "De Club",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/nye-26-27-%c2%b7-house-techno-classics-de-club-2026-12-31",
+  "website": "https://www.technoairlines.com/event/nye-26-27-%c2%b7-house-techno-classics-de-club-2026-12-31-nye-26-27-house-techno-classics-eindhoven-de-clu",
   "followers": null,
   "area": null,
   "sources": [
@@ -5306,7 +5325,7 @@
   "name": "Elvy Gastrobar",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/nye-golden-jungle-royale-elvy-gastrobar-2026-12-31",
+  "website": "https://www.technoairlines.com/event/nye-golden-jungle-royale-elvy-gastrobar-2026-12-31-nye-golden-jungle-royale-rotterdam-elvy-gastroba",
   "followers": null,
   "area": null,
   "sources": [
@@ -5966,7 +5985,7 @@
   "name": "NAR - Café der Kunsten",
   "ra": null,
   "instagram": null,
-  "website": "https://www.technoairlines.com/event/happy-new-nar-nuno-dos-santos-foghan-36framez-b2b-evi-cami-b2b-ly-nar-cafe-der-kunsten-2027-01-01",
+  "website": "https://www.technoairlines.com/event/happy-new-nar-nuno-dos-santos-foghan-36framez-b2b-evi-cami-b2b-ly-nar-cafe-der-kunsten-2027-01-01-happy-new-nar-nuno-dos-santos-foghan-36framez-b2",
   "followers": null,
   "area": null,
   "sources": [
@@ -6121,6 +6140,26 @@
   ],
   "next": "2027-01-08",
   "is_venue": true
+ },
+ {
+  "name": "ENIGMA Expo",
+  "ra": "https://ra.co/promoters/118641",
+  "instagram": "enigma.expo",
+  "website": "https://enigmaexpo.nl",
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "TBA - BA - Beverwijk"
+  ],
+  "cities": [
+   "Beverwijk"
+  ],
+  "next": "2027-01-09",
+  "is_venue": false
  },
  {
   "name": "Brabanthallen",
@@ -6601,10 +6640,10 @@
  {
   "name": "ZAWESH",
   "ra": "https://ra.co/promoters/200036",
-  "instagram": null,
+  "instagram": "zawesh.zawesh",
   "website": null,
   "followers": 0,
-  "area": "Antwerp",
+  "area": "Brussels",
   "sources": [
    "Resident Advisor"
   ],
@@ -7159,6 +7198,26 @@
   "is_venue": false
  },
  {
+  "name": "RAPIDO",
+  "ra": "https://ra.co/promoters/82282",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "WestWeelde"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-30",
+  "is_venue": false
+ },
+ {
   "name": "Kalmbach Events e.K",
   "ra": "https://ra.co/promoters/179606",
   "instagram": "kalmbach_events",
@@ -7279,6 +7338,26 @@
   "is_venue": false
  },
  {
+  "name": "HAKA - Gebouw",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/club-haka-x-erick-e-all-night-haka-gebouw-2027-02-05",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "HAKA - Gebouw"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2027-02-05",
+  "is_venue": true
+ },
+ {
   "name": "SideQuest Records",
   "ra": "https://ra.co/promoters/192226",
   "instagram": "sidequestrecords",
@@ -7331,26 +7410,6 @@
   "events": 1,
   "venues": [
    "Bajes Amsterdam"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-02-05",
-  "is_venue": true
- },
- {
-  "name": "Shelter Amsterdam - A’DAM Toren",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/kara-okay-all-night-shelter-amsterdam-adam-toren-2027-02-05",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Shelter Amsterdam - A’DAM Toren"
   ],
   "cities": [
    "Amsterdam"
@@ -7994,26 +8053,6 @@
    "Rotterdam"
   ],
   "next": "2027-02-20",
-  "is_venue": true
- },
- {
-  "name": "Theater de Meervaart",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Theater de Meervaart"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-02-21",
   "is_venue": true
  }
 ]

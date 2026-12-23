@@ -172,8 +172,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "d27965b5c945d4ce",
-"t": 1797993786.4219553,
+"h": "514e252c3d4414c0",
+"t": 1798026204.693861,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -323,8 +323,8 @@
 "e": []
 },
 "https://ot301.nl/agenda": {
-"h": "6d14f4dc09302374",
-"t": 1797792104.967143,
+"h": "18a159b7eff35d5a",
+"t": 1798026208.1782684,
 "e": []
 },
 "https://pllek.nl/agenda/": {
@@ -744,8 +744,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "1e57cb3547a3dcde",
-"t": 1797993903.2101753,
+"h": "c753089947ab0766",
+"t": 1798026466.0321574,
 "e": [
 {
 "date": "2026-12-27",
@@ -770,7 +770,10 @@
 "Jesse Maas",
 "Stef Davidse",
 "Moxes",
-"Retromigration"
+"Retromigration",
+"DOA",
+"Roos Reijmers",
+"TINS"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/27-dec-prunk-benny-rodrigues-boss-priester-more-hou/",
@@ -782,7 +785,6 @@
 "end": "23:00",
 "title": "De Nieuwjaarsdans w/ Tjade & Friends",
 "artists": [
-"De Nieuwjaarsdans w/ Tjade & Friends",
 "Tjade",
 "Cromby",
 "Merel Helderman",
@@ -805,7 +807,7 @@
 "end": "23:00",
 "title": "IOSIO 10HRS",
 "artists": [
-"IOSIO 10HRS"
+"IOSIO"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/16-jan-thuishaven-w-iosio-10hrs-tra/",
@@ -817,7 +819,8 @@
 "end": "23:00",
 "title": "DIØN b2b Alignment 5HRS",
 "artists": [
-"DIØN B2B Alignment 5HRS",
+"DIØN",
+"Alignment",
 "Alex Farell",
 "N00M1",
 "OLI’S"
@@ -832,7 +835,7 @@
 "end": "23:00",
 "title": "Enzo Siragusa 10HRS",
 "artists": [
-"Enzo Siragusa 10HRS"
+"Enzo Siragusa"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/30-jan-enzo-siragusa-10hrs-hou/",
@@ -844,7 +847,7 @@
 "end": "23:00",
 "title": "Morgan Seatree 5HRS",
 "artists": [
-"Morgan Seatree 5HRS",
+"Morgan Seatree",
 "Helena Lauwaert",
 "Jolani Jhones",
 "Megra",
@@ -885,7 +888,8 @@
 "end": "23:00",
 "title": "DART B2B Kyle Starkey 5HRS",
 "artists": [
-"DART B2B Kyle Starkey 5HRS"
+"DART",
+"Kyle Starkey"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/07-feb-thuishaven-w-dart-b2b-kyle-starkey-5hrs-tra/",
@@ -897,7 +901,7 @@
 "end": "23:00",
 "title": "L.P. Rhythm 5HRS",
 "artists": [
-"L.P. Rhythm 5HRS"
+"L.P. Rhythm"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/13-feb-l-p-rhythm-5hrs-hou/",
@@ -909,7 +913,7 @@
 "end": "23:00",
 "title": "Sam Hofman 5HRS",
 "artists": [
-"Sam Hofman 5HRS"
+"Sam Hofman"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/14-feb-thuishaven-w-sam-hofman-5hrs-tra/",
@@ -921,7 +925,7 @@
 "end": "23:00",
 "title": "Mees Salomé 5HRS",
 "artists": [
-"Mees Salomé 5HRS",
+"Mees Salomé",
 "Estiva",
 "Falden",
 "Natascha Polké"
@@ -1549,8 +1553,8 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "57f7e13069e62558",
-"t": 1797993958.9748614,
+"h": "b2119602109819eb",
+"t": 1798026517.7299318,
 "e": [
 {
 "date": "2026-12-31",
@@ -1627,9 +1631,7 @@
 "start": "21:00",
 "end": null,
 "title": "Scientist",
-"artists": [
-"Scientist"
-],
+"artists": [],
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/scientist/2938907",
 "venue": "Parallel"
@@ -1669,8 +1671,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "7edaae7bce53d408",
-"t": 1797993963.4374352,
+"h": "8f9575e15786ee10",
+"t": 1798026521.787495,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1936,8 +1938,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "42290a058b3b9acc",
-"t": 1797993990.394852,
+"h": "0f39ea1021a61a71",
+"t": 1798026539.8822625,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -1946,8 +1948,8 @@
 "e": []
 },
 "https://antia.nl/agenda/": {
-"h": "20d3b48cfc7128c8",
-"t": 1797785884.9054408,
+"h": "2a3ec717d52c2b5c",
+"t": 1798026557.526842,
 "e": [
 {
 "date": "2026-12-25",
@@ -2467,8 +2469,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "4b7d3d6f0de29ace",
-"t": 1797994042.7243588,
+"h": "bfe205a56e8b2938",
+"t": 1798026671.6803644,
 "e": [
 {
 "date": "2026-12-23",
@@ -3264,13 +3266,8 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing": {
-"h": "26ab0256516c51c9",
-"t": 1797941779.671117,
-"e": []
-},
-"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
-"h": "26ab0256516c51c9",
-"t": 1797941787.6973171,
+"h": "77ee34279deb87bf",
+"t": 1798026839.8305933,
 "e": [
 {
 "date": "2026-12-27",
@@ -3303,7 +3300,7 @@
 "venue": "Melkweg"
 },
 {
-"date": "2026-12-22",
+"date": "2026-12-29",
 "start": "23:30",
 "end": "23:30",
 "title": "Techno Tuesday: Dexon",
@@ -3339,6 +3336,16 @@
 {
 "date": "2026-12-31",
 "start": "22:00",
+"end": "22:00",
+"title": "WaveCave",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
 "end": "05:00",
 "title": "NYE Festival at Q-Factory",
 "artists": [],
@@ -3360,6 +3367,161 @@
 "venue": "Het Sieraad"
 },
 {
+"date": "2027-01-02",
+"start": "23:00",
+"end": "23:00",
+"title": "Paradiso's Studentendisco",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2027-01-08",
+"start": "20:00",
+"end": "22:30",
+"title": "Robert Henke presents First Light",
+"artists": [
+"Robert Henke"
+],
+"kind": "club",
+"url": null,
+"venue": "Muziekgebouw aan 't IJ"
+}
+]
+},
+"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
+"h": "77ee34279deb87bf",
+"t": 1798026844.684702,
+"e": [
+{
+"date": "2026-12-27",
+"start": "15:00",
+"end": "21:00",
+"title": "We Want The Funk - SunDay Dancing",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Panama"
+},
+{
+"date": "2026-12-29",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2026-12-28",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2026-12-29",
+"start": "23:30",
+"end": "23:30",
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2026-12-26",
+"start": "22:00",
+"end": "05:00",
+"title": "Kein Berlijn / The Otherside of X.mas / Fantasy Voyage",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "THE OTHER SIDE"
+},
+{
+"date": "2026-12-29",
+"start": "23:30",
+"end": "23:30",
+"title": "Techno Tuesday: Inez Akker",
+"artists": [
+"Inez Akker"
+],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2026-12-31",
+"start": "18:00",
+"end": "01:00",
+"title": "NYE Hotel Party at Crowne Plaza",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Crowne Plaza Amsterdam Zuid"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "22:00",
+"title": "WaveCave",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "05:00",
+"title": "NYE Festival at Q-Factory",
+"artists": [],
+"kind": "festival",
+"url": null,
+"venue": "Q-Factory"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "05:00",
+"title": "NYE: Olivier Weiter b2b Miss Melera",
+"artists": [
+"Olivier Weiter",
+"Miss Melera"
+],
+"kind": "club",
+"url": null,
+"venue": "Het Sieraad"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "22:00",
+"title": "Encore New Years Eve 2026",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-02",
+"start": "23:00",
+"end": "23:00",
+"title": "Paradiso's Studentendisco",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
 "date": "2027-01-08",
 "start": "20:00",
 "end": "22:30",
@@ -3374,17 +3536,15 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=2": {
-"h": "a093798ff097250e",
-"t": 1797941791.1406925,
+"h": "3925fd8e52ab993d",
+"t": 1798026848.3805523,
 "e": [
 {
 "date": "2027-01-08",
 "start": "22:00",
 "end": "22:00",
 "title": "gladde paling presenteert: VISSA",
-"artists": [
-"gladde paling"
-],
+"artists": [],
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
@@ -3454,6 +3614,26 @@
 "kind": "club",
 "url": null,
 "venue": "Het Sieraad"
+},
+{
+"date": "2027-01-22",
+"start": "23:59",
+"end": "23:59",
+"title": "Distant",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2027-01-22",
+"start": "23:59",
+"end": "23:59",
+"title": "Italorator",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
 }
 ]
 },
@@ -3508,8 +3688,8 @@
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
-"h": "f825b562201f8b16",
-"t": 1797941126.644225,
+"h": "febc5ad4c26b4950",
+"t": 1798026200.7762628,
 "e": []
 },
 "https://radioradio.radio/club": {
@@ -4600,8 +4780,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "75c3c1b762d96bee",
-"t": 1797994139.371791,
+"h": "577ff5eabc91cf71",
+"t": 1798026872.5687275,
 "e": []
 },
 "https://funke.gent/program": {

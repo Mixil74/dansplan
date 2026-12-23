@@ -1977,6 +1977,10 @@
   "lat": 52.329403,
   "lon": 4.669688
  },
+ "haka gebouw|rotterdam": {
+  "miss": true,
+  "t": 1798026894.5720348
+ },
  "hal 25|alkmaar": {
   "city": null,
   "how": "nominatim",
@@ -4083,8 +4087,10 @@
   "q": "Rue des Hirondelles 3, 1000 Bruxelles, Brussel"
  },
  "supperclub amsterdam|amsterdam": {
-  "miss": true,
-  "t": 1797342978.0718324
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.36757,
+  "lon": 4.88881
  },
  "supperclub cruise|amsterdam": {
   "city": "Amsterdam",
@@ -4130,6 +4136,10 @@
  "tba announced via email to the ticket holders 48h before the event|amsterdam": {
   "miss": true,
   "t": 1797817066.8768256
+ },
+ "tba ba beverwijk|beverwijk": {
+  "miss": true,
+  "t": 1798026893.1882281
  },
  "tba club sauvage ghent|gent": {
   "miss": true,
