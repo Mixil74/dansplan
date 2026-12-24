@@ -1671,8 +1671,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "aad2639a986d2f28",
-"t": 1798056655.5335453,
+"h": "2dfbefc99a1c5805",
+"t": 1798080868.7742453,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -2475,8 +2475,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "5c29cdcea83e68e3",
-"t": 1798056729.8756077,
+"h": "487505740cb33224",
+"t": 1798081035.7780402,
 "e": []
 },
 "https://www.wibar.nl/program": {
@@ -3641,18 +3641,18 @@
 ]
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
-"h": "c1218335fdf379f6",
-"t": 1798056869.418677,
+"h": "21ffa74dc9b5aab9",
+"t": 1798081072.2390273,
 "e": [
 {
-"date": "2026-12-27",
-"start": "19:00",
-"end": "23:00",
-"title": "VroegZat",
+"date": "2026-12-31",
+"start": "20:00",
+"end": "04:00",
+"title": "New Year’s Eve at café Averechts",
 "artists": [],
 "kind": "club",
-"url": "https://www.uitagendautrecht.nl/en/event/88910/vroegzat",
-"venue": "TivoliVredenburg"
+"url": "https://www.uitagendautrecht.nl/en/event/135312/oud-nieuw-bij-cafe-averechts",
+"venue": "Café Averechts"
 },
 {
 "date": "2026-12-31",
@@ -3667,16 +3667,6 @@
 "kind": "club",
 "url": "https://www.uitagendautrecht.nl/en/event/150178/basis-nye-azzurro-lucky-done-gone-olivia-lensen",
 "venue": "Club BASIS"
-},
-{
-"date": "2026-12-31",
-"start": "20:00",
-"end": "04:00",
-"title": "New Year’s Eve at café Averechts",
-"artists": [],
-"kind": "club",
-"url": "https://www.uitagendautrecht.nl/en/event/135312/oud-nieuw-bij-cafe-averechts",
-"venue": "Café Averechts"
 }
 ]
 },
@@ -4780,8 +4770,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "577ff5eabc91cf71",
-"t": 1798026872.5687275,
+"h": "75c3c1b762d96bee",
+"t": 1798081095.9391205,
 "e": []
 },
 "https://funke.gent/program": {
@@ -5079,5 +5069,10 @@
 "venue": null
 }
 ]
+},
+"https://mezrab.nl/events/mezrab-friday-night-storytelling-2-2026-12-25/": {
+"h": "2ea4c6321053261e",
+"t": 1798081003.1065857,
+"e": []
 }
 }

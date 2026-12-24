@@ -25,7 +25,7 @@
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
   "website": "https://www.lofi.amsterdam",
-  "followers": 392,
+  "followers": 393,
   "area": "Amsterdam",
   "sources": [
    "Lofi",
@@ -52,14 +52,14 @@
   "sources": [
    "Techno Airlines"
   ],
-  "events": 31,
+  "events": 30,
   "venues": [
    "John Doe"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-23",
+  "next": "2026-12-24",
   "is_venue": true
  },
  {
@@ -234,7 +234,7 @@
   "ra": "https://ra.co/promoters/181710",
   "instagram": "supper.nl",
   "website": "https://supper.nl",
-  "followers": 270,
+  "followers": 271,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -269,47 +269,6 @@
    "Amsterdam"
   ],
   "next": "2027-01-14",
-  "is_venue": true
- },
- {
-  "name": "Amsterdam Nights",
-  "ra": "https://ra.co/promoters/92735",
-  "instagram": null,
-  "website": "https://www.facebook.com/AmsterdamNights/",
-  "followers": 175,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 13,
-  "venues": [
-   "John Doe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-23",
-  "is_venue": false
- },
- {
-  "name": "nachbar",
-  "ra": "https://ra.co/promoters/147075",
-  "instagram": "nachbar_169",
-  "website": "https://www.technoairlines.com/event/raving-charlie-hard-techno-rave-nachbar-2026-12-23",
-  "followers": 4,
-  "area": null,
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 13,
-  "venues": [
-   "nachbar"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-23",
   "is_venue": true
  },
  {
@@ -373,25 +332,45 @@
   "is_venue": true
  },
  {
-  "name": "RavingCharlie",
-  "ra": "https://ra.co/promoters/131923",
-  "instagram": "raving.charlie",
-  "website": "https://ravingcharlie.com",
-  "followers": 149,
+  "name": "Amsterdam Nights",
+  "ra": "https://ra.co/promoters/92735",
+  "instagram": null,
+  "website": "https://www.facebook.com/AmsterdamNights/",
+  "followers": 175,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
   ],
-  "events": 11,
+  "events": 12,
   "venues": [
-   "nachbar",
-   "Panama"
+   "John Doe"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-23",
+  "next": "2026-12-26",
   "is_venue": false
+ },
+ {
+  "name": "nachbar",
+  "ra": "https://ra.co/promoters/147075",
+  "instagram": "nachbar_169",
+  "website": "https://www.technoairlines.com/event/raving-charlie-hard-techno-rave-nachbar-2026-12-30",
+  "followers": 4,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 12,
+  "venues": [
+   "nachbar"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-24",
+  "is_venue": true
  },
  {
   "name": "Radio Radio",
@@ -493,6 +472,27 @@
   ],
   "next": "2026-12-26",
   "is_venue": true
+ },
+ {
+  "name": "RavingCharlie",
+  "ra": "https://ra.co/promoters/131923",
+  "instagram": "raving.charlie",
+  "website": "https://ravingcharlie.com",
+  "followers": 149,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 10,
+  "venues": [
+   "nachbar",
+   "Panama"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-30",
+  "is_venue": false
  },
  {
   "name": "Club RAUM",
@@ -991,26 +991,6 @@
   "is_venue": true
  },
  {
-  "name": "Hemkade 48",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/davyboi-all-night-long-nye-hemkade-48-2026-12-31",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 5,
-  "venues": [
-   "Hemkade 48"
-  ],
-  "cities": [
-   "Zaandam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
   "name": "Club Annie",
   "ra": null,
   "instagram": null,
@@ -1417,6 +1397,26 @@
   "is_venue": true
  },
  {
+  "name": "Hemkade 48",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/davyboi-all-night-long-nye-hemkade-48-2026-12-31",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 3,
+  "venues": [
+   "Hemkade 48"
+  ],
+  "cities": [
+   "Zaandam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
   "name": "Kaap Amsterdam",
   "ra": "https://ra.co/promoters/129858",
   "instagram": null,
@@ -1541,7 +1541,7 @@
   "ra": "https://ra.co/promoters/39745",
   "instagram": "verkniptevents",
   "website": "https://www.verknipt.org",
-  "followers": 1563,
+  "followers": 1564,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1832,7 +1832,7 @@
   "ra": "https://ra.co/promoters/147026",
   "instagram": "sexyrecs",
   "website": "https://sexyrecs.com",
-  "followers": 13,
+  "followers": 14,
   "area": "Berlin",
   "sources": [
    "Resident Advisor"
@@ -2443,6 +2443,26 @@
   ],
   "next": "2027-01-30",
   "is_venue": false
+ },
+ {
+  "name": "HEMKADE",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/hemkade-48-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 2,
+  "venues": [
+   "Hemkade 48"
+  ],
+  "cities": [
+   "Zaandam"
+  ],
+  "next": "2027-02-06",
+  "is_venue": true
  },
  {
   "name": "Teletech",

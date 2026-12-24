@@ -2047,6 +2047,12 @@
   "lon": 4.8196378,
   "q": "Hemkade 48, Zaandam"
  },
+ "hemkade|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.42277,
+  "lon": 4.81658
+ },
  "het dorp|amsterdam": {
   "city": null,
   "how": "nominatim",
