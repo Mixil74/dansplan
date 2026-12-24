@@ -323,9 +323,23 @@
 "e": []
 },
 "https://ot301.nl/agenda": {
-"h": "75e2fa0782659204",
-"t": 1798056575.645923,
-"e": []
+"h": "e5e414f5a5835082",
+"t": 1798112780.1517522,
+"e": [
+{
+"date": "2027-01-16",
+"start": "22:00",
+"end": "03:00",
+"title": "Kinetic Energy",
+"artists": [
+"Gysèle",
+"Akemio Grey"
+],
+"kind": "club",
+"url": "https://amsterdamalternative.nl/tickets/23688",
+"venue": "Studios"
+}
+]
 },
 "https://pllek.nl/agenda/": {
 "h": "899ab08bb9f08491",
@@ -744,8 +758,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "cd7d086bbf60aaf1",
-"t": 1798056604.5168607,
+"h": "6e133d583f3f0882",
+"t": 1798112820.7921562,
 "e": [
 {
 "date": "2026-12-27",
@@ -1112,8 +1126,8 @@
 ]
 },
 "https://skatecafe.weticket.io/": {
-"h": "eb992382527ff81a",
-"t": 1797941152.8375337,
+"h": "9b0253f8bc10440b",
+"t": 1798112813.6153462,
 "e": [
 {
 "date": "2027-01-01",
@@ -1138,6 +1152,23 @@
 "venue": null
 },
 {
+"date": "2027-01-16",
+"start": "22:00",
+"end": null,
+"title": "SKATECAFE PRESENTS W/ AUNT & UNK, DRUM SONG (DJ), IRAQIROMANCEQUEEN, SCREENAGE DJ, SKALAH (UK), UNAUNA",
+"artists": [
+"Aunt & Unk",
+"Drum Song",
+"Iraqiromancequeen",
+"Screenage DJ",
+"Skalah",
+"Unauna"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
 "date": "2027-01-22",
 "start": "22:00",
 "end": null,
@@ -1147,16 +1178,6 @@
 ],
 "kind": "club",
 "url": "https://skatecafe.weticket.io/identified-patient-all-night-long",
-"venue": null
-},
-{
-"date": "2027-01-23",
-"start": "19:00",
-"end": null,
-"title": "SUPER-SONIC SERIES x SKATECAFE",
-"artists": [],
-"kind": "club",
-"url": "https://skatecafe.weticket.io/super-sonic-jam-x-skatecafe-2",
 "venue": null
 },
 {
@@ -1671,33 +1692,34 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "2dfbefc99a1c5805",
-"t": 1798080868.7742453,
+"h": "2619a24c2087ae43",
+"t": 1798112874.3092906,
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "05f5168c3f130577",
-"t": 1797972738.7076995,
+"h": "f3ee70da9fd86d30",
+"t": 1798112897.6812239,
 "e": [
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "Happy New Queer",
+"artists": [
+"Alice Olsthoorn",
+"Queer In Wonderland",
+"XO"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
 {
 "date": "2027-01-14",
 "start": null,
 "end": null,
 "title": "Bus 12",
 "artists": [],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2027-01-15",
-"start": null,
-"end": null,
-"title": "Alice Olsthoorn",
-"artists": [
-"Alice Olsthoorn",
-"AIDAN"
-],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1769,6 +1791,26 @@
 "start": null,
 "end": null,
 "title": "Diep In De Groef",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "DOTS",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-02-12",
+"start": null,
+"end": null,
+"title": "Perfect Ireland Disco",
 "artists": [],
 "kind": "club",
 "url": null,
@@ -2040,17 +2082,17 @@
 ]
 },
 "https://hemkade48.nl/agenda/": {
-"h": "d4abf6d535ca347e",
-"t": 1798056701.6385927,
+"h": "7f63d741693e95eb",
+"t": 1798112978.4345078,
 "e": [
 {
 "date": "2026-12-31",
 "start": "21:00",
 "end": "06:00",
-"title": "Davyboi All Night Long NYE",
+"title": "Davyboi NYE",
 "artists": [
 "Davyboi",
-"FIENE"
+"FIENE (opening)"
 ],
 "kind": "club",
 "url": "https://hemkade48.nl/events/davyboi-all-night-long-nye/",
@@ -2449,8 +2491,8 @@
 "e": []
 },
 "https://worm.org/agenda/": {
-"h": "f3af5f7c827d823c",
-"t": 1797763109.366722,
+"h": "2ec2e58097a3526f",
+"t": 1798113016.6509244,
 "e": [
 {
 "date": "2026-12-31",
@@ -2460,16 +2502,6 @@
 "artists": [],
 "kind": "club",
 "url": "https://worm.org/production/queer-futures-a-new-years-celebration/",
-"venue": null
-},
-{
-"date": "2027-02-06",
-"start": null,
-"end": null,
-"title": "CIRCUIT: WORM x Amarte x De Fabriek",
-"artists": [],
-"kind": "festival",
-"url": "https://worm.org/production/circuit-worm-x-amarte-x-de-fabriek/",
 "venue": null
 }
 ]
@@ -3269,8 +3301,8 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing": {
-"h": "77ee34279deb87bf",
-"t": 1798026839.8305933,
+"h": "5fe07711011fe530",
+"t": 1798113095.8968346,
 "e": [
 {
 "date": "2026-12-27",
@@ -3281,16 +3313,6 @@
 "kind": "club",
 "url": null,
 "venue": "Panama"
-},
-{
-"date": "2026-12-29",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
 },
 {
 "date": "2026-12-28",
@@ -3305,136 +3327,9 @@
 {
 "date": "2026-12-29",
 "start": "23:30",
-"end": "23:30",
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon"
-],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2026-12-26",
-"start": "22:00",
-"end": "05:00",
-"title": "Kein Berlijn / The Otherside of X.mas / Fantasy Voyage",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "THE OTHER SIDE"
-},
-{
-"date": "2026-12-29",
-"start": "23:30",
-"end": "23:30",
-"title": "Techno Tuesday: Inez Akker",
-"artists": [
-"Inez Akker"
-],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "22:00",
-"title": "WaveCave",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "05:00",
-"title": "NYE Festival at Q-Factory",
-"artists": [],
-"kind": "festival",
-"url": null,
-"venue": "Q-Factory"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "05:00",
-"title": "NYE: Olivier Weiter b2b Miss Melera",
-"artists": [
-"Olivier Weiter",
-"Miss Melera"
-],
-"kind": "club",
-"url": null,
-"venue": "Het Sieraad"
-},
-{
-"date": "2027-01-02",
-"start": "23:00",
-"end": "23:00",
-"title": "Paradiso's Studentendisco",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
-},
-{
-"date": "2027-01-08",
-"start": "20:00",
-"end": "22:30",
-"title": "Robert Henke presents First Light",
-"artists": [
-"Robert Henke"
-],
-"kind": "club",
-"url": null,
-"venue": "Muziekgebouw aan 't IJ"
-}
-]
-},
-"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
-"h": "77ee34279deb87bf",
-"t": 1798026844.684702,
-"e": [
-{
-"date": "2026-12-27",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2026-12-29",
-"start": "23:30",
 "end": "05:00",
 "title": "Techno Tuesday",
 "artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2026-12-28",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2026-12-29",
-"start": "23:30",
-"end": "23:30",
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon"
-],
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
@@ -3538,9 +3433,112 @@
 }
 ]
 },
+"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
+"h": "5fe07711011fe530",
+"t": 1798113099.0275743,
+"e": [
+{
+"date": "2026-12-27",
+"start": "15:00",
+"end": "21:00",
+"title": "We Want The Funk - SunDay Dancing",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Panama"
+},
+{
+"date": "2026-12-28",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2026-12-29",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2026-12-29",
+"start": "23:30",
+"end": "23:30",
+"title": "Techno Tuesday: Inez Akker",
+"artists": [
+"Inez Akker"
+],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2026-12-26",
+"start": "22:00",
+"end": "05:00",
+"title": "Kein Berlijn / The Otherside of X.mas / Fantasy Voyage",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "THE OTHER SIDE"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "05:00",
+"title": "NYE Festival at Q-Factory",
+"artists": [],
+"kind": "festival",
+"url": null,
+"venue": "Q-Factory"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "05:00",
+"title": "NYE: Olivier Weiter b2b Miss Melera",
+"artists": [
+"Olivier Weiter",
+"Miss Melera"
+],
+"kind": "club",
+"url": null,
+"venue": "Het Sieraad"
+},
+{
+"date": "2027-01-02",
+"start": "23:00",
+"end": "23:00",
+"title": "Paradiso's Studentendisco",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2027-01-08",
+"start": "20:00",
+"end": "22:30",
+"title": "Robert Henke presents First Light",
+"artists": [
+"Robert Henke"
+],
+"kind": "club",
+"url": null,
+"venue": "Muziekgebouw aan 't IJ"
+}
+]
+},
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=2": {
-"h": "3925fd8e52ab993d",
-"t": 1798026848.3805523,
+"h": "a1d2ec00f58dba12",
+"t": 1798113102.4473438,
 "e": [
 {
 "date": "2027-01-08",
@@ -3620,6 +3618,16 @@
 },
 {
 "date": "2027-01-22",
+"start": "23:30",
+"end": "23:30",
+"title": "Fiesta Macumba",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-22",
 "start": "23:59",
 "end": "23:59",
 "title": "Distant",
@@ -3627,16 +3635,6 @@
 "kind": "club",
 "url": null,
 "venue": "Paradiso"
-},
-{
-"date": "2027-01-22",
-"start": "23:59",
-"end": "23:59",
-"title": "Italorator",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
 }
 ]
 },
@@ -3681,8 +3679,8 @@
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
-"h": "febc5ad4c26b4950",
-"t": 1798026200.7762628,
+"h": "e1090907795489f8",
+"t": 1798112768.8203158,
 "e": []
 },
 "https://radioradio.radio/club": {
@@ -4473,8 +4471,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "03da773306cf1540",
-"t": 1798056896.6914837,
+"h": "391db3cf6164f7f1",
+"t": 1798113121.1151721,
 "e": [
 {
 "date": "2027-01-30",
@@ -4486,7 +4484,7 @@
 ],
 "kind": "club",
 "url": "https://botanique.be/nl/concert/panteros666-live-100-eurotrance-2027",
-"venue": null
+"venue": "Museum"
 },
 {
 "date": "2027-01-31",
@@ -4498,7 +4496,7 @@
 ],
 "kind": "club",
 "url": "https://botanique.be/nl/concert/baba-stiltz-2027",
-"venue": null
+"venue": "Witloof Bar"
 }
 ]
 },
@@ -4770,8 +4768,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "75c3c1b762d96bee",
-"t": 1798081095.9391205,
+"h": "577ff5eabc91cf71",
+"t": 1798113145.6938076,
 "e": []
 },
 "https://funke.gent/program": {

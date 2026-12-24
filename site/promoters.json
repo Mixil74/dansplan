@@ -67,7 +67,7 @@
   "ra": "https://ra.co/clubs/124413",
   "instagram": "shelteramsterdam",
   "website": "https://www.shelteramsterdam.nl",
-  "followers": 457,
+  "followers": 458,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor",
@@ -106,11 +106,32 @@
   "is_venue": true
  },
  {
+  "name": "RADION",
+  "ra": "https://ra.co/clubs/91202",
+  "instagram": "radionamsterdam",
+  "website": "https://radion.amsterdam",
+  "followers": 223,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 22,
+  "venues": [
+   "RADION"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-26",
+  "is_venue": true
+ },
+ {
   "name": "Toffler",
   "ra": "https://ra.co/promoters/36412",
   "instagram": "tofflerrotterdam",
   "website": "https://www.toffler.nl",
-  "followers": 22,
+  "followers": 23,
   "area": "Rotterdam",
   "sources": [
    "Resident Advisor",
@@ -124,27 +145,6 @@
    "Rotterdam"
   ],
   "next": "2027-01-01",
-  "is_venue": true
- },
- {
-  "name": "RADION",
-  "ra": "https://ra.co/clubs/91202",
-  "instagram": "radionamsterdam",
-  "website": "https://radion.amsterdam",
-  "followers": 223,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 21,
-  "venues": [
-   "RADION"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-26",
   "is_venue": true
  },
  {
@@ -189,6 +189,26 @@
   "is_venue": true
  },
  {
+  "name": "Marijn",
+  "ra": "https://ra.co/promoters/181710",
+  "instagram": "supper.nl",
+  "website": "https://supper.nl",
+  "followers": 271,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 15,
+  "venues": [
+   "Supperclub"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-26",
+  "is_venue": false
+ },
+ {
   "name": "Panama",
   "ra": null,
   "instagram": null,
@@ -228,26 +248,6 @@
   ],
   "next": "2026-12-26",
   "is_venue": true
- },
- {
-  "name": "Marijn",
-  "ra": "https://ra.co/promoters/181710",
-  "instagram": "supper.nl",
-  "website": "https://supper.nl",
-  "followers": 271,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 14,
-  "venues": [
-   "Supperclub"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-26",
-  "is_venue": false
  },
  {
   "name": "Paradiso Amsterdam",
@@ -458,7 +458,7 @@
   "ra": "https://ra.co/promoters/3285",
   "instagram": "fusebrussels",
   "website": "https://www.fuse.be",
-  "followers": 644,
+  "followers": 645,
   "area": "All",
   "sources": [
    "Resident Advisor"
@@ -547,7 +547,8 @@
   ],
   "events": 10,
   "venues": [
-   "Giselle"
+   "Giselle",
+   "Salon des Amateurs"
   ],
   "cities": [
    "Düsseldorf"
@@ -683,6 +684,26 @@
   "is_venue": true
  },
  {
+  "name": "Skatecafe",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/skatecafe-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 7,
+  "venues": [
+   "Skatecafe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-01",
+  "is_venue": true
+ },
+ {
   "name": "Amsterdam Techno Sessions",
   "ra": "https://ra.co/promoters/88135",
   "instagram": "amstechnosessions",
@@ -721,6 +742,26 @@
   ],
   "next": "2027-01-01",
   "is_venue": false
+ },
+ {
+  "name": "Skatecafe Karin & Yvonne",
+  "ra": "https://ra.co/promoters/130731",
+  "instagram": null,
+  "website": null,
+  "followers": 9,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 6,
+  "venues": [
+   "Skatecafe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-01",
+  "is_venue": true
  },
  {
   "name": "Maassilo",
@@ -780,26 +821,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "Skatecafe",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/skatecafe-amsterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 6,
-  "venues": [
-   "Skatecafe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-01",
   "is_venue": true
  },
  {
@@ -1130,26 +1151,6 @@
    "BE"
   ],
   "next": "2026-12-27",
-  "is_venue": true
- },
- {
-  "name": "Skatecafe Karin & Yvonne",
-  "ra": "https://ra.co/promoters/130731",
-  "instagram": null,
-  "website": null,
-  "followers": 9,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 4,
-  "venues": [
-   "Skatecafe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-01",
   "is_venue": true
  },
  {
@@ -2456,9 +2457,11 @@
   ],
   "events": 2,
   "venues": [
+   "HEMKADE",
    "Hemkade 48"
   ],
   "cities": [
+   "Amsterdam",
    "Zaandam"
   ],
   "next": "2027-02-06",
@@ -2505,31 +2508,11 @@
   "is_venue": false
  },
  {
-  "name": "Cocoon Official",
-  "ra": "https://ra.co/promoters/3659",
-  "instagram": "cocoon_official",
-  "website": "https://www.cocoon.net/",
-  "followers": 740,
-  "area": "Frankfurt",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Hemkade 48"
-  ],
-  "cities": [
-   "Zaandam"
-  ],
-  "next": "2027-02-06",
-  "is_venue": false
- },
- {
   "name": "HEISSS",
   "ra": "https://ra.co/promoters/111202",
   "instagram": null,
   "website": "https://www.instagram.com/heisss.berlin/",
-  "followers": 719,
+  "followers": 720,
   "area": "Berlin",
   "sources": [
    "Resident Advisor"
