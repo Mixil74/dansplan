@@ -172,8 +172,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "d27965b5c945d4ce",
-"t": 1798056571.9395182,
+"h": "a8943ad372ae4c85",
+"t": 1798142965.5165093,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -342,9 +342,19 @@
 ]
 },
 "https://pllek.nl/agenda/": {
-"h": "899ab08bb9f08491",
-"t": 1797993804.060795,
+"h": "89f1d87b56a496b0",
+"t": 1798142982.5576475,
 "e": [
+{
+"date": "2026-12-31",
+"start": "18:30",
+"end": null,
+"title": "OUD & NIEUW 2026",
+"artists": [],
+"kind": "club",
+"url": "https://pllek.nl/uitgelicht/oud-nieuw-2026/",
+"venue": null
+},
 {
 "date": "2027-01-02",
 "start": "16:45",
@@ -1574,21 +1584,21 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "b2119602109819eb",
-"t": 1798026517.7299318,
+"h": "34525a5a5f50e610",
+"t": 1798143048.4497886,
 "e": [
 {
-"date": "2026-12-31",
+"date": "2025-12-31",
 "start": "22:00",
 "end": null,
 "title": "WaveCave",
 "artists": [],
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/wavecave/2960363",
-"venue": null
+"venue": "de Kelder"
 },
 {
-"date": "2027-01-08",
+"date": "2026-01-08",
 "start": "23:59",
 "end": null,
 "title": "ICONIC",
@@ -1598,7 +1608,7 @@
 "venue": null
 },
 {
-"date": "2027-01-14",
+"date": "2026-01-14",
 "start": "23:59",
 "end": null,
 "title": "DIP - CLUB KIDS Presents: LUXTURA",
@@ -1608,7 +1618,7 @@
 "venue": null
 },
 {
-"date": "2027-01-16",
+"date": "2026-01-16",
 "start": "23:59",
 "end": null,
 "title": "DAY 16",
@@ -1618,7 +1628,7 @@
 "venue": "Parallel"
 },
 {
-"date": "2027-01-22",
+"date": "2026-01-22",
 "start": "23:59",
 "end": null,
 "title": "Distant",
@@ -1628,7 +1638,7 @@
 "venue": null
 },
 {
-"date": "2027-01-23",
+"date": "2026-01-23",
 "start": "20:00",
 "end": null,
 "title": "PAX-ROMANA × PRNCPTL: RITVS CORPORIS II",
@@ -1638,7 +1648,7 @@
 "venue": null
 },
 {
-"date": "2027-01-23",
+"date": "2026-01-23",
 "start": "23:59",
 "end": null,
 "title": "La Casa del Perreo",
@@ -1648,17 +1658,7 @@
 "venue": "Parallel"
 },
 {
-"date": "2027-02-11",
-"start": "21:00",
-"end": null,
-"title": "Scientist",
-"artists": [],
-"kind": "club",
-"url": "https://www.paradiso.nl/programma/scientist/2938907",
-"venue": "Parallel"
-},
-{
-"date": "2027-02-18",
+"date": "2026-02-18",
 "start": "22:00",
 "end": null,
 "title": "CONFESS",
@@ -1668,7 +1668,7 @@
 "venue": null
 },
 {
-"date": "2027-02-19",
+"date": "2026-02-19",
 "start": "23:59",
 "end": null,
 "title": "The Gardens of Babylon: Be Svendsen All Night Long",
@@ -1680,7 +1680,7 @@
 "venue": "Parallel"
 },
 {
-"date": "2027-02-20",
+"date": "2026-02-20",
 "start": "23:59",
 "end": null,
 "title": "TWOFACED",
@@ -1692,8 +1692,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "2619a24c2087ae43",
-"t": 1798112874.3092906,
+"h": "39c29861a97b1fd9",
+"t": 1798143052.3717563,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -2172,8 +2172,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "8247a7ec1b2a6246",
-"t": 1797972800.4839509,
+"h": "ce01d03773497e66",
+"t": 1798143097.930147,
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
@@ -2507,9 +2507,30 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "487505740cb33224",
-"t": 1798081035.7780402,
-"e": []
+"h": "ddcc8fabf99f65ed",
+"t": 1798143111.8185208,
+"e": [
+{
+"date": "2026-12-26",
+"start": null,
+"end": null,
+"title": "Y2Kerst",
+"artists": [],
+"kind": "club",
+"url": "https://www.tivolivredenburg.nl/agenda/30258242/y2kerst-26-12-2026",
+"venue": null
+},
+{
+"date": "2026-12-27",
+"start": null,
+"end": null,
+"title": "VroegZat",
+"artists": [],
+"kind": "club",
+"url": "https://www.tivolivredenburg.nl/agenda/15743308/vroegzat-27-12-2026",
+"venue": null
+}
+]
 },
 "https://www.wibar.nl/program": {
 "h": "ba5e88af148477c5",
@@ -3301,8 +3322,8 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing": {
-"h": "5fe07711011fe530",
-"t": 1798113095.8968346,
+"h": "6d63efa91bc4f21c",
+"t": 1798143152.0233858,
 "e": [
 {
 "date": "2026-12-27",
@@ -3335,16 +3356,6 @@
 "venue": "Melkweg"
 },
 {
-"date": "2026-12-26",
-"start": "22:00",
-"end": "05:00",
-"title": "Kein Berlijn / The Otherside of X.mas / Fantasy Voyage",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "THE OTHER SIDE"
-},
-{
 "date": "2026-12-29",
 "start": "23:30",
 "end": "23:30",
@@ -3355,26 +3366,6 @@
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
-},
-{
-"date": "2026-12-31",
-"start": "18:00",
-"end": "01:00",
-"title": "NYE Hotel Party at Crowne Plaza",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Crowne Plaza Amsterdam Zuid"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "22:00",
-"title": "WaveCave",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
 },
 {
 "date": "2026-12-31",
@@ -3400,16 +3391,6 @@
 "venue": "Het Sieraad"
 },
 {
-"date": "2026-12-31",
-"start": "22:00",
-"end": "22:00",
-"title": "Encore New Years Eve 2026",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
 "date": "2027-01-02",
 "start": "23:00",
 "end": "23:00",
@@ -3418,6 +3399,36 @@
 "kind": "club",
 "url": null,
 "venue": "Paradiso"
+},
+{
+"date": "2027-01-03",
+"start": "15:00",
+"end": "21:00",
+"title": "We Want The Funk - SunDay Dancing",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Panama"
+},
+{
+"date": "2027-01-04",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-05",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
 },
 {
 "date": "2027-01-08",
@@ -3430,12 +3441,204 @@
 "kind": "club",
 "url": null,
 "venue": "Muziekgebouw aan 't IJ"
+},
+{
+"date": "2027-01-10",
+"start": "15:00",
+"end": "21:00",
+"title": "We Want The Funk - SunDay Dancing",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Panama"
+},
+{
+"date": "2027-01-11",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-12",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-12",
+"start": "23:30",
+"end": "23:30",
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-17",
+"start": "15:00",
+"end": "21:00",
+"title": "We Want The Funk - SunDay Dancing",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Panama"
+},
+{
+"date": "2027-01-18",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-19",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-24",
+"start": "15:00",
+"end": "21:00",
+"title": "We Want The Funk - SunDay Dancing",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Panama"
+},
+{
+"date": "2027-01-25",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-26",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-31",
+"start": "15:00",
+"end": "21:00",
+"title": "We Want The Funk - SunDay Dancing",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Panama"
+},
+{
+"date": "2027-02-01",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-02-02",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-02-07",
+"start": "15:00",
+"end": "21:00",
+"title": "We Want The Funk - SunDay Dancing",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Panama"
+},
+{
+"date": "2027-02-08",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-02-09",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-02-15",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-02-16",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-02-22",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
 }
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
-"h": "5fe07711011fe530",
-"t": 1798113099.0275743,
+"h": "6d63efa91bc4f21c",
+"t": 1798143158.119795,
 "e": [
 {
 "date": "2026-12-27",
@@ -3468,6 +3671,16 @@
 "venue": "Melkweg"
 },
 {
+"date": "2026-12-26",
+"start": "22:00",
+"end": "05:00",
+"title": "Kein Berlijn / The Otherside of X.mas / Fantasy Voyage",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "THE OTHER SIDE"
+},
+{
 "date": "2026-12-29",
 "start": "23:30",
 "end": "23:30",
@@ -3478,16 +3691,6 @@
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
-},
-{
-"date": "2026-12-26",
-"start": "22:00",
-"end": "05:00",
-"title": "Kein Berlijn / The Otherside of X.mas / Fantasy Voyage",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "THE OTHER SIDE"
 },
 {
 "date": "2026-12-31",
@@ -3537,8 +3740,8 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=2": {
-"h": "a1d2ec00f58dba12",
-"t": 1798113102.4473438,
+"h": "5c32f044e52b9b8f",
+"t": 1798143164.534463,
 "e": [
 {
 "date": "2027-01-08",
@@ -3605,7 +3808,7 @@
 {
 "date": "2027-01-16",
 "start": "23:00",
-"end": "04:00",
+"end": "05:00",
 "title": "Fiene | Gabriel Muñoz | Jim Jonathan",
 "artists": [
 "Fiene",
@@ -4758,8 +4961,8 @@
 "e": []
 },
 "https://www.antwerpexpo.be/kalender/": {
-"h": "ef3a1413a519c1ff",
-"t": 1798056911.0344963,
+"h": "c9eacee9eef451a3",
+"t": 1798143186.9570956,
 "e": []
 },
 "https://cafe-au-lait.be/our-events/": {

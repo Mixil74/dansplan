@@ -21,6 +21,27 @@
   "is_venue": true
  },
  {
+  "name": "Shelter Amsterdam",
+  "ra": "https://ra.co/clubs/124413",
+  "instagram": "shelteramsterdam",
+  "website": "https://www.shelteramsterdam.nl",
+  "followers": 458,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 33,
+  "venues": [
+   "Shelter Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-25",
+  "is_venue": true
+ },
+ {
   "name": "Lofi Amsterdam",
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
@@ -60,28 +81,6 @@
    "Amsterdam"
   ],
   "next": "2026-12-24",
-  "is_venue": true
- },
- {
-  "name": "Shelter Amsterdam",
-  "ra": "https://ra.co/clubs/124413",
-  "instagram": "shelteramsterdam",
-  "website": "https://www.shelteramsterdam.nl",
-  "followers": 458,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 29,
-  "venues": [
-   "Shelter Amsterdam",
-   "Shelter"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-25",
   "is_venue": true
  },
  {
@@ -148,6 +147,26 @@
   "is_venue": true
  },
  {
+  "name": "Supperclub Amsterdam",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/club/supperclub-amsterdam",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 17,
+  "venues": [
+   "Supperclub"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-26",
+  "is_venue": true
+ },
+ {
   "name": "Doka Amsterdam",
   "ra": "https://ra.co/promoters/92729",
   "instagram": "doka_amsterdam",
@@ -166,26 +185,6 @@
    "Amsterdam"
   ],
   "next": "2027-01-01",
-  "is_venue": true
- },
- {
-  "name": "Supperclub Amsterdam",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/club/supperclub-amsterdam",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 16,
-  "venues": [
-   "Supperclub"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-26",
   "is_venue": true
  },
  {
@@ -645,7 +644,7 @@
   "ra": "https://ra.co/promoters/95018",
   "instagram": "happyfeelings.official",
   "website": "https://happyfeelings.nl",
-  "followers": 24,
+  "followers": 25,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1125,7 +1124,8 @@
   ],
   "events": 4,
   "venues": [
-   "Parallel"
+   "Parallel",
+   "Paradiso Noord / Tolhuistuin"
   ],
   "cities": [
    "Amsterdam"
@@ -1586,7 +1586,7 @@
   "ra": "https://ra.co/promoters/50079",
   "instagram": null,
   "website": "https://www.vault-sessions.com",
-  "followers": 813,
+  "followers": 814,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -2472,7 +2472,7 @@
   "ra": "https://ra.co/promoters/76682",
   "instagram": "teletechuk",
   "website": "https://www.facebook.com/teletechuk/",
-  "followers": 2390,
+  "followers": 2391,
   "area": "Manchester",
   "sources": [
    "Resident Advisor"
@@ -2492,7 +2492,7 @@
   "ra": "https://ra.co/promoters/103150",
   "instagram": null,
   "website": "https://linktr.ee/lasterclub/",
-  "followers": 983,
+  "followers": 984,
   "area": "Madrid",
   "sources": [
    "Resident Advisor"
@@ -2552,7 +2552,7 @@
   "ra": "https://ra.co/promoters/73865",
   "instagram": "rawppl",
   "website": "https://www.raw-people.com",
-  "followers": 384,
+  "followers": 385,
   "area": "Paris",
   "sources": [
    "Resident Advisor"
@@ -2668,12 +2668,12 @@
   "is_venue": false
  },
  {
-  "name": "IsBurning",
-  "ra": "https://ra.co/promoters/50894",
-  "instagram": "isburningamsterdam",
-  "website": "https://www.isburning.com",
-  "followers": 224,
-  "area": "Amsterdam",
+  "name": "ADONIS LONDON",
+  "ra": "https://ra.co/promoters/156322",
+  "instagram": "adonis.adonis.adonis",
+  "website": null,
+  "followers": 225,
+  "area": "London",
   "sources": [
    "Resident Advisor"
   ],
@@ -2688,12 +2688,12 @@
   "is_venue": false
  },
  {
-  "name": "ADONIS LONDON",
-  "ra": "https://ra.co/promoters/156322",
-  "instagram": "adonis.adonis.adonis",
-  "website": null,
+  "name": "IsBurning",
+  "ra": "https://ra.co/promoters/50894",
+  "instagram": "isburningamsterdam",
+  "website": "https://www.isburning.com",
   "followers": 224,
-  "area": "London",
+  "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
   ],
@@ -3412,6 +3412,26 @@
   "ra": "https://ra.co/promoters/117673",
   "instagram": "crunchtapes",
   "website": "https://crunchtapes.com",
+  "followers": 17,
+  "area": "Berlin",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Bitterzoet"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-19",
+  "is_venue": false
+ },
+ {
+  "name": "Positive Transmitter",
+  "ra": "https://ra.co/promoters/126462",
+  "instagram": null,
+  "website": "https://www.facebook.com/PositiveTransmitterAgency/",
   "followers": 16,
   "area": "Berlin",
   "sources": [
@@ -3485,26 +3505,6 @@
    "Nijmegen"
   ],
   "next": "2026-12-31",
-  "is_venue": false
- },
- {
-  "name": "Positive Transmitter",
-  "ra": "https://ra.co/promoters/126462",
-  "instagram": null,
-  "website": "https://www.facebook.com/PositiveTransmitterAgency/",
-  "followers": 15,
-  "area": "Berlin",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Bitterzoet"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-19",
   "is_venue": false
  },
  {
@@ -4038,6 +4038,26 @@
   "events": 1,
   "venues": [
    "THE OTHER SIDE"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-26",
+  "is_venue": false
+ },
+ {
+  "name": "Onda Collective",
+  "ra": "https://ra.co/promoters/173309",
+  "instagram": "onda.soundsystem",
+  "website": "https://linktr.ee/onda.soundsystem",
+  "followers": 5,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "TBA - Secret Location"
   ],
   "cities": [
    "Amsterdam"
@@ -5104,6 +5124,26 @@
   ],
   "next": "2026-12-26",
   "is_venue": true
+ },
+ {
+  "name": "IMPREZA",
+  "ra": "https://ra.co/promoters/192052",
+  "instagram": null,
+  "website": "https://impreza.events/",
+  "followers": 0,
+  "area": "Warsaw",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Reverse Rotterdam"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-26",
+  "is_venue": false
  },
  {
   "name": "Weena",
