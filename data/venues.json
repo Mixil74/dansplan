@@ -3936,6 +3936,12 @@
   "lon": 5.6635802,
   "q": "Sneek centrum, Sneek"
  },
+ "so what|gouda": {
+  "city": "Gouda",
+  "how": "source",
+  "lat": 52.007664,
+  "lon": 4.707514
+ },
  "sociaal centrum onderstroom|den haag": {
   "city": "Den Haag",
   "how": "source",
@@ -4339,6 +4345,13 @@
   "how": "source",
   "lat": 52.38378,
   "lon": 4.902237
+ },
+ "the magic garden|tirns": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 53.0563477,
+  "lon": 5.6332253,
+  "q": "Thaborwei 21, Tirns"
  },
  "the nex|castricum": {
   "miss": true,
@@ -5536,6 +5549,13 @@
   "lat": 52.8357489,
   "lon": 4.7565167,
   "q": "'t Zand, Nederland"
+ },
+ "|tirns": {
+  "city": null,
+  "how": "town",
+  "lat": 53.0593178,
+  "lon": 5.6257384,
+  "q": "Tirns, Nederland"
  },
  "|tulum": {
   "city": null,
