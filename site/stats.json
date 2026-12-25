@@ -1,16 +1,16 @@
 {
  "day": "2026-12-25",
- "generated": "2026-12-25T11:54",
- "free_ok": 11,
+ "generated": "2026-12-25T20:05",
+ "free_ok": 5,
  "free_bad": 0,
- "total": 1320,
- "week": 260,
+ "total": 1328,
+ "week": 259,
  "ig_events": 0,
  "sources": 346,
  "sources_live": 60,
  "tonight": 21,
  "amsterdam_week": 94,
- "problems": 9,
- "subject": "Dansplan: 260 feesten deze week, 21 vanavond",
- "text": "Dansplan, 25-12-2026 (scrape van 2026-12-25T11:54, 911 s)\n\nFeesten op de kaart: 1320 (-10)\n  vanavond: 21\n  komende 7 dagen: 260 (+124), waarvan Amsterdam 94\n\nBronnen: 346 (+0), met minstens één feest: 60 (+0)\n  websites: 60 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 11 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (1): Zojazz Stage\n\nMeldingen in de log (9):\n  11:40:56 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 403 detaillinks tot nu toe\n  11:47:32 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  11:47:38 Techno Airlines: detail https://www.technoairlines.com/event/echo-xmas-carista-franky-sticks-weena-2026-12-26-echo-xmas-carista-franky-sticks-rotterdam\n  11:50:01 Poppodium De Kade: https://dekadezaandam.nl mislukt: HTTPSConnectionPool(host='dekadezaandam.nl', port=443): Max retries exceeded with url: / (Caused b\n  11:52:01 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  11:54:02 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  11:54:17 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  11:54:33 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n\nhttps://mixil74.github.io/dansplan/"
+ "problems": 8,
+ "subject": "Dansplan: 259 feesten deze week, 21 vanavond",
+ "text": "Dansplan, 25-12-2026 (scrape van 2026-12-25T20:05, 464 s)\n\nFeesten op de kaart: 1328 (-2)\n  vanavond: 21\n  komende 7 dagen: 259 (+123), waarvan Amsterdam 94\n\nBronnen: 346 (+0), met minstens één feest: 60 (+0)\n  websites: 60 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 5 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (2): Doornroosje, Zojazz Stage\n\nMeldingen in de log (8):\n  19:58:44 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 403 detaillinks tot nu toe\n  19:59:19 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  19:59:21 Techno Airlines: detail https://www.technoairlines.com/event/echo-xmas-carista-franky-sticks-weena-2026-12-26-echo-xmas-carista-franky-sticks-rotterdam\n  20:02:34 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  20:04:31 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  20:04:46 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  20:04:58 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  gemini: 0 prompts op de betaalde key; gratis key 5 goed, 0 mislukt\n\nhttps://mixil74.github.io/dansplan/"
 }

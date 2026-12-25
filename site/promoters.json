@@ -25,7 +25,7 @@
   "ra": "https://ra.co/clubs/124413",
   "instagram": "shelteramsterdam",
   "website": "https://www.shelteramsterdam.nl",
-  "followers": 458,
+  "followers": 459,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor",
@@ -88,7 +88,7 @@
   "ra": "https://ra.co/promoters/170115",
   "instagram": null,
   "website": "https://www.sissisamsterdam.nl/",
-  "followers": 297,
+  "followers": 298,
   "area": "Utrecht",
   "sources": [
    "Resident Advisor",
@@ -1502,7 +1502,7 @@
   "ra": "https://ra.co/promoters/39167",
   "instagram": null,
   "website": "https://www.awakenings.nl/?",
-  "followers": 2515,
+  "followers": 2516,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -2410,7 +2410,7 @@
   "ra": "https://ra.co/promoters/76682",
   "instagram": "teletechuk",
   "website": "https://www.facebook.com/teletechuk/",
-  "followers": 2391,
+  "followers": 2392,
   "area": "Manchester",
   "sources": [
    "Resident Advisor"
@@ -2490,7 +2490,7 @@
   "ra": "https://ra.co/promoters/73865",
   "instagram": "rawppl",
   "website": "https://www.raw-people.com",
-  "followers": 385,
+  "followers": 386,
   "area": "Paris",
   "sources": [
    "Resident Advisor"
@@ -3110,7 +3110,7 @@
   "ra": "https://ra.co/promoters/165923",
   "instagram": "knit.amsterdam",
   "website": "https://knit.amsterdam",
-  "followers": 27,
+  "followers": 28,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -3186,6 +3186,26 @@
   "is_venue": false
  },
  {
+  "name": "blur.brussels",
+  "ra": "https://ra.co/promoters/174951",
+  "instagram": null,
+  "website": null,
+  "followers": 21,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "UMI"
+  ],
+  "cities": [
+   "Brussel"
+  ],
+  "next": "2027-01-01",
+  "is_venue": false
+ },
+ {
   "name": "Club Gelatina",
   "ra": "https://ra.co/promoters/169800",
   "instagram": "gelatina_bxl",
@@ -3203,26 +3223,6 @@
    "1080 Molenbeek-Saint-Jean"
   ],
   "next": "2026-12-31",
-  "is_venue": false
- },
- {
-  "name": "blur.brussels",
-  "ra": "https://ra.co/promoters/174951",
-  "instagram": null,
-  "website": null,
-  "followers": 20,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "UMI"
-  ],
-  "cities": [
-   "Brussel"
-  ],
-  "next": "2027-01-01",
   "is_venue": false
  },
  {
@@ -5564,6 +5564,26 @@
   "is_venue": true
  },
  {
+  "name": "Dance Now",
+  "ra": "https://ra.co/promoters/200178",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Le Rideau"
+  ],
+  "cities": [
+   "1050 Ixelles"
+  ],
+  "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
   "name": "Grand Café Heineken Hoek",
   "ra": null,
   "instagram": null,
@@ -6777,6 +6797,26 @@
    "Deutschland"
   ],
   "next": "2027-01-22",
+  "is_venue": false
+ },
+ {
+  "name": "tele",
+  "ra": "https://ra.co/promoters/200189",
+  "instagram": "tele.oz",
+  "website": null,
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "TBA - secret location Noord"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-23",
   "is_venue": false
  },
  {

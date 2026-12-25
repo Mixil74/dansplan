@@ -2641,6 +2641,12 @@
   "lon": 4.3487215,
   "q": "Le Petit Lion, Rue Haute 232, 1000 Bruxelles, Brussel"
  },
+ "le rideau|1050 ixelles": {
+  "city": "1050 Ixelles",
+  "how": "source",
+  "lat": 50.835309,
+  "lon": 4.36978
+ },
  "leeghwaterpark|purmerend": {
   "city": null,
   "how": "nominatim",
@@ -3621,6 +3627,12 @@
   "lat": 52.357355,
   "lon": 4.930383
  },
+ "qg quartier generale|1050 ixelles": {
+  "city": "1050 Ixelles",
+  "how": "source",
+  "lat": 50.822054,
+  "lon": 4.389271
+ },
  "r25 kulturschlachthof|deutschland": {
   "miss": true,
   "t": 1797540529.1427858
@@ -4236,6 +4248,10 @@
   "miss": true,
   "t": 1797459879.0878408
  },
+ "tba secret location noord|amsterdam": {
+  "miss": true,
+  "t": 1798229112.435151
+ },
  "tba secret location|amsterdam": {
   "miss": true,
   "t": 1798143211.8575428
@@ -4628,6 +4644,12 @@
   "lon": 6.6194678,
   "q": "Vriezenveen centrum, Vriezenveen"
  },
+ "vroesenpark|rotterdam": {
+  "city": "Rotterdam",
+  "how": "source",
+  "lat": 51.930191,
+  "lon": 4.451261
+ },
  "w hotel amsterdam|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -4960,6 +4982,13 @@
   "lat": 50.8618063,
   "lon": 4.3860629,
   "q": "1030 Schaerbeek"
+ },
+ "|1050 ixelles": {
+  "city": null,
+  "how": "town",
+  "lat": 50.8215435,
+  "lon": 4.3770825,
+  "q": "1050 Ixelles"
  },
  "|1052nb": {
   "city": null,

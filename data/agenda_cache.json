@@ -172,8 +172,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "514e252c3d4414c0",
-"t": 1798199444.6660051,
+"h": "5c5b7880c3eaffd0",
+"t": 1798228883.8684294,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -1676,8 +1676,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "6af6f60114441f07",
-"t": 1798199529.3370285,
+"h": "982393db6fc3faf4",
+"t": 1798228964.09941,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1976,8 +1976,8 @@
 "e": []
 },
 "https://antia.nl/agenda/": {
-"h": "a61326242a28bbb2",
-"t": 1798056693.0316079,
+"h": "c13ceb8f78281d80",
+"t": 1798229005.369957,
 "e": [
 {
 "date": "2026-12-26",
@@ -1993,12 +1993,12 @@
 "venue": null
 },
 {
-"date": "2026-12-31",
+"date": "2027-01-01",
 "start": null,
 "end": "08:00",
 "title": "new year’s eve",
 "artists": [
-"Deets",
+"DEETS",
 "MAUDIE",
 "TP.URSID",
 "Vincent Neumann"
@@ -4614,8 +4614,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "d45866d862a78d5f",
-"t": 1798199650.5165782,
+"h": "92cfd968e0778654",
+"t": 1798229079.064678,
 "e": [
 {
 "date": "2027-01-30",
@@ -4628,6 +4628,18 @@
 "kind": "club",
 "url": "https://botanique.be/nl/concert/panteros666-live-100-eurotrance-2027",
 "venue": "Museum"
+},
+{
+"date": "2027-01-31",
+"start": null,
+"end": null,
+"title": "Baba Stiltz",
+"artists": [
+"Baba Stiltz"
+],
+"kind": "club",
+"url": "https://botanique.be/nl/concert/baba-stiltz-2027",
+"venue": "Witloof Bar"
 }
 ]
 },
@@ -4863,8 +4875,8 @@
 ]
 },
 "https://www.trixonline.be/nl/programma": {
-"h": "a0bbd0b6153cf5ed",
-"t": 1798056905.8008919,
+"h": "3f3bc1a87cd97e75",
+"t": 1798229085.6370173,
 "e": [
 {
 "date": "2027-01-22",
