@@ -1692,14 +1692,26 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "39c29861a97b1fd9",
-"t": 1798143052.3717563,
+"h": "68682f087ddb4391",
+"t": 1798167253.7580624,
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "f3ee70da9fd86d30",
-"t": 1798112897.6812239,
+"h": "6cc48c4d1a35919c",
+"t": 1798167258.9588327,
 "e": [
+{
+"date": "2026-12-27",
+"start": null,
+"end": null,
+"title": "Diep In De Kroeg",
+"artists": [
+"Laura Heijgen"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
 {
 "date": "2026-12-31",
 "start": null,
@@ -1801,16 +1813,6 @@
 "start": null,
 "end": null,
 "title": "DOTS",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2027-02-12",
-"start": null,
-"end": null,
-"title": "Perfect Ireland Disco",
 "artists": [],
 "kind": "club",
 "url": null,
@@ -2172,8 +2174,8 @@
 ]
 },
 "https://luister.club/program/": {
-"h": "ce01d03773497e66",
-"t": 1798143097.930147,
+"h": "fad7acd5306ba8df",
+"t": 1798167314.6416342,
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
@@ -3842,9 +3844,19 @@
 ]
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
-"h": "21ffa74dc9b5aab9",
-"t": 1798081072.2390273,
+"h": "a25a9abad5f168e3",
+"t": 1798167382.0572762,
 "e": [
+{
+"date": "2026-12-27",
+"start": "19:00",
+"end": "23:00",
+"title": "VroegZat",
+"artists": [],
+"kind": "club",
+"url": "https://www.uitagendautrecht.nl/en/event/88910/vroegzat",
+"venue": "TivoliVredenburg"
+},
 {
 "date": "2026-12-31",
 "start": "20:00",
@@ -4674,8 +4686,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "391db3cf6164f7f1",
-"t": 1798113121.1151721,
+"h": "11ccb35cf4e3e630",
+"t": 1798167393.4274747,
 "e": [
 {
 "date": "2027-01-30",
@@ -4687,7 +4699,7 @@
 ],
 "kind": "club",
 "url": "https://botanique.be/nl/concert/panteros666-live-100-eurotrance-2027",
-"venue": "Museum"
+"venue": null
 },
 {
 "date": "2027-01-31",
@@ -4699,7 +4711,7 @@
 ],
 "kind": "club",
 "url": "https://botanique.be/nl/concert/baba-stiltz-2027",
-"venue": "Witloof Bar"
+"venue": null
 }
 ]
 },
@@ -4971,8 +4983,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "577ff5eabc91cf71",
-"t": 1798113145.6938076,
+"h": "75c3c1b762d96bee",
+"t": 1798167412.0833557,
 "e": []
 },
 "https://funke.gent/program": {

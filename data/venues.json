@@ -24,6 +24,12 @@
   "lat": 51.55787,
   "lon": 5.09284
  },
+ "160k|rotterdam": {
+  "city": "Rotterdam",
+  "how": "source",
+  "lat": 51.93,
+  "lon": 4.48
+ },
  "a dam toren|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -164,6 +170,12 @@
   "lat": 50.8470454,
   "lon": 4.3492674,
   "q": "Ancienne Belgique (AB), Belgium"
+ },
+ "annie|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.36482,
+  "lon": 4.88199
  },
  "antia|": {
   "city": null,
@@ -346,6 +358,12 @@
   "how": "source",
   "lat": 52.36,
   "lon": 4.88
+ },
+ "basement|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.36375,
+  "lon": 4.88255
  },
  "basis|utrecht": {
   "city": "Utrecht",
@@ -1824,6 +1842,12 @@
   "lat": 50.95,
   "lon": 6.91
  },
+ "gas 19|nijmegen": {
+  "city": "Nijmegen",
+  "how": "source",
+  "lat": 51.843759,
+  "lon": 5.862396
+ },
  "gasfabriek|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -2203,6 +2227,13 @@
   "how": "audit",
   "lat": 52.787775,
   "lon": 4.815084
+ },
+ "ijsclub de magnusrijders|schagen": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.7881698,
+  "lon": 4.8193957,
+  "q": "Snevert 1A, Schagen"
  },
  "ijzaal|amsterdam": {
   "city": null,
@@ -5470,6 +5501,13 @@
   "lat": 52.087683,
   "lon": 6.4493595,
   "q": "Ruurlo, Nederland"
+ },
+ "|schagen": {
+  "city": null,
+  "how": "town",
+  "lat": 52.7882213,
+  "lon": 4.7413568,
+  "q": "Schagen, Nederland"
  },
  "|scharsterbrug": {
   "city": null,
