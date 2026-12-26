@@ -222,6 +222,10 @@
   "lon": 5.4336436,
   "q": "Ekkersweijer 1, Best"
  },
+ "area 42|belgie": {
+  "miss": true,
+  "t": 1798312150.4102116
+ },
  "area 51|eindhoven": {
   "city": "Eindhoven",
   "how": "source",
@@ -1559,6 +1563,12 @@
   "how": "audit",
   "lat": 52.371215,
   "lon": 4.870275
+ },
+ "duke of tokyo|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.366504,
+  "lon": 4.89064
  },
  "e3 strand|eersel": {
   "city": null,
@@ -3965,6 +3975,13 @@
   "how": "source",
   "lat": 52.007664,
   "lon": 4.707514
+ },
+ "so what|utrecht": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.1820205,
+  "lon": 5.4069081,
+  "q": "So What!, Utrecht"
  },
  "sociaal centrum onderstroom|den haag": {
   "city": "Den Haag",

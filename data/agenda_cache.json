@@ -172,8 +172,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "a8943ad372ae4c85",
-"t": 1798284026.621443,
+"h": "514e252c3d4414c0",
+"t": 1798311854.3365026,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -2809,8 +2809,8 @@
 ]
 },
 "https://www.melkweg.nl/nl/agenda/?profile=Clubnacht": {
-"h": "44015d55078d090e",
-"t": 1798252875.4686584,
+"h": "4964055672f8f2fa",
+"t": 1798311921.9004815,
 "e": [
 {
 "date": "2026-12-28",
@@ -3075,24 +3075,6 @@
 "date": "2027-01-29",
 "start": null,
 "end": null,
-"title": "SAWA SAWA – The night belongs to all of us",
-"artists": [
-"Diako",
-"Zol",
-"Mash",
-"Okra",
-"Mo",
-"Sam Southern",
-"Jewe"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2027-01-29",
-"start": null,
-"end": null,
 "title": "Lagos in NL",
 "artists": [],
 "kind": "club",
@@ -3115,7 +3097,7 @@
 "Gary Black"
 ],
 "kind": "club",
-"url": null,
+"url": "https://www.melkweg.nl/nl/agenda/blendsworld-30-01-2027/",
 "venue": null
 },
 {
@@ -3126,7 +3108,7 @@
 "artists": [
 "Anouque",
 "Beau Collins",
-"Imarly",
+"iMarly",
 "Raveyed",
 "RSCL",
 "Rul3",
@@ -3135,7 +3117,7 @@
 "TONY JUNIOR"
 ],
 "kind": "club",
-"url": null,
+"url": "https://www.melkweg.nl/nl/agenda/tony-junior-presents-30-01-2027/",
 "venue": null
 },
 {
@@ -3192,7 +3174,7 @@
 "Minnie"
 ],
 "kind": "club",
-"url": null,
+"url": "https://www.melkweg.nl/nl/agenda/curated-by-ivy-lab-06-02-2027/",
 "venue": null
 },
 {
@@ -4883,9 +4865,21 @@
 ]
 },
 "https://www.trixonline.be/nl/programma": {
-"h": "3f3bc1a87cd97e75",
-"t": 1798229085.6370173,
+"h": "216762d1f21b9b62",
+"t": 1798312118.8740618,
 "e": [
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
+"title": "Precious Mascarina",
+"artists": [
+"Precious Mascarina"
+],
+"kind": "club",
+"url": "https://www.trixonline.be/nl/event/precious-mascarina-1",
+"venue": null
+},
 {
 "date": "2027-01-22",
 "start": null,
@@ -4899,6 +4893,18 @@
 ],
 "kind": "club",
 "url": "https://www.trixonline.be/nl/event/hybrid-minds",
+"venue": null
+},
+{
+"date": "2027-01-26",
+"start": null,
+"end": null,
+"title": "Demo Club met Aram Santy",
+"artists": [
+"Aram Santy"
+],
+"kind": "club",
+"url": "https://www.trixonline.be/nl/event/demo-club-met-aram-santy-2",
 "venue": null
 }
 ]
@@ -4919,8 +4925,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "577ff5eabc91cf71",
-"t": 1798284652.9909935,
+"h": "75c3c1b762d96bee",
+"t": 1798312128.3303208,
 "e": []
 },
 "https://funke.gent/program": {
