@@ -172,8 +172,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "5c5b7880c3eaffd0",
-"t": 1798228883.8684294,
+"h": "514e252c3d4414c0",
+"t": 1798252778.2987094,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -2133,34 +2133,14 @@
 "e": []
 },
 "https://luister.club/program/": {
-"h": "ce01d03773497e66",
-"t": 1798199580.516011,
+"h": "8247a7ec1b2a6246",
+"t": 1798252952.4747763,
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
-"h": "b4ef9bebecd7b67e",
-"t": 1798056720.8092554,
+"h": "499bc6420ef9f4db",
+"t": 1798252961.7147171,
 "e": [
-{
-"date": "2026-12-25",
-"start": "21:00",
-"end": "03:00",
-"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
-"artists": [],
-"kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2026-12-25/",
-"venue": null
-},
-{
-"date": "2026-12-25",
-"start": "21:00",
-"end": "03:00",
-"title": "ALL I WANT FOR CHRISTMAS IS R&B – RECORD 1",
-"artists": [],
-"kind": "club",
-"url": "https://leidse-amsterdam.com/event/25-12-all-i-want-for-christmas-is-rb-record-1/",
-"venue": null
-},
 {
 "date": "2026-12-26",
 "start": "21:00",
@@ -2372,6 +2352,16 @@
 "artists": [],
 "kind": "club",
 "url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-20/",
+"venue": null
+},
+{
+"date": "2027-02-24",
+"start": null,
+"end": null,
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-24/",
 "venue": null
 }
 ]
@@ -2801,23 +2791,9 @@
 ]
 },
 "https://www.melkweg.nl/nl/agenda/?profile=Clubnacht": {
-"h": "9e6c390da95b9b13",
-"t": 1797972719.443572,
+"h": "44015d55078d090e",
+"t": 1798252875.4686584,
 "e": [
-{
-"date": "2026-12-22",
-"start": null,
-"end": null,
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon",
-"Alix",
-"JP aka Lonestriker"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-22-12-2026/",
-"venue": null
-},
 {
 "date": "2026-12-28",
 "start": null,
@@ -2995,6 +2971,20 @@
 "date": "2027-01-22",
 "start": null,
 "end": null,
+"title": "Fiesta Macumba",
+"artists": [
+"Fiesta Macumba Soundsystem",
+"DJ Ryad",
+"Latin Master"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-22",
+"start": null,
+"end": null,
 "title": "Italorator",
 "artists": [],
 "kind": "club",
@@ -3056,7 +3046,9 @@
 "start": null,
 "end": null,
 "title": "DJ Habibeats",
-"artists": [],
+"artists": [
+"DJ Habibeats"
+],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/dj-habibeats-28-01-2027/",
 "venue": null
@@ -3096,7 +3088,8 @@
 "title": "Blendsworld",
 "artists": [
 "Funky QLA",
-"Henry X b2b Piero Farho",
+"Henry X",
+"Piero Farho",
 "Kitty Amor",
 "Mörda",
 "Ricks",
@@ -3175,8 +3168,10 @@
 "artists": [
 "Ivy Lab",
 "Neffa-T",
-"Madam X b2b Thys",
-"Fryware b2b Minnie"
+"Madam X",
+"Thys",
+"Fryware",
+"Minnie"
 ],
 "kind": "club",
 "url": null,
@@ -3236,6 +3231,18 @@
 "date": "2027-02-19",
 "start": null,
 "end": null,
+"title": "Rinzen",
+"artists": [
+"Rinzen"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/rinzen-19-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-19",
+"start": null,
+"end": null,
 "title": "Zer00's Heroes",
 "artists": [],
 "kind": "club",
@@ -3250,6 +3257,16 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/liever-lesbies-20-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-26",
+"start": null,
+"end": null,
+"title": "Raving Charlie",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/raving-charlie-26-02-2027/",
 "venue": null
 }
 ]
@@ -3803,8 +3820,8 @@
 ]
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
-"h": "a25a9abad5f168e3",
-"t": 1798167382.0572762,
+"h": "51b4f642833d2c48",
+"t": 1798253095.6724398,
 "e": [
 {
 "date": "2026-12-27",
@@ -3815,16 +3832,6 @@
 "kind": "club",
 "url": "https://www.uitagendautrecht.nl/en/event/88910/vroegzat",
 "venue": "TivoliVredenburg"
-},
-{
-"date": "2026-12-31",
-"start": "20:00",
-"end": "04:00",
-"title": "New Year’s Eve at café Averechts",
-"artists": [],
-"kind": "club",
-"url": "https://www.uitagendautrecht.nl/en/event/135312/oud-nieuw-bij-cafe-averechts",
-"venue": "Café Averechts"
 },
 {
 "date": "2026-12-31",
@@ -3839,6 +3846,16 @@
 "kind": "club",
 "url": "https://www.uitagendautrecht.nl/en/event/150178/basis-nye-azzurro-lucky-done-gone-olivia-lensen",
 "venue": "Club BASIS"
+},
+{
+"date": "2026-12-31",
+"start": "20:00",
+"end": "04:00",
+"title": "New Year’s Eve at café Averechts",
+"artists": [],
+"kind": "club",
+"url": "https://www.uitagendautrecht.nl/en/event/135312/oud-nieuw-bij-cafe-averechts",
+"venue": "Café Averechts"
 }
 ]
 },
@@ -3849,7 +3866,7 @@
 },
 "https://be-ne-lux.bar/": {
 "h": "fcac60587f67a0cc",
-"t": 1797638046.8373337,
+"t": 1798252758.127215,
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
@@ -4074,23 +4091,13 @@
 },
 "https://sexyland.world/projects/events/": {
 "h": "94dad72c6ac8daca",
-"t": 1797638101.3465137,
+"t": 1798252798.7212582,
 "e": []
 },
 "https://nachbar.stager.co/shop/nachbar": {
-"h": "81e9519724a56dc7",
-"t": 1798199490.2514136,
+"h": "43d06114f82c7427",
+"t": 1798252843.1774325,
 "e": [
-{
-"date": "2026-12-25",
-"start": null,
-"end": null,
-"title": "Say Lez All night long",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-26",
 "start": null,
@@ -4911,8 +4918,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "577ff5eabc91cf71",
-"t": 1798199668.5249224,
+"h": "75c3c1b762d96bee",
+"t": 1798253169.7652423,
 "e": []
 },
 "https://funke.gent/program": {

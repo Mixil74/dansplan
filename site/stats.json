@@ -1,16 +1,16 @@
 {
- "day": "2026-12-25",
- "generated": "2026-12-25T20:05",
- "free_ok": 5,
+ "day": "2026-12-26",
+ "generated": "2026-12-26T02:46",
+ "free_ok": 9,
  "free_bad": 0,
- "total": 1328,
- "week": 259,
+ "total": 1282,
+ "week": 274,
  "ig_events": 0,
  "sources": 346,
- "sources_live": 60,
- "tonight": 21,
- "amsterdam_week": 94,
- "problems": 8,
- "subject": "Dansplan: 259 feesten deze week, 21 vanavond",
- "text": "Dansplan, 25-12-2026 (scrape van 2026-12-25T20:05, 464 s)\n\nFeesten op de kaart: 1328 (-2)\n  vanavond: 21\n  komende 7 dagen: 259 (+123), waarvan Amsterdam 94\n\nBronnen: 346 (+0), met minstens één feest: 60 (+0)\n  websites: 60 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 5 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (2): Doornroosje, Zojazz Stage\n\nMeldingen in de log (8):\n  19:58:44 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 403 detaillinks tot nu toe\n  19:59:19 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  19:59:21 Techno Airlines: detail https://www.technoairlines.com/event/echo-xmas-carista-franky-sticks-weena-2026-12-26-echo-xmas-carista-franky-sticks-rotterdam\n  20:02:34 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  20:04:31 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  20:04:46 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  20:04:58 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  gemini: 0 prompts op de betaalde key; gratis key 5 goed, 0 mislukt\n\nhttps://mixil74.github.io/dansplan/"
+ "sources_live": 45,
+ "tonight": 52,
+ "amsterdam_week": 106,
+ "problems": 23,
+ "subject": "Dansplan: 274 feesten deze week, 52 vanavond",
+ "text": "Dansplan, 26-12-2026 (scrape van 2026-12-26T02:46, 1194 s)\n\nFeesten op de kaart: 1282 (-46)\n  vanavond: 52\n  komende 7 dagen: 274 (+15), waarvan Amsterdam 106\n\nBronnen: 346 (+0), met minstens één feest: 45 (-15)\n  websites: 45 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 9 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (16): ANTIA, Ampere, Botanique, De Fik Garden, Garage Noord, Hemkade 48, Inter-City, Madam, PIP Den Haag, Pllek, TRAUM, Techno Airlines, TivoliVredenburg, Toffler, Trix …\n\nMeldingen in de log (23):\n  02:27:45 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 403 detaillinks tot nu toe\n  02:28:49 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:29:39 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:30:29 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:31:19 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:32:10 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:33:00 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:33:50 Techno Airlines: https://www.technoairlines.com/events/utrecht/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n\nhttps://mixil74.github.io/dansplan/"
 }

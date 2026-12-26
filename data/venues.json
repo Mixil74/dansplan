@@ -1875,6 +1875,12 @@
   "lat": 51.962727,
   "lon": 5.890231
  },
+ "geluid muren|antwerpen": {
+  "city": "Antwerpen",
+  "how": "source",
+  "lat": 51.228759,
+  "lon": 4.405154
+ },
  "gewolbe|keulen": {
   "city": "Keulen",
   "how": "source",
@@ -2926,6 +2932,12 @@
   "how": "source",
   "lat": 52.373351,
   "lon": 4.879541
+ },
+ "mps de ameland|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.404089,
+  "lon": 4.888392
  },
  "murmur kitchen|amsterdam": {
   "address": "Aambeeldstraat 60, 1021 KB Amsterdam",
