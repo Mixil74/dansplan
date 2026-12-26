@@ -172,8 +172,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "514e252c3d4414c0",
-"t": 1798252778.2987094,
+"h": "a8943ad372ae4c85",
+"t": 1798284026.621443,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -768,8 +768,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "c92d8b6ecf510c47",
-"t": 1798199473.9573247,
+"h": "a1ae2be4db2a81f9",
+"t": 1798284085.406664,
 "e": [
 {
 "date": "2026-12-27",
@@ -778,16 +778,23 @@
 "title": "Prunk / Benny Rodrigues / Boss Priester & more",
 "artists": [
 "Prunk",
-"Benny Rodrigues b2b Boss Priester",
-"Demi Riquísimo b2b Kamma",
+"Benny Rodrigues",
+"Boss Priester",
+"Demi Riquísimo",
+"Kamma",
 "dj sweet6teen",
 "Emvae",
-"Fabio Santos b2b Lizz.e",
+"Fabio Santos",
+"Lizz.e",
 "Loods",
-"Ammé b2b Luis Ripa",
-"Emmz b2b LI-YU",
-"Jesse Maas b2b Stef Davidse",
-"Moxes b2b Retromigration",
+"Ammé",
+"Luis Ripa",
+"Emmz",
+"LI-YU",
+"Jesse Maas",
+"Stef Davidse",
+"Moxes",
+"Retromigration",
 "DOA",
 "Roos Reijmers",
 "TINS"
@@ -807,10 +814,11 @@
 "Merel Helderman",
 "Kinetiks",
 "Loods",
-"DJ Frank B2B Jenny Cara",
+"DJ Frank",
+"Jenny Cara",
 "Kara Okay",
 "LYLO",
-"Mathijs Smit (live)",
+"Mathijs Smit",
 "S3PPA"
 ],
 "kind": "club",
@@ -835,7 +843,8 @@
 "end": "23:00",
 "title": "DIØN b2b Alignment 5HRS",
 "artists": [
-"DIØN B2B Alignment",
+"DIØN",
+"Alignment",
 "Alex Farell",
 "N00M1",
 "OLI’S"
@@ -869,7 +878,8 @@
 "Loods",
 "Arman John",
 "Azzurro",
-"DJ IP b2b Hurts",
+"DJ IP",
+"Hurts",
 "HANAA",
 "The Rocketman"
 ],
@@ -886,7 +896,8 @@
 "Burnski",
 "Caleb Laurenson",
 "Dennis Quin",
-"Eliza Rose b2b La La",
+"Eliza Rose",
+"La La",
 "Jesse Maas",
 "Mat Eclair",
 "Stefan Meser"
@@ -901,7 +912,8 @@
 "end": "23:00",
 "title": "DART B2B Kyle Starkey 5HRS",
 "artists": [
-"DART B2B Kyle Starkey"
+"DART",
+"Kyle Starkey"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/07-feb-thuishaven-w-dart-b2b-kyle-starkey-5hrs-tra/",
@@ -953,16 +965,32 @@
 "title": "Charlie Sparks / David Löhlein / NYRA & more",
 "artists": [
 "Charlie Sparks",
-"Alycia Bezgo b2b David Löhlein",
+"Alycia Bezgo",
+"David Löhlein",
 "Ammara",
-"Biianco b2b Franck",
-"DJ Cringey b2b Toximami",
+"Biianco",
+"Franck",
+"DJ Cringey",
+"Toximami",
 "NYRA",
-"Storm b2b THISO",
+"Storm",
+"THISO",
 "Trias Kinetica"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/21-feb-thuishaven-w-alycia-bezgo-b2b-david-lohlein-more-tra/",
+"venue": null
+},
+{
+"date": "2027-02-24",
+"start": "13:00",
+"end": "23:00",
+"title": "Prunk 10HRS",
+"artists": [
+"Prunk"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/27-feb-prunk-10hrs-hou/",
 "venue": null
 }
 ]
@@ -1568,21 +1596,31 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "34525a5a5f50e610",
-"t": 1798143048.4497886,
+"h": "93985bafb1f1021e",
+"t": 1798284208.4826777,
 "e": [
 {
-"date": "2025-12-31",
+"date": "2026-12-31",
+"start": "21:00",
+"end": null,
+"title": "Het Goede Voornemen",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/het-goede-voornemen/2950706",
+"venue": "Tolhuistuin"
+},
+{
+"date": "2026-12-31",
 "start": "22:00",
 "end": null,
 "title": "WaveCave",
 "artists": [],
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/wavecave/2960363",
-"venue": "de Kelder"
+"venue": "Kelder"
 },
 {
-"date": "2026-01-08",
+"date": "2027-01-08",
 "start": "23:59",
 "end": null,
 "title": "ICONIC",
@@ -1592,17 +1630,7 @@
 "venue": null
 },
 {
-"date": "2026-01-14",
-"start": "23:59",
-"end": null,
-"title": "DIP - CLUB KIDS Presents: LUXTURA",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2026-01-16",
+"date": "2027-01-16",
 "start": "23:59",
 "end": null,
 "title": "DAY 16",
@@ -1612,7 +1640,7 @@
 "venue": "Parallel"
 },
 {
-"date": "2026-01-22",
+"date": "2027-01-22",
 "start": "23:59",
 "end": null,
 "title": "Distant",
@@ -1622,7 +1650,7 @@
 "venue": null
 },
 {
-"date": "2026-01-23",
+"date": "2027-01-23",
 "start": "20:00",
 "end": null,
 "title": "PAX-ROMANA × PRNCPTL: RITVS CORPORIS II",
@@ -1632,7 +1660,7 @@
 "venue": null
 },
 {
-"date": "2026-01-23",
+"date": "2027-01-23",
 "start": "23:59",
 "end": null,
 "title": "La Casa del Perreo",
@@ -1642,7 +1670,7 @@
 "venue": "Parallel"
 },
 {
-"date": "2026-02-18",
+"date": "2027-02-18",
 "start": "22:00",
 "end": null,
 "title": "CONFESS",
@@ -1652,7 +1680,7 @@
 "venue": null
 },
 {
-"date": "2026-02-19",
+"date": "2027-02-19",
 "start": "23:59",
 "end": null,
 "title": "The Gardens of Babylon: Be Svendsen All Night Long",
@@ -1664,7 +1692,7 @@
 "venue": "Parallel"
 },
 {
-"date": "2026-02-20",
+"date": "2027-02-20",
 "start": "23:59",
 "end": null,
 "title": "TWOFACED",
@@ -2133,13 +2161,13 @@
 "e": []
 },
 "https://luister.club/program/": {
-"h": "8247a7ec1b2a6246",
-"t": 1798252952.4747763,
+"h": "ce01d03773497e66",
+"t": 1798284278.547447,
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
-"h": "499bc6420ef9f4db",
-"t": 1798252961.7147171,
+"h": "ae4d295711c0e5b5",
+"t": 1798284286.546092,
 "e": [
 {
 "date": "2026-12-26",
@@ -2165,7 +2193,7 @@
 "date": "2026-12-30",
 "start": "21:00",
 "end": "05:00",
-"title": "THE NIGHT BEFORE – THE PRE-NYE EDITION",
+"title": "WEDNESDAY 30.12.2026: THE NIGHT BEFORE – THE PRE-NYE EDITION",
 "artists": [
 "OSCAR OSORIO",
 "JAY BROOKLYN"
@@ -2352,16 +2380,6 @@
 "artists": [],
 "kind": "club",
 "url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-20/",
-"venue": null
-},
-{
-"date": "2027-02-24",
-"start": null,
-"end": null,
-"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
-"artists": [],
-"kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-24/",
 "venue": null
 }
 ]
@@ -2673,7 +2691,7 @@
 },
 "https://www.kabulagogo.nl/agenda": {
 "h": "814be674bb1daf7b",
-"t": 1797661937.6970718,
+"t": 1798284375.8099353,
 "e": [
 {
 "date": "2027-01-01",
@@ -3870,8 +3888,8 @@
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
-"h": "a5fb9f231402fc3c",
-"t": 1798199434.8052306,
+"h": "27e714ca7c62af52",
+"t": 1798284021.7408879,
 "e": []
 },
 "https://radioradio.radio/club": {
@@ -4095,8 +4113,8 @@
 "e": []
 },
 "https://nachbar.stager.co/shop/nachbar": {
-"h": "43d06114f82c7427",
-"t": 1798252843.1774325,
+"h": "8677f9be7108280e",
+"t": 1798284145.040786,
 "e": [
 {
 "date": "2026-12-26",
@@ -4421,26 +4439,9 @@
 ]
 },
 "https://gewoelbe.club/": {
-"h": "f254c63a74296f90",
-"t": 1798199640.8123817,
+"h": "8b9aa4dfacacf067",
+"t": 1798284532.9064717,
 "e": [
-{
-"date": "2026-12-25",
-"start": "23:00",
-"end": null,
-"title": "Phonovision",
-"artists": [
-"Bergen",
-"Various Identities",
-"Carluschka",
-"Mathilda",
-"DJ Fucks Himself",
-"HiHat"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-26",
 "start": "23:00",
@@ -4455,7 +4456,7 @@
 "Lemsn"
 ],
 "kind": "club",
-"url": null,
+"url": "https://gewoelbe.club/about",
 "venue": null
 },
 {
@@ -4470,7 +4471,7 @@
 "Marcel Janovsky"
 ],
 "kind": "club",
-"url": null,
+"url": "https://gewoelbe.club/about",
 "venue": null
 },
 {
@@ -4487,7 +4488,7 @@
 "Ole B/P"
 ],
 "kind": "club",
-"url": null,
+"url": "https://gewoelbe.club/about",
 "venue": null
 },
 {
@@ -4503,7 +4504,7 @@
 "Jørdy"
 ],
 "kind": "club",
-"url": null,
+"url": "https://gewoelbe.club/about",
 "venue": null
 },
 {
@@ -4515,7 +4516,7 @@
 "Jonathan Kaspar"
 ],
 "kind": "club",
-"url": "https://gewoelbe.ticket.io/vWChaKYT/",
+"url": "https://gewoelbe.ticket.io/QuwyRKcN/",
 "venue": null
 },
 {
@@ -4529,7 +4530,7 @@
 "Krackk"
 ],
 "kind": "club",
-"url": "https://t.rausgegangen.de/tickets/klubnacht-w-jonathan-kaspar",
+"url": "https://rausgegangen.de/events/klubnacht-w-ephie-estella-boersma-krackk-0/",
 "venue": null
 },
 {
@@ -4908,8 +4909,8 @@
 "e": []
 },
 "https://www.antwerpexpo.be/kalender/": {
-"h": "ef3a1413a519c1ff",
-"t": 1798199662.1215427,
+"h": "c9eacee9eef451a3",
+"t": 1798284625.1287916,
 "e": []
 },
 "https://cafe-au-lait.be/our-events/": {
@@ -4918,8 +4919,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "75c3c1b762d96bee",
-"t": 1798253169.7652423,
+"h": "577ff5eabc91cf71",
+"t": 1798284652.9909935,
 "e": []
 },
 "https://funke.gent/program": {
