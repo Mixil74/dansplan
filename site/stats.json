@@ -1,16 +1,16 @@
 {
- "day": "2026-12-26",
- "generated": "2026-12-26T19:09",
- "free_ok": 4,
+ "day": "2026-12-27",
+ "generated": "2026-12-27T01:57",
+ "free_ok": 13,
  "free_bad": 0,
- "total": 1303,
- "week": 286,
+ "total": 1236,
+ "week": 254,
  "ig_events": 0,
  "sources": 346,
- "sources_live": 48,
- "tonight": 58,
- "amsterdam_week": 113,
- "problems": 18,
- "subject": "Dansplan: 286 feesten deze week, 58 vanavond",
- "text": "Dansplan, 26-12-2026 (scrape van 2026-12-26T19:09, 625 s)\n\nFeesten op de kaart: 1303 (-25)\n  vanavond: 58\n  komende 7 dagen: 286 (+27), waarvan Amsterdam 113\n\nBronnen: 346 (+0), met minstens één feest: 48 (-12)\n  websites: 48 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 4 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (14): ANTIA, Ampere, Botanique, Charlatan, De Fik Garden, Garage Noord, Hemkade 48, Inter-City, Madam, PIP Den Haag, Pllek, TRAUM, Toffler, Worm\n\nMeldingen in de log (18):\n  18:59:59 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 403 detaillinks tot nu toe\n  19:02:30 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  19:02:31 Techno Airlines: detail https://www.technoairlines.com/event/madam-by-night-invites-basics-recording-madam-2027-02-26 mislukt: 429 Client Error: Too Ma\n  19:02:39 Techno Airlines: detail https://www.technoairlines.com/event/madam-by-night-invites-guerrilla-x-zeitgeist-madam-2027-02-27 mislukt: 429 Client Error: T\n  19:02:40 Techno Airlines: detail https://www.technoairlines.com/event/echo-xmas-carista-franky-sticks-weena-2026-12-26-echo-xmas-carista-franky-sticks-rotterdam\n  19:02:55 Techno Airlines: detail https://www.technoairlines.com/event/love-transmission-with-ays-kuriosa-cultus-2027-01-29 mislukt: 429 Client Error: Too Many R\n  19:02:57 Techno Airlines: detail https://www.technoairlines.com/event/nw-presents-angerfist-nowwow-2027-01-30 mislukt: 429 Client Error: Too Many Requests for u\n  19:03:06 Techno Airlines: detail https://www.technoairlines.com/event/toffler-presents-cam-stockman-toffler-2027-02-13 mislukt: 429 Client Error: Too Many Reque\n\nhttps://mixil74.github.io/dansplan/"
+ "sources_live": 57,
+ "tonight": 26,
+ "amsterdam_week": 112,
+ "problems": 10,
+ "subject": "Dansplan: 254 feesten deze week, 26 vanavond",
+ "text": "Dansplan, 27-12-2026 (scrape van 2026-12-27T01:57, 978 s)\n\nFeesten op de kaart: 1236 (-67)\n  vanavond: 26\n  komende 7 dagen: 254 (-32), waarvan Amsterdam 112\n\nBronnen: 346 (+0), met minstens één feest: 57 (+9)\n  websites: 57 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 13 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (7): Club Leidse, Franky Rizardo presents More To Life, I amsterdam clubbing p2, Melkweg, Mono, Poppodium De Kade, Salon des Amateurs\n\nMeldingen in de log (10):\n  01:42:20 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 403 detaillinks tot nu toe\n  01:48:20 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  01:52:04 Poppodium De Kade: https://dekadezaandam.nl mislukt: HTTPSConnectionPool(host='dekadezaandam.nl', port=443): Max retries exceeded with url: / (Caused b\n  01:52:30 Franky Rizardo presents More To Life: https://joyxflowfestival.nl mislukt: HTTPSConnectionPool(host='joyxflowfestival.nl', port=443): Max retries excee\n  01:54:19 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  01:55:37 agenda: Club Leidse: HTTPSConnectionPool(host='leidse-amsterdam.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSC\n  01:56:42 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  01:56:57 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n\nhttps://mixil74.github.io/dansplan/"
 }
