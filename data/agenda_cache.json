@@ -177,19 +177,9 @@
 "e": []
 },
 "https://garagenoord.com/club": {
-"h": "68445db712d7d08b",
-"t": 1798336385.2819133,
+"h": "f36fe0f9b1f23db3",
+"t": 1798370753.2771049,
 "e": [
-{
-"date": "2026-12-26",
-"start": null,
-"end": null,
-"title": "Wedergeboorte by Pacific Ondergronds x KRUISPUNT",
-"artists": [],
-"kind": "club",
-"url": "https://garagenoord.com/club/pacific-ondergronds-x-kruispunt",
-"venue": null
-},
 {
 "date": "2027-01-08",
 "start": null,
@@ -438,24 +428,9 @@
 ]
 },
 "https://radion.amsterdam/program/": {
-"h": "e36307e6b9627819",
-"t": 1797993890.0851808,
+"h": "dfd8dd9edd91d45b",
+"t": 1798370775.015657,
 "e": [
-{
-"date": "2026-12-26",
-"start": null,
-"end": null,
-"title": "RADION Invites VULGED",
-"artists": [
-"Beau Didier",
-"Isaiah",
-"Marie-Julie",
-"Paula Koski"
-],
-"kind": "club",
-"url": "https://radion.amsterdam/program/radion-invites-vulged/",
-"venue": null
-},
 {
 "date": "2026-12-31",
 "start": null,
@@ -1450,7 +1425,7 @@
 },
 "https://www.toffler.nl/club/": {
 "h": "370811f0c7caba1c",
-"t": 1797762480.3530486,
+"t": 1798370826.499793,
 "e": [
 {
 "date": "2027-01-01",
@@ -1458,17 +1433,12 @@
 "end": "05:00",
 "title": "TOFFLER Presents NYE 2027",
 "artists": [
-"Auke",
-"Natural Born Chiller",
+"Auke B2B Natural Born Chiller",
 "Benny Rodrigues",
-"BRUV",
-"Raphaelito",
-"Changi",
-"JAYC",
-"Goodlife",
-"Labba",
-"Lexi",
-"Miles",
+"BRUV B2B Raphaelito",
+"Changi B2B JAYC",
+"Goodlife B2B Labba",
+"Lexi B2B Miles",
 "Michel de Hey"
 ],
 "kind": "club",
@@ -1482,7 +1452,7 @@
 "title": "TOFFLER Presents Toffler Talents Techno",
 "artists": [],
 "kind": "club",
-"url": "https://forms.gle/jkZHbyqhq3EUaTfd9",
+"url": "https://shop.paylogic.com/e1ea0621c64e4cbca155662a613dc0a1",
 "venue": null
 },
 {
@@ -1492,7 +1462,7 @@
 "title": "TOFFLER Presents Toffler Talents House",
 "artists": [],
 "kind": "club",
-"url": "https://forms.gle/4NyZrc2qqN2V3tGM8",
+"url": "https://shop.paylogic.com/891e1d55e3f642999f1cf7d15fd0af01",
 "venue": null
 },
 {
@@ -1504,7 +1474,7 @@
 "D|K|OXY"
 ],
 "kind": "club",
-"url": "https://shop.paylogic.com/e1ea0621c64e4cbca155662a613dc0a1",
+"url": "https://shop.paylogic.com/87cfc4c94ed9433b9387ea16eed1ddaa",
 "venue": null
 },
 {
@@ -1514,17 +1484,13 @@
 "title": "TOFFLER Presents Anderdox and friends",
 "artists": [
 "Anderdox",
-"A.N.D.",
-"Angello Morello",
-"Edson Cesar",
-"Lozo",
-"G-No",
-"Rejacket",
-"Melissa Eliza",
-"Youz"
+"A.N.D. B2B Angello Morello",
+"Edson Cesar B2B Lozo",
+"G-No b2b Rejacket",
+"Melissa Eliza B2B Youz"
 ],
 "kind": "club",
-"url": "https://shop.paylogic.com/891e1d55e3f642999f1cf7d15fd0af01",
+"url": "https://shop.paylogic.com/fdd94775a86f4091bda3edb6100c3877",
 "venue": null
 },
 {
@@ -1539,7 +1505,7 @@
 "NADIA"
 ],
 "kind": "club",
-"url": "https://shop.paylogic.com/87cfc4c94ed9433b9387ea16eed1ddaa",
+"url": "https://shop.paylogic.com/1fd41ef06b8440148fc133282c998598",
 "venue": null
 },
 {
@@ -1550,12 +1516,11 @@
 "artists": [
 "ATRIP",
 "Moody Mehran",
-"RSCL",
-"From Orbit",
+"RSCL B2B From Orbit",
 "NIKKI"
 ],
 "kind": "club",
-"url": "https://shop.paylogic.com/fdd94775a86f4091bda3edb6100c3877",
+"url": null,
 "venue": null
 },
 {
@@ -1569,7 +1534,7 @@
 "CHESS"
 ],
 "kind": "club",
-"url": "https://shop.paylogic.com/1fd41ef06b8440148fc133282c998598",
+"url": null,
 "venue": null
 }
 ]
@@ -1688,8 +1653,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "5092a0ffafb32efe",
-"t": 1798336465.139856,
+"h": "ec2439e32447ff0d",
+"t": 1798370831.7621639,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1829,21 +1794,9 @@
 ]
 },
 "https://complexmaastricht.nl/agenda": {
-"h": "0cd3e0ebb5df6e75",
-"t": 1797941376.372122,
+"h": "2c93a65c81c7faf5",
+"t": 1798370838.5556245,
 "e": [
-{
-"date": "2026-12-26",
-"start": null,
-"end": null,
-"title": "Claydrum presents KUKO (3 Hour Set)",
-"artists": [
-"KUKO"
-],
-"kind": "club",
-"url": "https://complexmaastricht.nl/agenda/claydrum-26-12-26",
-"venue": null
-},
 {
 "date": "2026-12-31",
 "start": null,
@@ -1963,6 +1916,18 @@
 "artists": [],
 "kind": "club",
 "url": "https://complexmaastricht.nl/agenda/restricted-moments-tour-20-02-27",
+"venue": null
+},
+{
+"date": "2027-02-25",
+"start": null,
+"end": null,
+"title": "Drift Theory presents Sem Jacobs",
+"artists": [
+"Sem Jacobs"
+],
+"kind": "club",
+"url": "https://complexmaastricht.nl/agenda/drift-theory-26-02-27",
 "venue": null
 }
 ]
@@ -2150,37 +2115,17 @@
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
-"h": "ae4d295711c0e5b5",
-"t": 1798284286.546092,
+"h": "0d2cbe45deb3e96e",
+"t": 1798370882.310416,
 "e": [
-{
-"date": "2026-12-26",
-"start": "21:00",
-"end": "03:00",
-"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
-"artists": [],
-"kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2026-12-26/",
-"venue": null
-},
-{
-"date": "2026-12-26",
-"start": "21:00",
-"end": "03:00",
-"title": "ALL I WANT FOR CHRISTMAS IS R&B – RECORD 2",
-"artists": [],
-"kind": "club",
-"url": "https://leidse-amsterdam.com/event/all-i-want-for-christmas-is-rb-record-2-26-12-2026/",
-"venue": null
-},
 {
 "date": "2026-12-30",
 "start": "21:00",
 "end": "05:00",
-"title": "WEDNESDAY 30.12.2026: THE NIGHT BEFORE – THE PRE-NYE EDITION",
+"title": "THE NIGHT BEFORE – THE PRE-NYE EDITION",
 "artists": [
-"OSCAR OSORIO",
-"JAY BROOKLYN"
+"Oscar Osorio",
+"Jay Brooklyn"
 ],
 "kind": "club",
 "url": "https://leidse-amsterdam.com/event/6429/",
@@ -2460,30 +2405,9 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "ddcc8fabf99f65ed",
-"t": 1798143111.8185208,
-"e": [
-{
-"date": "2026-12-26",
-"start": null,
-"end": null,
-"title": "Y2Kerst",
-"artists": [],
-"kind": "club",
-"url": "https://www.tivolivredenburg.nl/agenda/30258242/y2kerst-26-12-2026",
-"venue": null
-},
-{
-"date": "2026-12-27",
-"start": null,
-"end": null,
-"title": "VroegZat",
-"artists": [],
-"kind": "club",
-"url": "https://www.tivolivredenburg.nl/agenda/15743308/vroegzat-27-12-2026",
-"venue": null
-}
-]
+"h": "b56a60f08fde8278",
+"t": 1798370889.8776522,
+"e": []
 },
 "https://www.wibar.nl/program": {
 "h": "ba5e88af148477c5",
@@ -3601,18 +3525,18 @@
 "e": []
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
-"h": "51b4f642833d2c48",
-"t": 1798253095.6724398,
+"h": "c913cde4409dc59b",
+"t": 1798370924.118709,
 "e": [
 {
-"date": "2026-12-27",
-"start": "19:00",
-"end": "23:00",
-"title": "VroegZat",
+"date": "2026-12-31",
+"start": "20:00",
+"end": "04:00",
+"title": "New Year’s Eve at café Averechts",
 "artists": [],
 "kind": "club",
-"url": "https://www.uitagendautrecht.nl/en/event/88910/vroegzat",
-"venue": "TivoliVredenburg"
+"url": "https://www.uitagendautrecht.nl/en/event/135312/oud-nieuw-bij-cafe-averechts",
+"venue": "Café Averechts"
 },
 {
 "date": "2026-12-31",
@@ -3627,16 +3551,6 @@
 "kind": "club",
 "url": "https://www.uitagendautrecht.nl/en/event/150178/basis-nye-azzurro-lucky-done-gone-olivia-lensen",
 "venue": "Club BASIS"
-},
-{
-"date": "2026-12-31",
-"start": "20:00",
-"end": "04:00",
-"title": "New Year’s Eve at café Averechts",
-"artists": [],
-"kind": "club",
-"url": "https://www.uitagendautrecht.nl/en/event/135312/oud-nieuw-bij-cafe-averechts",
-"venue": "Café Averechts"
 }
 ]
 },
@@ -3651,8 +3565,8 @@
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
-"h": "27e714ca7c62af52",
-"t": 1798284021.7408879,
+"h": "1f914b58ac653b62",
+"t": 1798370747.4475553,
 "e": []
 },
 "https://radioradio.radio/club": {
@@ -4128,21 +4042,9 @@
 "e": []
 },
 "https://whitehouse.nl/ticketshop/": {
-"h": "048b533fc48c5c39",
-"t": 1797785939.9095926,
+"h": "a7765798ac44ffdd",
+"t": 1798370913.7754817,
 "e": [
-{
-"date": "2026-12-26",
-"start": null,
-"end": null,
-"title": "Get Menesix x Whitehouse",
-"artists": [
-"Menesix"
-],
-"kind": "club",
-"url": "https://weeztix.shop/vnvd4qyb",
-"venue": null
-},
 {
 "date": "2026-12-31",
 "start": null,
@@ -4158,9 +4060,7 @@
 "start": null,
 "end": null,
 "title": "Bibi",
-"artists": [
-"Bibi"
-],
+"artists": [],
 "kind": "club",
 "url": "https://sales.ticketing.cm.com/bibi0101whitehouse/",
 "venue": null
@@ -4178,26 +4078,9 @@
 ]
 },
 "https://gewoelbe.club/": {
-"h": "8b9aa4dfacacf067",
-"t": 1798284532.9064717,
+"h": "c62940d58c91647a",
+"t": 1798370927.7854905,
 "e": [
-{
-"date": "2026-12-26",
-"start": "23:00",
-"end": null,
-"title": "Klubnacht",
-"artists": [
-"DJ Brause",
-"Summe Total",
-"Greta Perola",
-"Medea",
-"Sedaction",
-"Lemsn"
-],
-"kind": "club",
-"url": "https://gewoelbe.club/about",
-"venue": null
-},
 {
 "date": "2026-12-27",
 "start": "15:00",
@@ -4210,7 +4093,7 @@
 "Marcel Janovsky"
 ],
 "kind": "club",
-"url": "https://gewoelbe.club/about",
+"url": null,
 "venue": null
 },
 {
@@ -4219,15 +4102,12 @@
 "end": null,
 "title": "One Last Night",
 "artists": [
-"AMSL",
-"Anatoli",
-"DCHM",
-"Vlizz",
-"Marcus Worgull",
-"Ole B/P"
+"AMSL & Anatoli",
+"DCHM & Vlizz",
+"Marcus Worgull & Ole B/P"
 ],
 "kind": "club",
-"url": "https://gewoelbe.club/about",
+"url": "https://gewoelbe.ticket.io/UPn8YTrc/",
 "venue": null
 },
 {
@@ -4236,14 +4116,11 @@
 "end": null,
 "title": "One New Day",
 "artists": [
-"Anna",
-"Denis Stockhausen",
-"Ramón",
-"Josiane",
-"Jørdy"
+"Anna & Denis Stockhausen & Ramón",
+"Josiane & Jørdy"
 ],
 "kind": "club",
-"url": "https://gewoelbe.club/about",
+"url": null,
 "venue": null
 },
 {
@@ -4255,7 +4132,7 @@
 "Jonathan Kaspar"
 ],
 "kind": "club",
-"url": "https://gewoelbe.ticket.io/QuwyRKcN/",
+"url": "https://gewoelbe.ticket.io/Ntk9r2kF/",
 "venue": null
 },
 {
@@ -4622,8 +4499,8 @@
 ]
 },
 "https://www.trixonline.be/nl/programma": {
-"h": "c1fec1568aa50c85",
-"t": 1798336616.490897,
+"h": "216762d1f21b9b62",
+"t": 1798370939.4200833,
 "e": [
 {
 "date": "2027-01-22",
@@ -4658,8 +4535,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "75c3c1b762d96bee",
-"t": 1798312128.3303208,
+"h": "577ff5eabc91cf71",
+"t": 1798370947.2510288,
 "e": []
 },
 "https://funke.gent/program": {
@@ -4894,25 +4771,9 @@
 "e": []
 },
 "https://www.salondesamateurs.de/": {
-"h": "fa31a57bde11ffc9",
-"t": 1797847877.650059,
-"e": [
-{
-"date": "2026-12-26",
-"start": "22:00",
-"end": null,
-"title": "Family Affair 2026",
-"artists": [
-"Frank D'Arpino",
-"Arne Bunjes",
-"Loma Doom",
-"Philipp Otterbach"
-],
-"kind": "club",
-"url": null,
-"venue": null
-}
-]
+"h": "86c83f45d932f135",
+"t": 1798370959.802045,
+"e": []
 },
 "https://brasseriedelamule.wixsite.com/mule": {
 "h": "38ca631f66883646",

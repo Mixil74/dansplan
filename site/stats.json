@@ -1,16 +1,16 @@
 {
  "day": "2026-12-27",
- "generated": "2026-12-27T01:57",
- "free_ok": 13,
+ "generated": "2026-12-27T11:29",
+ "free_ok": 14,
  "free_bad": 0,
- "total": 1236,
- "week": 254,
+ "total": 1253,
+ "week": 253,
  "ig_events": 0,
  "sources": 346,
- "sources_live": 57,
- "tonight": 26,
+ "sources_live": 59,
+ "tonight": 25,
  "amsterdam_week": 112,
- "problems": 10,
- "subject": "Dansplan: 254 feesten deze week, 26 vanavond",
- "text": "Dansplan, 27-12-2026 (scrape van 2026-12-27T01:57, 978 s)\n\nFeesten op de kaart: 1236 (-67)\n  vanavond: 26\n  komende 7 dagen: 254 (-32), waarvan Amsterdam 112\n\nBronnen: 346 (+0), met minstens één feest: 57 (+9)\n  websites: 57 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 13 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (7): Club Leidse, Franky Rizardo presents More To Life, I amsterdam clubbing p2, Melkweg, Mono, Poppodium De Kade, Salon des Amateurs\n\nMeldingen in de log (10):\n  01:42:20 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 403 detaillinks tot nu toe\n  01:48:20 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  01:52:04 Poppodium De Kade: https://dekadezaandam.nl mislukt: HTTPSConnectionPool(host='dekadezaandam.nl', port=443): Max retries exceeded with url: / (Caused b\n  01:52:30 Franky Rizardo presents More To Life: https://joyxflowfestival.nl mislukt: HTTPSConnectionPool(host='joyxflowfestival.nl', port=443): Max retries excee\n  01:54:19 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  01:55:37 agenda: Club Leidse: HTTPSConnectionPool(host='leidse-amsterdam.com', port=443): Max retries exceeded with url: / (Caused by NewConnectionError(\"HTTPSC\n  01:56:42 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  01:56:57 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n\nhttps://mixil74.github.io/dansplan/"
+ "problems": 7,
+ "subject": "Dansplan: 253 feesten deze week, 25 vanavond",
+ "text": "Dansplan, 27-12-2026 (scrape van 2026-12-27T11:29, 775 s)\n\nFeesten op de kaart: 1253 (-50)\n  vanavond: 25\n  komende 7 dagen: 253 (-33), waarvan Amsterdam 112\n\nBronnen: 346 (+0), met minstens één feest: 59 (+11)\n  websites: 59 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 14 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (5): I amsterdam clubbing p2, Melkweg, Mono, Salon des Amateurs, TivoliVredenburg\n\nMeldingen in de log (7):\n  11:17:38 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 403 detaillinks tot nu toe\n  11:19:38 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  11:27:03 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  11:28:48 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  11:28:59 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  11:29:11 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  gemini: 0 prompts op de betaalde key; gratis key 14 goed, 0 mislukt\n\nhttps://mixil74.github.io/dansplan/"
 }

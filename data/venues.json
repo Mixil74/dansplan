@@ -65,6 +65,12 @@
   "lat": 52.312162,
   "lon": 4.944669
  },
+ "afterhour nr 4 former silq|dusseldorf": {
+  "city": "Düsseldorf",
+  "how": "source",
+  "lat": 51.23,
+  "lon": 6.77
+ },
  "ahoy rotterdam|rotterdam": {
   "city": "Rotterdam",
   "how": "source",

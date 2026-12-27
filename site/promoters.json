@@ -2222,6 +2222,26 @@
   "is_venue": true
  },
  {
+  "name": "JOY Events",
+  "ra": null,
+  "instagram": "joy_official_nl",
+  "website": "https://www.joy-events.nl/",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Franky Rizardo presents More To Life"
+  ],
+  "events": 2,
+  "venues": [
+   "Ziggo Dome"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-30",
+  "is_venue": false
+ },
+ {
   "name": "Gietijzer Utrecht",
   "ra": null,
   "instagram": null,
@@ -2284,6 +2304,26 @@
   "is_venue": false
  },
  {
+  "name": "Paradiso Noord / Tolhuistuin",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/scientist-parallel-2027-02-11",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 2,
+  "venues": [
+   "Paradiso Noord / Tolhuistuin"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-02-11",
+  "is_venue": true
+ },
+ {
   "name": "Teletech",
   "ra": "https://ra.co/promoters/76682",
   "instagram": "teletechuk",
@@ -2308,7 +2348,7 @@
   "ra": "https://ra.co/promoters/103150",
   "instagram": null,
   "website": "https://linktr.ee/lasterclub/",
-  "followers": 991,
+  "followers": 992,
   "area": "Madrid",
   "sources": [
    "Resident Advisor"
@@ -2328,7 +2368,7 @@
   "ra": "https://ra.co/promoters/111202",
   "instagram": null,
   "website": "https://www.instagram.com/heisss.berlin/",
-  "followers": 721,
+  "followers": 720,
   "area": "Berlin",
   "sources": [
    "Resident Advisor"
@@ -4400,6 +4440,26 @@
   "is_venue": false
  },
  {
+  "name": "U92 NL",
+  "ra": "https://ra.co/promoters/199547",
+  "instagram": null,
+  "website": null,
+  "followers": 1,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Maassilo"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2026-12-27",
+  "is_venue": false
+ },
+ {
   "name": "The Swamp Klub",
   "ra": "https://ra.co/promoters/196474",
   "instagram": null,
@@ -4860,26 +4920,6 @@
   "is_venue": true
  },
  {
-  "name": "U92 NL",
-  "ra": "https://ra.co/promoters/199547",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Rotterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Maassilo"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2026-12-27",
-  "is_venue": false
- },
- {
   "name": "Bundes Punk Disko Land",
   "ra": "https://ra.co/promoters/198680",
   "instagram": null,
@@ -4937,26 +4977,6 @@
    "Rembrandtplein"
   ],
   "next": "2026-12-30",
-  "is_venue": true
- },
- {
-  "name": "De Club",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/nye-26-27-%c2%b7-house-techno-classics-de-club-2026-12-31-nye-26-27-house-techno-classics-eindhoven-de-clu",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "De Club"
-  ],
-  "cities": [
-   "Eindhoven"
-  ],
-  "next": "2026-12-31",
   "is_venue": true
  },
  {
@@ -5618,6 +5638,26 @@
   ],
   "next": "2027-01-01",
   "is_venue": true
+ },
+ {
+  "name": "Olivia",
+  "ra": "https://ra.co/promoters/171833",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Barcelona",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Afterhour Nr.4 (Former Silq)"
+  ],
+  "cities": [
+   "Düsseldorf"
+  ],
+  "next": "2027-01-01",
+  "is_venue": false
  },
  {
   "name": "GreenKomm",
@@ -7586,26 +7626,6 @@
   "events": 1,
   "venues": [
    "Kadinsky Cafe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-02-13",
-  "is_venue": true
- },
- {
-  "name": "Paradiso Noord / Tolhuistuin",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/jigitz-paradiso-noord-tolhuistuin-2027-02-13",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Paradiso Noord / Tolhuistuin"
   ],
   "cities": [
    "Amsterdam"
