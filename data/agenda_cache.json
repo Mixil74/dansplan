@@ -172,8 +172,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "514e252c3d4414c0",
-"t": 1798311854.3365026,
+"h": "a8943ad372ae4c85",
+"t": 1798398205.8621116,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -1653,8 +1653,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "ec2439e32447ff0d",
-"t": 1798370831.7621639,
+"h": "893348045924cd1e",
+"t": 1798398276.9789896,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1943,8 +1943,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "e3af37d557194427",
-"t": 1798336487.4519346,
+"h": "f397aabfa68b7be3",
+"t": 1798398300.147091,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -2405,9 +2405,20 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "b56a60f08fde8278",
-"t": 1798370889.8776522,
-"e": []
+"h": "9d2d70ad8bfc969a",
+"t": 1798398331.3079462,
+"e": [
+{
+"date": "2026-12-28",
+"start": null,
+"end": null,
+"title": "40UP Big Bang",
+"artists": [],
+"kind": "club",
+"url": "https://www.tivolivredenburg.nl/agenda/81933241/40up-big-bang-28-12-2026",
+"venue": null
+}
+]
 },
 "https://www.wibar.nl/program": {
 "h": "ba5e88af148477c5",
@@ -4238,8 +4249,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "92cfd968e0778654",
-"t": 1798229079.064678,
+"h": "6ba5b46dd3d415b1",
+"t": 1798398376.933232,
 "e": [
 {
 "date": "2027-01-30",
@@ -4499,8 +4510,8 @@
 ]
 },
 "https://www.trixonline.be/nl/programma": {
-"h": "216762d1f21b9b62",
-"t": 1798370939.4200833,
+"h": "c1fec1568aa50c85",
+"t": 1798398471.2148056,
 "e": [
 {
 "date": "2027-01-22",
@@ -4535,8 +4546,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "577ff5eabc91cf71",
-"t": 1798370947.2510288,
+"h": "75c3c1b762d96bee",
+"t": 1798398510.2199836,
 "e": []
 },
 "https://funke.gent/program": {
@@ -4687,27 +4698,14 @@
 ]
 },
 "https://ampere-antwerp.com/program/": {
-"h": "6990f52cfa8d7b6c",
-"t": 1797847351.4708714,
+"h": "3cbabedd2032f90c",
+"t": 1798398514.8428187,
 "e": [
 {
-"date": "2026-12-27",
-"start": "16:00",
-"end": null,
-"title": "Sunday Matinée presents: Daniel Bell aka DBX & Ion Ludwig (live) – DAY TIME",
-"artists": [
-"Daniel Bell",
-"Ion Ludwig"
-],
-"kind": "club",
-"url": "https://ampere-antwerp.com/?p=220981",
-"venue": null
-},
-{
-"date": "2026-12-31",
+"date": "2025-12-31",
 "start": "22:00",
 "end": null,
-"title": "NEW YEARS EVE AMPERE CLOSING – Dave Clarke, Benny Rodrigues, David Vunk, DTM Funk B2B MF Booty, Pirrès & more",
+"title": "NEW YEARS EVE AMPERE CLOSING",
 "artists": [
 "Dave Clarke",
 "Benny Rodrigues",

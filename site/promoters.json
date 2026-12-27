@@ -130,7 +130,7 @@
   "ra": "https://ra.co/clubs/91202",
   "instagram": "radionamsterdam",
   "website": "https://radion.amsterdam",
-  "followers": 223,
+  "followers": 224,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor",
@@ -457,7 +457,7 @@
   "ra": "https://ra.co/promoters/3285",
   "instagram": "fusebrussels",
   "website": "https://www.fuse.be",
-  "followers": 645,
+  "followers": 644,
   "area": "All",
   "sources": [
    "Resident Advisor"
@@ -1541,7 +1541,7 @@
   "ra": "https://ra.co/promoters/39745",
   "instagram": "verkniptevents",
   "website": "https://www.verknipt.org",
-  "followers": 1564,
+  "followers": 1565,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -2388,7 +2388,7 @@
   "ra": "https://ra.co/promoters/117681",
   "instagram": "wetplayground",
   "website": "https://kittyguide.online",
-  "followers": 681,
+  "followers": 682,
   "area": "Barcelona",
   "sources": [
    "Resident Advisor"
@@ -2408,7 +2408,7 @@
   "ra": "https://ra.co/promoters/73865",
   "instagram": "rawppl",
   "website": "https://www.raw-people.com",
-  "followers": 387,
+  "followers": 388,
   "area": "Paris",
   "sources": [
    "Resident Advisor"
@@ -4278,6 +4278,26 @@
   ],
   "next": "2027-01-01",
   "is_venue": true
+ },
+ {
+  "name": "IKI",
+  "ra": "https://ra.co/promoters/195162",
+  "instagram": null,
+  "website": null,
+  "followers": 2,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Bar Theo"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-01",
+  "is_venue": false
  },
  {
   "name": "EnKore",

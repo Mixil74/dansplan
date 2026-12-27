@@ -1,16 +1,16 @@
 {
  "day": "2026-12-27",
- "generated": "2026-12-27T11:29",
- "free_ok": 14,
+ "generated": "2026-12-27T19:08",
+ "free_ok": 8,
  "free_bad": 0,
- "total": 1253,
- "week": 253,
+ "total": 1254,
+ "week": 254,
  "ig_events": 0,
  "sources": 346,
  "sources_live": 59,
  "tonight": 25,
- "amsterdam_week": 112,
+ "amsterdam_week": 113,
  "problems": 7,
- "subject": "Dansplan: 253 feesten deze week, 25 vanavond",
- "text": "Dansplan, 27-12-2026 (scrape van 2026-12-27T11:29, 775 s)\n\nFeesten op de kaart: 1253 (-50)\n  vanavond: 25\n  komende 7 dagen: 253 (-33), waarvan Amsterdam 112\n\nBronnen: 346 (+0), met minstens één feest: 59 (+11)\n  websites: 59 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 14 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (5): I amsterdam clubbing p2, Melkweg, Mono, Salon des Amateurs, TivoliVredenburg\n\nMeldingen in de log (7):\n  11:17:38 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 403 detaillinks tot nu toe\n  11:19:38 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  11:27:03 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  11:28:48 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  11:28:59 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  11:29:11 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  gemini: 0 prompts op de betaalde key; gratis key 14 goed, 0 mislukt\n\nhttps://mixil74.github.io/dansplan/"
+ "subject": "Dansplan: 254 feesten deze week, 25 vanavond",
+ "text": "Dansplan, 27-12-2026 (scrape van 2026-12-27T19:08, 624 s)\n\nFeesten op de kaart: 1254 (-49)\n  vanavond: 25\n  komende 7 dagen: 254 (-32), waarvan Amsterdam 113\n\nBronnen: 346 (+0), met minstens één feest: 59 (+11)\n  websites: 59 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 8 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (4): I amsterdam clubbing p2, Melkweg, Mono, Salon des Amateurs\n\nMeldingen in de log (7):\n  18:59:29 Follow the Beat: https://followthebeat.nl/provincies/gelderland/: 0 JSON-LD events, 403 detaillinks tot nu toe\n  19:00:02 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  19:04:31 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  19:06:09 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  19:07:51 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  19:08:34 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  gemini: 0 prompts op de betaalde key; gratis key 8 goed, 0 mislukt\n\nhttps://mixil74.github.io/dansplan/"
 }
