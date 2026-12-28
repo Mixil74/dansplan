@@ -648,6 +648,81 @@ agenda_sites:
   - name: "Nachtigall"
     url: https://nachtigall-ehrenfeld.de/
     city: "Germany"
+  - name: "Houtbaar Haarlem"
+    url: http://houtbaarhaarlem.nl
+    city: "Haarlem"
+  - name: "Kaap Amsterdam"
+    url: http://www.kaapamsterdam.nl
+    city: "Amsterdam"
+  - name: "Ahoy Rotterdam"
+    url: http://www.ahoy.nl
+    city: "Rotterdam"
+  - name: "GASHOUDER"
+    url: https://westergas.nl/en/locations/gashouder/?noredirect=en_US
+    city: "Amsterdam"
+  - name: "Graanfabriek"
+    url: https://www.graanfabriek.nl/
+    city: "Groningen"
+  - name: "Hexagon Brussels"
+    url: http://hexagon.brussels
+    city: "Brussel"
+  - name: "Nachtflug & Starz"
+    url: https://www.nachtflug.com
+    city: "Keulen"
+  - name: "Muziekgebouw aan t' IJ"
+    url: http://www.muziekgebouw.nl
+    city: "Amsterdam"
+  - name: "Now&Wow"
+    url: https://nowandwowclub.com
+    city: "Rotterdam"
+  - name: "Minus One"
+    url: https://www.minus-one.be/
+    city: "Gent"
+  - name: "Bozar"
+    url: http://www.bozar.be
+    city: "Belgium"
+  - name: "Jimmy Woo"
+    url: http://www.jimmywoo.nl
+    city: "Amsterdam"
+  - name: "The Basement Eindhoven"
+    url: https://www.area51eindhoven.nl/for-business/#business
+    city: "Eindhoven"
+  - name: "Flanders Expo Centre"
+    url: http://www.flandersexpo.be/
+    city: "Belgium"
+  - name: "Brussels Expo"
+    url: http://www.brussels-expo.com
+    city: "Brussel"
+  - name: "Brasserie Polderfabriek"
+    url: https://www.polderfabriek.nl
+    city: "Leiderdorp"
+  - name: "Crowne Plaza Amsterdam South"
+    url: http://crowneplazaamsterdam.com/
+    city: "Amsterdam"
+  - name: "Kasematten Düsseldorf"
+    url: https://www.kasematten-duesseldorf.de
+    city: "Düsseldorf"
+  - name: "Studio/K"
+    url: http://www.studio-k.nu/
+    city: "Amsterdam"
+  - name: "Orchid House"
+    url: https://orchid-house.nl
+    city: "Amsterdam"
+  - name: "The Hoxton"
+    url: https://thehoxton.com/
+    city: "Amsterdam"
+  - name: "Le Rideau"
+    url: https://lerideau.brussels/spectacles/saison/2026-2027
+    city: "1050 Ixelles"
+  - name: "Grand Café Heineken Hoek"
+    url: http://www.hhamsterdam.nl
+    city: "Amsterdam"
+  - name: "Cotton Cube"
+    url: http://www.artcube.be
+    city: "Gent"
+  - name: "The Paradise Now"
+    url: http://www.the-paradise-now.de/
+    city: "Germany"
 
 # Instagram: posts van deze accounts worden met een taalmodel omgezet in feesten.
 # Nodig: secrets IG_TOKEN (Meta) en GEMINI_API_KEY (Google AI Studio).
