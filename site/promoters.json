@@ -43,22 +43,21 @@
   "name": "Lofi Amsterdam",
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
-  "website": "https://lofi.amsterdam",
+  "website": "https://www.lofi.amsterdam",
   "followers": 394,
-  "area": null,
+  "area": "Amsterdam",
   "sources": [
    "Lofi",
    "Resident Advisor"
   ],
-  "events": 16,
+  "events": 15,
   "venues": [
-   "Lofi",
-   "Lofi Amsterdam"
+   "Lofi"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-27",
+  "next": "2026-12-31",
   "is_venue": true
  },
  {
@@ -1390,7 +1389,8 @@
   ],
   "events": 2,
   "venues": [
-   "Muziekgebouw aan t' IJ"
+   "Muziekgebouw aan t' IJ",
+   "Bimhuis"
   ],
   "cities": [
    "Amsterdam"

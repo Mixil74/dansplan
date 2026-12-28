@@ -1,16 +1,16 @@
 {
  "day": "2026-12-28",
- "generated": "2026-12-28T02:32",
- "free_ok": 7,
- "free_bad": 0,
- "total": 1235,
- "week": 223,
+ "generated": "2026-12-28T10:48",
+ "free_ok": 28,
+ "free_bad": 1,
+ "total": 1252,
+ "week": 229,
  "ig_events": 0,
- "sources": 346,
- "sources_live": 44,
- "tonight": 3,
- "amsterdam_week": 97,
- "problems": 23,
- "subject": "Dansplan: 223 feesten deze week, 3 vanavond",
- "text": "Dansplan, 28-12-2026 (scrape van 2026-12-28T02:32, 1101 s)\n\nFeesten op de kaart: 1235 (-19)\n  vanavond: 3\n  komende 7 dagen: 223 (-31), waarvan Amsterdam 97\n\nBronnen: 346 (+0), met minstens één feest: 44 (-15)\n  websites: 44 van 127 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 7 goed, 0 mislukt (0% mislukt)\n\nDiscovery-agent, afgelopen week: 15 toegevoegd, 0 afgewezen\n\nStil geworden sinds gisteren (16): ANTIA, Botanique, Garage Noord, Hemkade 48, Inter-City, Madam, PIP Den Haag, Pllek, Projekt 42, TRAUM, Techno Airlines, Time is the new space, TivoliVredenburg, Toffler, Trix …\n\nMeldingen in de log (23):\n  02:16:25 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:17:15 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:18:05 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:18:56 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:19:46 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:20:36 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  02:21:26 Techno Airlines: https://www.technoairlines.com/events/utrecht/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n  02:22:16 Techno Airlines: https://www.technoairlines.com/events/utrecht/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n\nhttps://mixil74.github.io/dansplan/"
+ "sources": 371,
+ "sources_live": 49,
+ "tonight": 4,
+ "amsterdam_week": 99,
+ "problems": 22,
+ "subject": "Dansplan: 229 feesten deze week, 4 vanavond",
+ "text": "Dansplan, 28-12-2026 (scrape van 2026-12-28T10:48, 1655 s)\n\nFeesten op de kaart: 1252 (-2)\n  vanavond: 4\n  komende 7 dagen: 229 (-25), waarvan Amsterdam 99\n\nBronnen: 371 (+25), met minstens één feest: 49 (-10)\n  websites: 49 van 152 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 28 goed, 1 mislukt (3% mislukt)\n\nStil geworden sinds gisteren (13): ANTIA, Botanique, De Fik Garden, Garage Noord, Hemkade 48, Inter-City, Madam, PIP Den Haag, TRAUM, Techno Airlines, Time is the new space, Toffler, Worm\n\nMeldingen in de log (22):\n  10:28:46 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  10:29:36 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  10:30:26 Techno Airlines: https://www.technoairlines.com/events/amsterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  10:31:16 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  10:32:06 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  10:32:56 Techno Airlines: https://www.technoairlines.com/events/rotterdam/2027-02 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max ret\n  10:33:46 Techno Airlines: https://www.technoairlines.com/events/utrecht/2026-12 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n  10:34:36 Techno Airlines: https://www.technoairlines.com/events/utrecht/2027-01 mislukt: HTTPSConnectionPool(host='www.technoairlines.com', port=443): Max retri\n\nhttps://mixil74.github.io/dansplan/"
 }

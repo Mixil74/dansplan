@@ -2001,6 +2001,13 @@
   "lon": 4.3071566,
   "q": "Grote Kerk Den Haag, Rond de Grote Kerk 12, Den Haag"
  },
+ "grote sint laurenskerk|alkmaar": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.632558,
+  "lon": 4.7438626,
+  "q": "Koorstraat 2, Alkmaar"
+ },
  "grote zaal|eindhoven": {
   "address": "Dommelstraat 2, 5611 CK Eindhoven",
   "city": "Eindhoven",
@@ -2649,6 +2656,12 @@
   "how": "source",
   "lat": 50.85881,
   "lon": 4.342304
+ },
+ "le brass|brussel": {
+  "city": "Brussel",
+  "how": "source",
+  "lat": 50.824925,
+  "lon": 4.326068
  },
  "le manege caserne fonck|": {
   "city": null,

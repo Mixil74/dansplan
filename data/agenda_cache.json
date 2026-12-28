@@ -35,19 +35,9 @@
 "e": []
 },
 "https://www.clubraum.nl/program": {
-"h": "df541eb20968081c",
-"t": 1797891615.8219297,
+"h": "34fcb100500841d2",
+"t": 1798454332.985391,
 "e": [
-{
-"date": "2026-12-26",
-"start": null,
-"end": null,
-"title": "Love on the Rocks",
-"artists": [],
-"kind": "club",
-"url": "https://www.clubraum.nl/events/love-on-the-rocks",
-"venue": null
-},
 {
 "date": "2027-01-01",
 "start": null,
@@ -172,8 +162,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "5c5b7880c3eaffd0",
-"t": 1798424805.298993,
+"h": "514e252c3d4414c0",
+"t": 1798454347.6243823,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -316,8 +306,8 @@
 ]
 },
 "https://pllek.nl/agenda/": {
-"h": "89f1d87b56a496b0",
-"t": 1798142982.5576475,
+"h": "4445ddfb70185143",
+"t": 1798454358.9231484,
 "e": [
 {
 "date": "2026-12-31",
@@ -1545,8 +1535,8 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "93985bafb1f1021e",
-"t": 1798284208.4826777,
+"h": "47d01331ec1b901d",
+"t": 1798454552.7838666,
 "e": [
 {
 "date": "2026-12-31",
@@ -1567,16 +1557,6 @@
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/wavecave/2960363",
 "venue": "Kelder"
-},
-{
-"date": "2027-01-08",
-"start": "23:59",
-"end": null,
-"title": "ICONIC",
-"artists": [],
-"kind": "club",
-"url": "https://www.paradiso.nl/programma/iconic/2924506",
-"venue": null
 },
 {
 "date": "2027-01-16",
@@ -1607,16 +1587,6 @@
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/pax-romana-x-prncptl-ritvs-corporis-ii/2954974",
 "venue": null
-},
-{
-"date": "2027-01-23",
-"start": "23:59",
-"end": null,
-"title": "La Casa del Perreo",
-"artists": [],
-"kind": "club",
-"url": "https://www.paradiso.nl/programma/la-casa-del-perreo/2965022",
-"venue": "Parallel"
 },
 {
 "date": "2027-02-18",
@@ -1944,8 +1914,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "0a2ab8ad11958045",
-"t": 1798424928.0959613,
+"h": "7424491d8897a479",
+"t": 1798454578.9568555,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -2406,8 +2376,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "9d2d70ad8bfc969a",
-"t": 1798398331.3079462,
+"h": "f38ac2a47bc24c11",
+"t": 1798454610.3847828,
 "e": [
 {
 "date": "2026-12-28",
@@ -3212,11 +3182,11 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing": {
-"h": "b010033b81202aed",
-"t": 1798336592.0021434,
+"h": "4d257d3a040a4978",
+"t": 1798454708.871424,
 "e": [
 {
-"date": "2026-12-27",
+"date": "2027-02-07",
 "start": "15:00",
 "end": "21:00",
 "title": "We Want The Funk - SunDay Dancing",
@@ -3226,11 +3196,13 @@
 "venue": "Panama"
 },
 {
-"date": "2026-12-28",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
+"date": "2027-01-12",
+"start": "23:30",
+"end": "23:30",
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
@@ -3244,6 +3216,16 @@
 "kind": "club",
 "url": null,
 "venue": "Paradiso"
+},
+{
+"date": "2026-12-28",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
 },
 {
 "date": "2026-12-29",
@@ -3353,19 +3335,13 @@
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
+}
+]
 },
-{
-"date": "2027-01-12",
-"start": "23:30",
-"end": "23:30",
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon"
-],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
+"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
+"h": "4d257d3a040a4978",
+"t": 1798454712.9022176,
+"e": [
 {
 "date": "2027-02-07",
 "start": "15:00",
@@ -3375,29 +3351,15 @@
 "kind": "club",
 "url": null,
 "venue": "Panama"
-}
-]
-},
-"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
-"h": "b010033b81202aed",
-"t": 1798336595.2199254,
-"e": [
-{
-"date": "2026-12-27",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
 },
 {
-"date": "2026-12-28",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
+"date": "2027-01-12",
+"start": "23:30",
+"end": "23:30",
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
@@ -3413,7 +3375,17 @@
 "venue": "Paradiso"
 },
 {
-"date": "2026-12-29",
+"date": "2027-01-25",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-26",
 "start": "23:30",
 "end": "05:00",
 "title": "Techno Tuesday",
@@ -3433,16 +3405,6 @@
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
-},
-{
-"date": "2026-12-31",
-"start": "18:00",
-"end": "01:00",
-"title": "NYE Hotel Party at Crowne Plaza",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Crowne Plaza Amsterdam Zuid"
 },
 {
 "date": "2026-12-31",
@@ -3579,8 +3541,8 @@
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
-"h": "1f914b58ac653b62",
-"t": 1798370747.4475553,
+"h": "8d10342f63bd4c28",
+"t": 1798454342.1452062,
 "e": []
 },
 "https://radioradio.radio/club": {
@@ -3790,22 +3752,9 @@
 "e": []
 },
 "https://nachbar.stager.co/shop/nachbar": {
-"h": "648a989e0d9f7b97",
-"t": 1798336427.9750774,
+"h": "f2e68a90661d6274",
+"t": 1798454395.2818735,
 "e": [
-{
-"date": "2026-12-27",
-"start": null,
-"end": null,
-"title": "Espen B2B Netnak All night long",
-"artists": [
-"Espen",
-"Netnak"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-31",
 "start": null,
@@ -4252,7 +4201,7 @@
 },
 "https://www.fuse.be/club-values": {
 "h": "940a3669c3144797",
-"t": 1797847120.7919466,
+"t": 1798454722.8654404,
 "e": []
 },
 "https://botanique.be/nl/calendar": {
@@ -4539,12 +4488,12 @@
 },
 "https://kompassklub.com/event-list/": {
 "h": "3e7e5f3713725cc0",
-"t": 1797847309.3574362,
+"t": 1798454763.292014,
 "e": []
 },
 "https://www.antwerpexpo.be/kalender/": {
-"h": "ef3a1413a519c1ff",
-"t": 1798336622.2308116,
+"h": "c9eacee9eef451a3",
+"t": 1798454765.2773767,
 "e": []
 },
 "https://cafe-au-lait.be/our-events/": {
@@ -4553,72 +4502,14 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "75c3c1b762d96bee",
-"t": 1798398510.2199836,
+"h": "577ff5eabc91cf71",
+"t": 1798454769.5798316,
 "e": []
 },
 "https://funke.gent/program": {
 "h": "388ec23c2aa4a18d",
-"t": 1797847338.9990542,
+"t": 1798454772.1961308,
 "e": [
-{
-"date": "2026-12-25",
-"start": "23:00",
-"end": null,
-"title": "x-mas club night",
-"artists": [
-"timmerman",
-"dana kuehr",
-"yentl",
-"lo a.m.",
-"ptr"
-],
-"kind": "club",
-"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
-"venue": null
-},
-{
-"date": "2026-12-26",
-"start": "23:00",
-"end": null,
-"title": "29grooves & onda: rare mamba, unsung, phine, josh heywood",
-"artists": [
-"rare mamba",
-"unsung",
-"phine",
-"josh heywood"
-],
-"kind": "club",
-"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
-"venue": null
-},
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "FU.NY27 - INTO 2027 - a 27-hour journey with the funke family",
-"artists": [
-"emily jeanne",
-"marvin",
-"keyser",
-"trillosta",
-"méni",
-"yentl",
-"ampe",
-"charlie shagh",
-"mm_anon",
-"sp1n",
-"erykah",
-"timmerman",
-"uni son",
-"smut",
-"max",
-"arne c"
-],
-"kind": "club",
-"url": "https://agenda.paylogic.com/91a4dda979ad40daa0e433e6e97158c8",
-"venue": null
-},
 {
 "date": "2027-01-08",
 "start": "23:00",
@@ -4694,7 +4585,8 @@
 "title": "lab 23 w/ spekki webu, ampe & keyser, riez, samoth",
 "artists": [
 "spekki webu",
-"ampe & keyser",
+"ampe",
+"keyser",
 "riez",
 "samoth"
 ],
@@ -4782,7 +4674,7 @@
 },
 "https://brasseriedelamule.wixsite.com/mule": {
 "h": "38ca631f66883646",
-"t": 1797847880.5673933,
+"t": 1798454786.3711803,
 "e": []
 },
 "https://nachtigall-ehrenfeld.de/club/": {
@@ -4873,6 +4765,105 @@
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-30/": {
 "h": "071b2083d785e722",
 "t": 1798336496.113886,
+"e": []
+},
+"https://www.houtbaarhaarlem.nl/agenda-tickets": {
+"h": "eb0dd04fcc7514ff",
+"t": 1798454791.20892,
+"e": []
+},
+"https://graanfabriek.nl/agenda/": {
+"h": "af8c39a44ad4bf57",
+"t": 1798454823.2155287,
+"e": []
+},
+"https://nachtflug.com/": {
+"h": "bae9ef95fcc20379",
+"t": 1798454833.9884567,
+"e": []
+},
+"https://www.muziekgebouw.nl/nl/agenda": {
+"h": "bf63a9d01ec4fa6d",
+"t": 1798454838.3522995,
+"e": []
+},
+"https://www.minus-one.be/agenda": {
+"h": "ded2606c52669509",
+"t": 1798454847.6090698,
+"e": []
+},
+"https://www.bozar.be/en/calendar": {
+"h": "8ed9b11a44814028",
+"t": 1798454849.6905522,
+"e": []
+},
+"https://www.flandersexpo.be/kalender/": {
+"h": "a49d276dd2928e07",
+"t": 1798454865.4536862,
+"e": [
+{
+"date": "2027-02-05",
+"start": null,
+"end": null,
+"title": "Charlotte de Witte – KONNECTED",
+"artists": [
+"Charlotte de Witte",
+"Nico Moreno",
+"NOVAH"
+],
+"kind": "club",
+"url": "https://www.flandersexpo.be/kalender/charlotte-de-witte-konnected/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "Charlotte de Witte B2B KI/KI",
+"artists": [
+"Charlotte de Witte",
+"KI/KI"
+],
+"kind": "club",
+"url": "https://www.flandersexpo.be/kalender/charlotte-de-witte-b2b-ki-ki/",
+"venue": null
+}
+]
+},
+"https://polderfabriek.nl/jouw-event/": {
+"h": "82adc5d9b2362239",
+"t": 1798454872.8156037,
+"e": []
+},
+"https://kasematten-duesseldorf.de/events/": {
+"h": "8e22ef0c0cc688a7",
+"t": 1798454878.3623564,
+"e": [
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "Silvester 2026",
+"artists": [],
+"kind": "club",
+"url": "https://kasematten-duesseldorf.de/31-12-26-silvester-2026/",
+"venue": null
+}
+]
+},
+"https://orchid-house.nl/events/": {
+"h": "75ad62a57ec2d665",
+"t": 1798454887.623123,
+"e": []
+},
+"https://thehoxton.com/meetings-and-events/": {
+"h": "27db7ff723df94d8",
+"t": 1798454888.4817333,
+"e": []
+},
+"https://lerideau.brussels/spectacles/saison/2026-2027": {
+"h": "7c4ce90e1b886057",
+"t": 1798454890.760715,
 "e": []
 }
 }
