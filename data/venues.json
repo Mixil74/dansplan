@@ -3494,6 +3494,12 @@
   "lat": 52.38033,
   "lon": 4.899959
  },
+ "pier15|breda": {
+  "city": "Breda",
+  "how": "source",
+  "lat": 51.6,
+  "lon": 4.76
+ },
  "pilar vub|belgium": {
   "miss": true,
   "t": 1797540437.6784842
@@ -4542,6 +4548,12 @@
   "lat": 51.2195354,
   "lon": 4.4483277,
   "q": "Trix, Belgium"
+ },
+ "tsunami club|keulen": {
+  "city": "Keulen",
+  "how": "source",
+  "lat": 50.922686,
+  "lon": 6.959621
  },
  "tuinen van west|amsterdam": {
   "address": "Tom Schreursweg 48, 1067 MC Amsterdam",

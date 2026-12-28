@@ -172,8 +172,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "a8943ad372ae4c85",
-"t": 1798398205.8621116,
+"h": "5c5b7880c3eaffd0",
+"t": 1798424805.298993,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -293,7 +293,7 @@
 },
 "https://oedipus.com/": {
 "h": "e8171a6b5732e44c",
-"t": 1797816742.097126,
+"t": 1798424807.573569,
 "e": []
 },
 "https://ot301.nl/agenda": {
@@ -1658,21 +1658,9 @@
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "6cc48c4d1a35919c",
-"t": 1798167258.9588327,
+"h": "17fa2a850bd8e31a",
+"t": 1798424890.5682893,
 "e": [
-{
-"date": "2026-12-27",
-"start": null,
-"end": null,
-"title": "Diep In De Kroeg",
-"artists": [
-"Laura Heijgen"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-31",
 "start": null,
@@ -1693,6 +1681,19 @@
 "end": null,
 "title": "Bus 12",
 "artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "Alice Olsthoorn",
+"artists": [
+"Alice Olsthoorn",
+"AIDAN"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1943,8 +1944,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "f397aabfa68b7be3",
-"t": 1798398300.147091,
+"h": "0a2ab8ad11958045",
+"t": 1798424928.0959613,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -2426,39 +2427,9 @@
 "e": []
 },
 "https://ijland.nl/agenda/ovrdose-presents-menesix-b2b-all-night-long/": {
-"h": "c0d46375e4410180",
-"t": 1798056739.0041943,
+"h": "f239ea5fc4c5e483",
+"t": 1798424983.5302246,
 "e": [
-{
-"date": "2026-12-27",
-"start": null,
-"end": null,
-"title": "BIBI",
-"artists": [],
-"kind": "club",
-"url": "https://ijland.nl/agenda/bibi/",
-"venue": null
-},
-{
-"date": "2026-12-27",
-"start": null,
-"end": null,
-"title": "DANCEHALL BRUNCH — XMAS EDITION",
-"artists": [],
-"kind": "club",
-"url": "https://ijland.nl/agenda/dancehall-brunch/",
-"venue": null
-},
-{
-"date": "2026-12-28",
-"start": null,
-"end": null,
-"title": "DANCEHALLBRUNCH XMAS",
-"artists": [],
-"kind": "club",
-"url": "https://ijland.nl/agenda/dancehallbrunch-xmas/",
-"venue": null
-},
 {
 "date": "2026-12-31",
 "start": null,
@@ -2594,6 +2565,28 @@
 "artists": [],
 "kind": "club",
 "url": "https://ijland.nl/agenda/back-by-dope-demand-2/",
+"venue": null
+},
+{
+"date": "2027-02-21",
+"start": null,
+"end": null,
+"title": "the latin experience carnaval 2026",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/the-latin-experience-carnaval-2026/",
+"venue": null
+},
+{
+"date": "2027-02-22",
+"start": null,
+"end": null,
+"title": "MILLONARIO EN AMSTERDAM MEXATERRESTRE",
+"artists": [
+"Millonario"
+],
+"kind": "club",
+"url": "https://ijland.nl/agenda/millonario-en-amsterdam-mexaterrestre/",
 "venue": null
 }
 ]
@@ -3536,8 +3529,8 @@
 "e": []
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
-"h": "c913cde4409dc59b",
-"t": 1798370924.118709,
+"h": "a9d7dec7564f4cb3",
+"t": 1798425070.923552,
 "e": [
 {
 "date": "2026-12-31",
@@ -3548,6 +3541,16 @@
 "kind": "club",
 "url": "https://www.uitagendautrecht.nl/en/event/135312/oud-nieuw-bij-cafe-averechts",
 "venue": "Café Averechts"
+},
+{
+"date": "2027-01-02",
+"start": "20:00",
+"end": "00:30",
+"title": "De Microclub",
+"artists": [],
+"kind": "club",
+"url": "https://www.uitagendautrecht.nl/en/event/87293/de-microclub",
+"venue": "TivoliVredenburg"
 },
 {
 "date": "2026-12-31",
@@ -4089,36 +4092,24 @@
 ]
 },
 "https://gewoelbe.club/": {
-"h": "c62940d58c91647a",
-"t": 1798370927.7854905,
+"h": "df71c21c689eabad",
+"t": 1798425078.772948,
 "e": [
-{
-"date": "2026-12-27",
-"start": "15:00",
-"end": null,
-"title": "Marcel Janovsky & Friends",
-"artists": [
-"Black M1D1",
-"Habben",
-"Isabell",
-"Marcel Janovsky"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2026-12-31",
 "start": "23:00",
 "end": null,
 "title": "One Last Night",
 "artists": [
-"AMSL & Anatoli",
-"DCHM & Vlizz",
-"Marcus Worgull & Ole B/P"
+"AMSL",
+"Anatoli",
+"DCHM",
+"Vlizz",
+"Marcus Worgull",
+"Ole B/P"
 ],
 "kind": "club",
-"url": "https://gewoelbe.ticket.io/UPn8YTrc/",
+"url": "https://gewoelbe.ticket.io/Ntk9r2kF/",
 "venue": null
 },
 {
@@ -4127,8 +4118,11 @@
 "end": null,
 "title": "One New Day",
 "artists": [
-"Anna & Denis Stockhausen & Ramón",
-"Josiane & Jørdy"
+"Anna",
+"Denis Stockhausen",
+"Ramón",
+"Josiane",
+"Jørdy"
 ],
 "kind": "club",
 "url": null,
@@ -4143,7 +4137,7 @@
 "Jonathan Kaspar"
 ],
 "kind": "club",
-"url": "https://gewoelbe.ticket.io/Ntk9r2kF/",
+"url": "https://t.rausgegangen.de/tickets/klubnacht-w-jonathan-kaspar",
 "venue": null
 },
 {
@@ -4239,6 +4233,19 @@
 ],
 "kind": "club",
 "url": "https://rausgegangen.de/events/karnevalsfreitag-klubnacht-w-alicia-hahn-kevin-de-vries-0/",
+"venue": null
+},
+{
+"date": "2027-02-26",
+"start": "22:00",
+"end": null,
+"title": "15 Jahre My Dear",
+"artists": [
+"Laurent Garnier",
+"Stocksaur DJ"
+],
+"kind": "club",
+"url": "https://rausgegangen.de/events/15-jahre-my-dear-w-laurent-garnier-stocksaur-dj-team-1/",
 "venue": null
 }
 ]
