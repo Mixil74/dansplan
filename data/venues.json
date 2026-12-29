@@ -585,6 +585,13 @@
   "lon": 4.3730863,
   "q": "Brasserie de la Mule, 1030 Schaerbeek"
  },
+ "brasserie de la senne|brussel": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 50.8668784,
+  "lon": 4.3508408,
+  "q": "Anna Bochdreef 19/21, 1000 Bruxelles, Brussel"
+ },
  "brasserie polderfabriek|": {
   "city": null,
   "how": "nominatim",
@@ -1481,6 +1488,12 @@
   "how": "source",
   "lat": 50.95,
   "lon": 6.91
+ },
+ "derive|brussel": {
+  "city": "Brussel",
+  "how": "source",
+  "lat": 50.84,
+  "lon": 4.35
  },
  "deventer centrum|deventer": {
   "city": null,
@@ -2862,6 +2875,13 @@
   "how": "audit",
   "lat": 52.343995,
   "lon": 4.955265
+ },
+ "meet berlage|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.375356,
+  "lon": 4.8971456,
+  "q": "Oudebrugsteeg 9, 1012 JN Amsterdam, Amsterdam"
  },
  "melkweg amsterdam max hall|amsterdam": {
   "miss": true,

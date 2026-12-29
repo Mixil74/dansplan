@@ -1,16 +1,16 @@
 {
- "day": "2026-12-28",
- "generated": "2026-12-28T13:44",
- "free_ok": 27,
+ "day": "2026-12-29",
+ "generated": "2026-12-29T00:06",
+ "free_ok": 28,
  "free_bad": 0,
- "total": 1264,
- "week": 232,
+ "total": 1275,
+ "week": 233,
  "ig_events": 0,
  "sources": 371,
- "sources_live": 63,
- "tonight": 3,
- "amsterdam_week": 99,
- "problems": 12,
- "subject": "Dansplan: 232 feesten deze week, 3 vanavond",
- "text": "Dansplan, 28-12-2026 (scrape van 2026-12-28T13:44, 1148 s)\n\nFeesten op de kaart: 1264 (+10)\n  vanavond: 3\n  komende 7 dagen: 232 (-22), waarvan Amsterdam 99\n\nBronnen: 371 (+25), met minstens één feest: 63 (+4)\n  websites: 63 van 152 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 27 goed, 0 mislukt (0% mislukt)\n\nStil geworden sinds gisteren (3): ANTIA, Gewölbe, Poppodium De Kade\n\nMeldingen in de log (12):\n  13:33:42 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  13:35:48 Poppodium De Kade: https://dekadezaandam.nl mislukt: HTTPSConnectionPool(host='dekadezaandam.nl', port=443): Max retries exceeded with url: / (Caused b\n  13:38:42 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  13:41:17 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  13:41:35 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  13:41:53 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  13:42:14 agenda: Ahoy Rotterdam: 403 Client Error: Forbidden for url: https://www.ahoy.nl/\n  13:43:15 agenda: browser voor https://www.minus-one.be/agenda mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://w\n\nhttps://mixil74.github.io/dansplan/"
+ "sources_live": 62,
+ "tonight": 4,
+ "amsterdam_week": 100,
+ "problems": 11,
+ "subject": "Dansplan: 233 feesten deze week, 4 vanavond",
+ "text": "Dansplan, 29-12-2026 (scrape van 2026-12-29T00:06, 818 s)\n\nFeesten op de kaart: 1275 (+11)\n  vanavond: 4\n  komende 7 dagen: 233 (+1), waarvan Amsterdam 100\n\nBronnen: 371 (+0), met minstens één feest: 62 (-1)\n  websites: 62 van 152 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 28 goed, 0 mislukt (0% mislukt)\n\nStil geworden sinds gisteren (2): Doornroosje, Warehouse Elementenstraat\n\nMeldingen in de log (11):\n  23:54:35 Techno Airlines: detail https://www.technoairlines.com/event/break-a-leg-dance-battle-2027-theater-de-meervaart-2027-02-21-break-a-leg-dance-battle-202\n  23:57:55 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  00:02:52 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  00:03:42 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  00:03:58 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  00:04:28 agenda: Ahoy Rotterdam: 403 Client Error: Forbidden for url: https://www.ahoy.nl/\n  00:05:35 agenda: browser voor https://www.minus-one.be/agenda mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://w\n  00:05:47 agenda: Jimmy Woo: HTTPConnectionPool(host='www.jimmywoo.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection\n\nhttps://mixil74.github.io/dansplan/"
 }

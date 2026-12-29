@@ -52,14 +52,14 @@
   "sources": [
    "Techno Airlines"
   ],
-  "events": 27,
+  "events": 26,
   "venues": [
    "John Doe"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-28",
+  "next": "2026-12-29",
   "is_venue": true
  },
  {
@@ -412,27 +412,6 @@
   "is_venue": true
  },
  {
-  "name": "Melkweg",
-  "ra": "https://ra.co/clubs/2693",
-  "instagram": "melkwegamsterdam",
-  "website": "https://www.technoairlines.com/club/melkweg-amsterdam",
-  "followers": 88,
-  "area": null,
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 10,
-  "venues": [
-   "Melkweg"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-28",
-  "is_venue": true
- },
- {
   "name": "Radio Radio",
   "ra": "https://ra.co/promoters/91809",
   "instagram": "radioradio.radio",
@@ -477,7 +456,7 @@
   "ra": "https://ra.co/promoters/3285",
   "instagram": "fusebrussels",
   "website": "https://www.fuse.be",
-  "followers": 645,
+  "followers": 647,
   "area": "All",
   "sources": [
    "Resident Advisor"
@@ -530,6 +509,27 @@
    "Amsterdam"
   ],
   "next": "2027-01-01",
+  "is_venue": true
+ },
+ {
+  "name": "Melkweg",
+  "ra": "https://ra.co/clubs/2693",
+  "instagram": "melkwegamsterdam",
+  "website": "https://www.technoairlines.com/club/melkweg-amsterdam",
+  "followers": 88,
+  "area": null,
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 9,
+  "venues": [
+   "Melkweg"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-29",
   "is_venue": true
  },
  {
@@ -747,6 +747,28 @@
   "is_venue": false
  },
  {
+  "name": "RIZE",
+  "ra": "https://ra.co/promoters/146655",
+  "instagram": "Phantomamsterdam",
+  "website": null,
+  "followers": 46,
+  "area": "All",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 6,
+  "venues": [
+   "John Doe",
+   "Club Royal"
+  ],
+  "cities": [
+   "Amsterdam",
+   "Rembrandtplein"
+  ],
+  "next": "2026-12-29",
+  "is_venue": false
+ },
+ {
   "name": "Skatecafe Karin & Yvonne",
   "ra": "https://ra.co/promoters/130731",
   "instagram": null,
@@ -782,6 +804,26 @@
   ],
   "cities": [
    "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
+  "name": "EKKO",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/happy-new-queer-ekko-2026-12-31",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 6,
+  "venues": [
+   "EKKO"
+  ],
+  "cities": [
+   "Utrecht"
   ],
   "next": "2026-12-31",
   "is_venue": true
@@ -1025,26 +1067,6 @@
   ],
   "cities": [
    "Rotterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "EKKO",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/happy-new-queer-ekko-2026-12-31",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 5,
-  "venues": [
-   "EKKO"
-  ],
-  "cities": [
-   "Utrecht"
   ],
   "next": "2026-12-31",
   "is_venue": true
@@ -1340,6 +1362,26 @@
   "is_venue": true
  },
  {
+  "name": "La fabriek",
+  "ra": "https://ra.co/promoters/153913",
+  "instagram": null,
+  "website": null,
+  "followers": 15,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 3,
+  "venues": [
+   "La Fabriek"
+  ],
+  "cities": [
+   "Belgium"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
   "name": "Hard Mondays Amsterdam",
   "ra": "https://ra.co/promoters/150925",
   "instagram": "hard.mondays.official",
@@ -1610,7 +1652,7 @@
   "ra": "https://ra.co/promoters/50079",
   "instagram": null,
   "website": "https://www.vault-sessions.com",
-  "followers": 816,
+  "followers": 817,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1726,28 +1768,6 @@
   ],
   "next": "2026-12-31",
   "is_venue": true
- },
- {
-  "name": "RIZE",
-  "ra": "https://ra.co/promoters/146655",
-  "instagram": "Phantomamsterdam",
-  "website": null,
-  "followers": 46,
-  "area": "All",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 2,
-  "venues": [
-   "John Doe",
-   "Club Royal"
-  ],
-  "cities": [
-   "Amsterdam",
-   "Rembrandtplein"
-  ],
-  "next": "2026-12-29",
-  "is_venue": false
  },
  {
   "name": "CASA PRODUCTIONS (NL)",
@@ -2415,7 +2435,7 @@
   "ra": "https://ra.co/promoters/103150",
   "instagram": null,
   "website": "https://linktr.ee/lasterclub/",
-  "followers": 992,
+  "followers": 994,
   "area": "Madrid",
   "sources": [
    "Resident Advisor"
@@ -2595,7 +2615,7 @@
   "ra": "https://ra.co/promoters/156322",
   "instagram": "adonis.adonis.adonis",
   "website": null,
-  "followers": 226,
+  "followers": 228,
   "area": "London",
   "sources": [
    "Resident Advisor"
@@ -3251,6 +3271,26 @@
   "is_venue": true
  },
  {
+  "name": "BergWacht",
+  "ra": "https://ra.co/promoters/15048",
+  "instagram": "bergwacht_cologne",
+  "website": "https://soundcloud.com/bergwacht",
+  "followers": 19,
+  "area": "Cologne",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Artheater"
+  ],
+  "cities": [
+   "Keulen"
+  ],
+  "next": "2027-01-08",
+  "is_venue": false
+ },
+ {
   "name": "E&A Events",
   "ra": "https://ra.co/promoters/35183",
   "instagram": null,
@@ -3329,26 +3369,6 @@
   ],
   "next": "2027-01-19",
   "is_venue": false
- },
- {
-  "name": "La fabriek",
-  "ra": "https://ra.co/promoters/153913",
-  "instagram": null,
-  "website": null,
-  "followers": 15,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "La Fabriek"
-  ],
-  "cities": [
-   "Belgium"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
  },
  {
   "name": "Time is the new space",
@@ -3611,6 +3631,26 @@
   "is_venue": false
  },
  {
+  "name": "Hexagon",
+  "ra": "https://ra.co/promoters/191805",
+  "instagram": null,
+  "website": "https://hexagon.brussels",
+  "followers": 9,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Hexagon Brussels"
+  ],
+  "cities": [
+   "Brussel"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
   "name": "hush.",
   "ra": "https://ra.co/promoters/116125",
   "instagram": "hush.netherlands",
@@ -3629,26 +3669,6 @@
   ],
   "next": "2026-12-31",
   "is_venue": false
- },
- {
-  "name": "Hexagon",
-  "ra": "https://ra.co/promoters/191805",
-  "instagram": null,
-  "website": "https://hexagon.brussels",
-  "followers": 8,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Hexagon Brussels"
-  ],
-  "cities": [
-   "Brussel"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
  },
  {
   "name": "UnderDive",
@@ -3871,6 +3891,26 @@
   "is_venue": false
  },
  {
+  "name": "ADRENALINE",
+  "ra": "https://ra.co/promoters/107207",
+  "instagram": "adrenalinecologne",
+  "website": "https://www.adrenalinebooking.de",
+  "followers": 6,
+  "area": "Cologne",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Artheater"
+  ],
+  "cities": [
+   "Keulen"
+  ],
+  "next": "2027-02-05",
+  "is_venue": false
+ },
+ {
   "name": "De Binnenstad",
   "ra": "https://ra.co/promoters/126561",
   "instagram": "debinnenstad",
@@ -4068,6 +4108,26 @@
    "Brussel"
   ],
   "next": "2026-12-30",
+  "is_venue": false
+ },
+ {
+  "name": "Alex Bolano van Hessen",
+  "ra": "https://ra.co/promoters/130043",
+  "instagram": "alexkaje1",
+  "website": "https://alex-bolano-van-hessen.website/",
+  "followers": 4,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Meet Berlage"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-31",
   "is_venue": false
  },
  {
@@ -4464,6 +4524,26 @@
   ],
   "cities": [
    "Deutschland"
+  ],
+  "next": "2027-02-12",
+  "is_venue": false
+ },
+ {
+  "name": "Symbiotik",
+  "ra": "https://ra.co/promoters/200479",
+  "instagram": null,
+  "website": null,
+  "followers": 2,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Waterhouse Studios"
+  ],
+  "cities": [
+   "Amsterdam"
   ],
   "next": "2027-02-12",
   "is_venue": false
@@ -6983,6 +7063,26 @@
   ],
   "next": "2027-01-30",
   "is_venue": true
+ },
+ {
+  "name": "House Mon Amour",
+  "ra": "https://ra.co/promoters/200482",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Brasserie de la Senne"
+  ],
+  "cities": [
+   "Brussel"
+  ],
+  "next": "2027-01-30",
+  "is_venue": false
  },
  {
   "name": "BACKTOGETHER AME",

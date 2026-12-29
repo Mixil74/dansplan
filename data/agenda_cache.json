@@ -1,7 +1,7 @@
 {
 "https://www.barbukowski.nl/agenda": {
 "h": "5bd7938410fc0625",
-"t": 1797891599.7744188,
+"t": 1798502177.7962816,
 "e": [
 {
 "date": "2026-12-31",
@@ -14,7 +14,7 @@
 "Raw Disco"
 ],
 "kind": "club",
-"url": "https://www.barbukowski.nl/agenda",
+"url": null,
 "venue": null
 }
 ]
@@ -26,7 +26,7 @@
 },
 "https://www.bret.bar/club": {
 "h": "90335e46090b7aa8",
-"t": 1797891606.4786675,
+"t": 1798502182.7976012,
 "e": []
 },
 "https://cafebrecht.nl/agenda": {
@@ -158,12 +158,12 @@
 },
 "https://www.denada.amsterdam/events": {
 "h": "04c7ea48fd32e557",
-"t": 1797891625.945678,
+"t": 1798502195.239157,
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "514e252c3d4414c0",
-"t": 1798454347.6243823,
+"h": "f4e0cf370cb97e1e",
+"t": 1798502198.7517161,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -278,7 +278,7 @@
 },
 "https://www.loop51.nl/#agenda": {
 "h": "a99578a3b02abd63",
-"t": 1797891635.0526242,
+"t": 1798502200.3895943,
 "e": []
 },
 "https://oedipus.com/": {
@@ -572,7 +572,7 @@
 },
 "https://www.sissisamsterdam.nl/private-events": {
 "h": "9c2ab6cdf91f3e33",
-"t": 1797891668.724601,
+"t": 1798502226.2625709,
 "e": []
 },
 "https://supper.nl/club/": {
@@ -867,34 +867,17 @@
 },
 "https://tolhuistuin.nl/agenda": {
 "h": "1538d5ee6a895933",
-"t": 1797891959.8985267,
+"t": 1798502234.2051747,
 "e": []
 },
 "https://elementenstraat.nl/events": {
 "h": "a657d08e267a4d0f",
-"t": 1797891962.4771173,
-"e": [
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "05:00",
-"title": "Fiesta Macumba New Year's eve Xl Edition",
-"artists": [
-"Fiesta Macumba Soundsystem",
-"Balbino",
-"Jaff",
-"DJ Toni",
-"DJ Amazonika"
-],
-"kind": "club",
-"url": "https://shop.weeztix.com/4ae21f99-57e1-464d-b51c-55a76218c615/tickets?shop_code=8reqc2ad&original_referer=https%3A%2F%2Fwww.fiestamacumba.nl%2Fevents%2Famaze-9%2F",
-"venue": null
-}
-]
+"t": 1798502235.497189,
+"e": []
 },
 "https://yellowhouse.amsterdam/club-nights-cultural-events/": {
 "h": "cd32fb8ac8112927",
-"t": 1797891965.658266,
+"t": 1798502238.0697048,
 "e": []
 },
 "https://www.volkshotel.nl/agenda": {
@@ -1456,19 +1439,9 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "47d01331ec1b901d",
-"t": 1798454552.7838666,
+"h": "ba534416fa0527d2",
+"t": 1798502280.638149,
 "e": [
-{
-"date": "2026-12-31",
-"start": "21:00",
-"end": null,
-"title": "Het Goede Voornemen",
-"artists": [],
-"kind": "club",
-"url": "https://www.paradiso.nl/programma/het-goede-voornemen/2950706",
-"venue": "Tolhuistuin"
-},
 {
 "date": "2026-12-31",
 "start": "22:00",
@@ -1477,7 +1450,27 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/wavecave/2960363",
-"venue": "Kelder"
+"venue": null
+},
+{
+"date": "2027-01-08",
+"start": "23:59",
+"end": null,
+"title": "ICONIC",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/iconic/2924506",
+"venue": null
+},
+{
+"date": "2027-01-14",
+"start": "23:59",
+"end": null,
+"title": "DIP - CLUB KIDS Presents: LUXTURA",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": null
 },
 {
 "date": "2027-01-16",
@@ -1508,6 +1501,16 @@
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/pax-romana-x-prncptl-ritvs-corporis-ii/2954974",
 "venue": null
+},
+{
+"date": "2027-01-23",
+"start": "23:59",
+"end": null,
+"title": "La Casa del Perreo",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/la-casa-del-perreo/2965022",
+"venue": "Parallel"
 },
 {
 "date": "2027-02-18",
@@ -1544,8 +1547,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "9a7ef7015f495cee",
-"t": 1798465132.569147,
+"h": "bb766f039102e218",
+"t": 1798502283.543708,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1835,8 +1838,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "7a16c782e2fd159a",
-"t": 1798465152.731889,
+"h": "86184195a1761672",
+"t": 1798502304.011262,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -1850,21 +1853,9 @@
 "e": []
 },
 "https://pipdenhaag.nl/events/": {
-"h": "3b6de29090209aef",
-"t": 1797910705.8215206,
+"h": "7fa5fbf978bc659e",
+"t": 1798502322.842803,
 "e": [
-{
-"date": "2026-12-26",
-"start": "23:59",
-"end": "06:00",
-"title": "PIP presents X-MAS All Night Long w/ Sandrien",
-"artists": [
-"Sandrien"
-],
-"kind": "club",
-"url": "https://ra.co/events/2402466",
-"venue": null
-},
 {
 "date": "2026-12-31",
 "start": "22:00",
@@ -1903,6 +1894,26 @@
 "artists": [],
 "kind": "club",
 "url": "https://ra.co/events/2594921",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "Season Opening 2027",
+"artists": [],
+"kind": "club",
+"url": "https://pipdenhaag.nl/events/",
+"venue": null
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "Season Closing 2027",
+"artists": [],
+"kind": "club",
+"url": "https://pipdenhaag.nl/events/",
 "venue": null
 }
 ]
@@ -2252,8 +2263,8 @@
 "e": []
 },
 "https://worm.org/agenda/": {
-"h": "c7b1d468a49ec0a2",
-"t": 1798465194.0126429,
+"h": "1b6408ebdf5c6c3b",
+"t": 1798502346.1168494,
 "e": [
 {
 "date": "2026-12-31",
@@ -2268,8 +2279,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "6014dfe53732411f",
-"t": 1798465196.3770463,
+"h": "64d73180035d871c",
+"t": 1798502348.3344343,
 "e": [
 {
 "date": "2026-12-28",
@@ -2485,8 +2496,8 @@
 "e": []
 },
 "https://inter-city.nl/events": {
-"h": "b1ca8db06908250c",
-"t": 1798056746.6661482,
+"h": "01c38c8365f6b048",
+"t": 1798502359.274769,
 "e": [
 {
 "date": "2026-12-31",
@@ -2512,7 +2523,7 @@
 },
 "https://q-factory.com/nl/events/club-q-techno-edition": {
 "h": "f905c182a82a1e74",
-"t": 1797892147.337877,
+"t": 1798502377.28977,
 "e": [
 {
 "date": "2027-01-24",
@@ -3074,31 +3085,11 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing": {
-"h": "8f4421fb1571a4a6",
-"t": 1798465256.470189,
+"h": "a245a7a74d32afd2",
+"t": 1798502420.884387,
 "e": [
 {
-"date": "2027-01-03",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-01-05",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-04",
+"date": "2026-12-28",
 "start": "23:00",
 "end": "05:00",
 "title": "Cheeky Monday",
@@ -3106,229 +3097,6 @@
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
-},
-{
-"date": "2027-01-12",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-11",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-19",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-18",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-26",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-25",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-10",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-01-17",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-01-24",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-01-31",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-02-07",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2026-12-29",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2026-12-31",
-"start": "18:00",
-"end": "01:00",
-"title": "NYE Hotel Party at Crowne Plaza",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Crowne Plaza Amsterdam Zuid"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": null,
-"title": "WaveCave",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "05:00",
-"title": "NYE Festival at Q-Factory",
-"artists": [],
-"kind": "festival",
-"url": null,
-"venue": "Q-Factory"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "05:00",
-"title": "NYE: Olivier Weiter b2b Miss Melera",
-"artists": [
-"Olivier Weiter",
-"Miss Melera"
-],
-"kind": "club",
-"url": null,
-"venue": "Het Sieraad"
-},
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": null,
-"title": "Encore New Years Eve 2026",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-02",
-"start": "23:00",
-"end": null,
-"title": "Paradiso's Studentendisco",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
-},
-{
-"date": "2027-01-08",
-"start": "20:00",
-"end": "22:30",
-"title": "Robert Henke presents First Light",
-"artists": [
-"Robert Henke"
-],
-"kind": "club",
-"url": null,
-"venue": "Muziekgebouw aan 't IJ"
-},
-{
-"date": "2027-01-08",
-"start": "22:00",
-"end": null,
-"title": "gladde paling presenteert: VISSA",
-"artists": [
-"gladde paling"
-],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-}
-]
-},
-"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
-"h": "8f4421fb1571a4a6",
-"t": 1798465259.9464207,
-"e": [
-{
-"date": "2027-01-03",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
 },
 {
 "date": "2026-12-29",
@@ -3428,12 +3196,167 @@
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
+},
+{
+"date": "2027-01-09",
+"start": "20:00",
+"end": null,
+"title": "Hart Verloren",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+}
+]
+},
+"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
+"h": "a245a7a74d32afd2",
+"t": 1798502454.5544634,
+"e": [
+{
+"date": "2027-01-03",
+"start": "15:00",
+"end": "21:00",
+"title": "We Want The Funk - SunDay Dancing",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Panama"
+},
+{
+"date": "2027-01-05",
+"start": "23:30",
+"end": "23:30",
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-04",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-05",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2026-12-31",
+"start": "18:00",
+"end": "01:00",
+"title": "NYE Hotel Party at Crowne Plaza",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Crowne Plaza Amsterdam Zuid"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "22:00",
+"title": "WaveCave",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "05:00",
+"title": "NYE Festival at Q-Factory",
+"artists": [],
+"kind": "festival",
+"url": null,
+"venue": "Q-Factory"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "05:00",
+"title": "NYE: Olivier Weiter b2b Miss Melera",
+"artists": [
+"Olivier Weiter",
+"Miss Melera"
+],
+"kind": "club",
+"url": null,
+"venue": "Het Sieraad"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "22:00",
+"title": "Encore New Years Eve 2026",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-02",
+"start": "23:00",
+"end": "23:00",
+"title": "Paradiso's Studentendisco",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2027-01-08",
+"start": "20:00",
+"end": "22:30",
+"title": "Robert Henke presents First Light",
+"artists": [
+"Robert Henke"
+],
+"kind": "club",
+"url": null,
+"venue": "Muziekgebouw aan 't IJ"
+},
+{
+"date": "2027-01-08",
+"start": "22:00",
+"end": "22:00",
+"title": "gladde paling presenteert: VISSA",
+"artists": [
+"gladde paling"
+],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-09",
+"start": "20:00",
+"end": "20:00",
+"title": "Hart Verloren",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
 }
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=2": {
-"h": "0454826b74208530",
-"t": 1798465266.4334996,
+"h": "6728e2816288aabd",
+"t": 1798502457.5193202,
 "e": [
 {
 "date": "2027-01-09",
@@ -3524,9 +3447,23 @@
 ]
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
-"h": "a9d7dec7564f4cb3",
-"t": 1798425070.923552,
+"h": "dc832ed656c0a064",
+"t": 1798502568.4796414,
 "e": [
+{
+"date": "2026-12-31",
+"start": "23:59",
+"end": "06:00",
+"title": "BASIS NYE: Azzurro/ Lucky Done Gone/ Olivia Lensen",
+"artists": [
+"Azzurro",
+"Lucky Done Gone",
+"Olivia Lensen"
+],
+"kind": "club",
+"url": "https://www.uitagendautrecht.nl/en/event/150178/basis-nye-azzurro-lucky-done-gone-olivia-lensen",
+"venue": "Club BASIS"
+},
 {
 "date": "2026-12-31",
 "start": "20:00",
@@ -3546,20 +3483,6 @@
 "kind": "club",
 "url": "https://www.uitagendautrecht.nl/en/event/87293/de-microclub",
 "venue": "TivoliVredenburg"
-},
-{
-"date": "2026-12-31",
-"start": "23:59",
-"end": "06:00",
-"title": "BASIS NYE: Azzurro/ Lucky Done Gone/ Olivia Lensen",
-"artists": [
-"Azzurro",
-"Lucky Done Gone",
-"Olivia Lensen"
-],
-"kind": "club",
-"url": "https://www.uitagendautrecht.nl/en/event/150178/basis-nye-azzurro-lucky-done-gone-olivia-lensen",
-"venue": "Club BASIS"
 }
 ]
 },
@@ -3785,8 +3708,8 @@
 "e": []
 },
 "https://nachbar.stager.co/shop/nachbar": {
-"h": "ae0e6f706aa9ed3d",
-"t": 1798465090.8153822,
+"h": "81cbf1b06f918383",
+"t": 1798502243.9935653,
 "e": [
 {
 "date": "2026-12-31",
@@ -4248,8 +4171,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "6ba5b46dd3d415b1",
-"t": 1798398376.933232,
+"h": "40e46a40ee14f960",
+"t": 1798502610.0707114,
 "e": [
 {
 "date": "2027-01-30",
@@ -4447,8 +4370,8 @@
 ]
 },
 "https://www.kinkystar.com/nl/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long": {
-"h": "ff3f4c22bcc1bba7",
-"t": 1797994122.1673236,
+"h": "2c0c72dc08d498b7",
+"t": 1798502615.3103502,
 "e": [
 {
 "date": "2026-12-31",
@@ -4509,8 +4432,8 @@
 ]
 },
 "https://www.trixonline.be/nl/programma": {
-"h": "216762d1f21b9b62",
-"t": 1798465293.9486098,
+"h": "c1fec1568aa50c85",
+"t": 1798502620.5660677,
 "e": [
 {
 "date": "2027-01-22",
@@ -4545,8 +4468,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "577ff5eabc91cf71",
-"t": 1798454769.5798316,
+"h": "75c3c1b762d96bee",
+"t": 1798502633.6937985,
 "e": []
 },
 "https://funke.gent/program": {
@@ -4826,8 +4749,8 @@
 "e": []
 },
 "https://www.muziekgebouw.nl/nl/agenda": {
-"h": "b3f380c36ef77639",
-"t": 1798465362.104002,
+"h": "8932677d664489cd",
+"t": 1798502697.8739522,
 "e": [
 {
 "date": "2027-01-08",
@@ -4835,10 +4758,12 @@
 "end": null,
 "title": "Robert Henke presents FIRST LIGHT",
 "artists": [
-"Robert Henke"
+"Robert Henke",
+"FIBER",
+"The Rest is Noise"
 ],
 "kind": "club",
-"url": null,
+"url": "https://www.muziekgebouw.nl/nl/agenda/robert-henke-presents-first-light-qvf7",
 "venue": null
 }
 ]
@@ -4849,8 +4774,8 @@
 "e": []
 },
 "https://www.bozar.be/en/calendar": {
-"h": "8ed9b11a44814028",
-"t": 1798454849.6905522,
+"h": "90852bfcba5e5016",
+"t": 1798502737.796291,
 "e": []
 },
 "https://www.flandersexpo.be/kalender/": {
