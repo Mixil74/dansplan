@@ -258,6 +258,12 @@
   "lon": 3.7659118,
   "q": "Asgaard Gentbrugge, Belgique"
  },
+ "asiat park|1800 vilvoorde": {
+  "city": "1800 Vilvoorde",
+  "how": "source",
+  "lat": 50.939268,
+  "lon": 4.433586
+ },
  "asterdplas|breda": {
   "city": null,
   "how": "nominatim",
@@ -428,6 +434,12 @@
   "how": "audit",
   "lat": 50.881928,
   "lon": 5.980657
+ },
+ "belly of the beast|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.367527,
+  "lon": 4.888798
  },
  "benelux bar|amsterdam": {
   "city": null,
@@ -2739,6 +2751,12 @@
   "lat": 50.65,
   "lon": 5.61
  },
+ "liev coffee pastry|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.35,
+  "lon": 4.89
+ },
  "limburgse peel|america": {
   "address": "Peelheideweg 25, 5966 PJ America",
   "city": "America",
@@ -4224,6 +4242,12 @@
   "lon": 4.861535,
   "q": "Studios, Amsterdam"
  },
+ "subway|keulen": {
+  "city": "Keulen",
+  "how": "source",
+  "lat": 50.936708,
+  "lon": 6.931796
+ },
  "sugarfactory|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -4816,6 +4840,12 @@
   "lat": 52.442466,
   "lon": 5.766224
  },
+ "wanakam|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.36,
+  "lon": 4.91
+ },
  "warehouse elementenstraat|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -5151,6 +5181,13 @@
   "lat": 50.8538142,
   "lon": 4.3693607,
   "q": "1210 Sint-Joost-ten-Node"
+ },
+ "|1800 vilvoorde": {
+  "city": null,
+  "how": "town",
+  "lat": 50.9156339,
+  "lon": 4.4057881,
+  "q": "1800 Vilvoorde, Nederland"
  },
  "|2030": {
   "city": null,
