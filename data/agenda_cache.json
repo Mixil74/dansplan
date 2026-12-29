@@ -162,8 +162,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "f4e0cf370cb97e1e",
-"t": 1798502198.7517161,
+"h": "32013494600081d0",
+"t": 1798518073.91346,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -1439,8 +1439,8 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "ba534416fa0527d2",
-"t": 1798502280.638149,
+"h": "0976a87e92825e7b",
+"t": 1798518150.2476168,
 "e": [
 {
 "date": "2026-12-31",
@@ -1450,7 +1450,7 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/wavecave/2960363",
-"venue": null
+"venue": "Kelder"
 },
 {
 "date": "2027-01-08",
@@ -1543,12 +1543,22 @@
 "kind": "club",
 "url": "https://www.paradiso.nl/programma/twofaced/2950243",
 "venue": "Parallel"
+},
+{
+"date": "2027-02-27",
+"start": "23:59",
+"end": null,
+"title": "Mama Africa",
+"artists": [],
+"kind": "club",
+"url": "https://www.paradiso.nl/programma/mama-africa/2967458",
+"venue": null
 }
 ]
 },
 "https://clubruis.nl/": {
-"h": "bb766f039102e218",
-"t": 1798502283.543708,
+"h": "5bda52c316ebc7d8",
+"t": 1798518152.9216285,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -2279,20 +2289,9 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "64d73180035d871c",
-"t": 1798502348.3344343,
-"e": [
-{
-"date": "2026-12-28",
-"start": null,
-"end": null,
-"title": "40UP Big Bang",
-"artists": [],
-"kind": "club",
-"url": "https://www.tivolivredenburg.nl/agenda/81933241/40up-big-bang-28-12-2026",
-"venue": null
-}
-]
+"h": "4c22c0273919df8d",
+"t": 1798518207.650192,
+"e": []
 },
 "https://www.wibar.nl/program": {
 "h": "ba5e88af148477c5",
@@ -4370,19 +4369,19 @@
 ]
 },
 "https://www.kinkystar.com/nl/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long": {
-"h": "2c0c72dc08d498b7",
-"t": 1798502615.3103502,
+"h": "6b4a433c59737e7d",
+"t": 1798518264.1884754,
 "e": [
 {
 "date": "2026-12-31",
-"start": "21:00",
+"start": "20:00",
 "end": "05:00",
 "title": "KINKY STAR NYE: Rewilding (BE) + Kinky All Stars All Night Long",
 "artists": [
 "Rewilding",
 "Kinky All Stars"
 ],
-"kind": "festival",
+"kind": "club",
 "url": "https://www.kinkystar.com/en/events/2026-12-31-kinky-star-nye-rewilding-be-kinky-all-stars-all-night-long",
 "venue": null
 }
@@ -4390,13 +4389,13 @@
 },
 "https://chinastraat.be/#agenda": {
 "h": "072db88118db5d8a",
-"t": 1797910809.24691,
+"t": 1798518271.1459248,
 "e": [
 {
-"date": "2025-12-31",
+"date": "2026-12-31",
 "start": "23:00",
 "end": "07:00",
-"title": "Chinastraat NYE",
+"title": "Chinastraat NYE by Cult Collective, Anonymous Alchemists & Space Safari",
 "artists": [
 "eMel x Ods23",
 "Wonka",
@@ -4414,7 +4413,7 @@
 "venue": null
 },
 {
-"date": "2026-01-15",
+"date": "2027-01-15",
 "start": "23:00",
 "end": "06:00",
 "title": "Insomnia Abyss W/ Exproz",
@@ -4468,8 +4467,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "75c3c1b762d96bee",
-"t": 1798502633.6937985,
+"h": "577ff5eabc91cf71",
+"t": 1798518281.3478777,
 "e": []
 },
 "https://funke.gent/program": {

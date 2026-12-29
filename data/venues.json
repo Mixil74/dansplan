@@ -2729,12 +2729,24 @@
   "lon": 4.9251157,
   "q": "H.J.E. Wenckebachweg 48, Amsterdam"
  },
+ "liege expo|luik": {
+  "city": "Luik",
+  "how": "source",
+  "lat": 50.65,
+  "lon": 5.61
+ },
  "limburgse peel|america": {
   "address": "Peelheideweg 25, 5966 PJ America",
   "city": "America",
   "how": "audit",
   "lat": 51.446391,
   "lon": 5.968009
+ },
+ "locael centraal haarlem|haarlem": {
+  "city": "Haarlem",
+  "how": "source",
+  "lat": 52.388556,
+  "lon": 4.638826
  },
  "locael centraal|": {
   "city": null,
@@ -2797,6 +2809,12 @@
   "how": "source",
   "lat": 51.94,
   "lon": 4.48
+ },
+ "luminair amsterdam|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.38,
+  "lon": 4.9
  },
  "luxor live|": {
   "city": null,
@@ -4060,6 +4078,12 @@
   "lon": 8.0420145,
   "q": "Sonnendeck, Osnabrück"
  },
+ "sotto waalwijk|waalwijk": {
+  "city": "Waalwijk",
+  "how": "source",
+  "lat": 51.690579,
+  "lon": 5.069017
+ },
  "spaarnwoude|velsen zuid": {
   "address": "Genieweg 46, 1981 LN Velsen-Zuid",
   "city": "Velsen-Zuid",
@@ -4327,8 +4351,10 @@
   "t": 1798229112.435151
  },
  "tba secret location|amsterdam": {
-  "miss": true,
-  "t": 1798143211.8575428
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.373,
+  "lon": 4.892
  },
  "tba secret location|brussel": {
   "miss": true,
@@ -4375,6 +4401,10 @@
  "tba|keulen": {
   "miss": true,
   "t": 1797540492.3729482
+ },
+ "tba|utrecht": {
+  "miss": true,
+  "t": 1798518415.3437717
  },
  "teatro|utrecht": {
   "miss": true,
@@ -4561,6 +4591,12 @@
   "lon": 4.9049297,
   "q": "Tolhuistuin, Amsterdam"
  },
+ "tour taxis|brussel": {
+  "city": "Brussel",
+  "how": "source",
+  "lat": 50.864206,
+  "lon": 4.348798
+ },
  "transit|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -4628,6 +4664,13 @@
   "lat": 52.0943941,
   "lon": 5.1168839,
   "q": "Utrecht centrum, Oudegracht 158, Utrecht"
+ },
+ "utrecht|utrecht": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.0841923,
+  "lon": 5.0988034,
+  "q": "Utrecht, Utrecht"
  },
  "v o o r w a a r t s|amsterdam": {
   "city": null,
