@@ -10,7 +10,7 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 36,
+  "events": 37,
   "venues": [
    "Shelter Amsterdam"
   ],
@@ -25,7 +25,7 @@
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
   "website": "https://www.lofi.amsterdam",
-  "followers": 394,
+  "followers": 395,
   "area": "Amsterdam",
   "sources": [
    "Lofi",
@@ -52,7 +52,7 @@
   "sources": [
    "Techno Airlines"
   ],
-  "events": 27,
+  "events": 31,
   "venues": [
    "John Doe"
   ],
@@ -176,7 +176,7 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 16,
+  "events": 17,
   "venues": [
    "Doka"
   ],
@@ -2187,6 +2187,26 @@
   "is_venue": true
  },
  {
+  "name": "Waterhouse Studios",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/waterhouse-nye-waterhouse-studios-2026-12-31",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 2,
+  "venues": [
+   "Waterhouse Studios"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
   "name": "Club Poema",
   "ra": null,
   "instagram": null,
@@ -2309,6 +2329,26 @@
   "is_venue": true
  },
  {
+  "name": "Bordello Aperitivo",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/moments-on-the-floor-showcase-with-zeynep-erbay-bordello-aperitivo-2027-01-01",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 2,
+  "venues": [
+   "Bordello Aperitivo"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-01",
+  "is_venue": true
+ },
+ {
   "name": "Flowers/Ghosts&Echoes",
   "ra": "https://ra.co/promoters/182956",
   "instagram": null,
@@ -2350,6 +2390,28 @@
   ],
   "next": "2027-01-21",
   "is_venue": true
+ },
+ {
+  "name": "ChinChin",
+  "ra": "https://ra.co/promoters/114525",
+  "instagram": null,
+  "website": "https://www.chinchinparty.de/",
+  "followers": 0,
+  "area": "Cologne",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Rheinpavillon",
+   "Garagen"
+  ],
+  "cities": [
+   "Bonn",
+   "Keulen"
+  ],
+  "next": "2027-01-28",
+  "is_venue": false
  },
  {
   "name": "JOY Events",
@@ -2658,7 +2720,7 @@
   "ra": "https://ra.co/promoters/113390",
   "instagram": "ratherlost_",
   "website": "https://www.instagram.com/ratherlost_/",
-  "followers": 248,
+  "followers": 249,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -3854,6 +3916,26 @@
   "is_venue": false
  },
  {
+  "name": "The Paradise Now Club",
+  "ra": "https://ra.co/promoters/140602",
+  "instagram": "Theparadisenow.club",
+  "website": "https://theparadisenow.com/duesseldorf/club/",
+  "followers": 6,
+  "area": "Düsseldorf",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "The Paradise Now"
+  ],
+  "cities": [
+   "Germany"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
   "name": "PLATINE.BXL",
   "ra": "https://ra.co/promoters/169759",
   "instagram": null,
@@ -4054,26 +4136,6 @@
   "is_venue": true
  },
  {
-  "name": "The Paradise Now Club",
-  "ra": "https://ra.co/promoters/140602",
-  "instagram": "Theparadisenow.club",
-  "website": "https://theparadisenow.com/duesseldorf/club/",
-  "followers": 5,
-  "area": "Düsseldorf",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "The Paradise Now"
-  ],
-  "cities": [
-   "Germany"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
   "name": "Connected Cologne",
   "ra": "https://ra.co/promoters/196654",
   "instagram": null,
@@ -4151,6 +4213,26 @@
    "Antwerpen"
   ],
   "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
+  "name": "Onda Collective",
+  "ra": "https://ra.co/promoters/173309",
+  "instagram": "onda.soundsystem",
+  "website": "https://linktr.ee/onda.soundsystem",
+  "followers": 5,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "OT301"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-15",
   "is_venue": false
  },
  {
@@ -5312,6 +5394,26 @@
   "is_venue": false
  },
  {
+  "name": "Meet Berlage",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/ke-riko-x-new-year-edition-meet-berlage-2026-12-31",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Meet Berlage"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
   "name": "Grand Café Heineken Hoek",
   "ra": null,
   "instagram": null,
@@ -5404,26 +5506,6 @@
   "events": 1,
   "venues": [
    "Pier 14"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "Waterhouse Studios",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/waterhouse-nye-waterhouse-studios-2026-12-31",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Waterhouse Studios"
   ],
   "cities": [
    "Amsterdam"
@@ -6052,26 +6134,6 @@
   "is_venue": true
  },
  {
-  "name": "Bordello Aperitivo",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/bordello-aperitivo-bordello-aperitivo-2027-01-08",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Bordello Aperitivo"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-08",
-  "is_venue": true
- },
- {
   "name": "INTENSE",
   "ra": "https://ra.co/promoters/154449",
   "instagram": null,
@@ -6688,6 +6750,26 @@
   "is_venue": false
  },
  {
+  "name": "De Perifeer",
+  "ra": "https://ra.co/promoters/184717",
+  "instagram": "deperifeer",
+  "website": "https://perifeer.org",
+  "followers": 0,
+  "area": "All",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Walhalla"
+  ],
+  "cities": [
+   "Deventer"
+  ],
+  "next": "2027-01-23",
+  "is_venue": false
+ },
+ {
   "name": "Lars ten Voorde",
   "ra": "https://ra.co/promoters/114261",
   "instagram": null,
@@ -6825,26 +6907,6 @@
    "Amsterdam"
   ],
   "next": "2027-01-23",
-  "is_venue": false
- },
- {
-  "name": "ChinChin",
-  "ra": "https://ra.co/promoters/114525",
-  "instagram": null,
-  "website": "https://www.chinchinparty.de/",
-  "followers": 0,
-  "area": "Cologne",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Rheinpavillon"
-  ],
-  "cities": [
-   "Bonn"
-  ],
-  "next": "2027-01-28",
   "is_venue": false
  },
  {
@@ -7306,6 +7368,26 @@
   ],
   "next": "2027-01-30",
   "is_venue": true
+ },
+ {
+  "name": "VEEDEL ENTERTAINMENT 23",
+  "ra": "https://ra.co/promoters/200447",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Cologne",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Helios37"
+  ],
+  "cities": [
+   "Deutschland"
+  ],
+  "next": "2027-01-30",
+  "is_venue": false
  },
  {
   "name": "E-TROIT",
