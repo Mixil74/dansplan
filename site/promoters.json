@@ -73,7 +73,7 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 26,
+  "events": 27,
   "venues": [
    "SISSI'S Amsterdam"
   ],
@@ -197,7 +197,7 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 17,
+  "events": 18,
   "venues": [
    "Doka"
   ],
@@ -208,7 +208,28 @@
   "is_venue": true
  },
  {
-  "name": "Panama Amsterdam",
+  "name": "Marijn",
+  "ra": "https://ra.co/promoters/181710",
+  "instagram": "supper.nl",
+  "website": "https://supper.nl",
+  "followers": 271,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 16,
+  "venues": [
+   "Supperclub",
+   "Belly of the Beast"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
+  "name": "Panama",
   "ra": null,
   "instagram": null,
   "website": "https://www.technoairlines.com/club/panama-amsterdam",
@@ -217,7 +238,7 @@
   "sources": [
    "Techno Airlines"
   ],
-  "events": 15,
+  "events": 16,
   "venues": [
    "Panama",
    "Skatecafe"
@@ -288,27 +309,6 @@
   ],
   "next": "2027-01-01",
   "is_venue": true
- },
- {
-  "name": "Marijn",
-  "ra": "https://ra.co/promoters/181710",
-  "instagram": "supper.nl",
-  "website": "https://supper.nl",
-  "followers": 271,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 14,
-  "venues": [
-   "Supperclub",
-   "Belly of the Beast"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": false
  },
  {
   "name": "Paradiso Amsterdam",
@@ -476,6 +476,47 @@
   "is_venue": true
  },
  {
+  "name": "export",
+  "ra": "https://ra.co/promoters/146580",
+  "instagram": "export_rotterdam",
+  "website": "https://exportrotterdam.nl",
+  "followers": null,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 11,
+  "venues": [
+   "export"
+  ],
+  "cities": [
+   "Rotterdam"
+  ],
+  "next": "2027-01-01",
+  "is_venue": true
+ },
+ {
+  "name": "Het Sieraad - By Night",
+  "ra": "https://ra.co/promoters/113779",
+  "instagram": null,
+  "website": "https://www.het-sieraad.nl/",
+  "followers": 126,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 10,
+  "venues": [
+   "Het Sieraad"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
   "name": "Radio Radio",
   "ra": "https://ra.co/promoters/91809",
   "instagram": "radioradio.radio",
@@ -496,27 +537,6 @@
   "is_venue": true
  },
  {
-  "name": "Export",
-  "ra": "https://ra.co/promoters/146580",
-  "instagram": "export_rotterdam",
-  "website": "https://exportrotterdam.nl",
-  "followers": null,
-  "area": "Rotterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 10,
-  "venues": [
-   "export"
-  ],
-  "cities": [
-   "Rotterdam"
-  ],
-  "next": "2027-01-01",
-  "is_venue": true
- },
- {
   "name": "Fuse Brussels",
   "ra": "https://ra.co/promoters/3285",
   "instagram": "fusebrussels",
@@ -532,26 +552,6 @@
   ],
   "cities": [
    "Belgium"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "Het Sieraad - By Night",
-  "ra": "https://ra.co/promoters/113779",
-  "instagram": null,
-  "website": "https://www.het-sieraad.nl/",
-  "followers": 126,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 9,
-  "venues": [
-   "Het Sieraad"
-  ],
-  "cities": [
-   "Amsterdam"
   ],
   "next": "2026-12-31",
   "is_venue": true
@@ -749,6 +749,26 @@
   "is_venue": true
  },
  {
+  "name": "OT301",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/onda-forte-ot301-2027-01-15",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 7,
+  "venues": [
+   "OT301"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-15",
+  "is_venue": true
+ },
+ {
   "name": "BRET",
   "ra": "https://ra.co/clubs/108549",
   "instagram": "bret.bar",
@@ -867,26 +887,6 @@
    "Utrecht"
   ],
   "next": "2027-01-02",
-  "is_venue": true
- },
- {
-  "name": "OT301",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/kinetic-energy-ot301-2027-01-16",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 6,
-  "venues": [
-   "OT301"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-16",
   "is_venue": true
  },
  {
@@ -2667,7 +2667,7 @@
   "ra": "https://ra.co/promoters/73865",
   "instagram": "rawppl",
   "website": "https://www.raw-people.com",
-  "followers": 389,
+  "followers": 390,
   "area": "Paris",
   "sources": [
    "Resident Advisor"
@@ -4143,6 +4143,26 @@
   "is_venue": false
  },
  {
+  "name": "FCKNYE",
+  "ra": "https://ra.co/promoters/132005",
+  "instagram": "fcknyefestival",
+  "website": "https://fcknyefestival.com",
+  "followers": 5,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Brussels Expo"
+  ],
+  "cities": [
+   "Brussel"
+  ],
+  "next": "2026-12-30",
+  "is_venue": false
+ },
+ {
   "name": "NAR",
   "ra": "https://ra.co/promoters/145258",
   "instagram": "nar.utrecht",
@@ -4280,26 +4300,6 @@
    "Amsterdam"
   ],
   "next": "2027-01-30",
-  "is_venue": false
- },
- {
-  "name": "FCKNYE",
-  "ra": "https://ra.co/promoters/132005",
-  "instagram": "fcknyefestival",
-  "website": "https://fcknyefestival.com",
-  "followers": 4,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Brussels Expo"
-  ],
-  "cities": [
-   "Brussel"
-  ],
-  "next": "2026-12-30",
   "is_venue": false
  },
  {
@@ -5016,6 +5016,26 @@
   ],
   "cities": [
    "Brussel"
+  ],
+  "next": "2027-01-23",
+  "is_venue": false
+ },
+ {
+  "name": "REDBOX",
+  "ra": "https://ra.co/promoters/195472",
+  "instagram": "redbox.ams",
+  "website": null,
+  "followers": 1,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Yellow House"
+  ],
+  "cities": [
+   "Amsterdam"
   ],
   "next": "2027-01-23",
   "is_venue": false
@@ -5821,6 +5841,26 @@
   "is_venue": true
  },
  {
+  "name": "Belly of the Beast",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/nye-by-belly-unlimited-cocktails-belly-of-the-beast-2026-12-31",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Belly of the Beast"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
   "name": "RAVEMANIA Events",
   "ra": "https://ra.co/promoters/190729",
   "instagram": null,
@@ -6219,26 +6259,6 @@
   ],
   "next": "2027-01-02",
   "is_venue": true
- },
- {
-  "name": "TeaOtim",
-  "ra": "https://ra.co/promoters/176386",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Jungle Bar"
-  ],
-  "cities": [
-   "Steenstraat 52"
-  ],
-  "next": "2027-01-02",
-  "is_venue": false
  },
  {
   "name": "INTENSE",
@@ -6717,6 +6737,26 @@
   "is_venue": false
  },
  {
+  "name": "Wanakam",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/behind-the-desk-wanakam-2027-01-16",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Wanakam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-16",
+  "is_venue": true
+ },
+ {
   "name": "Bandout",
   "ra": "https://ra.co/promoters/198555",
   "instagram": "bandoutapp",
@@ -6775,6 +6815,26 @@
   ],
   "next": "2027-01-17",
   "is_venue": false
+ },
+ {
+  "name": "Liev Coffee & Pastry",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/before-noon-club-dry-january-edition-liev-coffee-pastry-2027-01-17",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "Liev Coffee & Pastry"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-17",
+  "is_venue": true
  },
  {
   "name": "Bitterzoet",
@@ -7032,6 +7092,26 @@
   ],
   "cities": [
    "Keulen"
+  ],
+  "next": "2027-01-23",
+  "is_venue": false
+ },
+ {
+  "name": "TeaOtim",
+  "ra": "https://ra.co/promoters/176386",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Jungle Bar"
+  ],
+  "cities": [
+   "Steenstraat 52"
   ],
   "next": "2027-01-23",
   "is_venue": false

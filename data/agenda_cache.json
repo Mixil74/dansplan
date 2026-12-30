@@ -162,8 +162,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "5de9cbea4457f1bd",
-"t": 1798599504.334021,
+"h": "c41c4de7b85a061f",
+"t": 1798632549.638144,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -675,8 +675,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "bf6ae1b7c19336a6",
-"t": 1798549042.4863539,
+"h": "edfc95ff6f38439b",
+"t": 1798632722.207807,
 "e": [
 {
 "date": "2027-01-01",
@@ -721,7 +721,7 @@
 "Alignment",
 "Alex Farell",
 "N00M1",
-"OLI’S"
+"OLI'S"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/17-jan-dion-b2b-alignment-hte/",
@@ -749,7 +749,6 @@
 "Helena Lauwaert",
 "Jolani Jhones",
 "Megra",
-"Loods",
 "Arman John",
 "Azzurro",
 "DJ IP b2b Hurts",
@@ -769,8 +768,7 @@
 "Burnski",
 "Caleb Laurenson",
 "Dennis Quin",
-"Eliza Rose",
-"La La",
+"Eliza Rose b2b La La",
 "Jesse Maas",
 "Mat Eclair",
 "Stefan Meser"
@@ -838,16 +836,12 @@
 "title": "Charlie Sparks / David Löhlein / NYRA & more",
 "artists": [
 "Charlie Sparks",
-"Alycia Bezgo",
-"David Löhlein",
+"Alycia Bezgo b2b David Löhlein",
 "Ammara",
-"Biianco",
-"Franck",
-"DJ Cringey",
-"Toximami",
+"Biianco b2b Franck",
+"DJ Cringey b2b Toximami",
 "NYRA",
-"Storm",
-"THISO",
+"Storm b2b THISO",
 "Trias Kinetica"
 ],
 "kind": "club",
@@ -864,6 +858,18 @@
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/27-feb-prunk-10hrs-hou/",
+"venue": null
+},
+{
+"date": "2027-02-28",
+"start": "13:00",
+"end": "23:00",
+"title": "Obskür 10HRS",
+"artists": [
+"Obskür"
+],
+"kind": "club",
+"url": "https://thuishaven.nl/28-feb-obskur-10hrs-hou/",
 "venue": null
 }
 ]
@@ -1135,190 +1141,9 @@
 ]
 },
 "https://madamamsterdam.nl/madam-by-night/": {
-"h": "430cde956aece99e",
-"t": 1798599557.6355047,
-"e": [
-{
-"date": "2027-01-01",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-01-02",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-01-08",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-01-09",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-01-15",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-01-16",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-01-22",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-01-23",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-01-29",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-01-30",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-02-05",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-02-06",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-02-12",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-02-13",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-02-19",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-02-20",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-02-26",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-},
-{
-"date": "2027-02-27",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
-"venue": null
-}
-]
+"h": "111aa7043d4a038d",
+"t": 1798632834.138822,
+"e": []
 },
 "https://www.toffler.nl/club/": {
 "h": "370811f0c7caba1c",
@@ -1550,13 +1375,13 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "27e82632e566af47",
-"t": 1798599595.9631922,
+"h": "bd7b7e2754a7bed0",
+"t": 1798632892.689108,
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "17fa2a850bd8e31a",
-"t": 1798424890.5682893,
+"h": "fa9a7c7e2f369b61",
+"t": 1798633048.7965415,
 "e": [
 {
 "date": "2026-12-31",
@@ -1653,6 +1478,19 @@
 "end": null,
 "title": "Diep In De Groef",
 "artists": [],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": null,
+"end": null,
+"title": "Housewarming",
+"artists": [
+"LI-YU",
+"iGO"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -2002,8 +1840,8 @@
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
-"h": "b01fdddbca01c9df",
-"t": 1798549537.3380256,
+"h": "ea47fbf607b0d1b3",
+"t": 1798633109.910891,
 "e": [
 {
 "date": "2026-12-30",
@@ -2022,30 +1860,10 @@
 "date": "2027-01-01",
 "start": "21:00",
 "end": "03:00",
-"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
-"artists": [],
-"kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-01/",
-"venue": null
-},
-{
-"date": "2027-01-01",
-"start": "21:00",
-"end": "03:00",
 "title": "THE FIRST WEEKEND – PART 1 – UNLOCK 2027",
 "artists": [],
 "kind": "club",
 "url": "https://leidse-amsterdam.com/event/the-first-weekend-part-1-unlock-2027-01-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-02",
-"start": "21:00",
-"end": "03:00",
-"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
-"artists": [],
-"kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-02/",
 "venue": null
 },
 {
@@ -2065,7 +1883,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-08/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-01-08/",
 "venue": null
 },
 {
@@ -2075,7 +1893,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-09/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-01-09/",
 "venue": null
 },
 {
@@ -2085,7 +1903,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-15/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-01-15/",
 "venue": null
 },
 {
@@ -2095,7 +1913,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-16/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-01-16/",
 "venue": null
 },
 {
@@ -2105,7 +1923,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-22/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-01-22/",
 "venue": null
 },
 {
@@ -2115,7 +1933,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-23/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-01-23/",
 "venue": null
 },
 {
@@ -2125,7 +1943,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-29/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-01-29/",
 "venue": null
 },
 {
@@ -2135,7 +1953,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-01-30/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-01-30/",
 "venue": null
 },
 {
@@ -2145,7 +1963,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-05/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-02-05/",
 "venue": null
 },
 {
@@ -2155,7 +1973,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-06/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-02-06/",
 "venue": null
 },
 {
@@ -2165,7 +1983,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-12/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-02-12/",
 "venue": null
 },
 {
@@ -2175,7 +1993,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-13/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-02-13/",
 "venue": null
 },
 {
@@ -2185,7 +2003,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-19/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-02-19/",
 "venue": null
 },
 {
@@ -2195,7 +2013,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-20/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-02-20/",
 "venue": null
 },
 {
@@ -2205,7 +2023,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-26/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-02-26/",
 "venue": null
 },
 {
@@ -2215,7 +2033,7 @@
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes/2027-02-27/",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-02-27/",
 "venue": null
 }
 ]
@@ -2314,8 +2132,8 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "759d3afb32c2e39b",
-"t": 1798599674.2235854,
+"h": "0289d0691865a24b",
+"t": 1798633350.2784967,
 "e": [
 {
 "date": "2026-12-30",
@@ -3312,13 +3130,8 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing": {
-"h": "a1defda45592b2f1",
-"t": 1798599725.6476166,
-"e": []
-},
-"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
-"h": "a1defda45592b2f1",
-"t": 1798599730.2519512,
+"h": "113aed548cc1d0fa",
+"t": 1798633587.6025972,
 "e": [
 {
 "date": "2027-01-03",
@@ -3333,9 +3146,11 @@
 {
 "date": "2027-01-05",
 "start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
+"end": "23:30",
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
@@ -3351,7 +3166,130 @@
 "venue": "Melkweg"
 },
 {
-"date": "2027-01-12",
+"date": "2027-01-05",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2026-12-31",
+"start": "18:00",
+"end": "01:00",
+"title": "NYE Hotel Party at Crowne Plaza",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Crowne Plaza Amsterdam Zuid"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "22:00",
+"title": "WaveCave",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "05:00",
+"title": "NYE Festival at Q-Factory",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Q-Factory"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "05:00",
+"title": "NYE: Olivier Weiter b2b Miss Melera",
+"artists": [
+"Olivier Weiter",
+"Miss Melera"
+],
+"kind": "club",
+"url": null,
+"venue": "Het Sieraad"
+},
+{
+"date": "2026-12-31",
+"start": "22:00",
+"end": "22:00",
+"title": "Encore New Years Eve 2026",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-02",
+"start": "23:00",
+"end": "23:00",
+"title": "Paradiso's Studentendisco",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2027-01-08",
+"start": "20:00",
+"end": "22:30",
+"title": "Robert Henke presents First Light",
+"artists": [
+"Robert Henke"
+],
+"kind": "club",
+"url": null,
+"venue": "Muziekgebouw aan 't IJ"
+},
+{
+"date": "2027-01-08",
+"start": "22:00",
+"end": "22:00",
+"title": "gladde paling presenteert: VISSA",
+"artists": [
+"gladde paling"
+],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-09",
+"start": "20:00",
+"end": "20:00",
+"title": "Hart Verloren",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+}
+]
+},
+"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
+"h": "113aed548cc1d0fa",
+"t": 1798633592.9499664,
+"e": [
+{
+"date": "2027-01-03",
+"start": "15:00",
+"end": "21:00",
+"title": "We Want The Funk - SunDay Dancing",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Panama"
+},
+{
+"date": "2027-01-05",
 "start": "23:30",
 "end": "23:30",
 "title": "Techno Tuesday: Dexon",
@@ -3363,7 +3301,7 @@
 "venue": "Melkweg"
 },
 {
-"date": "2027-01-11",
+"date": "2027-01-04",
 "start": "23:00",
 "end": "05:00",
 "title": "Cheeky Monday",
@@ -3373,10 +3311,10 @@
 "venue": "Melkweg"
 },
 {
-"date": "2027-01-12",
-"start": "23:30",
+"date": "2027-01-11",
+"start": "23:00",
 "end": "05:00",
-"title": "Techno Tuesday",
+"title": "Cheeky Monday",
 "artists": [],
 "kind": "club",
 "url": null,
@@ -3393,7 +3331,17 @@
 "venue": "Melkweg"
 },
 {
-"date": "2027-01-19",
+"date": "2027-01-25",
+"start": "23:00",
+"end": "05:00",
+"title": "Cheeky Monday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-05",
 "start": "23:30",
 "end": "05:00",
 "title": "Techno Tuesday",
@@ -3403,10 +3351,20 @@
 "venue": "Melkweg"
 },
 {
-"date": "2027-01-25",
-"start": "23:00",
+"date": "2027-01-12",
+"start": "23:30",
 "end": "05:00",
-"title": "Cheeky Monday",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-19",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
 "artists": [],
 "kind": "club",
 "url": null,
@@ -3421,26 +3379,6 @@
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
-},
-{
-"date": "2027-01-31",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-02-07",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
 },
 {
 "date": "2026-12-31",
@@ -3542,106 +3480,9 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=2": {
-"h": "b27b878ec31865b3",
-"t": 1798599734.0792258,
-"e": [
-{
-"date": "2027-01-09",
-"start": "23:00",
-"end": "23:00",
-"title": "Homohop",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-09",
-"start": "23:00",
-"end": "05:00",
-"title": "Collé - All night long",
-"artists": [
-"Collé"
-],
-"kind": "club",
-"url": null,
-"venue": "Het Sieraad"
-},
-{
-"date": "2027-01-12",
-"start": "19:30",
-"end": "19:30",
-"title": "B-MOVIE: Lust & Sound in West-Berlin",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
-},
-{
-"date": "2027-01-16",
-"start": "21:00",
-"end": "21:00",
-"title": "Disco Snolly",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-16",
-"start": "23:00",
-"end": "23:00",
-"title": "Cybersex presents:",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-16",
-"start": "23:00",
-"end": "05:00",
-"title": "Fiene | Gabriel Muñoz | Jim Jonathan",
-"artists": [
-"Fiene",
-"Gabriel Muñoz",
-"Jim Jonathan"
-],
-"kind": "club",
-"url": null,
-"venue": "Het Sieraad"
-},
-{
-"date": "2027-01-22",
-"start": "23:30",
-"end": "23:30",
-"title": "Fiesta Macumba",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-22",
-"start": "23:59",
-"end": "23:59",
-"title": "Distant",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Paradiso"
-},
-{
-"date": "2027-01-22",
-"start": "23:59",
-"end": "23:59",
-"title": "Italorator",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-}
-]
+"h": "c06b342c192c2bb2",
+"t": 1798633595.1449473,
+"e": []
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
 "h": "6313c1e50f351231",
@@ -3694,8 +3535,8 @@
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
-"h": "530c17833896708c",
-"t": 1798548932.8328435,
+"h": "1622ebe864f606d8",
+"t": 1798632544.7021122,
 "e": []
 },
 "https://radioradio.radio/club": {
@@ -4040,21 +3881,9 @@
 ]
 },
 "https://www.melkweg.nl/nl/": {
-"h": "6c18364109ac50ed",
-"t": 1797846617.5955796,
+"h": "823780490b2ab8df",
+"t": 1798632885.6115923,
 "e": [
-{
-"date": "2026-12-22",
-"start": null,
-"end": null,
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-22-12-2026/",
-"venue": null
-},
 {
 "date": "2026-12-31",
 "start": null,
@@ -4066,27 +3895,13 @@
 "venue": null
 },
 {
-"date": "2027-01-11",
-"start": null,
-"end": null,
-"title": "Cheeky Monday: GRIDLOK!",
-"artists": [
-"GRIDLOK!"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cheeky-11-01-2027/",
-"venue": null
-},
-{
 "date": "2027-01-12",
 "start": null,
 "end": null,
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon"
-],
+"title": "Afterhours",
+"artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-12-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/afterhours-12-01-2027/",
 "venue": null
 },
 {
@@ -4103,16 +3918,6 @@
 "date": "2027-01-16",
 "start": null,
 "end": null,
-"title": "Disco Snolly",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/disco-snolly-16-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-16",
-"start": null,
-"end": null,
 "title": "Cybersex presents:",
 "artists": [],
 "kind": "club",
@@ -4120,49 +3925,58 @@
 "venue": null
 },
 {
-"date": "2027-01-18",
+"date": "2027-01-19",
 "start": null,
 "end": null,
-"title": "Cheeky Monday: MRM COLLECTIVE!",
+"title": "Techno Tuesday: Juan Sanchez & Dexon extended sets",
 "artists": [
-"MRM COLLECTIVE!"
+"Juan Sanchez",
+"Dexon"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cheeky-18-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-juan-sanchez-dexon-extended-sets-19-01-2027/",
 "venue": null
 },
 {
-"date": "2027-01-23",
+"date": "2027-01-22",
 "start": null,
 "end": null,
-"title": "Only 10s",
+"title": "Fiesta Macumba",
 "artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/only-10s-23-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/fiesta-macumba-22-01-2027/",
 "venue": null
 },
 {
-"date": "2027-01-25",
+"date": "2027-01-22",
 "start": null,
 "end": null,
-"title": "Cheeky Monday: ANT TC1!",
-"artists": [
-"ANT TC1!"
-],
+"title": "Italorator",
+"artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cheeky-25-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/italorator-22-01-2027/",
 "venue": null
 },
 {
-"date": "2027-01-28",
+"date": "2027-01-26",
 "start": null,
 "end": null,
-"title": "DJ Habibeats",
+"title": "Techno Tuesday: Jayzo",
 "artists": [
-"DJ Habibeats"
+"Jayzo"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/dj-habibeats-28-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-jayzo-26-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "SAWA SAWA – The night belongs to all of us",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/sawa-sawa-the-night-belongs-to-all-of-us-29-01-2027/",
 "venue": null
 },
 {
@@ -4193,22 +4007,20 @@
 "date": "2027-02-05",
 "start": null,
 "end": null,
-"title": "ALTÉGO",
-"artists": [
-"ALTÉGO"
-],
+"title": "JAZZY invites",
+"artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/altego-05-02-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/jazzy-invites-05-02-2027/",
 "venue": null
 },
 {
 "date": "2027-02-06",
 "start": null,
 "end": null,
-"title": "VroegZat",
+"title": "Olá Brazil! Carnaval",
 "artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/vroegzat-06-02-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/ola-brazil-carnaval-06-02-2027/",
 "venue": null
 },
 {
@@ -4221,6 +4033,16 @@
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/curated-by-ivy-lab-06-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-13",
+"start": null,
+"end": null,
+"title": "EAST",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/east-13-02-2027/",
 "venue": null
 }
 ]
@@ -4796,8 +4618,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "75c3c1b762d96bee",
-"t": 1798599847.6525922,
+"h": "577ff5eabc91cf71",
+"t": 1798633631.6748881,
 "e": []
 },
 "https://funke.gent/program": {
