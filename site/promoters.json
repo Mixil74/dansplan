@@ -136,7 +136,7 @@
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 21,
+  "events": 22,
   "venues": [
    "RADION"
   ],
@@ -497,6 +497,27 @@
   "is_venue": true
  },
  {
+  "name": "BRET",
+  "ra": "https://ra.co/clubs/108549",
+  "instagram": "bret.bar",
+  "website": "https://www.technoairlines.com/club/bret-amsterdam",
+  "followers": 148,
+  "area": null,
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 10,
+  "venues": [
+   "BRET"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
   "name": "Het Sieraad - By Night",
   "ra": "https://ra.co/promoters/113779",
   "instagram": null,
@@ -728,6 +749,26 @@
   "is_venue": true
  },
  {
+  "name": "UNDRGRND Amsterdam",
+  "ra": "https://ra.co/promoters/35463",
+  "instagram": "undrgrnd_amsterdam",
+  "website": "https://undrgrndamsterdam.com",
+  "followers": 66,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 7,
+  "venues": [
+   "John Doe"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-01",
+  "is_venue": false
+ },
+ {
   "name": "GISELLE",
   "ra": "https://ra.co/promoters/162711",
   "instagram": "giselle.dus",
@@ -769,27 +810,6 @@
   "is_venue": true
  },
  {
-  "name": "BRET",
-  "ra": "https://ra.co/clubs/108549",
-  "instagram": "bret.bar",
-  "website": "https://www.technoairlines.com/club/bret-amsterdam",
-  "followers": 148,
-  "area": null,
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 6,
-  "venues": [
-   "BRET"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
   "name": "C-12",
   "ra": "https://ra.co/promoters/92547",
   "instagram": "c12_bxl",
@@ -814,7 +834,7 @@
   "ra": "https://ra.co/promoters/130731",
   "instagram": null,
   "website": null,
-  "followers": 9,
+  "followers": 12,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -865,6 +885,26 @@
   ],
   "cities": [
    "Rotterdam"
+  ],
+  "next": "2026-12-31",
+  "is_venue": true
+ },
+ {
+  "name": "Jalousy",
+  "ra": "https://ra.co/promoters/181075",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 6,
+  "venues": [
+   "Jalousy"
+  ],
+  "cities": [
+   "Belgium"
   ],
   "next": "2026-12-31",
   "is_venue": true
@@ -1031,26 +1071,6 @@
   "cities": [
    "Zaandam",
    "Amsterdam"
-  ],
-  "next": "2026-12-31",
-  "is_venue": true
- },
- {
-  "name": "Jalousy",
-  "ra": "https://ra.co/promoters/181075",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 5,
-  "venues": [
-   "Jalousy"
-  ],
-  "cities": [
-   "Belgium"
   ],
   "next": "2026-12-31",
   "is_venue": true
@@ -1675,7 +1695,7 @@
   "ra": "https://ra.co/promoters/39167",
   "instagram": null,
   "website": "https://www.awakenings.nl/?",
-  "followers": 2517,
+  "followers": 2518,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1717,7 +1737,7 @@
   "ra": "https://ra.co/promoters/56298",
   "instagram": "intercell_events",
   "website": "https://intercell.events",
-  "followers": 1130,
+  "followers": 1131,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1739,7 +1759,7 @@
   "ra": "https://ra.co/promoters/50079",
   "instagram": null,
   "website": "https://www.vault-sessions.com",
-  "followers": 817,
+  "followers": 818,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1919,6 +1939,27 @@
    "Antwerpen"
   ],
   "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
+  "name": "BergWacht",
+  "ra": "https://ra.co/promoters/15048",
+  "instagram": "bergwacht_cologne",
+  "website": "https://soundcloud.com/bergwacht",
+  "followers": 19,
+  "area": "Cologne",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 2,
+  "venues": [
+   "Artheater",
+   "Odonien"
+  ],
+  "cities": [
+   "Keulen"
+  ],
+  "next": "2027-01-08",
   "is_venue": false
  },
  {
@@ -2563,6 +2604,27 @@
   "is_venue": false
  },
  {
+  "name": "Bajes Amsterdam",
+  "ra": "https://ra.co/promoters/190869",
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/intercell-x-ignez-all-night-bajes-amsterdam-2027-02-05",
+  "followers": 0,
+  "area": null,
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 2,
+  "venues": [
+   "Bajes Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-02-05",
+  "is_venue": true
+ },
+ {
   "name": "Paradiso Noord / Tolhuistuin",
   "ra": null,
   "instagram": null,
@@ -2623,11 +2685,31 @@
   "is_venue": false
  },
  {
+  "name": "SlapFunk",
+  "ra": "https://ra.co/promoters/67513",
+  "instagram": "SlapFunkrecords",
+  "website": "https://www.slapfunkrecords.com",
+  "followers": 966,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Bajes Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-02-20",
+  "is_venue": false
+ },
+ {
   "name": "HEISSS",
   "ra": "https://ra.co/promoters/111202",
   "instagram": null,
   "website": "https://www.instagram.com/heisss.berlin/",
-  "followers": 720,
+  "followers": 721,
   "area": "Berlin",
   "sources": [
    "Resident Advisor"
@@ -2943,26 +3025,6 @@
   "is_venue": false
  },
  {
-  "name": "UNDRGRND Amsterdam",
-  "ra": "https://ra.co/promoters/35463",
-  "instagram": "undrgrnd_amsterdam",
-  "website": "https://undrgrndamsterdam.com",
-  "followers": 66,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "John Doe"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-01",
-  "is_venue": false
- },
- {
   "name": "Los Ninos",
   "ra": "https://ra.co/promoters/29577",
   "instagram": "losninosparty",
@@ -3060,6 +3122,26 @@
    "Keulen"
   ],
   "next": "2027-01-29",
+  "is_venue": false
+ },
+ {
+  "name": "SlapFunk Records",
+  "ra": "https://ra.co/promoters/155291",
+  "instagram": null,
+  "website": null,
+  "followers": 44,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Bajes Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-02-20",
   "is_venue": false
  },
  {
@@ -3363,6 +3445,26 @@
   "is_venue": false
  },
  {
+  "name": "Club Gelatina",
+  "ra": "https://ra.co/promoters/169800",
+  "instagram": "gelatina_bxl",
+  "website": null,
+  "followers": 21,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Lavallée"
+  ],
+  "cities": [
+   "1080 Molenbeek-Saint-Jean"
+  ],
+  "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
   "name": "blur.brussels",
   "ra": "https://ra.co/promoters/174951",
   "instagram": null,
@@ -3380,26 +3482,6 @@
    "Brussel"
   ],
   "next": "2027-01-01",
-  "is_venue": false
- },
- {
-  "name": "Club Gelatina",
-  "ra": "https://ra.co/promoters/169800",
-  "instagram": "gelatina_bxl",
-  "website": null,
-  "followers": 20,
-  "area": "Brussels",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Lavallée"
-  ],
-  "cities": [
-   "1080 Molenbeek-Saint-Jean"
-  ],
-  "next": "2026-12-31",
   "is_venue": false
  },
  {
@@ -3461,26 +3543,6 @@
   ],
   "next": "2027-01-01",
   "is_venue": true
- },
- {
-  "name": "BergWacht",
-  "ra": "https://ra.co/promoters/15048",
-  "instagram": "bergwacht_cologne",
-  "website": "https://soundcloud.com/bergwacht",
-  "followers": 19,
-  "area": "Cologne",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Artheater"
-  ],
-  "cities": [
-   "Keulen"
-  ],
-  "next": "2027-01-08",
-  "is_venue": false
  },
  {
   "name": "E&A Events",
@@ -3560,6 +3622,26 @@
    "Nijmegen"
   ],
   "next": "2026-12-31",
+  "is_venue": false
+ },
+ {
+  "name": "Sonic Tonic Collective",
+  "ra": "https://ra.co/promoters/127002",
+  "instagram": "sonic.tonic.collective",
+  "website": "https://sonictoniccollective.com",
+  "followers": 15,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Borisov Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-14",
   "is_venue": false
  },
  {
@@ -4696,6 +4778,26 @@
   ],
   "cities": [
    "Huizen"
+  ],
+  "next": "2027-02-06",
+  "is_venue": false
+ },
+ {
+  "name": "Galecta",
+  "ra": "https://ra.co/promoters/162167",
+  "instagram": null,
+  "website": null,
+  "followers": 2,
+  "area": "Rotterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Mono"
+  ],
+  "cities": [
+   "Rotterdam"
   ],
   "next": "2027-02-06",
   "is_venue": false
@@ -7057,6 +7159,26 @@
   "is_venue": false
  },
  {
+  "name": "Dale Events",
+  "ra": "https://ra.co/promoters/198940",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Basement Amsterdam"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-23",
+  "is_venue": false
+ },
+ {
   "name": "TwoMindsTalking",
   "ra": "https://ra.co/promoters/190751",
   "instagram": null,
@@ -7777,26 +7899,6 @@
   "is_venue": false
  },
  {
-  "name": "Bajes Amsterdam",
-  "ra": null,
-  "instagram": null,
-  "website": "https://www.technoairlines.com/event/intercell-x-ignez-all-night-bajes-amsterdam-2027-02-05",
-  "followers": null,
-  "area": null,
-  "sources": [
-   "Techno Airlines"
-  ],
-  "events": 1,
-  "venues": [
-   "Bajes Amsterdam"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-02-05",
-  "is_venue": true
- },
- {
   "name": "Hun Hun",
   "ra": "https://ra.co/promoters/195930",
   "instagram": null,
@@ -7832,6 +7934,26 @@
   ],
   "cities": [
    "Amsterdam"
+  ],
+  "next": "2027-02-06",
+  "is_venue": false
+ },
+ {
+  "name": "DJ O ZION",
+  "ra": "https://ra.co/promoters/150256",
+  "instagram": "dj_ozion",
+  "website": null,
+  "followers": 0,
+  "area": "Brussels",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Zennebar"
+  ],
+  "cities": [
+   "Brussel"
   ],
   "next": "2027-02-06",
   "is_venue": false

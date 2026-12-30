@@ -1130,6 +1130,12 @@
   "miss": true,
   "t": 1797540479.4133832
  },
+ "collectief groenhoven|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.326329,
+  "lon": 4.976451
+ },
  "complex maastricht|all": {
   "city": "All",
   "how": "source",
@@ -4388,6 +4394,10 @@
   "miss": true,
   "t": 1797540340.2620518
  },
+ "tba secret location|rotterdam": {
+  "miss": true,
+  "t": 1798664713.49381
+ },
  "tba secret warehouse|keulen": {
   "miss": true,
   "t": 1797540511.9737673
@@ -5077,6 +5087,12 @@
   "how": "audit",
   "lat": 52.130088,
   "lon": 4.67855
+ },
+ "zennebar|brussel": {
+  "city": "Brussel",
+  "how": "source",
+  "lat": 50.867758,
+  "lon": 4.348744
  },
  "zevenhuizerplas|rotterdam": {
   "city": null,

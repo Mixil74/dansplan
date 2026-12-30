@@ -162,8 +162,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "c41c4de7b85a061f",
-"t": 1798632549.638144,
+"h": "5de9cbea4457f1bd",
+"t": 1798664039.8354402,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -419,8 +419,8 @@
 ]
 },
 "https://radion.amsterdam/program/": {
-"h": "bef4a160270b2b66",
-"t": 1798549032.4533312,
+"h": "c7a5b0e74a54ce9b",
+"t": 1798664064.0890572,
 "e": [
 {
 "date": "2026-12-31",
@@ -540,7 +540,7 @@
 "end": null,
 "title": "Vault Sessions 12YRS Weekender",
 "artists": [],
-"kind": "festival",
+"kind": "club",
 "url": null,
 "venue": null
 },
@@ -557,6 +557,21 @@
 ],
 "kind": "club",
 "url": "https://radion.amsterdam/program/raw/",
+"venue": null
+},
+{
+"date": "2027-02-26",
+"start": null,
+"end": null,
+"title": "RADION Invites Non Series Quince",
+"artists": [
+"BIANKA",
+"D-LERIA",
+"Nastia Reigel",
+"Psyk"
+],
+"kind": "club",
+"url": "https://radion.amsterdam/program/club-night-4/",
 "venue": null
 }
 ]
@@ -675,8 +690,8 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "edfc95ff6f38439b",
-"t": 1798632722.207807,
+"h": "6e0b28e6fdcfe86a",
+"t": 1798664276.6838515,
 "e": [
 {
 "date": "2027-01-01",
@@ -689,11 +704,18 @@
 "Merel Helderman",
 "Kinetiks",
 "Loods",
-"DJ Frank B2B Jenny Cara",
+"DJ Frank",
+"Jenny Cara",
 "Kara Okay",
 "LYLO",
 "Mathijs Smit",
-"S3PPA"
+"S3PPA",
+"Secret",
+"Andrew",
+"Eileen",
+"Kennedy",
+"Mikey Biemans",
+"Nabi La Fille"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/01-jan-de-thuishaven-nieuwjaarsdans-tra/",
@@ -721,7 +743,7 @@
 "Alignment",
 "Alex Farell",
 "N00M1",
-"OLI'S"
+"OLI’S"
 ],
 "kind": "club",
 "url": "https://thuishaven.nl/17-jan-dion-b2b-alignment-hte/",
@@ -749,9 +771,11 @@
 "Helena Lauwaert",
 "Jolani Jhones",
 "Megra",
+"Loods",
 "Arman John",
 "Azzurro",
-"DJ IP b2b Hurts",
+"DJ IP",
+"Hurts",
 "HANAA",
 "The Rocketman"
 ],
@@ -768,7 +792,8 @@
 "Burnski",
 "Caleb Laurenson",
 "Dennis Quin",
-"Eliza Rose b2b La La",
+"Eliza Rose",
+"La La",
 "Jesse Maas",
 "Mat Eclair",
 "Stefan Meser"
@@ -836,12 +861,16 @@
 "title": "Charlie Sparks / David Löhlein / NYRA & more",
 "artists": [
 "Charlie Sparks",
-"Alycia Bezgo b2b David Löhlein",
+"Alycia Bezgo",
+"David Löhlein",
 "Ammara",
-"Biianco b2b Franck",
-"DJ Cringey b2b Toximami",
+"Biianco",
+"Franck",
+"DJ Cringey",
+"Toximami",
 "NYRA",
-"Storm b2b THISO",
+"Storm",
+"THISO",
 "Trias Kinetica"
 ],
 "kind": "club",
@@ -1375,13 +1404,13 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "bd7b7e2754a7bed0",
-"t": 1798632892.689108,
+"h": "52d037d76cd2bcea",
+"t": 1798664328.2887871,
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "fa9a7c7e2f369b61",
-"t": 1798633048.7965415,
+"h": "f64d3ec953a90494",
+"t": 1798664333.1412766,
 "e": [
 {
 "date": "2026-12-31",
@@ -1425,7 +1454,10 @@
 "start": null,
 "end": null,
 "title": "Diep In De Groef",
-"artists": [],
+"artists": [
+"DJ No ID",
+"Shiraga"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1445,7 +1477,10 @@
 "start": null,
 "end": null,
 "title": "Diep In De Groef",
-"artists": [],
+"artists": [
+"Liza van den Brink",
+"Marco Kaas"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1455,9 +1490,7 @@
 "start": null,
 "end": null,
 "title": "GET TO IT Soundsystem + Friends",
-"artists": [
-"GET TO IT Soundsystem"
-],
+"artists": [],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1477,7 +1510,11 @@
 "start": null,
 "end": null,
 "title": "Diep In De Groef",
-"artists": [],
+"artists": [
+"Vera Siemons",
+"Tune",
+"Truus"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1500,7 +1537,10 @@
 "start": null,
 "end": null,
 "title": "Diep In De Groef",
-"artists": [],
+"artists": [
+"Katja Isabella",
+"DJ Prima"
+],
 "kind": "club",
 "url": null,
 "venue": null
@@ -1699,8 +1739,8 @@
 "e": []
 },
 "https://antia.nl/agenda/": {
-"h": "dc15af4f67d26ea8",
-"t": 1798465165.839647,
+"h": "a7860cf862a57407",
+"t": 1798664366.8039882,
 "e": []
 },
 "https://pipdenhaag.nl/events/": {
@@ -2132,15 +2172,17 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "0289d0691865a24b",
-"t": 1798633350.2784967,
+"h": "8e961f7e61054751",
+"t": 1798664390.1340795,
 "e": [
 {
 "date": "2026-12-30",
 "start": null,
 "end": null,
 "title": "Fiesta Macumba XL",
-"artists": [],
+"artists": [
+"Fiesta Macumba"
+],
 "kind": "club",
 "url": "https://www.tivolivredenburg.nl/agenda/64716353/fiesta-macumba-xl-30-12-2026",
 "venue": null
@@ -2169,6 +2211,18 @@
 "artists": [],
 "kind": "club",
 "url": "https://www.tivolivredenburg.nl/agenda/64564962/de-microclub-02-01-2027",
+"venue": null
+},
+{
+"date": "2027-01-06",
+"start": null,
+"end": null,
+"title": "Podcast: St. Paul's Boutique",
+"artists": [
+"DJ St. Paul"
+],
+"kind": "club",
+"url": "https://www.tivolivredenburg.nl/agenda/48221158/podcast-st-pauls-boutique-06-01-2027",
 "venue": null
 }
 ]
@@ -2541,8 +2595,8 @@
 "e": []
 },
 "https://inter-city.nl/events": {
-"h": "01c38c8365f6b048",
-"t": 1798502359.274769,
+"h": "e0c99d1fe04e99e6",
+"t": 1798664399.4177966,
 "e": [
 {
 "date": "2026-12-31",
@@ -3130,8 +3184,8 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing": {
-"h": "113aed548cc1d0fa",
-"t": 1798633587.6025972,
+"h": "6b23f9eeb5f2eb05",
+"t": 1798664426.2671094,
 "e": [
 {
 "date": "2027-01-03",
@@ -3201,7 +3255,7 @@
 "end": "05:00",
 "title": "NYE Festival at Q-Factory",
 "artists": [],
-"kind": "club",
+"kind": "festival",
 "url": null,
 "venue": "Q-Factory"
 },
@@ -3275,8 +3329,8 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
-"h": "113aed548cc1d0fa",
-"t": 1798633592.9499664,
+"h": "6b23f9eeb5f2eb05",
+"t": 1798664563.2899742,
 "e": [
 {
 "date": "2027-01-03",
@@ -3311,67 +3365,7 @@
 "venue": "Melkweg"
 },
 {
-"date": "2027-01-11",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-18",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-25",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
 "date": "2027-01-05",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-12",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-19",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-26",
 "start": "23:30",
 "end": "05:00",
 "title": "Techno Tuesday",
@@ -3480,9 +3474,86 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=2": {
-"h": "c06b342c192c2bb2",
-"t": 1798633595.1449473,
-"e": []
+"h": "52b91aacd942bc56",
+"t": 1798664565.9171739,
+"e": [
+{
+"date": "2027-01-09",
+"start": "23:00",
+"end": "23:00",
+"title": "Homohop",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-09",
+"start": "23:00",
+"end": "05:00",
+"title": "Collé - All night long",
+"artists": [
+"Collé"
+],
+"kind": "club",
+"url": null,
+"venue": "Het Sieraad"
+},
+{
+"date": "2027-01-16",
+"start": "21:00",
+"end": "21:00",
+"title": "Disco Snolly",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-16",
+"start": "23:00",
+"end": "23:00",
+"title": "Cybersex presents:",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-16",
+"start": "23:00",
+"end": "05:00",
+"title": "Fiene | Gabriel Muñoz | Jim Jonathan",
+"artists": [
+"Fiene",
+"Gabriel Muñoz",
+"Jim Jonathan"
+],
+"kind": "club",
+"url": null,
+"venue": "Het Sieraad"
+},
+{
+"date": "2027-01-22",
+"start": "23:30",
+"end": "23:30",
+"title": "Fiesta Macumba",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-22",
+"start": "23:59",
+"end": "23:59",
+"title": "Italorator",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+}
+]
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
 "h": "6313c1e50f351231",
@@ -4306,8 +4377,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "c7108f751fe3196f",
-"t": 1798599819.8166106,
+"h": "f71ef2834e7b537a",
+"t": 1798664600.5253725,
 "e": [
 {
 "date": "2027-01-30",
@@ -4608,8 +4679,8 @@
 "e": []
 },
 "https://www.antwerpexpo.be/kalender/": {
-"h": "ef3a1413a519c1ff",
-"t": 1798465302.2220094,
+"h": "c9eacee9eef451a3",
+"t": 1798664610.603932,
 "e": []
 },
 "https://cafe-au-lait.be/our-events/": {
@@ -4618,8 +4689,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "577ff5eabc91cf71",
-"t": 1798633631.6748881,
+"h": "75c3c1b762d96bee",
+"t": 1798664617.614241,
 "e": []
 },
 "https://funke.gent/program": {
@@ -4899,9 +4970,22 @@
 "e": []
 },
 "https://www.muziekgebouw.nl/nl/agenda": {
-"h": "9ceec042761ea85d",
-"t": 1798580789.604628,
-"e": []
+"h": "e46bb8078a809fd2",
+"t": 1798664669.0045042,
+"e": [
+{
+"date": "2027-01-08",
+"start": "20:00",
+"end": null,
+"title": "Robert Henke presents FIRST LIGHT",
+"artists": [
+"Robert Henke"
+],
+"kind": "club",
+"url": null,
+"venue": null
+}
+]
 },
 "https://www.minus-one.be/agenda": {
 "h": "ded2606c52669509",
@@ -4909,8 +4993,8 @@
 "e": []
 },
 "https://www.bozar.be/en/calendar": {
-"h": "26a4944af29527d5",
-"t": 1798599973.077008,
+"h": "1a34f1d48c75e508",
+"t": 1798664678.810019,
 "e": []
 },
 "https://www.flandersexpo.be/kalender/": {
@@ -4973,8 +5057,8 @@
 "e": []
 },
 "https://thehoxton.com/meetings-and-events/": {
-"h": "27db7ff723df94d8",
-"t": 1798454888.4817333,
+"h": "1c160f1db6b0ea95",
+"t": 1798664707.936841,
 "e": []
 },
 "https://lerideau.brussels/spectacles/saison/2026-2027": {
