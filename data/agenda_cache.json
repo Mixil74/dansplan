@@ -162,8 +162,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "32013494600081d0",
-"t": 1798580280.378219,
+"h": "5de9cbea4457f1bd",
+"t": 1798599504.334021,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -1136,28 +1136,8 @@
 },
 "https://madamamsterdam.nl/madam-by-night/": {
 "h": "430cde956aece99e",
-"t": 1797993922.793757,
+"t": 1798599557.6355047,
 "e": [
-{
-"date": "2026-12-25",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
-"venue": null
-},
-{
-"date": "2026-12-26",
-"start": "21:00",
-"end": "03:00",
-"title": "Madam by Night",
-"artists": [],
-"kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
-"venue": null
-},
 {
 "date": "2027-01-01",
 "start": "21:00",
@@ -1165,7 +1145,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1175,7 +1155,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1185,7 +1165,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1195,7 +1175,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1205,7 +1185,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1215,7 +1195,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1225,7 +1205,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1235,7 +1215,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1245,7 +1225,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1255,7 +1235,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1265,7 +1245,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1275,7 +1255,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1285,7 +1265,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1295,7 +1275,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1305,7 +1285,7 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 },
 {
@@ -1315,7 +1295,27 @@
 "title": "Madam by Night",
 "artists": [],
 "kind": "club",
-"url": "https://madamamsterdam.nl/madam-by-night/",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
+"venue": null
+},
+{
+"date": "2027-02-26",
+"start": "21:00",
+"end": "03:00",
+"title": "Madam by Night",
+"artists": [],
+"kind": "club",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
+"venue": null
+},
+{
+"date": "2027-02-27",
+"start": "21:00",
+"end": "03:00",
+"title": "Madam by Night",
+"artists": [],
+"kind": "club",
+"url": "https://madamamsterdam.nl/madam-by-night/#tickets",
 "venue": null
 }
 ]
@@ -1550,8 +1550,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "da83f7f95d2bcc66",
-"t": 1798549473.526506,
+"h": "27e82632e566af47",
+"t": 1798599595.9631922,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1842,12 +1842,12 @@
 },
 "https://panama.nl/": {
 "h": "bac5826c334f65b3",
-"t": 1797993980.8959618,
+"t": 1798599614.4088686,
 "e": []
 },
 "https://the-other-side.nl/business/": {
 "h": "a7fb8ec50da06c41",
-"t": 1797993984.7922592,
+"t": 1798599618.2697916,
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
@@ -2289,7 +2289,7 @@
 },
 "https://laak.club/agenda/": {
 "h": "c804713d121fa345",
-"t": 1797994036.330251,
+"t": 1798599663.862953,
 "e": []
 },
 "https://www.amsterdam-dance-event.nl/en/tickets/": {
@@ -2314,21 +2314,9 @@
 ]
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "011cbacbff230333",
-"t": 1798549547.4777188,
+"h": "759d3afb32c2e39b",
+"t": 1798599674.2235854,
 "e": [
-{
-"date": "2026-12-30",
-"start": null,
-"end": null,
-"title": "Podcast: St. Paul's Boutique",
-"artists": [
-"St. Paul"
-],
-"kind": "club",
-"url": "https://www.tivolivredenburg.nl/agenda/55143981/podcast-st-pauls-boutique-30-12-2026",
-"venue": null
-},
 {
 "date": "2026-12-30",
 "start": null,
@@ -2353,6 +2341,16 @@
 ],
 "kind": "festival",
 "url": "https://www.tivolivredenburg.nl/agenda/23684871/nye-festival-2027-31-12-2026",
+"venue": null
+},
+{
+"date": "2027-01-02",
+"start": null,
+"end": null,
+"title": "De Microclub",
+"artists": [],
+"kind": "club",
+"url": "https://www.tivolivredenburg.nl/agenda/64564962/de-microclub-02-01-2027",
 "venue": null
 }
 ]
@@ -2695,12 +2693,12 @@
 },
 "https://www.hetsalonateliers.com/event-space": {
 "h": "2a9424969f9dc73b",
-"t": 1797994048.525492,
+"t": 1798599684.5574162,
 "e": []
 },
 "http://www.asenseofplace.nl/events": {
 "h": "f4a4beaef3440167",
-"t": 1797994050.3713052,
+"t": 1798599685.3024836,
 "e": []
 },
 "https://www.kabulagogo.nl/agenda": {
@@ -2747,7 +2745,7 @@
 },
 "https://www.noorderlichtndsm.nl/nl/pagina/groepen-events": {
 "h": "a200e8bf87f1249c",
-"t": 1797994066.5062563,
+"t": 1798599698.8171241,
 "e": []
 },
 "https://q-factory.com/nl/events/club-q-techno-edition": {
@@ -2790,8 +2788,8 @@
 ]
 },
 "https://adamtoren.nl/adam-events/": {
-"h": "61fadf457ff80c3e",
-"t": 1798465246.8695438,
+"h": "46f810093c25169e",
+"t": 1798599719.2995222,
 "e": []
 },
 "https://gietijzerutrecht.nl/evenementen/dance-events": {
@@ -2801,7 +2799,7 @@
 },
 "https://cafekatoen.nl/": {
 "h": "165b8e8237dfbd8e",
-"t": 1797994090.4440348,
+"t": 1798599722.1949625,
 "e": []
 },
 "https://parallel.am/programme/the-gardens-of-babylon-be-svendsen-all-night-long": {
@@ -3314,8 +3312,13 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing": {
-"h": "cc90964f1505a4b5",
-"t": 1798580653.0092678,
+"h": "a1defda45592b2f1",
+"t": 1798599725.6476166,
+"e": []
+},
+"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
+"h": "a1defda45592b2f1",
+"t": 1798599730.2519512,
 "e": [
 {
 "date": "2027-01-03",
@@ -3438,66 +3441,6 @@
 "kind": "club",
 "url": null,
 "venue": "Panama"
-}
-]
-},
-"https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
-"h": "cc90964f1505a4b5",
-"t": 1798580659.3802118,
-"e": [
-{
-"date": "2027-01-03",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-01-05",
-"start": "23:30",
-"end": "23:30",
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon"
-],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-04",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-05",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2026-12-29",
-"start": "23:30",
-"end": "23:30",
-"title": "Techno Tuesday: Inez Akker",
-"artists": [
-"Inez Akker"
-],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
 },
 {
 "date": "2026-12-31",
@@ -3587,152 +3530,123 @@
 "venue": "Melkweg"
 },
 {
-"date": "2027-01-10",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-01-12",
-"start": "23:30",
-"end": "23:30",
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon"
-],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-11",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
+"date": "2027-01-09",
+"start": "20:00",
+"end": "20:00",
+"title": "Hart Verloren",
 "artists": [],
 "kind": "club",
 "url": null,
 "venue": "Melkweg"
-},
-{
-"date": "2027-01-12",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-17",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-01-18",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-19",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-24",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-01-25",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-26",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-31",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
-},
-{
-"date": "2027-02-07",
-"start": "15:00",
-"end": "21:00",
-"title": "We Want The Funk - SunDay Dancing",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Panama"
 }
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=2": {
-"h": "094a99fc57359d66",
-"t": 1798580664.1998413,
-"e": []
-},
-"https://www.uitagendautrecht.nl/en/genre/nightlife/": {
-"h": "dc832ed656c0a064",
-"t": 1798502568.4796414,
+"h": "b27b878ec31865b3",
+"t": 1798599734.0792258,
 "e": [
 {
-"date": "2026-12-31",
-"start": "23:59",
-"end": "06:00",
-"title": "BASIS NYE: Azzurro/ Lucky Done Gone/ Olivia Lensen",
+"date": "2027-01-09",
+"start": "23:00",
+"end": "23:00",
+"title": "Homohop",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-09",
+"start": "23:00",
+"end": "05:00",
+"title": "Collé - All night long",
 "artists": [
-"Azzurro",
-"Lucky Done Gone",
-"Olivia Lensen"
+"Collé"
 ],
 "kind": "club",
-"url": "https://www.uitagendautrecht.nl/en/event/150178/basis-nye-azzurro-lucky-done-gone-olivia-lensen",
-"venue": "Club BASIS"
+"url": null,
+"venue": "Het Sieraad"
 },
+{
+"date": "2027-01-12",
+"start": "19:30",
+"end": "19:30",
+"title": "B-MOVIE: Lust & Sound in West-Berlin",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2027-01-16",
+"start": "21:00",
+"end": "21:00",
+"title": "Disco Snolly",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-16",
+"start": "23:00",
+"end": "23:00",
+"title": "Cybersex presents:",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-16",
+"start": "23:00",
+"end": "05:00",
+"title": "Fiene | Gabriel Muñoz | Jim Jonathan",
+"artists": [
+"Fiene",
+"Gabriel Muñoz",
+"Jim Jonathan"
+],
+"kind": "club",
+"url": null,
+"venue": "Het Sieraad"
+},
+{
+"date": "2027-01-22",
+"start": "23:30",
+"end": "23:30",
+"title": "Fiesta Macumba",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-22",
+"start": "23:59",
+"end": "23:59",
+"title": "Distant",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Paradiso"
+},
+{
+"date": "2027-01-22",
+"start": "23:59",
+"end": "23:59",
+"title": "Italorator",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+}
+]
+},
+"https://www.uitagendautrecht.nl/en/genre/nightlife/": {
+"h": "6313c1e50f351231",
+"t": 1798599805.6678464,
+"e": [
 {
 "date": "2026-12-31",
 "start": "20:00",
@@ -3752,6 +3666,20 @@
 "kind": "club",
 "url": "https://www.uitagendautrecht.nl/en/event/87293/de-microclub",
 "venue": "TivoliVredenburg"
+},
+{
+"date": "2026-12-31",
+"start": "23:59",
+"end": "06:00",
+"title": "BASIS NYE: Azzurro/ Lucky Done Gone/ Olivia Lensen",
+"artists": [
+"Azzurro",
+"Lucky Done Gone",
+"Olivia Lensen"
+],
+"kind": "club",
+"url": "https://www.uitagendautrecht.nl/en/event/150178/basis-nye-azzurro-lucky-done-gone-olivia-lensen",
+"venue": "Club BASIS"
 }
 ]
 },
@@ -4556,8 +4484,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "3b84c59a0e754ef0",
-"t": 1798549635.5433013,
+"h": "c7108f751fe3196f",
+"t": 1798599819.8166106,
 "e": [
 {
 "date": "2027-01-30",
@@ -4569,7 +4497,7 @@
 ],
 "kind": "club",
 "url": "https://botanique.be/nl/concert/panteros666-live-100-eurotrance-2027",
-"venue": null
+"venue": "Museum"
 },
 {
 "date": "2027-01-31",
@@ -4581,38 +4509,25 @@
 ],
 "kind": "club",
 "url": "https://botanique.be/nl/concert/baba-stiltz-2027",
-"venue": null
+"venue": "Witloof Bar"
 }
 ]
 },
 "https://traumclub.com/?fbclid=PAZXh0bgNhZW0CMTEAAaZ2VxEWuyHVyxCLnz3iRoqp8FuUbUrWnWHBpv__T4sTe0IX-QjhkJEFxJE_aem_DIrucUZvSC5BQY6H": {
 "h": "54b9c94e6da78209",
-"t": 1797994114.951911,
+"t": 1798599827.704853,
 "e": [
-{
-"date": "2026-12-26",
-"start": null,
-"end": null,
-"title": "Oh Honey Chosen Family Xmas Rave",
-"artists": [
-"Sylvio B (FR)",
-"Krietjur",
-"Sweatlana"
-],
-"kind": "club",
-"url": "https://tickets.traumclub.com/ccd819e8529e43e58d806a7397335bdf",
-"venue": null
-},
 {
 "date": "2026-12-31",
 "start": null,
 "end": null,
 "title": "New Year's Eve",
 "artists": [
-"Scuba (UK)",
+"Scuba",
 "Emily Jeanne",
-"Egna (FR) B2B Phemia",
-"Marco Shuttle (IT)",
+"Egna",
+"Phemia",
+"Marco Shuttle",
 "Lola Haro",
 "Rick Baguette"
 ],
@@ -4626,7 +4541,7 @@
 "end": null,
 "title": "Klank: Sam Paganini",
 "artists": [
-"Sam Paganini (IT)",
+"Sam Paganini",
 "Juwlz",
 "Notoir",
 "Bermio"
@@ -4657,7 +4572,7 @@
 "end": null,
 "title": "JakoJako",
 "artists": [
-"JakoJako (DE)",
+"JakoJako",
 "Trish Van Eynde",
 "Phemia"
 ],
@@ -4671,7 +4586,8 @@
 "end": null,
 "title": "Love On Top Club",
 "artists": [
-"BAVR b2b DC Noises"
+"BAVR",
+"DC Noises"
 ],
 "kind": "club",
 "url": "https://tickets.traumclub.com/7a14ed92d14742629e16bcb6ebe5b60f",
@@ -4715,13 +4631,13 @@
 "end": null,
 "title": "Canvas Klub and Traum present: DJ Pierre",
 "artists": [
-"DJ Pierre (US)",
-"Rachad B2B Kin Soul",
-"Yakub Dysney",
-"Kin Soul"
+"DJ Pierre",
+"Rachad",
+"Kin Soul",
+"Yakub Dysney"
 ],
 "kind": "club",
-"url": "https://tickets.traumclub.com/752a487e80a346258239d7fce12181c8",
+"url": "https://tickets.traumclub.com/4f0596b745f74da29026106757dbe25c",
 "venue": null
 },
 {
@@ -4735,7 +4651,7 @@
 "Erykah"
 ],
 "kind": "club",
-"url": "https://tickets.traumclub.com/1fc0e18da8af4aeda713ef5eae7e2b20",
+"url": "https://tickets.traumclub.com/752a487e80a346258239d7fce12181c8",
 "venue": null
 },
 {
@@ -4749,7 +4665,34 @@
 "DJ ASS TITS"
 ],
 "kind": "club",
+"url": "https://tickets.traumclub.com/1fc0e18da8af4aeda713ef5eae7e2b20",
+"venue": null
+},
+{
+"date": "2027-02-26",
+"start": null,
+"end": null,
+"title": "Jungle Alliance",
+"artists": [
+"Photek",
+"Spinscott"
+],
+"kind": "club",
 "url": "https://tickets.traumclub.com/99461b43585e48d3aca5036f34906595",
+"venue": null
+},
+{
+"date": "2027-02-27",
+"start": null,
+"end": null,
+"title": "2 Years Traum",
+"artists": [
+"Nastia",
+"Tarkno",
+"Marco Bailey"
+],
+"kind": "club",
+"url": "https://tickets.traumclub.com/0feebe30ab25477fbd9fce4d0b2988ac",
 "venue": null
 }
 ]
@@ -4853,8 +4796,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "577ff5eabc91cf71",
-"t": 1798518281.3478777,
+"h": "75c3c1b762d96bee",
+"t": 1798599847.6525922,
 "e": []
 },
 "https://funke.gent/program": {
@@ -5144,8 +5087,8 @@
 "e": []
 },
 "https://www.bozar.be/en/calendar": {
-"h": "90852bfcba5e5016",
-"t": 1798502737.796291,
+"h": "26a4944af29527d5",
+"t": 1798599973.077008,
 "e": []
 },
 "https://www.flandersexpo.be/kalender/": {
@@ -5261,9 +5204,39 @@
 ]
 },
 "https://westergas.nl/en/agenda/": {
-"h": "8e8fe3124bf58b69",
-"t": 1798465344.7347696,
+"h": "c0ae3d95f6854e5d",
+"t": 1798599918.7315545,
 "e": [
+{
+"date": "2026-12-30",
+"start": null,
+"end": null,
+"title": "Summer Breeze Latin Night - The last dance of 2026",
+"artists": [],
+"kind": "club",
+"url": "https://www.westweelde.nl/events/summer-breeze-latin-night-at-westweelde-the-last-dance-of-2026-2026-12-30?lang=en",
+"venue": "WestWeelde - De Club"
+},
+{
+"date": "2026-12-31",
+"start": null,
+"end": null,
+"title": "Vunzige Deuntjes NYE 2026",
+"artists": [],
+"kind": "club",
+"url": "https://www.westweelde.nl/events/vunzige-deuntjes-nye-2026-2026-12-31?lang=en",
+"venue": "WestWeelde - De Club"
+},
+{
+"date": "2027-02-06",
+"start": null,
+"end": null,
+"title": "Ritmo Roots powered by Summer Breeze & Challenge Reunion",
+"artists": [],
+"kind": "club",
+"url": "https://www.westweelde.nl/events/ritmo-roots-powered-by-summer-breeze-and-challenge-reunion-2027-02-06?lang=en",
+"venue": "WestWeelde - De Club"
+},
 {
 "date": "2027-02-26",
 "start": "22:00",
