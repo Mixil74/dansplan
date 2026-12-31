@@ -1437,6 +1437,10 @@
   "lat": 52.913676,
   "lon": 5.779876
  },
+ "de unie|amsterdam": {
+  "miss": true,
+  "t": 1798721392.60827
+ },
  "de vasim|nijmegen": {
   "city": "Nijmegen",
   "how": "source",
@@ -2533,6 +2537,12 @@
   "miss": true,
   "t": 1797621611.5064912
  },
+ "klasse tilburg|tilburg": {
+  "city": "Tilburg",
+  "how": "source",
+  "lat": 51.558331,
+  "lon": 5.102622
+ },
  "kleine freiheit|osnabruck": {
   "city": null,
   "how": "nominatim",
@@ -3428,6 +3438,13 @@
   "how": "source",
   "lat": 52.07,
   "lon": 4.31
+ },
+ "paard|den haag": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.0747264,
+  "lon": 4.3076571,
+  "q": "Paard, Den Haag"
  },
  "pamela|amsterdam": {
   "city": null,

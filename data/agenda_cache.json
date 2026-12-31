@@ -162,8 +162,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "c41c4de7b85a061f",
-"t": 1798685731.8795962,
+"h": "82e9c3aaa37a5213",
+"t": 1798721022.3425927,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -1040,7 +1040,7 @@
 },
 "https://skatecafe.weticket.io/": {
 "h": "9b0253f8bc10440b",
-"t": 1798112813.6153462,
+"t": 1798721052.8758147,
 "e": [
 {
 "date": "2027-01-01",
@@ -1091,6 +1091,16 @@
 ],
 "kind": "club",
 "url": "https://skatecafe.weticket.io/identified-patient-all-night-long",
+"venue": null
+},
+{
+"date": "2027-01-23",
+"start": "19:00",
+"end": null,
+"title": "SUPER-SONIC SERIES x SKATECAFE",
+"artists": [],
+"kind": "club",
+"url": "https://skatecafe.weticket.io/super-sonic-jam-x-skatecafe-2",
 "venue": null
 },
 {
@@ -1404,8 +1414,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "6516b8cf76be278d",
-"t": 1798686107.189504,
+"h": "21a959552060aa3b",
+"t": 1798721102.6666913,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1729,8 +1739,8 @@
 "e": []
 },
 "https://www.bimhuis.nl/agenda": {
-"h": "0b38622cbc91e95f",
-"t": 1798686131.6783416,
+"h": "5e90d1b496a8021a",
+"t": 1798721124.4973092,
 "e": []
 },
 "https://mezrab.nl/events/open-stage-storytelling-night-2-2026-12-16/": {
@@ -1811,7 +1821,7 @@
 },
 "https://hemkade48.nl/agenda/": {
 "h": "7f63d741693e95eb",
-"t": 1798112978.4345078,
+"t": 1798721151.696531,
 "e": [
 {
 "date": "2026-12-31",
@@ -1820,7 +1830,7 @@
 "title": "Davyboi NYE",
 "artists": [
 "Davyboi",
-"FIENE (opening)"
+"FIENE"
 ],
 "kind": "club",
 "url": "https://hemkade48.nl/events/davyboi-all-night-long-nye/",
@@ -1866,6 +1876,18 @@
 "kind": "club",
 "url": "https://hemkade48.nl/events/julian-fijma-uk-eu-tour/",
 "venue": null
+},
+{
+"date": "2027-02-26",
+"start": "23:00",
+"end": "06:00",
+"title": "WhoMadeWho All Night Long",
+"artists": [
+"WhoMadeWho"
+],
+"kind": "club",
+"url": "https://hemkade48.nl/events/whomadewho-all-night-long/",
+"venue": null
 }
 ]
 },
@@ -1880,27 +1902,14 @@
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
-"h": "ea47fbf607b0d1b3",
-"t": 1798633109.910891,
+"h": "85d7becb34853f5b",
+"t": 1798721180.4017394,
 "e": [
-{
-"date": "2026-12-30",
-"start": "21:00",
-"end": "05:00",
-"title": "THE NIGHT BEFORE – THE PRE-NYE EDITION",
-"artists": [
-"JAY BROOKLYN",
-"ANTONIO LOREN"
-],
-"kind": "club",
-"url": "https://leidse-amsterdam.com/event/6429/",
-"venue": null
-},
 {
 "date": "2027-01-01",
 "start": "21:00",
 "end": "03:00",
-"title": "THE FIRST WEEKEND – PART 1 – UNLOCK 2027",
+"title": "THE FIRST WEEKEND – PART 1 – UNLOCK 2027 – 01.01.2027",
 "artists": [],
 "kind": "club",
 "url": "https://leidse-amsterdam.com/event/the-first-weekend-part-1-unlock-2027-01-01-2027/",
@@ -1910,7 +1919,7 @@
 "date": "2027-01-02",
 "start": "21:00",
 "end": "03:00",
-"title": "THE FIRST WEEKEND – PART 2 – UNLOCK 2027",
+"title": "THE FIRST WEEKEND – PART 2 – UNLOCK 2027 – 02.01.2027",
 "artists": [],
 "kind": "club",
 "url": "https://leidse-amsterdam.com/event/the-first-weekend-part-2-unlock-2027-02-01-2027/",
@@ -2373,29 +2382,9 @@
 ]
 },
 "https://ijland.nl/agenda/ovrdose-presents-menesix-b2b-all-night-long/": {
-"h": "f239ea5fc4c5e483",
-"t": 1798424983.5302246,
+"h": "42026053f72951b4",
+"t": 1798721224.2711158,
 "e": [
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "Baila Dembow (NYE)",
-"artists": [],
-"kind": "club",
-"url": "https://ijland.nl/agenda/baila-dembow-nye/",
-"venue": null
-},
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "happy feeling nye special",
-"artists": [],
-"kind": "club",
-"url": "https://ijland.nl/agenda/happy-feeling-nye-special/",
-"venue": null
-},
 {
 "date": "2027-01-01",
 "start": null,
@@ -2419,22 +2408,12 @@
 "venue": null
 },
 {
-"date": "2027-01-23",
-"start": null,
-"end": null,
-"title": "UNTITLED",
-"artists": [],
-"kind": "club",
-"url": "https://ijland.nl/agenda/untitled/",
-"venue": null
-},
-{
 "date": "2027-01-30",
 "start": null,
 "end": null,
 "title": "Femmazing Winterfestival",
 "artists": [],
-"kind": "club",
+"kind": "festival",
 "url": "https://ijland.nl/agenda/femmazing-winterfestival-2/",
 "venue": null
 },
@@ -2464,7 +2443,7 @@
 "end": null,
 "title": "FEMMAZING winterfestival",
 "artists": [],
-"kind": "club",
+"kind": "festival",
 "url": "https://ijland.nl/agenda/femmazing-winterfestival/",
 "venue": null
 },
@@ -2534,6 +2513,28 @@
 "kind": "club",
 "url": "https://ijland.nl/agenda/millonario-en-amsterdam-mexaterrestre/",
 "venue": null
+},
+{
+"date": "2027-02-28",
+"start": null,
+"end": null,
+"title": "BAILA DEMBOW",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/baila-dembow/",
+"venue": null
+},
+{
+"date": "2027-02-28",
+"start": null,
+"end": null,
+"title": "olivier weiter 10 hours",
+"artists": [
+"Olivier Weiter"
+],
+"kind": "club",
+"url": "https://ijland.nl/agenda/olivier-weiter-10-hours/",
+"venue": null
 }
 ]
 },
@@ -2569,8 +2570,8 @@
 "e": []
 },
 "https://inter-city.nl/events": {
-"h": "e0c99d1fe04e99e6",
-"t": 1798664399.4177966,
+"h": "5cbc8e6fc44c4c48",
+"t": 1798721230.2637591,
 "e": [
 {
 "date": "2026-12-31",
@@ -2581,6 +2582,18 @@
 "kind": "club",
 "url": "https://inter-city.nl/events/nye-26-27",
 "venue": null
+},
+{
+"date": "2027-02-27",
+"start": "20:00",
+"end": "22:00",
+"title": "PAARD presents: Nubiyan Twist",
+"artists": [
+"Nubiyan Twist"
+],
+"kind": "club",
+"url": "https://inter-city.nl/events/brass-rave-unit-copy",
+"venue": "Paard"
 }
 ]
 },
@@ -3586,8 +3599,8 @@
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
-"h": "1622ebe864f606d8",
-"t": 1798632544.7021122,
+"h": "41b2fe849a01c524",
+"t": 1798721018.754285,
 "e": []
 },
 "https://radioradio.radio/club": {
@@ -4412,8 +4425,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "c7108f751fe3196f",
-"t": 1798686274.6319952,
+"h": "161c09e4899de24a",
+"t": 1798721265.6367483,
 "e": [
 {
 "date": "2027-01-30",
@@ -4714,8 +4727,8 @@
 "e": []
 },
 "https://www.antwerpexpo.be/kalender/": {
-"h": "ef3a1413a519c1ff",
-"t": 1798686288.3595414,
+"h": "c9eacee9eef451a3",
+"t": 1798721274.0962806,
 "e": []
 },
 "https://cafe-au-lait.be/our-events/": {
@@ -4724,8 +4737,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "75c3c1b762d96bee",
-"t": 1798664617.614241,
+"h": "577ff5eabc91cf71",
+"t": 1798721279.5040069,
 "e": []
 },
 "https://funke.gent/program": {
@@ -5005,22 +5018,9 @@
 "e": []
 },
 "https://www.muziekgebouw.nl/nl/agenda": {
-"h": "e46bb8078a809fd2",
-"t": 1798664669.0045042,
-"e": [
-{
-"date": "2027-01-08",
-"start": "20:00",
-"end": null,
-"title": "Robert Henke presents FIRST LIGHT",
-"artists": [
-"Robert Henke"
-],
-"kind": "club",
-"url": null,
-"venue": null
-}
-]
+"h": "6b2f44d50ca8dbd8",
+"t": 1798721325.993731,
+"e": []
 },
 "https://www.minus-one.be/agenda": {
 "h": "ded2606c52669509",
@@ -5028,8 +5028,8 @@
 "e": []
 },
 "https://www.bozar.be/en/calendar": {
-"h": "7de0455b55e70fe5",
-"t": 1798686416.4475763,
+"h": "7d958f538ddbbebc",
+"t": 1798721360.1228366,
 "e": []
 },
 "https://www.flandersexpo.be/kalender/": {
