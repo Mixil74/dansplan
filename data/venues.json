@@ -2389,6 +2389,13 @@
   "lon": 5.6747357,
   "q": "Graaf Adolfstraat 37A, Sneek"
  },
+ "je t aime brasserie|amsterdam": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3664333,
+  "lon": 4.8911657,
+  "q": "Reguliersdwarsstraat 49, 1017 BK Amsterdam, Amsterdam"
+ },
  "jimmy woo|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
