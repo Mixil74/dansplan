@@ -162,8 +162,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "0250bfdb661d30b2",
-"t": 1798808484.056819,
+"h": "a9903b5e76fa095e",
+"t": 1798838866.7983751,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -409,8 +409,8 @@
 ]
 },
 "https://radion.amsterdam/program/": {
-"h": "3e99935999af56cb",
-"t": 1798808505.8149445,
+"h": "e17b9914aaec52fd",
+"t": 1798838892.1191018,
 "e": [
 {
 "date": "2027-01-02",
@@ -1330,8 +1330,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "398cae46e1d97d9e",
-"t": 1798808578.7338905,
+"h": "7e7cfa6faade00c4",
+"t": 1798838956.0583565,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -2389,20 +2389,9 @@
 "e": []
 },
 "https://www.kabulagogo.nl/agenda": {
-"h": "814be674bb1daf7b",
-"t": 1798284375.8099353,
-"e": [
-{
-"date": "2027-01-01",
-"start": "07:00",
-"end": "15:00",
-"title": "Smurky × Teatro NYE Afterhours",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": null
-}
-]
+"h": "ffa2df54a72e79c0",
+"t": 1798839031.0449948,
+"e": []
 },
 "https://www.lourotterdam.nl/": {
 "h": "d61e03b9e50150d1",
@@ -4741,8 +4730,8 @@
 "e": []
 },
 "https://www.muziekgebouw.nl/nl/agenda": {
-"h": "0ac7144b90d17c17",
-"t": 1798751771.214823,
+"h": "2e9f683f2bb6b55c",
+"t": 1798839185.0024402,
 "e": []
 },
 "https://www.minus-one.be/agenda": {
@@ -4970,6 +4959,11 @@
 "https://www.kinkystar.com/nl/events/2027-01-07-knus-zacht-some-flies-rest-be-meraji-be-": {
 "h": "bd6f5a83040119cc",
 "t": 1798808721.4897022,
+"e": []
+},
+"https://mezrab.nl/events/open-stage-storytelling-night-2-2027-01-06/": {
+"h": "4d22ced445ef772a",
+"t": 1798838991.0052776,
 "e": []
 }
 }
