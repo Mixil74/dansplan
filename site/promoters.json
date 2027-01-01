@@ -44,23 +44,22 @@
   "name": "Lofi Amsterdam",
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
-  "website": "https://lofi.amsterdam",
+  "website": "https://www.lofi.amsterdam",
   "followers": 396,
-  "area": null,
+  "area": "Amsterdam",
   "sources": [
    "Lofi",
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 31,
+  "events": 30,
   "venues": [
-   "Lofi",
-   "Lofi Amsterdam"
+   "Lofi"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2026-12-31",
+  "next": "2027-01-01",
   "is_venue": true
  },
  {
@@ -209,6 +208,27 @@
   "is_venue": true
  },
  {
+  "name": "Thuishaven",
+  "ra": "https://ra.co/clubs/109027",
+  "instagram": "thuishaven",
+  "website": "https://www.thuishaven.nl",
+  "followers": 290,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 15,
+  "venues": [
+   "Thuishaven"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-01",
+  "is_venue": true
+ },
+ {
   "name": "Supperclub",
   "ra": null,
   "instagram": null,
@@ -247,27 +267,6 @@
    "Amsterdam"
   ],
   "next": "2027-01-02",
-  "is_venue": true
- },
- {
-  "name": "Thuishaven",
-  "ra": "https://ra.co/clubs/109027",
-  "instagram": "thuishaven",
-  "website": "https://www.thuishaven.nl",
-  "followers": 290,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 14,
-  "venues": [
-   "Thuishaven"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-01",
   "is_venue": true
  },
  {
@@ -762,7 +761,7 @@
   "ra": "https://ra.co/promoters/130731",
   "instagram": null,
   "website": null,
-  "followers": 12,
+  "followers": 13,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1021,27 +1020,6 @@
   ],
   "next": "2027-01-05",
   "is_venue": false
- },
- {
-  "name": "Garage Noord",
-  "ra": "https://ra.co/promoters/94474",
-  "instagram": "garagenoord",
-  "website": "https://www.technoairlines.com/club/garage-noord-amsterdam",
-  "followers": 68,
-  "area": null,
-  "sources": [
-   "Resident Advisor",
-   "Techno Airlines"
-  ],
-  "events": 4,
-  "venues": [
-   "Garage Noord"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-01",
-  "is_venue": true
  },
  {
   "name": "RIZE",
@@ -1308,6 +1286,27 @@
    "9000 Gent - Belgium"
   ],
   "next": "2027-01-29",
+  "is_venue": true
+ },
+ {
+  "name": "Garage Noord",
+  "ra": "https://ra.co/promoters/94474",
+  "instagram": "garagenoord",
+  "website": "https://www.garagenoord.com",
+  "followers": 68,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor",
+   "Techno Airlines"
+  ],
+  "events": 3,
+  "venues": [
+   "Garage Noord"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-08",
   "is_venue": true
  },
  {
@@ -2486,7 +2485,7 @@
   "ra": "https://ra.co/promoters/113390",
   "instagram": "ratherlost_",
   "website": "https://www.instagram.com/ratherlost_/",
-  "followers": 249,
+  "followers": 250,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -2526,7 +2525,7 @@
   "ra": "https://ra.co/promoters/156322",
   "instagram": "adonis.adonis.adonis",
   "website": null,
-  "followers": 230,
+  "followers": 231,
   "area": "London",
   "sources": [
    "Resident Advisor"
@@ -2546,7 +2545,7 @@
   "ra": "https://ra.co/promoters/50894",
   "instagram": "isburningamsterdam",
   "website": "https://www.isburning.com",
-  "followers": 227,
+  "followers": 228,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -3006,7 +3005,7 @@
   "ra": "https://ra.co/promoters/95858",
   "instagram": "orphicamsterdam",
   "website": "https://www.orphicamsterdam.com",
-  "followers": 29,
+  "followers": 30,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -3940,6 +3939,26 @@
   "is_venue": false
  },
  {
+  "name": "Micro Trax",
+  "ra": "https://ra.co/promoters/136724",
+  "instagram": "micro_trax",
+  "website": null,
+  "followers": 2,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "HED² Barber"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-02",
+  "is_venue": false
+ },
+ {
   "name": "EnKore",
   "ra": "https://ra.co/promoters/150956",
   "instagram": null,
@@ -4277,6 +4296,26 @@
    "Düsseldorf"
   ],
   "next": "2027-01-16",
+  "is_venue": false
+ },
+ {
+  "name": "Carolinka",
+  "ra": "https://ra.co/promoters/199686",
+  "instagram": null,
+  "website": null,
+  "followers": 1,
+  "area": "Cologne",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Helios37"
+  ],
+  "cities": [
+   "Deutschland"
+  ],
+  "next": "2027-01-22",
   "is_venue": false
  },
  {
@@ -5491,26 +5530,6 @@
   ],
   "cities": [
    "Nijmegen"
-  ],
-  "next": "2027-01-22",
-  "is_venue": false
- },
- {
-  "name": "Carolinka",
-  "ra": "https://ra.co/promoters/199686",
-  "instagram": null,
-  "website": null,
-  "followers": 0,
-  "area": "Cologne",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "Helios37"
-  ],
-  "cities": [
-   "Deutschland"
   ],
   "next": "2027-01-22",
   "is_venue": false

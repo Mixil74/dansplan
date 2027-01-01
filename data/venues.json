@@ -2115,6 +2115,12 @@
   "lat": 52.392436,
   "lon": 4.770819
  },
+ "hed2 barber|amsterdam": {
+  "city": "Amsterdam",
+  "how": "source",
+  "lat": 52.37,
+  "lon": 4.9
+ },
  "helios37|deutschland": {
   "miss": true,
   "t": 1798751896.9471495
@@ -3207,6 +3213,13 @@
   "lat": 52.084019,
   "lon": 4.516154
  },
+ "noord space gedempt hamerkanaal 98|noord holland": {
+  "city": null,
+  "how": "nominatim",
+  "lat": 52.3841244,
+  "lon": 4.9207408,
+  "q": "Gedempt Hamerkanaal 98, Amsterdam, Noord Holland, Netherlands, Noord Holland"
+ },
  "noorderlicht cafe|amsterdam": {
   "city": "Amsterdam",
   "how": "source",
@@ -3314,7 +3327,7 @@
  },
  "off location wms koln bickendorf|keulen": {
   "miss": true,
-  "t": 1797584385.6192799
+  "t": 1798808897.2699654
  },
  "oldehoofsterkerkhof|leeuwarden": {
   "city": null,
@@ -5686,6 +5699,13 @@
   "lat": 51.0554063,
   "lon": 3.7352858,
   "q": "Munich"
+ },
+ "|noord holland": {
+  "city": null,
+  "how": "town",
+  "lat": 52.7212825,
+  "lon": 4.820665,
+  "q": "Noord Holland, Nederland"
  },
  "|noordersluisweg": {
   "city": null,

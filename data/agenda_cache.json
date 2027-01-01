@@ -162,8 +162,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "a9903b5e76fa095e",
-"t": 1798772267.771618,
+"h": "0250bfdb661d30b2",
+"t": 1798808484.056819,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -409,31 +409,9 @@
 ]
 },
 "https://radion.amsterdam/program/": {
-"h": "c7a5b0e74a54ce9b",
-"t": 1798664064.0890572,
+"h": "3e99935999af56cb",
+"t": 1798808505.8149445,
 "e": [
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "DJ Bone Presents: FURTHER NYE 2026",
-"artists": [
-"DJ Bone"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2027-01-01",
-"start": null,
-"end": null,
-"title": "Breakfast Club | The (Final) First Dance",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2027-01-02",
 "start": null,
@@ -465,16 +443,6 @@
 "venue": null
 },
 {
-"date": "2027-01-16",
-"start": null,
-"end": null,
-"title": "RADION Invites Transition",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
 "date": "2027-01-22",
 "start": null,
 "end": null,
@@ -500,16 +468,6 @@
 "venue": null
 },
 {
-"date": "2027-01-29",
-"start": null,
-"end": null,
-"title": "POING & THE PLANET",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
 "date": "2027-01-30",
 "start": null,
 "end": null,
@@ -522,16 +480,6 @@
 ],
 "kind": "club",
 "url": "https://radion.amsterdam/program/radion-resident-night/",
-"venue": null
-},
-{
-"date": "2027-02-05",
-"start": null,
-"end": null,
-"title": "Vault Sessions 12YRS Weekender",
-"artists": [],
-"kind": "club",
-"url": null,
 "venue": null
 },
 {
@@ -909,8 +857,8 @@
 "e": []
 },
 "https://www.volkshotel.nl/agenda": {
-"h": "4ca4747adff31ec5",
-"t": 1798772312.3577204,
+"h": "17459a03924b232c",
+"t": 1798808530.8326137,
 "e": [
 {
 "date": "2027-01-08",
@@ -987,6 +935,31 @@
 ],
 "kind": "club",
 "url": "https://www.volkshotel.nl/agenda/doka/doka-studio-w-kennedy-nedda-sou/",
+"venue": "Doka"
+},
+{
+"date": "2027-01-22",
+"start": "23:59",
+"end": "06:00",
+"title": "Doka Studio w/ Retromigration | Aurelius",
+"artists": [
+"Retromigration",
+"Aurelius"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/doka/doka-studio-w-retromigration-aurelius/",
+"venue": "Doka"
+},
+{
+"date": "2027-01-23",
+"start": "23:00",
+"end": "05:00",
+"title": "Doka Studio w/ Daan Donk",
+"artists": [
+"Daan Donk"
+],
+"kind": "club",
+"url": "https://www.volkshotel.nl/agenda/doka/doka-studio-w-daan-donk/",
 "venue": "Doka"
 }
 ]
@@ -1249,18 +1222,18 @@
 "e": []
 },
 "https://www.paradiso.nl/subbrand/club-paradiso/97": {
-"h": "4ecb67113d0c9222",
-"t": 1798549467.620976,
+"h": "eb2aaf8deb07553f",
+"t": 1798808576.429177,
 "e": [
 {
-"date": "2026-12-31",
-"start": "22:00",
+"date": "2027-01-08",
+"start": "23:59",
 "end": null,
-"title": "WaveCave",
+"title": "ICONIC Queer pop party",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/wavecave/2960363",
-"venue": "de Kelder"
+"url": "https://www.paradiso.nl/nl/programma/iconic/2924506",
+"venue": null
 },
 {
 "date": "2027-01-14",
@@ -1279,7 +1252,7 @@
 "title": "DAY 16",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/day16/2962528",
+"url": "https://www.paradiso.nl/nl/programma/day16/2962528",
 "venue": "Parallel"
 },
 {
@@ -1289,7 +1262,7 @@
 "title": "Distant",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/distant/2941885",
+"url": "https://www.paradiso.nl/nl/programma/distant/2941885",
 "venue": null
 },
 {
@@ -1299,7 +1272,7 @@
 "title": "PAX-ROMANA × PRNCPTL: RITVS CORPORIS II",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/pax-romana-x-prncptl-ritvs-corporis-ii/2954974",
+"url": "https://www.paradiso.nl/nl/programma/pax-romana-x-prncptl-ritvs-corporis-ii/2954974",
 "venue": null
 },
 {
@@ -1309,7 +1282,7 @@
 "title": "La Casa del Perreo",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/la-casa-del-perreo/2965022",
+"url": "https://www.paradiso.nl/nl/programma/la-casa-del-perreo/2965022",
 "venue": "Parallel"
 },
 {
@@ -1319,7 +1292,7 @@
 "title": "CONFESS",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/confess/2961169",
+"url": "https://www.paradiso.nl/nl/programma/confess/2961169",
 "venue": null
 },
 {
@@ -1331,7 +1304,7 @@
 "Be Svendsen"
 ],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/the-gardens-of-babylon-be-svendsen-all-night-long/2957765",
+"url": "https://www.paradiso.nl/nl/programma/the-gardens-of-babylon-be-svendsen-all-night-long/2957765",
 "venue": "Parallel"
 },
 {
@@ -1341,7 +1314,7 @@
 "title": "TWOFACED",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/twofaced/2950243",
+"url": "https://www.paradiso.nl/nl/programma/twofaced/2950243",
 "venue": "Parallel"
 },
 {
@@ -1351,19 +1324,19 @@
 "title": "Mama Africa",
 "artists": [],
 "kind": "club",
-"url": "https://www.paradiso.nl/programma/mama-africa/2967458",
+"url": "https://www.paradiso.nl/nl/programma/mama-africa/2967458",
 "venue": null
 }
 ]
 },
 "https://clubruis.nl/": {
-"h": "98c7f4c8bc4de218",
-"t": 1798772355.0536523,
+"h": "398cae46e1d97d9e",
+"t": 1798808578.7338905,
 "e": []
 },
 "https://ekko.nl/agenda/": {
-"h": "b5769232db9a582d",
-"t": 1798772360.351108,
+"h": "abee4d12e49dc172",
+"t": 1798808583.0836177,
 "e": [
 {
 "date": "2027-01-14",
@@ -1379,7 +1352,20 @@
 "date": "2027-01-15",
 "start": null,
 "end": null,
-"title": "Diep In De Groef",
+"title": "Alice Olsthoorn + AIDAN",
+"artists": [
+"Alice Olsthoorn",
+"AIDAN"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "Diep In De Groef w/ DJ No ID & Shiraga",
 "artists": [
 "DJ No ID",
 "Shiraga"
@@ -1402,7 +1388,7 @@
 "date": "2027-01-22",
 "start": null,
 "end": null,
-"title": "Diep In De Groef",
+"title": "Diep In De Groef w/ Liza van den Brink & Marco Kaas",
 "artists": [
 "Liza van den Brink",
 "Marco Kaas"
@@ -1435,7 +1421,7 @@
 "date": "2027-01-29",
 "start": null,
 "end": null,
-"title": "Diep In De Groef",
+"title": "Diep In De Groef w/ Vera Siemons & Tune b2b Truus",
 "artists": [
 "Vera Siemons",
 "Tune",
@@ -1449,7 +1435,7 @@
 "date": "2027-01-30",
 "start": null,
 "end": null,
-"title": "Housewarming",
+"title": "Housewarming + w/ LI-YU & iGO",
 "artists": [
 "LI-YU",
 "iGO"
@@ -1462,7 +1448,7 @@
 "date": "2027-02-05",
 "start": null,
 "end": null,
-"title": "Diep In De Groef",
+"title": "Diep In De Groef w/ Katja Isabella & DJ Prima",
 "artists": [
 "Katja Isabella",
 "DJ Prima"
@@ -1485,7 +1471,7 @@
 "date": "2027-02-13",
 "start": null,
 "end": null,
-"title": "Clutch",
+"title": "Clutch Galentine's Editie, met Emma Champagne Queen",
 "artists": [
 "Emma Champagne Queen"
 ],
@@ -1496,21 +1482,9 @@
 ]
 },
 "https://complexmaastricht.nl/agenda": {
-"h": "4e423a2aaffc7d90",
-"t": 1798549481.326067,
+"h": "bc6ea688f531b539",
+"t": 1798808588.3868022,
 "e": [
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "FOUT & NIEUW - Qmusic The Party met 2Unlimited",
-"artists": [
-"2Unlimited"
-],
-"kind": "club",
-"url": "https://complexmaastricht.nl/agenda/complex-nye-2026",
-"venue": null
-},
 {
 "date": "2027-01-08",
 "start": null,
@@ -2058,34 +2032,13 @@
 "e": []
 },
 "https://worm.org/agenda/": {
-"h": "1b6408ebdf5c6c3b",
-"t": 1798751645.7757108,
-"e": [
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "Queer Futures: A New Year's Celebration!",
-"artists": [],
-"kind": "club",
-"url": "https://worm.org/production/queer-futures-a-new-years-celebration/",
-"venue": null
-},
-{
-"date": "2027-02-06",
-"start": null,
-"end": null,
-"title": "CIRCUIT: WORM x Amarte x De Fabriek",
-"artists": [],
-"kind": "festival",
-"url": "https://worm.org/production/circuit-worm-x-amarte-x-de-fabriek/",
-"venue": null
-}
-]
+"h": "acc32905e2223aa9",
+"t": 1798808645.124942,
+"e": []
 },
 "https://www.tivolivredenburg.nl/agenda": {
-"h": "805a9b21e30422e3",
-"t": 1798772484.6658177,
+"h": "fa4a215815ecbd8d",
+"t": 1798808646.698669,
 "e": [
 {
 "date": "2027-01-02",
@@ -2100,19 +2053,9 @@
 ]
 },
 "https://www.wibar.nl/program": {
-"h": "a83a759c0a766497",
-"t": 1798686212.4233909,
+"h": "f8891ea2fd60d83a",
+"t": 1798808650.3453958,
 "e": [
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "Wibar NYE",
-"artists": [],
-"kind": "club",
-"url": "https://wibar.stager.co/shop/wibar-ticketshop/events/111676424",
-"venue": null
-},
 {
 "date": "2027-01-15",
 "start": null,
@@ -2467,32 +2410,9 @@
 "e": []
 },
 "https://inter-city.nl/events": {
-"h": "5cbc8e6fc44c4c48",
-"t": 1798721230.2637591,
-"e": [
-{
-"date": "2026-12-31",
-"start": "22:00",
-"end": "06:00",
-"title": "NYE 26/27",
-"artists": [],
-"kind": "club",
-"url": "https://inter-city.nl/events/nye-26-27",
-"venue": null
-},
-{
-"date": "2027-02-27",
-"start": "20:00",
-"end": "22:00",
-"title": "PAARD presents: Nubiyan Twist",
-"artists": [
-"Nubiyan Twist"
-],
-"kind": "club",
-"url": "https://inter-city.nl/events/brass-rave-unit-copy",
-"venue": "Paard"
-}
-]
+"h": "796f688a273cd33e",
+"t": 1798808662.0114677,
+"e": []
 },
 "https://www.walhalla-deventer.nl/zelf-een-event-organiseren/": {
 "h": "c26cd0e59db3d4ec",
@@ -3068,11 +2988,11 @@
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing": {
-"h": "d89cdcdb98373237",
-"t": 1798772540.5312893,
+"h": "22f429d137027e30",
+"t": 1798808692.152735,
 "e": [
 {
-"date": "2027-02-07",
+"date": "2027-01-07",
 "start": "15:00",
 "end": "21:00",
 "title": "We Want The Funk - SunDay Dancing",
@@ -3080,18 +3000,6 @@
 "kind": "club",
 "url": null,
 "venue": "Panama"
-},
-{
-"date": "2027-01-05",
-"start": "23:30",
-"end": "23:30",
-"title": "Techno Tuesday: Dexon",
-"artists": [
-"Dexon"
-],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
 },
 {
 "date": "2027-01-04",
@@ -3108,66 +3016,6 @@
 "start": "23:30",
 "end": "05:00",
 "title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-12",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-19",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-26",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-11",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-18",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
-"date": "2027-01-25",
-"start": "23:00",
-"end": "05:00",
-"title": "Cheeky Monday",
 "artists": [],
 "kind": "club",
 "url": null,
@@ -3241,19 +3089,21 @@
 },
 {
 "date": "2027-01-12",
-"start": "19:30",
-"end": "19:30",
-"title": "B-MOVIE: Lust & Sound in West-Berlin",
-"artists": [],
+"start": "23:30",
+"end": "23:30",
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
 "kind": "club",
 "url": null,
-"venue": "Paradiso"
+"venue": "Melkweg"
 }
 ]
 },
 "https://www.iamsterdam.com/en/whats-on/calendar/nightlife/clubbing?page=1": {
-"h": "d89cdcdb98373237",
-"t": 1798772663.440425,
+"h": "22f429d137027e30",
+"t": 1798808696.649221,
 "e": [
 {
 "date": "2027-01-03",
@@ -3266,16 +3116,6 @@
 "venue": "Panama"
 },
 {
-"date": "2027-01-05",
-"start": "23:30",
-"end": "05:00",
-"title": "Techno Tuesday",
-"artists": [],
-"kind": "club",
-"url": null,
-"venue": "Melkweg"
-},
-{
 "date": "2027-01-04",
 "start": "23:00",
 "end": "05:00",
@@ -3286,9 +3126,19 @@
 "venue": "Melkweg"
 },
 {
+"date": "2027-01-05",
+"start": "23:30",
+"end": "05:00",
+"title": "Techno Tuesday",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
 "date": "2027-01-02",
 "start": "23:00",
-"end": null,
+"end": "23:00",
 "title": "Paradiso's Studentendisco",
 "artists": [],
 "kind": "club",
@@ -3310,7 +3160,7 @@
 {
 "date": "2027-01-08",
 "start": "22:00",
-"end": null,
+"end": "22:00",
 "title": "gladde paling presenteert: VISSA",
 "artists": [
 "gladde paling"
@@ -3321,8 +3171,18 @@
 },
 {
 "date": "2027-01-09",
+"start": "20:00",
+"end": "20:00",
+"title": "Hart Verloren",
+"artists": [],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
+},
+{
+"date": "2027-01-09",
 "start": "23:00",
-"end": null,
+"end": "23:00",
 "title": "Homohop",
 "artists": [],
 "kind": "club",
@@ -3340,6 +3200,18 @@
 "kind": "club",
 "url": null,
 "venue": "Het Sieraad"
+},
+{
+"date": "2027-01-12",
+"start": "23:30",
+"end": "23:30",
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
+"kind": "club",
+"url": null,
+"venue": "Melkweg"
 }
 ]
 },
@@ -3710,22 +3582,9 @@
 "e": []
 },
 "https://nachbar.stager.co/shop/nachbar": {
-"h": "6ee7b5b07d8862aa",
-"t": 1798580351.95726,
+"h": "b39382c05492cdea",
+"t": 1798808538.625806,
 "e": [
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "NYE w/ Vuur + Carlos Valdez",
-"artists": [
-"Vuur",
-"Carlos Valdez"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
 {
 "date": "2027-01-02",
 "start": null,
@@ -3837,6 +3696,18 @@
 "Tom Taju",
 "Tsunamy",
 "Kretekboyz"
+],
+"kind": "club",
+"url": null,
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "Solit | Daisey Weweh",
+"artists": [
+"Daisey Weweh"
 ],
 "kind": "club",
 "url": null,
@@ -4115,19 +3986,9 @@
 "e": []
 },
 "https://whitehouse.nl/ticketshop/": {
-"h": "ef7da41065f15ee0",
-"t": 1798751682.931855,
+"h": "1a531c040ca3506a",
+"t": 1798808682.5646055,
 "e": [
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "Happy Feelings New Year’s Eve",
-"artists": [],
-"kind": "club",
-"url": "https://sales.ticketing.cm.com/happyfeelings31decscheveningen/nl-nl/56139e87-7f0c-47bd-855f-d44cf4cbb28d",
-"venue": null
-},
 {
 "date": "2027-01-23",
 "start": null,
@@ -4161,33 +4022,16 @@
 ]
 },
 "https://gewoelbe.club/": {
-"h": "30151d3451978aa9",
-"t": 1798465275.371774,
+"h": "affc5a5de5daf75d",
+"t": 1798808704.8822854,
 "e": [
 {
-"date": "2025-12-31",
-"start": "23:00",
-"end": null,
-"title": "One Last Night",
-"artists": [
-"AMSL",
-"Anatoli",
-"DCHM",
-"Vlizz",
-"Marcus Worgull",
-"Ole B/P"
-],
-"kind": "club",
-"url": "https://gewoelbe.ticket.io/Ntk9r2kF/",
-"venue": null
-},
-{
-"date": "2026-01-01",
+"date": "2027-01-01",
 "start": "15:00",
 "end": null,
 "title": "One New Day",
 "artists": [
-"Anna",
+"Anna Stockhausen",
 "Denis Stockhausen",
 "Ramón",
 "Josiane",
@@ -4198,7 +4042,7 @@
 "venue": null
 },
 {
-"date": "2026-01-02",
+"date": "2027-01-02",
 "start": "23:00",
 "end": null,
 "title": "Klubnacht",
@@ -4210,7 +4054,7 @@
 "venue": null
 },
 {
-"date": "2026-01-08",
+"date": "2027-01-08",
 "start": "23:00",
 "end": null,
 "title": "Klubnacht",
@@ -4224,7 +4068,7 @@
 "venue": null
 },
 {
-"date": "2026-01-09",
+"date": "2027-01-09",
 "start": "23:00",
 "end": null,
 "title": "Systematic",
@@ -4237,7 +4081,7 @@
 "venue": null
 },
 {
-"date": "2026-01-15",
+"date": "2027-01-15",
 "start": "23:00",
 "end": null,
 "title": "Etage 147",
@@ -4251,7 +4095,7 @@
 "venue": null
 },
 {
-"date": "2026-01-22",
+"date": "2027-01-22",
 "start": "23:00",
 "end": null,
 "title": "IPSO",
@@ -4264,7 +4108,7 @@
 "venue": null
 },
 {
-"date": "2026-01-23",
+"date": "2027-01-23",
 "start": "23:00",
 "end": null,
 "title": "Jack This",
@@ -4278,7 +4122,7 @@
 "venue": null
 },
 {
-"date": "2026-01-29",
+"date": "2027-01-29",
 "start": "23:00",
 "end": null,
 "title": "Brutalism",
@@ -4292,7 +4136,7 @@
 "venue": null
 },
 {
-"date": "2026-02-05",
+"date": "2027-02-05",
 "start": "22:00",
 "end": null,
 "title": "Karnevalsfreitag Klubnacht",
@@ -4305,7 +4149,7 @@
 "venue": null
 },
 {
-"date": "2026-02-26",
+"date": "2027-02-26",
 "start": "22:00",
 "end": null,
 "title": "15 Jahre My Dear",
@@ -4325,8 +4169,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "f71ef2834e7b537a",
-"t": 1798751704.8026545,
+"h": "c7108f751fe3196f",
+"t": 1798808715.7415214,
 "e": [
 {
 "date": "2027-01-30",
@@ -4580,8 +4424,8 @@
 ]
 },
 "https://www.trixonline.be/nl/programma": {
-"h": "216762d1f21b9b62",
-"t": 1798772767.1242511,
+"h": "c1fec1568aa50c85",
+"t": 1798808724.4519641,
 "e": [
 {
 "date": "2027-01-22",
@@ -4616,8 +4460,8 @@
 "e": []
 },
 "https://zimmermanns.koeln/club-mieten": {
-"h": "75c3c1b762d96bee",
-"t": 1798772776.706766,
+"h": "577ff5eabc91cf71",
+"t": 1798808736.9046218,
 "e": []
 },
 "https://funke.gent/program": {
@@ -5047,8 +4891,8 @@
 "e": []
 },
 "https://www.brussels-expo.com/agenda/": {
-"h": "bd6a44cccf1e4bd0",
-"t": 1798772955.359505,
+"h": "ec104bcf1c593bef",
+"t": 1798808869.771776,
 "e": []
 },
 "https://crowneplazaamsterdam.com/meetings-events/": {
@@ -5117,5 +4961,15 @@
 "venue": null
 }
 ]
+},
+"https://timeisthenew.space/": {
+"h": "eb5f5867dbeedec8",
+"t": 1798808607.781819,
+"e": []
+},
+"https://www.kinkystar.com/nl/events/2027-01-07-knus-zacht-some-flies-rest-be-meraji-be-": {
+"h": "bd6f5a83040119cc",
+"t": 1798808721.4897022,
+"e": []
 }
 }
