@@ -44,23 +44,22 @@
   "name": "Lofi Amsterdam",
   "ra": "https://ra.co/promoters/95256",
   "instagram": "lofi.amsterdam",
-  "website": "https://lofi.amsterdam",
+  "website": "https://www.lofi.amsterdam",
   "followers": 396,
-  "area": null,
+  "area": "Amsterdam",
   "sources": [
    "Lofi",
    "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 29,
+  "events": 28,
   "venues": [
-   "Lofi",
-   "Lofi Amsterdam"
+   "Lofi"
   ],
   "cities": [
    "Amsterdam"
   ],
-  "next": "2027-01-01",
+  "next": "2027-01-16",
   "is_venue": true
  },
  {
@@ -601,7 +600,7 @@
   "ra": "https://ra.co/clubs/108549",
   "instagram": "bret.bar",
   "website": "https://www.bret.bar",
-  "followers": 148,
+  "followers": 149,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -1541,7 +1540,7 @@
   "ra": "https://ra.co/promoters/50079",
   "instagram": null,
   "website": "https://www.vault-sessions.com",
-  "followers": 817,
+  "followers": 818,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -2200,7 +2199,7 @@
   "ra": "https://ra.co/promoters/112664",
   "instagram": null,
   "website": null,
-  "followers": 668,
+  "followers": 669,
   "area": "Cologne",
   "sources": [
    "Resident Advisor"
@@ -2300,7 +2299,7 @@
   "ra": "https://ra.co/promoters/89871",
   "instagram": "thediscoexpress",
   "website": "https://www.thediscoexpress.co.uk/",
-  "followers": 283,
+  "followers": 284,
   "area": "London",
   "sources": [
    "Resident Advisor"
@@ -2340,7 +2339,7 @@
   "ra": "https://ra.co/promoters/156322",
   "instagram": "adonis.adonis.adonis",
   "website": null,
-  "followers": 232,
+  "followers": 234,
   "area": "London",
   "sources": [
    "Resident Advisor"
@@ -2360,7 +2359,7 @@
   "ra": "https://ra.co/promoters/50894",
   "instagram": "isburningamsterdam",
   "website": "https://www.isburning.com",
-  "followers": 228,
+  "followers": 229,
   "area": "Amsterdam",
   "sources": [
    "Resident Advisor"
@@ -2596,6 +2595,26 @@
   "is_venue": false
  },
  {
+  "name": "Frenzy",
+  "ra": "https://ra.co/promoters/103340",
+  "instagram": null,
+  "website": "https://www.facebook.com/Frenzynl",
+  "followers": 44,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "RADION"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-01-09",
+  "is_venue": false
+ },
+ {
   "name": "SlapFunk Records",
   "ra": "https://ra.co/promoters/155291",
   "instagram": null,
@@ -2613,26 +2632,6 @@
    "Amsterdam"
   ],
   "next": "2027-02-20",
-  "is_venue": false
- },
- {
-  "name": "Frenzy",
-  "ra": "https://ra.co/promoters/103340",
-  "instagram": null,
-  "website": "https://www.facebook.com/Frenzynl",
-  "followers": 43,
-  "area": "Amsterdam",
-  "sources": [
-   "Resident Advisor"
-  ],
-  "events": 1,
-  "venues": [
-   "RADION"
-  ],
-  "cities": [
-   "Amsterdam"
-  ],
-  "next": "2027-01-09",
   "is_venue": false
  },
  {
@@ -3651,6 +3650,26 @@
   ],
   "cities": [
    "1082 Sint Agatha Berchem"
+  ],
+  "next": "2027-01-29",
+  "is_venue": false
+ },
+ {
+  "name": "Regular ticket",
+  "ra": "https://ra.co/promoters/198335",
+  "instagram": null,
+  "website": null,
+  "followers": 2,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Club Royal"
+  ],
+  "cities": [
+   "Rembrandtplein"
   ],
   "next": "2027-01-29",
   "is_venue": false
@@ -4732,6 +4751,26 @@
   ],
   "next": "2027-01-15",
   "is_venue": true
+ },
+ {
+  "name": "AETHER | UNDERGROUND BASS",
+  "ra": "https://ra.co/promoters/200628",
+  "instagram": null,
+  "website": null,
+  "followers": 0,
+  "area": "Cologne",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Club Zimmermanns"
+  ],
+  "cities": [
+   "Germany"
+  ],
+  "next": "2027-01-15",
+  "is_venue": false
  },
  {
   "name": "Namazu Collective",
@@ -6846,6 +6885,26 @@
   ],
   "next": "2027-02-26",
   "is_venue": false
+ },
+ {
+  "name": "NAR - Café der Kunsten",
+  "ra": null,
+  "instagram": null,
+  "website": "https://www.technoairlines.com/event/house-of-nar-ccdisco-laura-meester-sanctuary-e-a-nar-cafe-der-kunsten-2027-02-27",
+  "followers": null,
+  "area": null,
+  "sources": [
+   "Techno Airlines"
+  ],
+  "events": 1,
+  "venues": [
+   "NAR - Café der Kunsten"
+  ],
+  "cities": [
+   "Utrecht"
+  ],
+  "next": "2027-02-27",
+  "is_venue": true
  },
  {
   "name": "Luminair Amsterdam",

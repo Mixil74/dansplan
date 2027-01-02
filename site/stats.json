@@ -1,16 +1,16 @@
 {
  "day": "2027-01-02",
- "generated": "2027-01-02T02:57",
- "free_ok": 13,
- "free_bad": 2,
- "total": 1223,
+ "generated": "2027-01-02T11:16",
+ "free_ok": 5,
+ "free_bad": 0,
+ "total": 1221,
  "week": 89,
  "ig_events": 0,
  "sources": 371,
  "sources_live": 56,
  "tonight": 34,
- "amsterdam_week": 50,
- "problems": 11,
+ "amsterdam_week": 49,
+ "problems": 9,
  "subject": "Dansplan: 89 feesten deze week, 34 vanavond",
- "text": "Dansplan, 02-01-2027 (scrape van 2027-01-02T02:57, 749 s)\n\nFeesten op de kaart: 1223 (-68)\n  vanavond: 34\n  komende 7 dagen: 89 (-11), waarvan Amsterdam 50\n\nBronnen: 371 (+0), met minstens één feest: 56 (-1)\n  websites: 56 van 152 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 13 goed, 2 mislukt (13% mislukt)\n\nStil geworden sinds gisteren (1): Doornroosje\n\nMeldingen in de log (11):\n  02:47:39 instagram: gemini-3.5-flash-lite gaf onleesbaar antwoord (Invalid \\uXXXX escape: line 32 column 29 (char 695))\n  02:49:39 agenda: browser voor https://www.melkweg.nl/ mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://www.melkw\n  02:54:26 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  02:54:43 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  02:55:15 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  02:55:49 agenda: Ahoy Rotterdam: 403 Client Error: Forbidden for url: https://www.ahoy.nl/\n  02:56:48 agenda: browser voor https://www.minus-one.be/agenda mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://w\n  02:57:00 agenda: Jimmy Woo: HTTPConnectionPool(host='www.jimmywoo.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection\n\nhttps://mixil74.github.io/dansplan/"
+ "text": "Dansplan, 02-01-2027 (scrape van 2027-01-02T11:16, 818 s)\n\nFeesten op de kaart: 1221 (-70)\n  vanavond: 34\n  komende 7 dagen: 89 (-11), waarvan Amsterdam 49\n\nBronnen: 371 (+0), met minstens één feest: 56 (-1)\n  websites: 56 van 152 leveren iets\n  Instagram: 0 van 219 leveren iets, samen 0 feesten (+0)\n  Instagram-posts door het taalmodel: 0 (alles op de gratis key)\n  gratis Gemini-key: 5 goed, 0 mislukt (0% mislukt)\n\nStil geworden sinds gisteren (2): Pllek, Skatecafé\n\nMeldingen in de log (9):\n  11:14:05 agenda: Het Sieraad: 403 Client Error: Forbidden for url: http://www.edelamsterdam.nl/\n  11:14:16 agenda: Onder Hans: HTTPConnectionPool(host='onderhans.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(\n  11:14:48 agenda: NAR: 403 Client Error: Forbidden for url: http://www.narcafederkunsten.nl/over-nar/\n  11:15:19 agenda: Ahoy Rotterdam: 403 Client Error: Forbidden for url: https://www.ahoy.nl/\n  11:16:12 agenda: browser voor https://www.minus-one.be/agenda mislukt: TimeoutError: Page.goto: Timeout 30000ms exceeded.\nCall log:\n  - navigating to \"https://w\n  11:16:22 agenda: Jimmy Woo: HTTPConnectionPool(host='www.jimmywoo.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection\n  11:16:44 agenda: Grand Café Heineken Hoek: HTTPConnectionPool(host='www.hhamsterdam.nl', port=80): Max retries exceeded with url: / (Caused by NameResolutionErr\n  11:16:45 agenda: The Paradise Now: 403 Client Error: Forbidden for url: https://theparadisenow.com/\n\nhttps://mixil74.github.io/dansplan/"
 }

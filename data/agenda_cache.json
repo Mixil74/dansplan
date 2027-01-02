@@ -628,37 +628,9 @@
 ]
 },
 "https://thuishaven.nl/#agenda": {
-"h": "1f50bf9aa5ccc9d5",
-"t": 1798685947.1154923,
+"h": "545f88efacb14b92",
+"t": 1798888328.7133625,
 "e": [
-{
-"date": "2027-01-01",
-"start": "14:00",
-"end": "23:00",
-"title": "De Nieuwjaarsdans w/ Tjade & Friends",
-"artists": [
-"Tjade",
-"Cromby",
-"Merel Helderman",
-"Kinetiks",
-"Loods",
-"DJ Frank",
-"Jenny Cara",
-"Kara Okay",
-"LYLO",
-"Mathijs Smit",
-"S3PPA",
-"Secret",
-"Andrew",
-"Eileen",
-"Kennedy",
-"Mikey Biemans",
-"Nabi La Fille"
-],
-"kind": "club",
-"url": "https://thuishaven.nl/01-jan-de-thuishaven-nieuwjaarsdans-tra/",
-"venue": null
-},
 {
 "date": "2027-01-16",
 "start": "13:00",
@@ -709,7 +681,6 @@
 "Helena Lauwaert",
 "Jolani Jhones",
 "Megra",
-"Loods",
 "Arman John",
 "Azzurro",
 "DJ IP",
@@ -965,135 +936,9 @@
 ]
 },
 "https://skatecafe.weticket.io/": {
-"h": "b6a55fe94056da3b",
-"t": 1798772301.2438416,
-"e": [
-{
-"date": "2027-01-01",
-"start": "07:00",
-"end": null,
-"title": "...IsBurning - New Year's Marathon",
-"artists": [],
-"kind": "club",
-"url": "https://skatecafe.weticket.io/skatecafe-isburning-new-year-s-marathon",
-"venue": null
-},
-{
-"date": "2027-01-15",
-"start": "23:00",
-"end": null,
-"title": "MOODY MEHRAN | ALL NIGHT",
-"artists": [
-"Moody Mehran"
-],
-"kind": "club",
-"url": "https://skatecafe.weticket.io/moody-mehran-all-night",
-"venue": null
-},
-{
-"date": "2027-01-16",
-"start": "22:00",
-"end": null,
-"title": "SKATECAFE PRESENTS W/ AUNT & UNK, DRUM SONG (DJ), IRAQIROMANCEQUEEN, SCREENAGE DJ, SKALAH (UK), UNAUNA",
-"artists": [
-"Aunt & Unk",
-"Drum Song",
-"Iraqiromancequeen",
-"Screenage DJ",
-"Skalah",
-"Unauna"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2027-01-22",
-"start": "22:00",
-"end": null,
-"title": "IDENTIFIED PATIENT | ALL NIGHT LONG",
-"artists": [
-"Identified Patient"
-],
-"kind": "club",
-"url": "https://skatecafe.weticket.io/identified-patient-all-night-long",
-"venue": null
-},
-{
-"date": "2027-01-29",
-"start": "22:00",
-"end": null,
-"title": "CLUB NIGHT W/ I-F, BENNINJA B2B DJ PURPUR (DE), FATMUSKA B2B ELLI B (DE), JAMES BF B2B PEP, MALOU",
-"artists": [
-"I-F",
-"Benninja",
-"DJ Purpur",
-"Fatmuska",
-"Elli B",
-"James Bf",
-"Pep",
-"Malou"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2027-01-30",
-"start": "22:00",
-"end": null,
-"title": "DAM SWINDLE - DJ KICKS W/ DAM SWINDLE (LIVE), DJ POLO (UK), ELEVATE, FENDI, MAKÈZ, STORM MOLLISON (UK), VALILA",
-"artists": [
-"Dam Swindle",
-"DJ Polo",
-"Elevate",
-"Fendi",
-"Makèz",
-"Storm Mollison",
-"Valila"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2027-02-05",
-"start": "22:00",
-"end": null,
-"title": "TOURIST TRAP W/ BONNE REIJN, CALLIE REIFF (LIVE, US), HELMOND LANG, IGOR (LIVE), NOT A FAN, NOYS SOUNDSYSTEM, THE TEENAGERS (LIVE, FR), TOURIST TRAP SOUNDSYSTEM",
-"artists": [
-"Bonne Reijn",
-"Callie Reiff",
-"Helmond Lang",
-"Igor",
-"Not A Fan",
-"Noys Soundsystem",
-"The Teenagers",
-"Tourist Trap Soundsystem"
-],
-"kind": "club",
-"url": null,
-"venue": null
-},
-{
-"date": "2027-02-06",
-"start": "22:00",
-"end": null,
-"title": "DICK & DISKO W/ AYS, ESTAFÊTE, FATAMORGANA (LIVE), LIKEMINDS (LIVE), TOM TRAGO B2B MR WIX, SHAMIS",
-"artists": [
-"Ays",
-"Estafête",
-"Fatamorgana",
-"Likeminds",
-"Tom Trago",
-"Mr Wix",
-"Shamis"
-],
-"kind": "club",
-"url": null,
-"venue": null
-}
-]
+"h": "5e3b0d0b08e56688",
+"t": 1798888325.0816157,
+"e": []
 },
 "https://madamamsterdam.nl/madam-by-night/": {
 "h": "430cde956aece99e",
@@ -1337,8 +1182,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "ba3189381d957578",
-"t": 1798858189.7459733,
+"h": "6d78667274180f31",
+"t": 1798888353.0727959,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1756,8 +1601,8 @@
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
-"h": "c7457e1e0162c1dd",
-"t": 1798858259.3281953,
+"h": "a396809096184c80",
+"t": 1798888398.090174,
 "e": [
 {
 "date": "2027-01-02",
@@ -1930,13 +1775,23 @@
 "venue": null
 },
 {
-"date": "2027-03-02",
-"start": null,
-"end": null,
+"date": "2027-03-05",
+"start": "21:00",
+"end": "03:00",
 "title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
 "artists": [],
 "kind": "club",
 "url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-03-05/",
+"venue": null
+},
+{
+"date": "2027-03-06",
+"start": "21:00",
+"end": "03:00",
+"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
+"artists": [],
+"kind": "club",
+"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-03-06/",
 "venue": null
 }
 ]
@@ -3672,41 +3527,9 @@
 ]
 },
 "https://www.melkweg.nl/nl/": {
-"h": "11cc39b61c553ab2",
-"t": 1798686100.4073348,
+"h": "0e539a257cd8dca2",
+"t": 1798888348.0280752,
 "e": [
-{
-"date": "2026-12-31",
-"start": null,
-"end": null,
-"title": "Encore New Years Eve 2026",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/encore-new-years-eve-2026-31-12-2026/",
-"venue": null
-},
-{
-"date": "2027-01-11",
-"start": null,
-"end": null,
-"title": "Cheeky Monday: GRIDLOK!",
-"artists": [
-"GRIDLOK!"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cheeky-11-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-15",
-"start": null,
-"end": null,
-"title": "80's verantwoord",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/80s-verantwoord-15-01-2027/",
-"venue": null
-},
 {
 "date": "2027-01-16",
 "start": null,
@@ -3721,20 +3544,33 @@
 "date": "2027-01-16",
 "start": null,
 "end": null,
-"title": "Class of Fidelio",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/class-of-fidelio-16-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-16",
-"start": null,
-"end": null,
 "title": "Cybersex presents:",
 "artists": [],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-15",
+"start": null,
+"end": null,
+"title": "80's verantwoord",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/80s-verantwoord-15-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-19",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Juan Sanchez & Dexon extended sets",
+"artists": [
+"Juan Sanchez",
+"Dexon"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-juan-sanchez-dexon-extended-sets-19-01-2027/",
 "venue": null
 },
 {
@@ -3743,30 +3579,10 @@
 "end": null,
 "title": "Cheeky Monday: MRM COLLECTIVE!",
 "artists": [
-"MRM COLLECTIVE!"
+"MRM COLLECTIVE"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-18-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-22",
-"start": null,
-"end": null,
-"title": "Fiesta Macumba",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/fiesta-macumba-22-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-23",
-"start": null,
-"end": null,
-"title": "Qmusic the Party - 4 Uur Fout",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/qmusic-the-party-4-uur-fout-23-01-2027/",
 "venue": null
 },
 {
@@ -3775,98 +3591,46 @@
 "end": null,
 "title": "Cheeky Monday: ANT TC1!",
 "artists": [
-"ANT TC1!"
+"ANT TC1"
 ],
 "kind": "club",
 "url": "https://www.melkweg.nl/nl/agenda/cheeky-25-01-2027/",
 "venue": null
 },
 {
-"date": "2027-01-26",
+"date": "2027-01-28",
 "start": null,
 "end": null,
-"title": "Techno Tuesday: Jayzo",
+"title": "DJ Habibeats",
 "artists": [
-"Jayzo"
+"DJ Habibeats"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-jayzo-26-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/dj-habibeats-28-01-2027/",
 "venue": null
 },
 {
-"date": "2027-01-29",
+"date": "2027-02-05",
 "start": null,
 "end": null,
-"title": "SAWA SAWA – The night belongs to all of us",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/sawa-sawa-the-night-belongs-to-all-of-us-29-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-30",
-"start": null,
-"end": null,
-"title": "TONY JUNIOR PRESENTS",
+"title": "Dusky",
 "artists": [
-"Tony Junior"
+"Dusky"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/tony-junior-presents-30-01-2027/",
-"venue": null
-},
-{
-"date": "2027-01-30",
-"start": null,
-"end": null,
-"title": "Blendsworld",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/blendsworld-30-01-2027/",
-"venue": null
-},
-{
-"date": "2027-02-04",
-"start": null,
-"end": null,
-"title": "Satin Jackets",
-"artists": [
-"Satin Jackets"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/satin-jackets-04-02-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/dusky-05-02-2027/",
 "venue": null
 },
 {
 "date": "2027-02-06",
 "start": null,
 "end": null,
-"title": "Olá Brazil! Carnaval",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/ola-brazil-carnaval-06-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-06",
-"start": null,
-"end": null,
-"title": "VroegZat",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/vroegzat-06-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-08",
-"start": null,
-"end": null,
-"title": "ALTÉGO",
+"title": "Curated by Ivy Lab",
 "artists": [
-"ALTÉGO"
+"Ivy Lab"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/altego-08-02-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/curated-by-ivy-lab-06-02-2027/",
 "venue": null
 },
 {
@@ -3880,15 +3644,23 @@
 "venue": null
 },
 {
-"date": "2027-03-26",
+"date": "2027-02-06",
 "start": null,
 "end": null,
-"title": "RAqS: HANJALA Festival",
-"artists": [
-"Hanjala"
-],
-"kind": "festival",
-"url": "https://www.melkweg.nl/nl/agenda/raqs-hanjala-festival-26-03-2027/",
+"title": "Olá Brazil! Carnaval",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/ola-brazil-carnaval-06-02-2027/",
+"venue": null
+},
+{
+"date": "2027-01-29",
+"start": null,
+"end": null,
+"title": "SAWA SAWA – The night belongs to all of us",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/sawa-sawa-the-night-belongs-to-all-of-us-29-01-2027/",
 "venue": null
 }
 ]
