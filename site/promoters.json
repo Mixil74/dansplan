@@ -208,16 +208,17 @@
   "is_venue": true
  },
  {
-  "name": "Panama",
-  "ra": null,
+  "name": "Panama Amsterdam",
+  "ra": "https://ra.co/promoters/48067",
   "instagram": null,
   "website": "https://www.technoairlines.com/club/panama-amsterdam",
-  "followers": null,
+  "followers": 18,
   "area": null,
   "sources": [
+   "Resident Advisor",
    "Techno Airlines"
   ],
-  "events": 15,
+  "events": 16,
   "venues": [
    "Panama",
    "Skatecafe"
@@ -2892,6 +2893,26 @@
    "Belgium"
   ],
   "next": "2027-01-22",
+  "is_venue": false
+ },
+ {
+  "name": "The Garden...",
+  "ra": "https://ra.co/promoters/36376",
+  "instagram": "thegarden_events",
+  "website": "https://www.instagram.com/thegarden_events",
+  "followers": 18,
+  "area": "Amsterdam",
+  "sources": [
+   "Resident Advisor"
+  ],
+  "events": 1,
+  "venues": [
+   "Panama"
+  ],
+  "cities": [
+   "Amsterdam"
+  ],
+  "next": "2027-02-19",
   "is_venue": false
  },
  {

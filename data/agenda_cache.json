@@ -162,8 +162,8 @@
 "e": []
 },
 "https://denieuweanita.nl/past-events/": {
-"h": "a9903b5e76fa095e",
-"t": 1798838866.7983751,
+"h": "1998ce5543e3fbc4",
+"t": 1798889980.524376,
 "e": []
 },
 "https://garagenoord.com/club": {
@@ -1182,8 +1182,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "6d78667274180f31",
-"t": 1798888353.0727959,
+"h": "2ca3ecad91d3d4fa",
+"t": 1798890033.3254585,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1597,7 +1597,7 @@
 },
 "https://luister.club/program/": {
 "h": "ce01d03773497e66",
-"t": 1798284278.547447,
+"t": 1798890068.4364653,
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
@@ -3527,27 +3527,63 @@
 ]
 },
 "https://www.melkweg.nl/nl/": {
-"h": "0e539a257cd8dca2",
-"t": 1798888348.0280752,
+"h": "061174ddb79b8104",
+"t": 1798890027.5018022,
 "e": [
 {
-"date": "2027-01-16",
+"date": "2027-01-08",
 "start": null,
 "end": null,
-"title": "Disco Snolly",
-"artists": [],
+"title": "gladde paling presenteert: VISSA",
+"artists": [
+"gladde paling"
+],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/disco-snolly-16-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/gladde-paling-presenteert-vissa-08-01-2027/",
 "venue": null
 },
 {
-"date": "2027-01-16",
+"date": "2027-01-09",
 "start": null,
 "end": null,
-"title": "Cybersex presents:",
+"title": "Homohop",
 "artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cybersex-presents-16-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/homohop-09-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-11",
+"start": null,
+"end": null,
+"title": "Cheeky Monday: GRIDLOK!",
+"artists": [
+"Gridlok"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/cheeky-11-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-12",
+"start": null,
+"end": null,
+"title": "Techno Tuesday: Dexon",
+"artists": [
+"Dexon"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/techno-tuesday-dexon-12-01-2027/",
+"venue": null
+},
+{
+"date": "2027-01-12",
+"start": null,
+"end": null,
+"title": "Afterhours",
+"artists": [],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/afterhours-12-01-2027/",
 "venue": null
 },
 {
@@ -3574,39 +3610,47 @@
 "venue": null
 },
 {
-"date": "2027-01-18",
+"date": "2027-01-22",
 "start": null,
 "end": null,
-"title": "Cheeky Monday: MRM COLLECTIVE!",
-"artists": [
-"MRM COLLECTIVE"
-],
+"title": "Fiesta Macumba",
+"artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cheeky-18-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/fiesta-macumba-22-01-2027/",
 "venue": null
 },
 {
-"date": "2027-01-25",
+"date": "2027-01-29",
 "start": null,
 "end": null,
-"title": "Cheeky Monday: ANT TC1!",
-"artists": [
-"ANT TC1"
-],
+"title": "SAWA SAWA – The night belongs to all of us",
+"artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/cheeky-25-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/sawa-sawa-the-night-belongs-to-all-of-us-29-01-2027/",
 "venue": null
 },
 {
-"date": "2027-01-28",
+"date": "2027-01-30",
 "start": null,
 "end": null,
-"title": "DJ Habibeats",
+"title": "TONY JUNIOR PRESENTS",
 "artists": [
-"DJ Habibeats"
+"Tony Junior"
 ],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/dj-habibeats-28-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/tony-junior-presents-30-01-2027/",
+"venue": null
+},
+{
+"date": "2027-02-04",
+"start": null,
+"end": null,
+"title": "Satin Jackets",
+"artists": [
+"Satin Jackets"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/satin-jackets-04-02-2027/",
 "venue": null
 },
 {
@@ -3625,28 +3669,6 @@
 "date": "2027-02-06",
 "start": null,
 "end": null,
-"title": "Curated by Ivy Lab",
-"artists": [
-"Ivy Lab"
-],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/curated-by-ivy-lab-06-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-13",
-"start": null,
-"end": null,
-"title": "EAST",
-"artists": [],
-"kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/east-13-02-2027/",
-"venue": null
-},
-{
-"date": "2027-02-06",
-"start": null,
-"end": null,
 "title": "Olá Brazil! Carnaval",
 "artists": [],
 "kind": "club",
@@ -3654,13 +3676,49 @@
 "venue": null
 },
 {
-"date": "2027-01-29",
+"date": "2027-02-08",
 "start": null,
 "end": null,
-"title": "SAWA SAWA – The night belongs to all of us",
+"title": "ALTÉGO",
+"artists": [
+"Altégo"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/altego-08-02-2027/",
+"venue": null
+},
+{
+"date": "2027-02-13",
+"start": null,
+"end": null,
+"title": "Carnaval - Baile da Bossa 2027",
 "artists": [],
 "kind": "club",
-"url": "https://www.melkweg.nl/nl/agenda/sawa-sawa-the-night-belongs-to-all-of-us-29-01-2027/",
+"url": "https://www.melkweg.nl/nl/agenda/carnaval-13-02-2027/",
+"venue": null
+},
+{
+"date": "2027-03-26",
+"start": null,
+"end": null,
+"title": "RAqS: HANJALA Festival",
+"artists": [
+"Hanjala"
+],
+"kind": "festival",
+"url": "https://www.melkweg.nl/nl/agenda/raqs-hanjala-festival-26-03-2027/",
+"venue": null
+},
+{
+"date": "2027-04-03",
+"start": null,
+"end": null,
+"title": "Alignment",
+"artists": [
+"Alignment"
+],
+"kind": "club",
+"url": "https://www.melkweg.nl/nl/agenda/alignment-03-04-2027/",
 "venue": null
 }
 ]
