@@ -1,3 +1,67 @@
+## 2027-01-02: 87 zalen gecontroleerd
+39 verplaatst, 27 klopten al, 21 zonder vast adres
+
+- verplaatst: TRAUM (Antwerpen) 0.8 km naar Verversrui 15, 2000 Antwerpen
+- verplaatst: Jalousy (Belgium) 79.2 km naar Rue Haute 4, 1000 Brussels
+- verplaatst: Fuse (Belgium) 80.1 km naar Rue Blaes 208, 1000 Bruxelles
+- verplaatst: Botanique (Belgium) 77.6 km naar Rue Royale 236, 1210 Saint-Josse-ten-Noode
+- verplaatst: Charlatan (Belgium) 88.4 km naar Vlasmarkt 6, 9000 Gent
+- verplaatst: Trix (Belgium) 40.3 km naar Noordersingel 28-30, 2140 Antwerpen
+- verplaatst: Antwerp Expo (Belgium) 43.6 km naar Jan van Rijswijcklaan 191, 2020 Antwerpen
+- verplaatst: Garage Klub (Belgium) 38.2 km naar Noorderlaan 72, 2030 Antwerpen
+- verplaatst: La Fabriek (Belgium) 81.1 km naar Rue de la Petite Île 1A, 1070 Brussels
+- verplaatst: Shelter Antwerp (Antwerpen) 0.2 km naar Oude Koornmarkt 42, 2000 Antwerpen
+- verplaatst: Kaap Amsterdam (Amsterdam) 0.3 km naar IJdijk 10, 1095 KN Amsterdam
+- verplaatst: Paramour (Belgium) 78.5 km naar Rue d'Arlon 104, 1040 Bruxelles
+- verplaatst: Bozar (Belgium) 78.8 km naar Rue Ravenstein 23, 1000 Brussels
+- verplaatst: Flanders Expo Centre (Belgium) 92.4 km naar Maaltekouter 1, 9051 Gent
+- verplaatst: Beekse Bergen (Bergen) 130.3 km naar Beekse Bergen 1, 5081 NJ Hilvarenbeek
+- verplaatst: Leeghwaterpark (Purmerend) 0.3 km naar Leeghwaterpark, 1445 RA Purmerend
+- verplaatst: Noord Space - Gedempt Hamerkanaal 98 (Noord Holland) 38.1 km naar Gedempt Hamerkanaal 98, 1021 KR Amsterdam
+- verplaatst: Bordello Aperitivo (Amsterdam) 0.7 km naar Zeedijk 41, 1012 AR Amsterdam
+- verplaatst: Scène Bar (Belgium) 78.6 km naar Rue du Marché aux Poulets 32, 1000 Brussels
+- verplaatst: Therapy Bar (Belgique) 88.1 km naar Sleepstraat 80A, 9000 Gent
+- verplaatst: Poppodium de Vorstin (Amsterdam) 25.1 km naar Koninginneweg 44, 1211 AS Hilversum
+- verplaatst: Jungle Bar (Steenstraat 52) 102.4 km naar Steenstraat 52, 1000 Brussel
+- verplaatst: De Unie (Amsterdam) 2.2 km naar Klönneplein 4, 1014 DD Amsterdam
+- verplaatst: La Source Beer Co (Belgium) 76.4 km naar Rue Dieudonné Lefèvre 4, 1020 Bruxelles
+- verplaatst: Den Hemel (Belgium) 56.2 km naar Hoornblaas 107, 3271 Scherpenheuvel-Zichem
+- verplaatst: Bodies in Space (1082 Sint Agatha Berchem) 0.9 km naar Zelliksesteenweg 65, 1082 Sint-Agatha-Berchem
+- verplaatst: HAKA - Gebouw (Rotterdam) 3.3 km naar Vierhavensstraat 38, 3029 BE Rotterdam
+- verplaatst: Asgaard Gentbrugge (Belgique) 87.6 km naar Driebeekstraat 3, 9050 Gentbrugge
+- verplaatst: TBA - Club Sauvage - Ghent (Gent) 0.3 km naar Schuurkenstraat 2, 9000 Gent
+- verplaatst: Shunter (Rotterdam) 5786.6 km naar 2e Rosestraat 10, 3074 JK Rotterdam
+- verplaatst: Forest National - Vorst Nationaal (Belgium) 83.2 km naar Avenue Victor Rousseau 208, 1190 Forest
+- verplaatst: Studio Citygate (Belgium) 81.0 km naar Rue des Goujons 152, 1070 Anderlecht
+- verplaatst: De Toekomst Groningen (Groningen) 28.8 km naar Scheemdermeersterweg 37, 9679 TP Scheemda
+- verplaatst: Club Aura (2030) 129.5 km naar Kotterstraat 1, 2030 Antwerpen
+- verplaatst: Theater de Meervaart (Amsterdam) 6.0 km naar Meer en Vaart 300, 1068 LE Amsterdam
+- verplaatst: IJsclub De Magnusrijders (Schagen) 0.3 km naar Snevert 1M, 1741 NE Schagen
+- verplaatst: Volkspark (Enschede) 0.5 km naar Volksparksingel 40, 7513 CT Enschede
+- verplaatst: Taets (Zaandam) 2.3 km naar Middenweg 62, 1505 RK Zaandam
+- verplaatst: Noorderplantsoen (Groningen) 0.5 km naar Kruissingel 1, 9712 XN Groningen
+- onbekend: fi (Deutschland) adres Widdersdorfer Straße 246, 50825 Köln niet gevonden op de kaart
+- onbekend: Helios37 (Deutschland) adres Heliosstraße 37, 50825 Köln niet gevonden op de kaart
+- onbekend: Bollwerk Cologne (Keulen) adres Hohenzollernring 89-93, 50672 Köln niet gevonden op de kaart
+- onbekend: Nachtigall (Germany) adres Körnerstraße 65, 50823 Köln niet gevonden op de kaart
+- onbekend: Club Zimmermanns (Germany) adres Venloer Straße 39, 50672 Köln niet gevonden op de kaart
+- onbekend: TBA - secret location Noord (Amsterdam) secret location / TBA (no fixed address)
+- onbekend: TBA (Keulen) no fixed venue (TBA)
+- onbekend: R25 Kulturschlachthof (Deutschland) adres Rather Straße 25, 40476 Düsseldorf niet gevonden op de kaart
+- onbekend: TBA - SECRET WAREHOUSE (Keulen) no fixed venue, secret location announced prior to events
+- onbekend: TBA - House TPE () TBA / no fixed venue
+- onbekend: TBA - BA - Beverwijk (Beverwijk) no fixed venue (TBA)
+- onbekend: OFF Bar (Germany) adres Luxemburger Straße 46, 50674 Köln niet gevonden op de kaart
+- onbekend: Kleine Zaal (Amsterdam) Intimate upper hall inside Paradiso; may also refer to the Kleine Zaal of Concertgebouw
+- onbekend: Club Help (Keulen) adres Siegstraße 3, 57518 Betzdorf niet gevonden op de kaart
+- onbekend: Pilar - VUB (Belgium) adres Triomflaan, VUB Entrance 6, 1050 Brussels niet gevonden op de kaart
+- onbekend: TBA - Off Location (Keulen) no fixed venue
+- onbekend: Off Location WMS Köln Bickendorf (Keulen) adres Wilhelm-Mauser-Straße 21-25, 50827 Köln niet gevonden op de kaart
+- onbekend: TBA (Brussel) no fixed venue
+- onbekend: TBA - announced via email to the ticket holders 48h before the event (Amsterdam) no fixed venue
+- onbekend: TBA (Gent) no fixed venue
+- onbekend: TBA (Utrecht) no fixed venue
+
 ## 2026-12-16: 1 zalen gecontroleerd
 0 verplaatst, 1 klopten al, 0 zonder vast adres
 

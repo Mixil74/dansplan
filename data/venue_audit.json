@@ -51,6 +51,15 @@
   "t": 1797342839.5900946,
   "venue": "Amsterdamse Bos"
  },
+ "antwerp expo|belgium": {
+  "address": "Jan van Rijswijcklaan 191, 2020 Antwerpen",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 43.61,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Antwerp Expo"
+ },
  "apeldoorn centrum|apeldoorn": {
   "city": "Apeldoorn",
   "note": "no fixed venue",
@@ -66,6 +75,15 @@
   "result": "ok",
   "t": 1797342839.5900946,
   "venue": "Aquabest"
+ },
+ "asgaard gentbrugge|belgique": {
+  "address": "Driebeekstraat 3, 9050 Gentbrugge",
+  "city": "Belgique",
+  "note": "",
+  "off_km": 87.55,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Asgaard Gentbrugge"
  },
  "azorra beachclub|den haag": {
   "address": "Strand Noord 66, 2586 ZZ Den Haag",
@@ -121,6 +139,15 @@
   "t": 1797342839.5900946,
   "venue": "Beachclub Fuel"
  },
+ "beekse bergen|bergen": {
+  "address": "Beekse Bergen 1, 5081 NJ Hilvarenbeek",
+  "city": "Bergen",
+  "note": "Event and festival grounds located in Hilvarenbeek",
+  "off_km": 130.33,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Beekse Bergen"
+ },
  "beekse bergen|hilvarenbeek": {
   "address": "Beekse Bergen 1, 5081 NJ Hilvarenbeek",
   "city": "Hilvarenbeek",
@@ -138,6 +165,15 @@
   "result": "fixed",
   "t": 1797342839.5900946,
   "venue": "Bekkerveld"
+ },
+ "benelux bar|amsterdam": {
+  "address": "Gedempt Hamerkanaal 83, 1021 KP Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Benelux BAR"
  },
  "berkendonk|helmond": {
   "address": "Raktweg 1, 5703 KE Helmond",
@@ -184,6 +220,50 @@
   "t": 1797342839.5900946,
   "venue": "BillyBird Park Drakenrijk"
  },
+ "bodies in space|1082 sint agatha berchem": {
+  "address": "Zelliksesteenweg 65, 1082 Sint-Agatha-Berchem",
+  "city": "1082 Sint Agatha Berchem",
+  "note": "",
+  "off_km": 0.93,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Bodies in Space"
+ },
+ "bollwerk cologne|keulen": {
+  "address": "Hohenzollernring 89-93, 50672 Köln",
+  "city": "Keulen",
+  "note": "Located in Cologne (Keulen), Germany",
+  "result": "address not on OSM",
+  "t": 1798887005.4083211,
+  "venue": "Bollwerk Cologne"
+ },
+ "bordello aperitivo|amsterdam": {
+  "address": "Zeedijk 41, 1012 AR Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.65,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Bordello Aperitivo"
+ },
+ "botanique|belgium": {
+  "address": "Rue Royale 236, 1210 Saint-Josse-ten-Noode",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 77.57,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Botanique"
+ },
+ "bozar|belgium": {
+  "address": "Rue Ravenstein 23, 1000 Brussels",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 78.81,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Bozar"
+ },
  "brabantpark|etten leur": {
   "address": "Stijn Streuvelslaan, 4873 EN Etten-Leur",
   "city": "Etten-Leur",
@@ -192,6 +272,24 @@
   "result": "ok",
   "t": 1797342839.5900946,
   "venue": "Brabantpark"
+ },
+ "brasserie de la mule|1030 schaerbeek": {
+  "address": "Rue Rubens 95, 1030 Schaerbeek",
+  "city": "1030 Schaerbeek",
+  "note": "",
+  "off_km": 0.02,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Brasserie de la Mule"
+ },
+ "brasserie de la senne|brussel": {
+  "address": "Drève Anna Boch 19-21, 1000 Brussel",
+  "city": "Brussel",
+  "note": "moved from Chaussée de Gand 565 to Tour & Taxis",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Brasserie de la Senne"
  },
  "breda airport|bosschenhoofd": {
   "address": "Pastoor van Breugelstraat 93, 4744 RC Bosschenhoofd",
@@ -238,6 +336,24 @@
   "t": 1797342839.5900946,
   "venue": "Brouwersdam"
  },
+ "c12|brussel": {
+  "address": "Rue du Marché aux Herbes 116, 1000 Brussel",
+  "city": "Brussel",
+  "note": "Located inside the Horta Gallery",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "C12"
+ },
+ "cafe cabron|antwerpen": {
+  "address": "Kaasrui 1, 2000 Antwerpen",
+  "city": "Antwerpen",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Café Cabron"
+ },
  "cauberg|valkenburg": {
   "address": "Cauberg 28, 6301 BT Valkenburg",
   "city": "Valkenburg",
@@ -247,6 +363,33 @@
   "t": 1797342839.5900946,
   "venue": "Cauberg"
  },
+ "central studios|utrecht": {
+  "address": "Gietijzerstraat 3, 3534 AV Utrecht",
+  "city": "Utrecht",
+  "note": "Now known and operating as Gietijzer",
+  "off_km": 0.02,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Central Studios"
+ },
+ "charlatan|belgium": {
+  "address": "Vlasmarkt 6, 9000 Gent",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 88.44,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Charlatan"
+ },
+ "charlatan|gent": {
+  "address": "Vlasmarkt 6, 9000 Gent",
+  "city": "Gent",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Charlatan"
+ },
  "chasseveld|breda": {
   "address": "Chasséveld 17, 4811 DH Breda",
   "city": "Breda",
@@ -255,6 +398,15 @@
   "result": "ok",
   "t": 1797342839.5900946,
   "venue": "Chasséveld"
+ },
+ "chinastraat|gent": {
+  "address": "Chinastraat 1, 9000 Gent",
+  "city": "Gent",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Chinastraat"
  },
  "christoffel plantijngracht|amsterdam": {
   "address": "Christoffel Plantijngracht 4, 1065 DA Amsterdam",
@@ -274,6 +426,23 @@
   "t": 1797342839.5900946,
   "venue": "Club Annie"
  },
+ "club aura|2030": {
+  "address": "Kotterstraat 1, 2030 Antwerpen",
+  "city": "2030",
+  "note": "",
+  "off_km": 129.52,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Club Aura"
+ },
+ "club help|keulen": {
+  "address": "Siegstraße 3, 57518 Betzdorf",
+  "city": "Keulen",
+  "note": "Located in Betzdorf near Cologne (listed under RA Cologne)",
+  "result": "address not on OSM",
+  "t": 1798887005.4083211,
+  "venue": "Club Help"
+ },
  "club holy moly|breda": {
   "address": "Torenstraat 17, 4811 XV Breda",
   "city": "Breda",
@@ -292,6 +461,15 @@
   "t": 1797342839.5900946,
   "venue": "Club Leidse"
  },
+ "club maggy|utrecht": {
+  "address": "Oudegracht aan de Werf 154, 3511 AL Utrecht",
+  "city": "Utrecht",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Club Maggy"
+ },
  "club raum|amsterdam": {
   "address": "Humberweg 3, 1043 AC Amsterdam",
   "city": "Amsterdam",
@@ -300,6 +478,14 @@
   "result": "ok",
   "t": 1797342839.5900946,
   "venue": "CLUB RAUM"
+ },
+ "club zimmermanns|germany": {
+  "address": "Venloer Straße 39, 50672 Köln",
+  "city": "Germany",
+  "note": "Located in Cologne, Germany",
+  "result": "address not on OSM",
+  "t": 1798887005.4083211,
+  "venue": "Club Zimmermanns"
  },
  "complex|maastricht": {
   "address": "Griend 6-7, 6221 AJ Maastricht",
@@ -355,6 +541,15 @@
   "t": 1797342839.5900946,
   "venue": "De Boulevard"
  },
+ "de kade|zaandam": {
+  "address": "Dam 8, 1506 BD Zaandam",
+  "city": "Zaandam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "De Kade"
+ },
  "de markt delft|delft": {
   "address": "Markt, 2611 GR Delft",
   "city": "Delft",
@@ -409,6 +604,15 @@
   "t": 1797342839.5900946,
   "venue": "De Rozeboom"
  },
+ "de toekomst groningen|groningen": {
+  "address": "Scheemdermeersterweg 37, 9679 TP Scheemda",
+  "city": "Groningen",
+  "note": "Industrial heritage event venue located in Scheemda, Groningen province",
+  "off_km": 28.78,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "De Toekomst Groningen"
+ },
  "de ulesprong|doniaga": {
   "address": "Tsjûkemarwei 24, 8521 NA Sint Nicolaasga",
   "city": "Doniaga",
@@ -418,6 +622,15 @@
   "t": 1797342839.5900946,
   "venue": "De Ulesprong"
  },
+ "de unie|amsterdam": {
+  "address": "Klönneplein 4, 1014 DD Amsterdam",
+  "city": "Amsterdam",
+  "note": "Main club hall within WestWeelde (formerly WesterUnie) at Westergas",
+  "off_km": 2.18,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "De Unie"
+ },
  "de ven|velsen zuid": {
   "address": "De Ven 2, 1981 LW Velsen-Zuid",
   "city": "Velsen-Zuid",
@@ -426,6 +639,24 @@
   "result": "ok",
   "t": 1797342839.5900946,
   "venue": "De Ven"
+ },
+ "de vereeniging|nijmegen": {
+  "address": "Keizer Karelplein 2d, 6511 NC Nijmegen",
+  "city": "Nijmegen",
+  "note": "",
+  "off_km": 0.13,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "De Vereeniging"
+ },
+ "de vierde zaal|gent": {
+  "address": "Driebeekstraat 4, 9050 Gent",
+  "city": "Gent",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "De Vierde Zaal"
  },
  "de weijver|hoogwoud": {
   "address": "De Weijver 6, 1718 MS Hoogwoud",
@@ -458,6 +689,15 @@
   "result": "unknown",
   "t": 1797342839.5900946,
   "venue": "Den Haag (centrum)"
+ },
+ "den hemel|belgium": {
+  "address": "Hoornblaas 107, 3271 Scherpenheuvel-Zichem",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 56.23,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Den Hemel"
  },
  "deventer centrum|deventer": {
   "city": "Deventer",
@@ -565,6 +805,15 @@
   "t": 1797342839.5900946,
   "venue": "Festivalterrein Bregepop"
  },
+ "festivalterrein de schans|lievelde": {
+  "address": "Eikendijk 9, 7137 PM Lievelde",
+  "city": "Lievelde",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Festivalterrein de Schans"
+ },
  "festivalterrein jera on air|ysselsteyn": {
   "address": "Zeilbergseweg, 5813 AK Ysselsteyn",
   "city": "Ysselsteyn",
@@ -628,6 +877,23 @@
   "t": 1797342839.5900946,
   "venue": "Festivalterrein 't Zand"
  },
+ "fi|deutschland": {
+  "address": "Widdersdorfer Straße 246, 50825 Köln",
+  "city": "Deutschland",
+  "note": "",
+  "result": "address not on OSM",
+  "t": 1798887005.4083211,
+  "venue": "fi"
+ },
+ "flanders expo centre|belgium": {
+  "address": "Maaltekouter 1, 9051 Gent",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 92.38,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Flanders Expo Centre"
+ },
  "flevopark|amsterdam": {
   "address": "Flevopark, 1095 KE Amsterdam",
   "city": "Amsterdam",
@@ -646,6 +912,15 @@
   "t": 1797342839.5900946,
   "venue": "Flint Theater"
  },
+ "forest national vorst nationaal|belgium": {
+  "address": "Avenue Victor Rousseau 208, 1190 Forest",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 83.22,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Forest National - Vorst Nationaal"
+ },
  "fort bij vechten|bunnik": {
   "address": "Achterdijk 12, 3981 HB Bunnik",
   "city": "Bunnik",
@@ -654,6 +929,24 @@
   "result": "ok",
   "t": 1797342839.5900946,
   "venue": "Fort bij Vechten"
+ },
+ "funke|gent": {
+  "address": "Bij Sint-Jacobs 13, 9000 Gent",
+  "city": "Gent",
+  "note": "",
+  "off_km": 0.01,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Funke"
+ },
+ "fuse|belgium": {
+  "address": "Rue Blaes 208, 1000 Bruxelles",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 80.11,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Fuse"
  },
  "gaasperpark|amsterdam": {
   "address": "Valburgdreef 1000, 1108 AW Amsterdam",
@@ -672,6 +965,15 @@
   "result": "fixed",
   "t": 1797342839.5900946,
   "venue": "Galderse Meren"
+ },
+ "garage klub|belgium": {
+  "address": "Noorderlaan 72, 2030 Antwerpen",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 38.21,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Garage Klub"
  },
  "gashouder|amsterdam": {
   "address": "Klönneplein 1, 1014 DD Amsterdam",
@@ -718,6 +1020,15 @@
   "t": 1797342839.5900946,
   "venue": "Grote Kerk Den Haag"
  },
+ "grote sint laurenskerk|alkmaar": {
+  "address": "Koorstraat 2, 1811 GP Alkmaar",
+  "city": "Alkmaar",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Grote Sint-Laurenskerk"
+ },
  "grote zaal|eindhoven": {
   "address": "Dommelstraat 2, 5611 CK Eindhoven",
   "city": "Eindhoven",
@@ -736,6 +1047,15 @@
   "t": 1797342839.5900946,
   "venue": "Haarlemmermeerse Bos"
  },
+ "haka gebouw|rotterdam": {
+  "address": "Vierhavensstraat 38, 3029 BE Rotterdam",
+  "city": "Rotterdam",
+  "note": "Also frequently listed as Vierhavensstraat 40",
+  "off_km": 3.3,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "HAKA - Gebouw"
+ },
  "hal 25|alkmaar": {
   "address": "Pettemerstraat 15, 1823 CW Alkmaar",
   "city": "Alkmaar",
@@ -753,6 +1073,14 @@
   "result": "fixed",
   "t": 1797342839.5900946,
   "venue": "Havenpark"
+ },
+ "helios37|deutschland": {
+  "address": "Heliosstraße 37, 50825 Köln",
+  "city": "Deutschland",
+  "note": "Located in Cologne (Köln), Germany",
+  "result": "address not on OSM",
+  "t": 1798887005.4083211,
+  "venue": "Helios37"
  },
  "hemelrijk|volkel": {
   "address": "Zeelandsedijk 34a, 5408 SM Volkel",
@@ -799,6 +1127,15 @@
   "t": 1797342839.5900946,
   "venue": "Het Twiske"
  },
+ "hexagon brussels|brussel": {
+  "address": "Rue de Ligne 8, 1000 Brussel",
+  "city": "Brussel",
+  "note": "",
+  "off_km": 0.07,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Hexagon Brussels"
+ },
  "hotel lumen|zwolle": {
   "address": "Stadionplein 20, 8025 CP Zwolle",
   "city": "Zwolle",
@@ -826,6 +1163,15 @@
   "t": 1797342839.5900946,
   "venue": "IJsclub De Magnusrijders"
  },
+ "ijsclub de magnusrijders|schagen": {
+  "address": "Snevert 1M, 1741 NE Schagen",
+  "city": "Schagen",
+  "note": "",
+  "off_km": 0.29,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "IJsclub De Magnusrijders"
+ },
  "ijzeren man|eindhoven": {
   "address": "Javalaan 149, 5631 DB Eindhoven",
   "city": "Eindhoven",
@@ -844,6 +1190,15 @@
   "t": 1797342839.5900946,
   "venue": "ingang"
  },
+ "jalousy|belgium": {
+  "address": "Rue Haute 4, 1000 Brussels",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 79.22,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Jalousy"
+ },
  "jan van galenstraat|amsterdam": {
   "city": "Amsterdam",
   "note": "no fixed venue",
@@ -859,6 +1214,15 @@
   "result": "ok",
   "t": 1797342839.5900946,
   "venue": "Jasmin Garden"
+ },
+ "je t aime brasserie|amsterdam": {
+  "address": "Reguliersdwarsstraat 49, 1017 BK Amsterdam",
+  "city": "Amsterdam",
+  "note": "Permanently closed",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Je T'aime Brasserie"
  },
  "julianapark hoorn|hoorn": {
   "address": "Nieuwe Wal 1, 1621 MB Hoorn",
@@ -878,6 +1242,15 @@
   "t": 1797342839.5900946,
   "venue": "Julianapark Venlo"
  },
+ "jungle bar|steenstraat 52": {
+  "address": "Steenstraat 52, 1000 Brussel",
+  "city": "Steenstraat 52",
+  "note": "",
+  "off_km": 102.42,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Jungle Bar"
+ },
  "jutterseiland de meent|beusichem": {
   "address": "Klassenburgerstraat 5a, 4112 NG Beusichem",
   "city": "Beusichem",
@@ -886,6 +1259,15 @@
   "result": "ok",
   "t": 1797342839.5900946,
   "venue": "Jutterseiland De Meent"
+ },
+ "kaap amsterdam|amsterdam": {
+  "address": "IJdijk 10, 1095 KN Amsterdam",
+  "city": "Amsterdam",
+  "note": "Also listed under Zuider IJdijk 1006 on Resident Advisor",
+  "off_km": 0.33,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Kaap Amsterdam"
  },
  "kaap oost|amsterdam": {
   "address": "IJdijk 10, 1095 KN Amsterdam",
@@ -923,6 +1305,13 @@
   "t": 1797342839.5900946,
   "venue": "Kelder"
  },
+ "kleine zaal|amsterdam": {
+  "city": "Amsterdam",
+  "note": "Intimate upper hall inside Paradiso; may also refer to the Kleine Zaal of Concertgebouw",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "Kleine Zaal"
+ },
  "koepelhal|tilburg": {
   "address": "Burgemeester Brokxlaan 2, 5041 SB Tilburg",
   "city": "Tilburg",
@@ -932,6 +1321,15 @@
   "t": 1797342839.5900946,
   "venue": "Koepelhal"
  },
+ "kompass klub|9000 gent belgium": {
+  "address": "Nieuwevaart 51, 9000 Gent",
+  "city": "9000 Gent - Belgium",
+  "note": "Returned to the Vynckier site",
+  "off_km": 0.07,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Kompass Klub"
+ },
  "kralingse bos|rotterdam": {
   "address": "Prinses Beatrixlaan 24, 3062 CM Rotterdam",
   "city": "Rotterdam",
@@ -940,6 +1338,33 @@
   "result": "ok",
   "t": 1797342839.5900946,
   "venue": "Kralingse Bos"
+ },
+ "la fabriek|belgium": {
+  "address": "Rue de la Petite Île 1A, 1070 Brussels",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 81.11,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "La Fabriek"
+ },
+ "la perle|brussel": {
+  "address": "Rue Léopold I 133, 1020 Brussel",
+  "city": "Brussel",
+  "note": "",
+  "off_km": 0.02,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "La Perle"
+ },
+ "la source beer co|belgium": {
+  "address": "Rue Dieudonné Lefèvre 4, 1020 Bruxelles",
+  "city": "Belgium",
+  "note": "Located in the Be-Here complex",
+  "off_km": 76.36,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "La Source Beer Co"
  },
  "laagravenseplas|nieuwegein": {
   "address": "Ravensewetering 1, 3439 ZZ Nieuwegein",
@@ -986,6 +1411,15 @@
   "t": 1797342839.5900946,
   "venue": "Laurenskerk"
  },
+ "leeghwaterpark|purmerend": {
+  "address": "Leeghwaterpark, 1445 RA Purmerend",
+  "city": "Purmerend",
+  "note": "Public park and outdoor event/festival location",
+  "off_km": 0.35,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Leeghwaterpark"
+ },
  "leidseplein|amsterdam": {
   "city": "Amsterdam",
   "note": "public square, no fixed venue",
@@ -1019,6 +1453,15 @@
   "result": "fixed",
   "t": 1797342839.5900946,
   "venue": "Limburgse Peel"
+ },
+ "lofi amsterdam|amsterdam": {
+  "address": "Basisweg 63, 1043 AN Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Lofi Amsterdam"
  },
  "maarsseveense plassen|maarssen": {
   "address": "Herenweg 53, 3602 AN Maarssen",
@@ -1101,6 +1544,23 @@
   "t": 1797342839.5900946,
   "venue": "Musis"
  },
+ "muziekcentrum kinky star|gent": {
+  "address": "Vlasmarkt 9, 9000 Gent",
+  "city": "Gent",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Muziekcentrum Kinky Star"
+ },
+ "nachtigall|germany": {
+  "address": "Körnerstraße 65, 50823 Köln",
+  "city": "Germany",
+  "note": "",
+  "result": "address not on OSM",
+  "t": 1798887005.4083211,
+  "venue": "Nachtigall"
+ },
  "nar cafe der kunsten|utrecht": {
   "address": "Nijverheidsweg 6, 3534 AM Utrecht",
   "city": "Utrecht",
@@ -1146,6 +1606,24 @@
   "t": 1797342839.5900946,
   "venue": "Noord Aa"
  },
+ "noord space gedempt hamerkanaal 98|noord holland": {
+  "address": "Gedempt Hamerkanaal 98, 1021 KR Amsterdam",
+  "city": "Noord Holland",
+  "note": "Permanently closed",
+  "off_km": 38.1,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Noord Space - Gedempt Hamerkanaal 98"
+ },
+ "noorderplantsoen|groningen": {
+  "address": "Kruissingel 1, 9712 XN Groningen",
+  "city": "Groningen",
+  "note": "Public park and event location; address corresponds to the central pavilion",
+  "off_km": 0.46,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Noorderplantsoen"
+ },
  "noordplein|rotterdam": {
   "address": "Noordplein, 3035 EC Rotterdam",
   "city": "Rotterdam",
@@ -1181,6 +1659,22 @@
   "result": "ok",
   "t": 1797403203.9579093,
   "venue": "OCCII"
+ },
+ "off bar|germany": {
+  "address": "Luxemburger Straße 46, 50674 Köln",
+  "city": "Germany",
+  "note": "",
+  "result": "address not on OSM",
+  "t": 1798887005.4083211,
+  "venue": "OFF Bar"
+ },
+ "off location wms koln bickendorf|keulen": {
+  "address": "Wilhelm-Mauser-Straße 21-25, 50827 Köln",
+  "city": "Keulen",
+  "note": "Event venue at the original Warehouse club location in Cologne-Bickendorf",
+  "result": "address not on OSM",
+  "t": 1798887005.4083211,
+  "venue": "Off Location WMS Köln Bickendorf"
  },
  "oldehoofsterkerkhof|leeuwarden": {
   "address": "Oldehoofsterkerkhof, 8911 DH Leeuwarden",
@@ -1235,6 +1729,15 @@
   "result": "fixed",
   "t": 1797342839.5900946,
   "venue": "Oosterplas"
+ },
+ "openluchttheater amersfoort|amersfoort": {
+  "address": "Barchman Wuytierslaan 232, 3819 AC Amersfoort",
+  "city": "Amersfoort",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Openluchttheater Amersfoort"
  },
  "orangerie|den bosch": {
   "address": "Sint Josephstraat 15, 5211 NH 's-Hertogenbosch",
@@ -1299,6 +1802,15 @@
   "t": 1797342839.5900946,
   "venue": "Paradigm"
  },
+ "paramour|belgium": {
+  "address": "Rue d'Arlon 104, 1040 Bruxelles",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 78.53,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Paramour"
+ },
  "park vredeoord|dongen": {
   "address": "Hoge Ham, 5104 JK Dongen",
   "city": "Dongen",
@@ -1335,6 +1847,14 @@
   "t": 1797342839.5900946,
   "venue": "Pier 14"
  },
+ "pilar vub|belgium": {
+  "address": "Triomflaan, VUB Entrance 6, 1050 Brussels",
+  "city": "Belgium",
+  "note": "Venue entrance at Ingang 6; campus address is Pleinlaan 2 / Boulevard de la Plaine 2",
+  "result": "address not on OSM",
+  "t": 1798887005.4083211,
+  "venue": "Pilar - VUB"
+ },
  "pixl club gebouw sff|eindhoven": {
   "address": "Torenallee 49, 5617 BA Eindhoven",
   "city": "Eindhoven",
@@ -1353,6 +1873,15 @@
   "t": 1797342839.5900946,
   "venue": "Pixl Club"
  },
+ "plein magazijn|antwerpen": {
+  "address": "Luitenant Naeyaertplein 25, 2140 Antwerpen",
+  "city": "Antwerpen",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Plein Magazijn"
+ },
  "poppodium 013|tilburg": {
   "address": "Veemarktstraat 44, 5038 CV Tilburg",
   "city": "Tilburg",
@@ -1361,6 +1890,15 @@
   "result": "ok",
   "t": 1797342839.5900946,
   "venue": "Poppodium 013"
+ },
+ "poppodium de vorstin|amsterdam": {
+  "address": "Koninginneweg 44, 1211 AS Hilversum",
+  "city": "Amsterdam",
+  "note": "Located in Hilversum (Amsterdam Metropolitan Area)",
+  "off_km": 25.14,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Poppodium de Vorstin"
  },
  "poppodium max|alphen aan den rijn": {
   "address": "Olympiaweg 2a, 2406 LG Alphen aan den Rijn",
@@ -1386,6 +1924,14 @@
   "result": "unknown",
   "t": 1797342839.5900946,
   "venue": "Prinsengracht"
+ },
+ "r25 kulturschlachthof|deutschland": {
+  "address": "Rather Straße 25, 40476 Düsseldorf",
+  "city": "Deutschland",
+  "note": "",
+  "result": "address not on OSM",
+  "t": 1798887005.4083211,
+  "venue": "R25 Kulturschlachthof"
  },
  "raamse akkers|haaren": {
   "address": "Raamse Akkers, 5076 PC Haaren",
@@ -1500,6 +2046,24 @@
   "t": 1797342839.5900946,
   "venue": "Ruis Alkmaar"
  },
+ "sahara|rotterdam": {
+  "address": "Schiestraat 18, 3013 AH Rotterdam",
+  "city": "Rotterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Sahara"
+ },
+ "scene bar|belgium": {
+  "address": "Rue du Marché aux Poulets 32, 1000 Brussels",
+  "city": "Belgium",
+  "note": "Located on the atrium level of Craves Hotel",
+  "off_km": 78.57,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Scène Bar"
+ },
  "scouting lierop|lierop": {
   "address": "Piet Cortoomswegske 1, 5715 BS Lierop",
   "city": "Lierop",
@@ -1517,6 +2081,24 @@
   "result": "fixed",
   "t": 1797342839.5900946,
   "venue": "Shelter Amsterdam - A’DAM Toren"
+ },
+ "shelter antwerp|antwerpen": {
+  "address": "Oude Koornmarkt 42, 2000 Antwerpen",
+  "city": "Antwerpen",
+  "note": "",
+  "off_km": 0.18,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Shelter Antwerp"
+ },
+ "shunter|rotterdam": {
+  "address": "2e Rosestraat 10, 3074 JK Rotterdam",
+  "city": "Rotterdam",
+  "note": "",
+  "off_km": 5786.58,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Shunter"
  },
  "silverdome|zoetermeer": {
   "address": "Van der Hagenstraat 20, 2722 NT Zoetermeer",
@@ -1669,6 +2251,15 @@
   "t": 1797342839.5900946,
   "venue": "Strijkviertel"
  },
+ "studio citygate|belgium": {
+  "address": "Rue des Goujons 152, 1070 Anderlecht",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 81.04,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Studio Citygate"
+ },
  "sugarfactory|halfweg": {
   "address": "Kristalpromenade 7, 1165 PD Halfweg",
   "city": "Halfweg",
@@ -1696,12 +2287,51 @@
   "t": 1797342839.5900946,
   "venue": "Swite terrein"
  },
+ "taets|zaandam": {
+  "address": "Middenweg 62, 1505 RK Zaandam",
+  "city": "Zaandam",
+  "note": "",
+  "off_km": 2.33,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Taets"
+ },
  "tba announced only to the ticket holders via email 48h before the event|amsterdam": {
   "city": "Amsterdam",
   "note": "secret location, announced to ticket holders before the event",
   "result": "unknown",
   "t": 1797342839.5900946,
   "venue": "TBA - announced only to the ticket holders via email 48h before the event"
+ },
+ "tba announced via email to the ticket holders 48h before the event|amsterdam": {
+  "city": "Amsterdam",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "TBA - announced via email to the ticket holders 48h before the event"
+ },
+ "tba ba beverwijk|beverwijk": {
+  "city": "Beverwijk",
+  "note": "no fixed venue (TBA)",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "TBA - BA - Beverwijk"
+ },
+ "tba club sauvage ghent|gent": {
+  "address": "Schuurkenstraat 2, 9000 Gent",
+  "city": "Gent",
+  "note": "",
+  "off_km": 0.31,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "TBA - Club Sauvage - Ghent"
+ },
+ "tba house tpe|": {
+  "city": "",
+  "note": "TBA / no fixed venue",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "TBA - House TPE"
  },
  "tba iykyk|amsterdam": {
   "city": "Amsterdam",
@@ -1717,6 +2347,13 @@
   "t": 1797342839.5900946,
   "venue": "TBA - Lab03"
  },
+ "tba off location|keulen": {
+  "city": "Keulen",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "TBA - Off Location"
+ },
  "tba oudegracht|utrecht": {
   "city": "Utrecht",
   "note": "Location TBA (undisclosed wharf cellar on Oudegracht)",
@@ -1730,6 +2367,20 @@
   "result": "unknown",
   "t": 1797342839.5900946,
   "venue": "TBA - Rotterdam Oost"
+ },
+ "tba secret location noord|amsterdam": {
+  "city": "Amsterdam",
+  "note": "secret location / TBA (no fixed address)",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "TBA - secret location Noord"
+ },
+ "tba secret warehouse|keulen": {
+  "city": "Keulen",
+  "note": "no fixed venue, secret location announced prior to events",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "TBA - SECRET WAREHOUSE"
  },
  "tba vibes eindhoven|eindhoven": {
   "address": "Lardinoisstraat 8, 5611 ZZ Eindhoven",
@@ -1756,6 +2407,43 @@
   "t": 1797342839.5900946,
   "venue": "TBA"
  },
+ "tba|brussel": {
+  "city": "Brussel",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "TBA"
+ },
+ "tba|gent": {
+  "city": "Gent",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "TBA"
+ },
+ "tba|keulen": {
+  "city": "Keulen",
+  "note": "no fixed venue (TBA)",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "TBA"
+ },
+ "tba|utrecht": {
+  "city": "Utrecht",
+  "note": "no fixed venue",
+  "result": "unknown",
+  "t": 1798887005.4083211,
+  "venue": "TBA"
+ },
+ "the magic garden|tirns": {
+  "address": "Thaborwei 21, 8632 WG Tirns",
+  "city": "Tirns",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "The Magic Garden"
+ },
  "the other side|amsterdam": {
   "address": "Rigakade 10, 1013 BC Amsterdam",
   "city": "Amsterdam",
@@ -1773,6 +2461,33 @@
   "result": "fixed",
   "t": 1797342839.5900946,
   "venue": "The TBA - Voco Hotel Hague"
+ },
+ "the tequila club amsterdam|amsterdam": {
+  "address": "Korte Leidsedwarsstraat 28, 1017 RC Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "The Tequila Club | Amsterdam"
+ },
+ "theater de meervaart|amsterdam": {
+  "address": "Meer en Vaart 300, 1068 LE Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 5.98,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Theater de Meervaart"
+ },
+ "therapy bar|belgique": {
+  "address": "Sleepstraat 80A, 9000 Gent",
+  "city": "Belgique",
+  "note": "",
+  "off_km": 88.14,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Therapy Bar"
  },
  "tilburgse spoorzone|tilburg": {
   "address": "NS Plein 65, 5014 DK Tilburg",
@@ -1792,6 +2507,24 @@
   "t": 1797342839.5900946,
   "venue": "Time is the new space"
  },
+ "tobacco theater|amsterdam": {
+  "address": "Nes 75-87, 1012 KD Amsterdam",
+  "city": "Amsterdam",
+  "note": "",
+  "off_km": 0.0,
+  "result": "ok",
+  "t": 1798887005.4083211,
+  "venue": "Tobacco Theater"
+ },
+ "traum|antwerpen": {
+  "address": "Verversrui 15, 2000 Antwerpen",
+  "city": "Antwerpen",
+  "note": "Housed in the former Café d'Anvers building",
+  "off_km": 0.76,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "TRAUM"
+ },
  "treehouse ndsm|amsterdam": {
   "address": "T.T. Neveritaweg 55-57, 1033 WB Amsterdam",
   "city": "Amsterdam",
@@ -1799,6 +2532,15 @@
   "result": "address not on OSM",
   "t": 1797342839.5900946,
   "venue": "Treehouse NDSM"
+ },
+ "trix|belgium": {
+  "address": "Noordersingel 28-30, 2140 Antwerpen",
+  "city": "Belgium",
+  "note": "",
+  "off_km": 40.29,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Trix"
  },
  "tuinen van west|amsterdam": {
   "address": "Tom Schreursweg 48, 1067 MC Amsterdam",
@@ -1851,6 +2593,15 @@
   "result": "fixed",
   "t": 1797342839.5900946,
   "venue": "Vliegbasis Twenthe"
+ },
+ "volkspark|enschede": {
+  "address": "Volksparksingel 40, 7513 CT Enschede",
+  "city": "Enschede",
+  "note": "Public park hosting open-air events; also listed as Parkweg 45 on Google Maps",
+  "off_km": 0.48,
+  "result": "fixed",
+  "t": 1798887005.4083211,
+  "venue": "Volkspark"
  },
  "voormalig cios terrein|sittard": {
   "address": "Sportcentrumlaan 2, 6136 KX Sittard",
