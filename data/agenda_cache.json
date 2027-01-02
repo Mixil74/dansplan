@@ -1101,35 +1101,19 @@
 "e": []
 },
 "https://www.toffler.nl/club/": {
-"h": "370811f0c7caba1c",
-"t": 1798370826.499793,
+"h": "51f6537ac2c5ea8a",
+"t": 1798858182.2045364,
 "e": [
-{
-"date": "2027-01-01",
-"start": "23:00",
-"end": "05:00",
-"title": "TOFFLER Presents NYE 2027",
-"artists": [
-"Auke B2B Natural Born Chiller",
-"Benny Rodrigues",
-"BRUV B2B Raphaelito",
-"Changi B2B JAYC",
-"Goodlife B2B Labba",
-"Lexi B2B Miles",
-"Michel de Hey"
-],
-"kind": "club",
-"url": "https://shop.paylogic.com/f106b79b512f4cbfbd74877daa9f0f47",
-"venue": null
-},
 {
 "date": "2027-01-08",
 "start": "23:00",
 "end": "05:00",
 "title": "TOFFLER Presents Toffler Talents Techno",
-"artists": [],
+"artists": [
+"TBA"
+],
 "kind": "club",
-"url": "https://shop.paylogic.com/e1ea0621c64e4cbca155662a613dc0a1",
+"url": "https://forms.gle/jkZHbyqhq3EUaTfd9",
 "venue": null
 },
 {
@@ -1137,9 +1121,11 @@
 "start": "23:00",
 "end": "05:00",
 "title": "TOFFLER Presents Toffler Talents House",
-"artists": [],
+"artists": [
+"TBA"
+],
 "kind": "club",
-"url": "https://shop.paylogic.com/891e1d55e3f642999f1cf7d15fd0af01",
+"url": "https://forms.gle/4NyZrc2qqN2V3tGM8",
 "venue": null
 },
 {
@@ -1151,7 +1137,7 @@
 "D|K|OXY"
 ],
 "kind": "club",
-"url": "https://shop.paylogic.com/87cfc4c94ed9433b9387ea16eed1ddaa",
+"url": "https://shop.paylogic.com/e1ea0621c64e4cbca155662a613dc0a1",
 "venue": null
 },
 {
@@ -1161,13 +1147,17 @@
 "title": "TOFFLER Presents Anderdox and friends",
 "artists": [
 "Anderdox",
-"A.N.D. B2B Angello Morello",
-"Edson Cesar B2B Lozo",
-"G-No b2b Rejacket",
-"Melissa Eliza B2B Youz"
+"A.N.D.",
+"Angello Morello",
+"Edson Cesar",
+"Lozo",
+"G-No",
+"Rejacket",
+"Melissa Eliza",
+"Youz"
 ],
 "kind": "club",
-"url": "https://shop.paylogic.com/fdd94775a86f4091bda3edb6100c3877",
+"url": "https://shop.paylogic.com/891e1d55e3f642999f1cf7d15fd0af01",
 "venue": null
 },
 {
@@ -1182,7 +1172,7 @@
 "NADIA"
 ],
 "kind": "club",
-"url": "https://shop.paylogic.com/1fd41ef06b8440148fc133282c998598",
+"url": "https://shop.paylogic.com/87cfc4c94ed9433b9387ea16eed1ddaa",
 "venue": null
 },
 {
@@ -1193,11 +1183,12 @@
 "artists": [
 "ATRIP",
 "Moody Mehran",
-"RSCL B2B From Orbit",
+"RSCL",
+"From Orbit",
 "NIKKI"
 ],
 "kind": "club",
-"url": null,
+"url": "https://shop.paylogic.com/fdd94775a86f4091bda3edb6100c3877",
 "venue": null
 },
 {
@@ -1211,7 +1202,23 @@
 "CHESS"
 ],
 "kind": "club",
-"url": null,
+"url": "https://shop.paylogic.com/1fd41ef06b8440148fc133282c998598",
+"venue": null
+},
+{
+"date": "2027-01-30",
+"start": "23:00",
+"end": "05:00",
+"title": "TOFFLER Presents Danny Snowden",
+"artists": [
+"Danny Snowden",
+"Simon Kidzoo",
+"SEMMI AMDOUNI",
+"Mick Jansen",
+"Buck Jansen"
+],
+"kind": "club",
+"url": "https://shop.paylogic.com/d260692642ad45cfa4b41cfb7b13129b",
 "venue": null
 }
 ]
@@ -1330,8 +1337,8 @@
 ]
 },
 "https://clubruis.nl/": {
-"h": "7e7cfa6faade00c4",
-"t": 1798838956.0583565,
+"h": "ba3189381d957578",
+"t": 1798858189.7459733,
 "e": []
 },
 "https://ekko.nl/agenda/": {
@@ -1749,19 +1756,9 @@
 "e": []
 },
 "https://leidse-amsterdam.com/events/": {
-"h": "962edfb5de783d5a",
-"t": 1798772476.8042083,
+"h": "c7457e1e0162c1dd",
+"t": 1798858259.3281953,
 "e": [
-{
-"date": "2027-01-01",
-"start": "21:00",
-"end": "03:00",
-"title": "THE FIRST WEEKEND – PART 1 – UNLOCK 2027",
-"artists": [],
-"kind": "club",
-"url": "https://leidse-amsterdam.com/event/the-first-weekend-part-1-unlock-2027-01-01-2027/",
-"venue": null
-},
 {
 "date": "2027-01-02",
 "start": "21:00",
@@ -1930,16 +1927,6 @@
 "artists": [],
 "kind": "club",
 "url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-02-27/",
-"venue": null
-},
-{
-"date": "2027-03-01",
-"start": null,
-"end": null,
-"title": "Old School R&B • Hip Hop • Latin & Caribbean vibes",
-"artists": [],
-"kind": "club",
-"url": "https://leidse-amsterdam.com/event/old-school-rb-hip-hop-latin-caribbean-vibes-2/2027-03-05/",
 "venue": null
 },
 {
@@ -2202,29 +2189,17 @@
 ]
 },
 "https://ijland.nl/agenda/ovrdose-presents-menesix-b2b-all-night-long/": {
-"h": "8440641b0b246936",
-"t": 1798772498.4559872,
+"h": "44d47014f06d4ffc",
+"t": 1798858422.7070162,
 "e": [
 {
-"date": "2027-01-01",
+"date": "2027-01-30",
 "start": null,
 "end": null,
-"title": "Rose Ringed [6 hrs]",
-"artists": [
-"Rose Ringed"
-],
-"kind": "club",
-"url": "https://ijland.nl/agenda/rose-ringed-6-hrs/",
-"venue": null
-},
-{
-"date": "2027-01-01",
-"start": null,
-"end": null,
-"title": "BAILA DEMBOW",
+"title": "breakthrough events",
 "artists": [],
 "kind": "club",
-"url": "https://ijland.nl/agenda/baila-dembow-2/",
+"url": "https://ijland.nl/agenda/breakthrough-events/",
 "venue": null
 },
 {
@@ -2241,10 +2216,10 @@
 "date": "2027-01-30",
 "start": null,
 "end": null,
-"title": "breakthrough events",
+"title": "FEMMAZING winterfestival",
 "artists": [],
-"kind": "club",
-"url": "https://ijland.nl/agenda/breakthrough-events/",
+"kind": "festival",
+"url": "https://ijland.nl/agenda/femmazing-winterfestival/",
 "venue": null
 },
 {
@@ -2255,16 +2230,6 @@
 "artists": [],
 "kind": "club",
 "url": "https://ijland.nl/agenda/sweets-francks-bday-bash/",
-"venue": null
-},
-{
-"date": "2027-01-31",
-"start": null,
-"end": null,
-"title": "FEMMAZING winterfestival",
-"artists": [],
-"kind": "festival",
-"url": "https://ijland.nl/agenda/femmazing-winterfestival/",
 "venue": null
 },
 {
@@ -2327,9 +2292,7 @@
 "start": null,
 "end": null,
 "title": "MILLONARIO EN AMSTERDAM MEXATERRESTRE",
-"artists": [
-"Millonario"
-],
+"artists": [],
 "kind": "club",
 "url": "https://ijland.nl/agenda/millonario-en-amsterdam-mexaterrestre/",
 "venue": null
@@ -2357,23 +2320,43 @@
 "venue": null
 },
 {
-"date": "2027-03-01",
+"date": "2027-03-06",
 "start": null,
 "end": null,
-"title": "BAILA DEMBOW",
+"title": "dancehallepisode sexy in pink party",
 "artists": [],
 "kind": "club",
-"url": "https://ijland.nl/agenda/baila-dembow-2/",
+"url": "https://ijland.nl/agenda/dancehallepisode-sexy-in-pink-party/",
 "venue": null
 },
 {
-"date": "2027-03-02",
+"date": "2027-03-07",
 "start": null,
 "end": null,
-"title": "BAILA DEMBOW",
+"title": "69th Ghanaian independence celebration",
 "artists": [],
 "kind": "club",
-"url": "https://ijland.nl/agenda/baila-dembow-2/",
+"url": "https://ijland.nl/agenda/69th-ghanaian-independence-celebration/",
+"venue": null
+},
+{
+"date": "2027-03-07",
+"start": null,
+"end": null,
+"title": "dancehallepisode 90 vs noughties",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/dancehallepisode-90-vs-noughties/",
+"venue": null
+},
+{
+"date": "2027-03-08",
+"start": null,
+"end": null,
+"title": "dancehallepisode rep ur team party",
+"artists": [],
+"kind": "club",
+"url": "https://ijland.nl/agenda/dancehallepisode-rep-ur-team-party/",
 "venue": null
 }
 ]
@@ -3331,19 +3314,9 @@
 ]
 },
 "https://www.uitagendautrecht.nl/en/genre/nightlife/": {
-"h": "0a2b8a954e038683",
-"t": 1798772670.6359913,
+"h": "30c978f3133c9f97",
+"t": 1798858460.8732188,
 "e": [
-{
-"date": "2027-01-02",
-"start": "20:00",
-"end": "00:30",
-"title": "De Microclub",
-"artists": [],
-"kind": "club",
-"url": "https://www.uitagendautrecht.nl/en/event/87293/de-microclub",
-"venue": "TivoliVredenburg"
-},
 {
 "date": "2027-01-02",
 "start": "23:00",
@@ -3374,6 +3347,16 @@
 "kind": "club",
 "url": "https://www.uitagendautrecht.nl/en/event/151897/and-brecc-inkkiss-japau",
 "venue": "Club BASIS"
+},
+{
+"date": "2027-01-02",
+"start": "20:00",
+"end": "00:30",
+"title": "De Microclub",
+"artists": [],
+"kind": "club",
+"url": "https://www.uitagendautrecht.nl/en/event/87293/de-microclub",
+"venue": "TivoliVredenburg"
 }
 ]
 },
@@ -3384,7 +3367,7 @@
 },
 "https://be-ne-lux.bar/": {
 "h": "fcac60587f67a0cc",
-"t": 1798252758.127215,
+"t": 1798858022.0740263,
 "e": []
 },
 "https://sedo.com/search/details/?domain=cue.amsterdam&campaignId=329145&origin=sales_lander_15": {
@@ -3393,25 +3376,9 @@
 "e": []
 },
 "https://radioradio.radio/club": {
-"h": "e08d54bc6cfe9deb",
-"t": 1798772291.2493076,
+"h": "546e6e1c7900dcca",
+"t": 1798858126.1784382,
 "e": [
-{
-"date": "2027-01-01",
-"start": "17:00",
-"end": "05:00",
-"title": "NYD: Doppelgang • Elias Mazian • Emvae & Moxes • Laura Meester • Makam",
-"artists": [
-"Doppelgang",
-"Elias Mazian",
-"Emvae & Moxes",
-"Laura Meester",
-"Makam"
-],
-"kind": "club",
-"url": "http://radioradio.weticket.io/nyd/shop",
-"venue": null
-},
 {
 "date": "2027-01-02",
 "start": "23:00",
@@ -3567,7 +3534,7 @@
 },
 "https://sexyland.world/projects/events/": {
 "h": "94dad72c6ac8daca",
-"t": 1798252798.7212582,
+"t": 1798858133.668267,
 "e": []
 },
 "https://nachbar.stager.co/shop/nachbar": {
@@ -4011,25 +3978,9 @@
 ]
 },
 "https://gewoelbe.club/": {
-"h": "affc5a5de5daf75d",
-"t": 1798808704.8822854,
+"h": "7b921f8cc6fcfa97",
+"t": 1798858464.6385949,
 "e": [
-{
-"date": "2027-01-01",
-"start": "15:00",
-"end": null,
-"title": "One New Day",
-"artists": [
-"Anna Stockhausen",
-"Denis Stockhausen",
-"Ramón",
-"Josiane",
-"Jørdy"
-],
-"kind": "club",
-"url": "https://rausgegangen.de/events/one-new-day-w-anna-denis-stockhausen-ramon-josiane-jrdy-0/",
-"venue": null
-},
 {
 "date": "2027-01-02",
 "start": "23:00",
@@ -4158,8 +4109,8 @@
 "e": []
 },
 "https://botanique.be/nl/calendar": {
-"h": "c7108f751fe3196f",
-"t": 1798808715.7415214,
+"h": "f71ef2834e7b537a",
+"t": 1798858473.4020314,
 "e": [
 {
 "date": "2027-01-30",
@@ -4171,7 +4122,7 @@
 ],
 "kind": "club",
 "url": "https://botanique.be/nl/concert/panteros666-live-100-eurotrance-2027",
-"venue": "Museum"
+"venue": null
 },
 {
 "date": "2027-01-31",
@@ -4183,7 +4134,7 @@
 ],
 "kind": "club",
 "url": "https://botanique.be/nl/concert/baba-stiltz-2027",
-"venue": "Witloof Bar"
+"venue": null
 }
 ]
 },
@@ -4391,8 +4342,8 @@
 ]
 },
 "https://chinastraat.be/#agenda": {
-"h": "91c0a70aa5e4b1c3",
-"t": 1798772764.532173,
+"h": "6bea581917c70cfb",
+"t": 1798858481.3852751,
 "e": [
 {
 "date": "2027-01-15",
@@ -4740,8 +4691,8 @@
 "e": []
 },
 "https://www.bozar.be/en/calendar": {
-"h": "d6f690703d4da284",
-"t": 1798772938.5729475,
+"h": "a0381cf9ab4d0a7c",
+"t": 1798858610.2042305,
 "e": []
 },
 "https://www.flandersexpo.be/kalender/": {
@@ -4857,8 +4808,8 @@
 ]
 },
 "https://westergas.nl/en/agenda/": {
-"h": "48c6cee3474dc2f4",
-"t": 1798772887.7713828,
+"h": "a4deefa5d34909b3",
+"t": 1798858559.1555314,
 "e": [
 {
 "date": "2027-02-26",
